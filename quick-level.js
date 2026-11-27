@@ -213,7 +213,7 @@
     if (running) return running;
     clearTimeout(timer);
     const task = async () => {
-      const plan = await prepare(firstName, String(window.CONFIG?.APP_VERSION || 'candidate'));
+      const plan = await prepare(firstName, window.HEPClient ? window.HEPClient.version('candidate') : String(window.CONFIG?.APP_VERSION || 'candidate'));
       let received = 0, stopped = '', waitUntil = 0;
       if (!enabled()) {
         // Le service n'accepte pas encore hep-qcm-level/1 : file d'attente locale, aucun réseau.

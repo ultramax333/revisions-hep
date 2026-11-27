@@ -51,7 +51,7 @@
     if (running) return running;
     clearTimeout(timer);
     const task = async () => {
-      const url = endpoint(), plan = await S.prepare(firstName, String(window.CONFIG?.APP_VERSION || 'candidate'));
+      const url = endpoint(), plan = await S.prepare(firstName, window.HEPClient ? window.HEPClient.version('candidate') : String(window.CONFIG?.APP_VERSION || 'candidate'));
       let received = 0, stopped = '', waitUntil = 0;
       const owner = crypto.randomUUID();
       // Freeze the group once, then send bounded individual messages under the

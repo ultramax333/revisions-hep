@@ -59,7 +59,7 @@
       const url = endpoint();
       if (!entry) {
         const submissionId = crypto.randomUUID();
-        const payload = { schema: 'hep-qcm-feedback/1', submissionId, firstName: data.firstName, feedback: data.feedback, client: { appVersion: String(window.CONFIG?.APP_VERSION || ''), collection: data.collection } };
+        const payload = { schema: 'hep-qcm-feedback/1', submissionId, firstName: data.firstName, feedback: data.feedback, client: { appVersion: window.HEPClient ? window.HEPClient.version() : String(window.CONFIG?.APP_VERSION || ''), collection: data.collection } };
         if (new TextEncoder().encode(JSON.stringify(payload)).length > 65536) throw issue('Ce retour est trop volumineux pour être envoyé. Ton brouillon est conservé.', 'too_large');
         entry = { submissionId, payload, createdAt: new Date().toISOString() }; state.entries[key] = entry; save(state);
       }
