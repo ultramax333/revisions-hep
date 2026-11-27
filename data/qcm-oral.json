@@ -8856,12 +8856,13 @@
           "sansChoix": false,
           "attenteId": "T2",
           "compatibleRevisions": [
-            "791b67ef9b98cc40"
+            "791b67ef9b98cc40",
+            "bfab0c32a40f26cf"
           ]
         },
         {
           "id": "Q4",
-          "prompt": "Production d’un texte bref par des élèves de début de 3H en lien avec les illustrations d’un album lu par l’enseignant·e.\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
+          "prompt": "Énoncé : « Production d’un texte bref par des élèves de début de 3H en lien avec les illustrations d’un album lu par l’enseignant·e. »\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -8894,14 +8895,11 @@
             "question": "1.2 A",
             "page": 3
           },
-          "attenteId": "T2",
-          "compatibleRevisions": [
-            "791b67ef9b98cc40"
-          ]
+          "attenteId": "T2"
         },
         {
           "id": "Q5",
-          "prompt": "Choix d’un dispositif didactique pour faire travailler une classe du cycle 2 sur les processus d’élaboration en compréhension de texte.\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
+          "prompt": "Énoncé : « Choix d’un dispositif didactique pour faire travailler une classe du cycle 2 sur les processus d’élaboration en compréhension de texte. »\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -8934,14 +8932,11 @@
             "question": "1.2 B",
             "page": 3
           },
-          "attenteId": "T2",
-          "compatibleRevisions": [
-            "791b67ef9b98cc40"
-          ]
+          "attenteId": "T2"
         },
         {
           "id": "Q6",
-          "prompt": "Théorie des genres, qui permet d’analyser un genre de texte grâce à ses trois dimensions.\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
+          "prompt": "Énoncé : « Théorie des genres, qui permet d’analyser un genre de texte grâce à ses trois dimensions. »\n\nQuel pôle du triangle didactique est prioritairement impliqué dans cet énoncé ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -8974,10 +8969,7 @@
             "question": "1.2 C",
             "page": 3
           },
-          "attenteId": "T2",
-          "compatibleRevisions": [
-            "791b67ef9b98cc40"
-          ]
+          "attenteId": "T2"
         },
         {
           "id": "Q7",
@@ -9009,10 +9001,13 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N156",
-          "attenteId": "T2"
+          "attenteId": "T2",
+          "compatibleRevisions": [
+            "bfab0c32a40f26cf"
+          ]
         }
       ],
-      "qcmRevision": "bfab0c32a40f26cf"
+      "qcmRevision": "0282275302d3a6aa"
     },
     {
       "id": "ORAL-P-F51",
@@ -19583,5 +19578,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v14"
   },
-  "bankRevision": "45c971924772"
+  "bankRevision": "bcd617d883b6"
 }
