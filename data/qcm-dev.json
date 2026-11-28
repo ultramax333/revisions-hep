@@ -5123,7 +5123,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N56"
+          "notionId": "N56",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q1",
@@ -5154,7 +5157,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N46"
+          "notionId": "N46",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q2",
@@ -5185,7 +5191,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N46"
+          "notionId": "N46",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q3",
@@ -5216,7 +5225,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N46"
+          "notionId": "N46",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q4",
@@ -5247,7 +5259,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N47"
+          "notionId": "N47",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q5",
@@ -5278,7 +5293,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N47"
+          "notionId": "N47",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q6",
@@ -5309,7 +5327,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N47"
+          "notionId": "N47",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q8",
@@ -5329,8 +5350,8 @@
             },
             {
               "id": "c",
-              "text": "À la diversité génétique de l'espèce",
-              "explanation": "Les humains génèrent de la diversité génétique, mais le cas décrit une expérience vécue en famille."
+              "text": "À la médicalisation de l'échec",
+              "explanation": "La médicalisation de l'échec est une manière dont l'école peut répondre à la diversité : elle cherche la cause de l'échec dans un trouble de l'élève. Ce n'est pas une source de la diversité, et le cas décrit une expérience vécue en famille."
             },
             {
               "id": "d",
@@ -5365,8 +5386,8 @@
             },
             {
               "id": "d",
-              "text": "À la diversité génétique de l'espèce",
-              "explanation": "La diversité génétique est un fait général de l'espèce, qui n'explique pas à lui seul le rythme d'un élève."
+              "text": "À la médicalisation de l'échec",
+              "explanation": "La médicalisation de l'échec est une manière dont l'école peut répondre à la diversité : elle cherche la cause de l'échec dans un trouble de l'élève. Ce n'est pas une source de la diversité : le rythme et la régulation des émotions relèvent du développement de l'enfant."
             }
           ],
           "level": "essentiel",
@@ -5402,7 +5423,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N47"
+          "notionId": "N47",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q11",
@@ -5433,7 +5457,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N46"
+          "notionId": "N46",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         },
         {
           "id": "Q12",
@@ -5464,10 +5491,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N46"
+          "notionId": "N46",
+          "compatibleRevisions": [
+            "cc2b27ae9b7fc2c5"
+          ]
         }
       ],
-      "qcmRevision": "cc2b27ae9b7fc2c5"
+      "qcmRevision": "af88f453a0c005f9"
     },
     {
       "id": "DEV-A-F28",
@@ -11419,5 +11449,5 @@
       "qcmRevision": "b1e7ac31240f94ad"
     }
   ],
-  "bankRevision": "f52ac1f0bdc00886"
+  "bankRevision": "589f31765ffee8cb"
 }
