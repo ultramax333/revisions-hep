@@ -2778,7 +2778,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q2",
@@ -2809,7 +2812,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q3",
@@ -2840,7 +2846,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q4",
@@ -2871,7 +2880,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q5",
@@ -2882,7 +2894,7 @@
             {
               "id": "a",
               "text": "Du macrosystème",
-              "explanation": "Le macrosystème correspond à les attitudes et les idéologies de la culture, non une institution précise."
+              "explanation": "Le macrosystème correspond aux attitudes et aux idéologies de la culture, et non à une institution précise."
             },
             {
               "id": "b",
@@ -2933,7 +2945,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q7",
@@ -2964,7 +2979,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q8",
@@ -2980,7 +2998,7 @@
             {
               "id": "b",
               "text": "Le macrosystème",
-              "explanation": "Le macrosystème correspond à les attitudes de la culture, et non l'enchaînement des changements d'école."
+              "explanation": "Le macrosystème correspond aux attitudes de la culture, et non à l'enchaînement des changements d'école."
             },
             {
               "id": "c",
@@ -3026,7 +3044,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N25"
+          "notionId": "N25",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q10",
@@ -3057,7 +3078,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q11",
@@ -3088,7 +3112,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         },
         {
           "id": "Q12",
@@ -3119,10 +3146,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N24"
+          "notionId": "N24",
+          "compatibleRevisions": [
+            "efdc26b32e79ea1d"
+          ]
         }
       ],
-      "qcmRevision": "efdc26b32e79ea1d"
+      "qcmRevision": "d18b5e353f55fb10"
     },
     {
       "id": "DEV-A-F16",
@@ -9711,7 +9741,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N26"
+          "notionId": "N26",
+          "compatibleRevisions": [
+            "9185a7f54a98cf5c"
+          ]
         },
         {
           "id": "Q2",
@@ -9742,7 +9775,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N26"
+          "notionId": "N26",
+          "compatibleRevisions": [
+            "9185a7f54a98cf5c"
+          ]
         },
         {
           "id": "Q3",
@@ -9773,11 +9809,14 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N34"
+          "notionId": "N34",
+          "compatibleRevisions": [
+            "9185a7f54a98cf5c"
+          ]
         },
         {
           "id": "Q4",
-          "prompt": "Sally met une bille dans son panier puis sort se promener. Pendant son absence, Anne met la bille dans une boîte. Sally revient ; on demande à l’enfant où elle cherchera sa bille. La tâche représentée permet d’évaluer… :",
+          "prompt": "On montre à un enfant une courte histoire : Sally met une bille dans son panier puis sort se promener. Pendant son absence, Anne met la bille dans une boîte. Sally revient. On demande alors à l’enfant où Sally cherchera sa bille.\n\nQue permet d’évaluer cette tâche ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -9821,7 +9860,7 @@
           }
         }
       ],
-      "qcmRevision": "9185a7f54a98cf5c"
+      "qcmRevision": "37640d6bd6609dbb"
     },
     {
       "id": "DEV-B-F19",
@@ -11449,5 +11488,5 @@
       "qcmRevision": "b1e7ac31240f94ad"
     }
   ],
-  "bankRevision": "589f31765ffee8cb"
+  "bankRevision": "e1d2b55a9dea82ce"
 }
