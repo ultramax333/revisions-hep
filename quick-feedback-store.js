@@ -7,6 +7,18 @@
   const SCHEMA = 'hep-qcm-votes-local/1', UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
   const clone = value => JSON.parse(JSON.stringify(value));
   const keyOf = q => JSON.stringify([q.questionId, q.contentRevision]);
+  // Motif en un toucher sous le pouce rouge : une ligne « Motif : … » en tête du commentaire de l'avis (champ `comment`, facultatif).
+  // Aucun nouveau champ : le contrat du service et les sauvegardes d'avis existantes restent identiques.
+  const MOTIFS = ['Pas clair', 'Réponse dans la question', 'Deux réponses possibles', 'Choix hors sujet', "Pas utile pour l'examen"], MOTIF_PREFIX = 'Motif : ';
+  function splitComment(comment) {
+    for (const motif of MOTIFS) {
+      const head = MOTIF_PREFIX + motif;
+      if (comment === head) return { motif, free: '' };
+      if (comment.startsWith(head + '\n\n')) return { motif, free: comment.slice(head.length + 2) };
+    }
+    return { motif: '', free: comment };
+  }
+  const composeComment = (motif, free) => MOTIFS.includes(motif) ? MOTIF_PREFIX + motif + (free ? '\n\n' + free : '') : free;
   const equal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const fail = message => { throw new Error(message); };
   const object = value => value && typeof value === 'object' && !Array.isArray(value);
@@ -75,7 +87,9 @@
       const key = keyOf(question);
       const thread = state.threads[key] || { questionId: question.questionId, contentRevision: question.contentRevision, threadId: crypto.randomUUID(), version: 0 };
       const mode = snap => snap?.question.startsWith('Sans les choix\n\n') ? 'sans-choix' : 'qcm';
-      const comment = mode(thread.current?.snapshot) === mode(snapshot) ? thread.current?.comment || '' : '';
+      let comment = mode(thread.current?.snapshot) === mode(snapshot) ? thread.current?.comment || '' : '';
+      // Repasser au pouce vert retire le motif (il n'a de sens que pour « À revoir ») ; un commentaire écrit reste.
+      if (value === 'up') comment = splitComment(comment).free;
       nextCurrent(thread, value, comment, snapshot);
       state.threads[key] = thread;
       return thread;
@@ -175,5 +189,5 @@
       return counts(state);
     });
   }
-  window.HEPQuickStore = { collection: COLLECTION, subject: scopes[COLLECTION].subject, exportPrefix: scopes[COLLECTION].prefix, read, setVote, setComment, prepare, claim, complete, restore, validate, validAck, counts, currentReceived, keyOf, subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); } };
+  window.HEPQuickStore = { MOTIFS, splitComment, composeComment, collection: COLLECTION, subject: scopes[COLLECTION].subject, exportPrefix: scopes[COLLECTION].prefix, read, setVote, setComment, prepare, claim, complete, restore, validate, validAck, counts, currentReceived, keyOf, subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); } };
 }());

@@ -19277,306 +19277,356 @@
       "id": "T1",
       "label": "Didactique / pédagogie",
       "operation": "définir, distinguer, reconnaître dans une préoccupation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Différencier didactique / pédagogie (Simard)"
     },
     {
       "id": "T2",
       "label": "Concepts généraux de didactique, genres",
       "operation": "définir, attribuer un énoncé à un pôle, définir le genre didactisé",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Concepts généraux : triangle didactique ▲, transposition, genre social / littéraire / didactisé"
     },
     {
       "id": "T3",
       "label": "Langue de scolarisation, hétérogénéité",
       "operation": "définir, nommer le rôle (français transversal), tirer la conséquence pour l'évaluation d'un allophone",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Langue de scolarisation ▲ (objet, outil, condition), hétérogénéité ▲, langues de la classe"
     },
     {
       "id": "T4",
       "label": "Communication en classe, écoute, principes",
       "operation": "nommer, reconnaître le niveau d'écoute dans une intervention, proposer le changement adapté",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Communication en classe : cinq choix, trois compétences (Péroz), niveaux d'écoute, quatre principes"
     },
     {
       "id": "T5",
       "label": "Médiation didactique pour différencier",
       "operation": "définir la théâtralisation, reconnaître une différenciation par les tâches",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Médiation didactique pour différencier : théâtralisation, répartition des tâches, marionnettes"
     },
     {
       "id": "T5.1",
       "label": "Marionnettes pour les élèves allophones ou timides",
       "operation": "dire pourquoi faire parler une marionnette aide",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Les marionnettes sécurisent l'engagement dans la parole, notamment des élèves allophones ou timides"
     },
     {
       "id": "L1",
       "label": "Langage, langue, parole",
       "operation": "définir chacun, distinguer deux voisines, reconnaître dans un énoncé court",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Langage ▲, langue ▲, parole ▲ (Brigaudiot, Saussure)"
     },
     {
       "id": "L2",
       "label": "Cinq approches du développement du langage",
       "operation": "définir, attribuer une idée ou une situation à l'approche, rôle du langage selon l'approche",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Cinq approches du développement du langage ▲ (Skinner, Chomsky, Piaget, Vygotsky, Bruner)"
     },
     {
       "id": "L3",
       "label": "Rôle de l'adulte : ZPD, étayage, format",
       "operation": "définir, distinguer ZPD et étayage, reconnaître dans une scène",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Rôle de l'adulte : ZPD, étayage, format d'interaction"
     },
     {
       "id": "L4",
       "label": "Reprises des énoncés de l'élève",
       "operation": "définir, classer une reprise en comparant les énoncés, distinguer répétition et reformulation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Quatre types de reprises (de Weck)"
     },
     {
       "id": "L4.1",
       "label": "Reprises : distinction générale répétition / reformulation",
       "operation": "distinguer répétition et reformulation",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Répétition et reformulation énoncées en général"
     },
     {
       "id": "L5",
       "label": "Articulation",
       "operation": "nommer les trois voyelles et les quatre consonnes d'appui, reconnaître une paire minimale, choisir une aide",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Articulation : phonème, triangle vocalique, séries ▲ (voyelles, consonnes d'appui), paire minimale, méthode"
     },
     {
       "id": "L6",
       "label": "Lexique",
       "operation": "définir, classer un emploi de mot, distinguer comprendre et produire",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Lexique : explosion lexicale, effet Matthieu, compréhension / production, sous- et sur-extension"
     },
     {
       "id": "L6b",
       "label": "Repères avant les explosions",
       "operation": "situer un comportement dans le développement",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Repères avant les explosions : babil, premiers mots"
     },
     {
       "id": "L7",
       "label": "Syntaxe",
       "operation": "définir, rattacher une observation à un axe, compléter un système à trois temps, repérer une complexité",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Syntaxe : explosion syntaxique, quatre axes de Boisseau, trois systèmes temporels (en entier), phrases complexes"
     },
     {
       "id": "L7.1",
       "label": "Systèmes temporels de Boisseau : idée et lecture d'un énoncé",
       "operation": "dire à quoi servent les systèmes, repérer le repère temporel d'un énoncé",
-      "weight": 1
+      "weight": 1,
+      "savoir": "À quoi servent les systèmes à trois temps (situer les évènements autour d'un temps de référence) et comment les lire dans un énoncé d'enfant"
     },
     {
       "id": "L7.2",
       "label": "Relations temporelles fines à l'intérieur d'un système",
       "operation": "situer une forme verbale par rapport au repère d'un système",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Antériorité, postériorité et simultanéité relatives au temps de référence d'un système"
     },
     {
       "id": "L8",
       "label": "Développement du récit",
       "operation": "distinguer les deux récits, définir cohérence et cohésion, situer une production sans attribuer un âge",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Développement du récit : récit du quotidien / d'imagination, repères, cohérence / cohésion"
     },
     {
       "id": "L9",
       "label": "Langage en situation / d'évocation",
       "operation": "définir, classer une phrase d'enfant, dire à quoi sert l'album écho",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Langage en situation / d'évocation, album écho"
     },
     {
       "id": "L10",
       "label": "Bilinguisme",
       "operation": "définir les trois situations, classer un élève, rattacher une caractéristique, tirer la conséquence scolaire",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Trois situations de bilinguisme et leurs caractéristiques ; quatre étapes de l'allophone ; compétences académiques / conversationnelles"
     },
     {
       "id": "L10.1",
       "label": "Les quatre étapes de l'enfant allophone",
       "operation": "situer un élève dans les étapes",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Phase muette, langage télégraphique, phrases dans la langue de scolarisation, et repérage de l'ensemble des étapes (bilinguisme précoce consécutif) ; l'étape « langue 1 » a son sous-savoir L10.3"
     },
     {
       "id": "L10.3",
       "label": "Première étape de l'allophone : la langue 1",
       "operation": "reconnaître l'étape « langue 1 »",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Un élève allophone qui arrive parle d'abord sa langue 1, comme si elle suffisait pour communiquer"
     },
     {
       "id": "O1",
       "label": "Oral outil / objet",
       "operation": "définir, classer une activité, nommer les missions, caractériser un dispositif",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Oral outil pour apprendre / objet d'enseignement ▲ ; quatre missions ; dispositif qui enseigne l'oral"
     },
     {
       "id": "O2",
       "label": "Langue parlée",
       "operation": "définir, repérer une dislocation, distinguer langue parlée et registre fautif",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Caractéristiques de la langue parlée, oral standard, dislocation"
     },
     {
       "id": "O3",
       "label": "Oral domaine disciplinaire, rapport à l'oral, régulation",
       "operation": "définir rapport à l'oral et régulation émotionnelle ; les huit dimensions sont seulement nommées",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Oral comme domaine disciplinaire : missions conjointes, rapport à l'oral, régulation émotionnelle ▲"
     },
     {
       "id": "O3.1",
       "label": "Régulation émotionnelle",
       "operation": "définir la régulation émotionnelle",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Régulation émotionnelle ▲ : processus par lesquels on agit sur les émotions que l'on ressent"
     },
     {
       "id": "O3.2",
       "label": "Rapport à l'oral",
       "operation": "définir le rapport à l'oral",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Rapport à l'oral : croyances qu'une personne se construit à propos de la parole et de l'écoute"
     },
     {
       "id": "O4",
       "label": "Parler et dire",
       "operation": "observer qui parle à qui — distinction non développée au cours",
-      "weight": null
+      "weight": null,
+      "savoir": "La parole : parler et dire"
     },
     {
       "id": "O5",
       "label": "Verbal, paraverbal, non-verbal, oralité",
       "operation": "définir, classer un comportement",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Verbal, paraverbal, non-verbal, co-verbal, oralité"
     },
     {
       "id": "O5.1",
       "label": "Cas simples de classement d'un comportement (verbal, non-verbal)",
       "operation": "classer un comportement évident",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Reconnaître le moyen de communication d'un comportement évident : un mot choisi, un geste, un regard ou une expression"
     },
     {
       "id": "O6",
       "label": "Échanges et capacités langagières",
       "operation": "définir, classer une forme d'échange, reconnaître la capacité visée par une relance",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Échanges : écoute, conversation, discussion, dialogue, paire adjacente, reformulation ▲, cinq capacités argumentatives"
     },
     {
       "id": "O6.1",
       "label": "Reconnaître « argumenter » dans une relance",
       "operation": "rattacher une relance à la capacité argumenter",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La capacité argumenter (justifier, donner un exemple) repérée dans une relance de l'enseignant"
     },
     {
       "id": "A1",
       "label": "Progression CO / PO",
       "operation": "définir CO et PO, nommer les étapes, définir la progression spiralaire",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Progression CO / PO : définitions, interdépendance ▲, étapes de Dolz et de Pietro, objectifs de fin de cycle 1, progression spiralaire"
     },
     {
       "id": "A1.1",
       "label": "Définir compréhension et production de l'oral",
       "operation": "définir CO et PO",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Compréhension de l'oral (CO) et production de l'oral (PO) : leurs définitions"
     },
     {
       "id": "A1b",
       "label": "Structure du PER",
       "operation": "aucune opération d'examen formulée pour ce savoir dans les sources du bloc",
-      "weight": null
+      "weight": null,
+      "savoir": "Structure du PER (attentes fondamentales, progression des apprentissages, composantes de L1 13-14)"
     },
     {
       "id": "A2",
       "label": "Textes qui argumentent (DVP)",
       "operation": "définir la DVP, la distinguer du débat, classer un apprentissage dans un plan",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Textes qui argumentent : DVP (but, trois plans, support inducteur, posture) ; conseil de classe (nommé)"
     },
     {
       "id": "A3",
       "label": "Parodie et rôles langagiers",
       "operation": "définir, reconnaître le rôle tenu, dire ce que la parodie révèle",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Parodie, rôle énonciatif, rôles langagiers (sept rôles)"
     },
     {
       "id": "A3.1",
       "label": "Parodie : idée et ce qu'elle révèle",
       "operation": "dire ce que la parodie révèle par rapport à la parole habituelle",
-      "weight": 1
+      "weight": 1,
+      "savoir": "La parodie (jeu de rôles) : à quoi elle sert et ce qu'elle fait apparaître chez l'élève"
     },
     {
       "id": "A3.2",
       "label": "Rôle langagier : notion et utilité du partage",
       "operation": "définir le rôle langagier, dire à quoi sert le partage, dire le rapport rôles-capacités",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Ce qu'est un rôle langagier, à quoi sert la répartition des rôles, lien avec les capacités"
     },
     {
       "id": "A3.3",
       "label": "Parodie : repérer la capacité révélée dans un cas",
       "operation": "rattacher un cas à la capacité révélée",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Les trois capacités que la parodie fait apparaître : rôles énonciatifs, norme grammaticale, vocabulaire plus riche"
     },
     {
       "id": "A3.4",
       "label": "Les sept rôles langagiers, un par un",
       "operation": "reconnaître le rôle tenu dans un extrait",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Animer, présider, reformuler, synthétiser, rendre compte, discuter, observer : fonction de chacun"
     },
     {
       "id": "A4",
       "label": "Défis des genres oraux",
       "operation": "choisir des indices observables",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Défis de l'enseignement des genres oraux : évaluation, non verbal, traces"
     },
     {
       "id": "A4.1",
       "label": "Limite de la transcription : l'oral ne laisse pas de traces",
       "operation": "dire ce qu'une transcription ne permet pas d'analyser de façon fiable",
-      "weight": 1
+      "weight": 1,
+      "savoir": "L'oral ne laisse pas de traces : une transcription garde les mots et leur organisation, pas la voix ni les gestes"
     },
     {
       "id": "A4.2",
       "label": "Évaluer : situer l'élève par rapport à lui-même et relier les constats à une prochaine aide",
       "operation": "dire par rapport à quoi on situe l'élève et à quoi sert l'évaluation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "On repère les fonctionnements langagiers maîtrisés et ceux en cours d'apprentissage ; on situe l'élève par rapport à lui-même et non aux autres, pour penser la suite de l'enseignement ; on relie les constats à une prochaine aide"
     },
     {
       "id": "A5",
       "label": "Caractéristiques des récits oraux",
       "operation": "nommer, classer une observation dans une composante, situer un passage dans le schéma, distinguer schéma et modèle",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Caractéristiques des récits oraux : quatre traits, raconter / relater, six composantes, schéma narratif (Larivaille), modèle didactique"
     },
     {
       "id": "P1",
       "label": "Analyser des productions d'élèves",
       "operation": "ranger une observation sur l'axe de la grille qui l'examine ; repérer capacités et difficultés pour penser la suite de l'enseignement",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Analyser une production orale d'élève avec la grille de la formatrice : trois axes (lexico-sémantique, syntaxe, pragmatique) et ligne d'articulation ; démarche d'analyse en cinq points"
     },
     {
       "id": "P2",
       "label": "Analyser l'étayage (plans)",
       "operation": "identifier le plan d'une intervention, définir les quatre compétences",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Analyser l'étayage sur le plan phonologique, lexical, syntaxique, pragmatique (quatre compétences ; dimensions de Dumais)"
     },
     {
       "id": "P3",
       "label": "Analyser des dispositifs",
       "operation": "situer le type d'oral, décrire la situation de communication, dire le but et la régulation d'un dispositif",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Analyser des dispositifs : types d'oraux, activités ritualisées, cartes à raconter, conte de randonnée, théâtre et marionnettes, scripts, conseil de classe"
     },
     {
       "id": "P4",
       "label": "Analyser des interactions",
       "operation": "relier aide de l'adulte et productions ; voir T4, O6, L9",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Analyser des interactions (récit, atelier, collectif, album écho)"
     },
     {
       "id": "HC",
       "label": "Hors cadre",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Hors cadre du bloc oral"
     }
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v14"
   },
-  "bankRevision": "bcd617d883b6"
+  "bankRevision": "d0af0cf611ea"
 }

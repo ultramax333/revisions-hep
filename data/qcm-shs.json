@@ -14461,390 +14461,454 @@
       "id": "G01",
       "label": "Définition de la géographie",
       "operation": "définir ; dire ce qui rend une activité géographique (des relations, pas une description)",
-      "weight": 1
+      "weight": 1,
+      "savoir": "La géographie étudie les relations des êtres humains avec l'espace et leurs relations entre eux à travers cet espace ; le mot décisif est « relations » (géographie relationnelle) : les humains agissent sur l'espace, qui les influence en retour."
     },
     {
       "id": "G02",
       "label": "Quatre concepts centraux (concepts intégrateurs)",
       "operation": "nommer les quatre concepts et leurs questions ; définir chacun ; distinguer localisation, organisation de l'espace et échelle ; distinguer échelle géographique et cartographique",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Acteurs, localisation, organisation de l'espace, échelle : quatre concepts « à connaître parfaitement », chacun avec ses questions (qui ? pour quoi ? quelles valeurs ? / où ? pourquoi là ? pourquoi pas ailleurs ? / comment les sociétés organisent l'espace selon leurs buts ? / quels espaces, quelles limites ?) ; ils se complètent."
     },
     {
       "id": "G03",
       "label": "Relier toute activité à la définition et aux concepts",
       "operation": "appliquer : reconnaître le concept réellement mobilisé par un constat ou une activité, et justifier le lien",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Toute activité de géographie doit être en lien avec la définition et les concepts centraux ; l'enseignant justifie ce lien en nommant le concept réellement mobilisé et ce que les élèves cherchent à comprendre grâce à lui."
     },
     {
       "id": "G04",
       "label": "Enquête géographique en quatre étapes",
       "operation": "dire ce que fait une enquête géographique et le rôle de la synthèse (relier les constats)",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Une enquête géographique part d'une question sur un lieu (problématique), cherche des éléments, synthétise en reliant les constats (au lieu d'une réponse isolée par concept), puis réinvestit dans un autre contexte."
     },
     {
       "id": "G05",
       "label": "Problématique",
       "operation": "reconnaître une problématique ; la distinguer d'un thème",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Une problématique est une question à laquelle l'enquête va répondre en examinant des informations ; ce n'est pas le thème (sujet général, comme Habiter), ni le travail de problématisation qui y mène. Le bloc en donne deux formulations sans trancher (voir l'écart)."
     },
     {
       "id": "G06",
       "label": "Ce que la géographie partage avec l'histoire et l'ECR, et ce qui lui est propre",
       "operation": "dire les éléments communs aux trois didactiques et l'élément spécifique ; reconnaître une question géographique",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Comme l'histoire et l'ECR, la géographie transforme une situation familière en objet de questionnement, dépasse la description immédiate et justifie ce qu'elle comprend ; ce qui lui est propre : les relations des humains avec l'espace et les quatre concepts centraux (« où, et pourquoi à cet endroit ? » relève de la géographie, « quand… ? » oriente vers l'histoire)."
     },
     {
       "id": "G07",
       "label": "Épistémologie et vigilance épistémologique",
       "operation": "définir ; distinguer apprendre les résultats d'une science et réfléchir à leur production ; reconnaître une démarche épistémologique ; citer les enjeux d'une géographie renouvelée",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Épistémologie : étude critique des principes, des hypothèses et des résultats des sciences (construction, validité, évolution des connaissances) ; le mot décisif est « critique ». Démarche épistémologique de l'enseignant : se demander d'où viennent ses savoirs et méthodes, ce qui les justifie, comment ils ont changé ; trois raisons de s'y intéresser ; une géographie scolaire renouvelée intègre durabilité, inclusion et numérique."
     },
     {
       "id": "G08",
       "label": "Paradigme : notion et règle de reconnaissance",
       "operation": "définir ; appliquer la règle « question posée, pas thème »",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Paradigme : ensemble de conceptions admises dans les sciences à une époque, qui guide le choix des questions et des façons de les aborder ; un même thème peut être étudié selon plusieurs paradigmes ; on reconnaît le paradigme d'une tâche à la question qu'elle pose, pas à son thème."
     },
     {
       "id": "G09",
       "label": "Les cinq paradigmes et le départ de leur démarche",
       "operation": "rattacher un discours, un document ou un travail d'élève à un paradigme ; distinguer les paires voisines ; expliquer le tableau",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Vidalien (part de la description d'un paysage ou d'un territoire, « personnalité » des lieux), structuraliste (structures, relations et processus spatiaux, règles ou lois), sociopolitique (conflits spatiaux reliés aux structures économiques et sociales), culturel (représentations de l'espace par des groupes sociaux), environnementaliste (relations entre composantes sociales et naturelles, interactions et rétroactions) ; ils se distinguent d'abord par le départ de leur démarche ; méthode dominante et mots-clés aident à reconnaître chacun."
     },
     {
       "id": "G09.1",
       "label": "Couple : paradigme → ses mots-clés",
       "operation": "couple (ancienne question) : donner le paradigme et des mots-clés qui s'y rattachent ; testé par une seule question à choix appariés, étiquetée « adapté »",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Associer un paradigme et des mots-clés qui le caractérisent (par exemple environnementaliste : interactions, rétroactions, géosystème)."
     },
     {
       "id": "G09.2",
       "label": "Termes de méthode et origine du nom « vidalien »",
       "operation": "expliquer les termes qui servent à lire le tableau des paradigmes",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Vidal de La Blache ; idiographique (étude d'un territoire particulier) ≠ nomothétique (recherche de régularités ou de lois) ; inductive (de l'observation au général) ≠ hypothético-déductive (confronter les conséquences d'une hypothèse aux observations) ; rétroaction (un effet agit sur sa cause)."
     },
     {
       "id": "G10",
       "label": "Trois manières de faire de la géographie à l'école",
       "operation": "définir ; reconnaître la manière d'une activité à ce que font les élèves ; expliquer l'emboîtement et le passage des produits aux processus",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Descriptive ou idiographique (décrire un espace particulier), analytique ou nomothétique (dégager des régularités ou des lois de l'organisation de l'espace), actorielle ou herméneutique (comprendre l'espace par les acteurs et leurs pratiques, par l'enquête et l'interprétation) ; elles s'emboîtent et font passer d'une géographie des produits à une géographie des processus."
     },
     {
       "id": "G11",
       "label": "Paradigme et manière : deux grilles complémentaires pour une même tâche",
       "operation": "distinguer les deux grilles ; classer une même tâche selon les deux",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Pour une même tâche, le paradigme se reconnaît à la question posée, la manière de faire de la géographie à ce que font les élèves pour y répondre."
     },
     {
       "id": "G11.1",
       "label": "Couple : paradigme et manière d'une même tâche (ancien examen 2022 Q2, adapté)",
       "operation": "couple (ancienne question 2022 Q2 a–b, adaptée) : pour une tâche dont l'énoncé donne la question posée et ce que font les élèves, le paradigme et la manière ; une seule question à choix appariés, étiquetée « adapté »",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Les deux grilles partagent des termes sans se confondre : « nomothétique » qualifie la méthode du paradigme structuraliste et la manière analytique ; « idiographique », la méthode du paradigme vidalien et la manière descriptive. Pour une même tâche, on lit le paradigme dans la question posée (ses mots-clés) et la manière dans ce que font les élèves."
     },
     {
       "id": "G12",
       "label": "Finalité de la géographie scolaire : localiser est un moyen",
       "operation": "dire la finalité de la géographie scolaire ; justifier pourquoi on dépasse l'apprentissage des noms de lieux",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La géographie scolaire vise à comprendre les relations entre les sociétés et l'espace ; localiser pays, capitales ou reliefs est utile mais c'est un moyen ; selon le PER, construire des repères n'est qu'un enjeu parmi d'autres (liens avec des problématiques actuelles, situations locales, compétences : pensée complexe ou systémique, critique, prospective)."
     },
     {
       "id": "G13",
       "label": "Trois visées des SHS selon le PER",
       "operation": "reconnaître une visée",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Visées intellectuelles ou critiques (questionner, analyser), civiques ou patrimoniales (connaître les sociétés, repères communs), pratiques (savoirs utiles dans la vie)."
     },
     {
       "id": "G14",
       "label": "Du cycle 1 au cycle 2 (Hertig, 2013)",
       "operation": "dire ce qui change du cycle 1 au cycle 2 ; citer les quatre thématiques du cycle 2 ; situer un espace étudié",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Cycle 1 : espaces familiers et vécus ; percevoir, décrire et classer, se repérer, se questionner. Cycle 2 : consolider et relier des espaces ; observation directe des lieux et observation indirecte par documents ; enjeux (se) questionner et analyser, (s')informer, (se) repérer ; quatre thématiques : habitat, loisirs, approvisionnement, échanges ; progression : approfondir le questionnement et relier des espaces à différentes échelles."
     },
     {
       "id": "G15",
       "label": "Enseignement spiralaire (Bruner)",
       "operation": "définir ce que le bloc retient (Bruner, quatre concepts, dès les premières années) ; pas de question sur le sens du mot « spiralaire »",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Enseignement fondé sur le principe de la structure spiralaire des apprentissages énoncé par Bruner, que le cours centre sur les quatre concepts ; citation de Bruner : toute matière peut être enseignée de façon intellectuellement honnête à n'importe quel enfant, à n'importe quel stade, pourvu qu'on la présente de façon appropriée ; selon Hertig, la mise en réseau des connaissances par les concepts centraux et le questionnement raisonné devraient être amorcés dès les premières années."
     },
     {
       "id": "G16",
       "label": "Savoir émancipateur",
       "operation": "définir ; dire que c'est une visée et comment les registres y contribuent",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Savoir qui vise l'autonomie de pensée et une action collective, voire une transformation sociale vers plus de liberté, de justice et d'égalité ; c'est une visée, que la mise en relation de plusieurs registres de savoirs peut aider à construire."
     },
     {
       "id": "G17",
       "label": "Registres de savoirs (Charpentier et al., 2023)",
       "operation": "définir ; reconnaître le registre d'une situation (critère : qui produit et pour faire quoi) ; distinguer académique / experts et à enseigner / académique ; distinguer registre et paradigme ; dire le travail de l'enseignant et des élèves",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Types de savoirs : académiques (recherche, géographie savante), des experts (action dans une situation concrète, géographie appliquée), d'expérience (vécu des élèves ou habitants, géographie spontanée, savoirs vernaculaires), à enseigner et enseignés (sélectionnés et organisés pour l'enseignement, géographie raisonnée) ; critère : qui produit le savoir et pour faire quoi ; un registre n'est pas un paradigme ; l'enseignant identifie les registres et rend les registres mobilisables, les élèves les approchent, se les approprient et les hybrident ; la question sociale est au centre."
     },
     {
       "id": "G18",
       "label": "Cinq constats fondamentaux pour lire un discours géographique",
       "operation": "citer et expliquer les constats ; les appliquer à un document (repérer le point de vue, croiser les sources)",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Le document n'est pas le réel (représentation construite) ; tout document est une construction sociale qui contient un point de vue ; les bulles de filtre obligent à croiser des sources multiples, même reconnues ; l'IA générative est remplie de stéréotypes et n'est pas neutre ; l'enseignant ne diffuse pas de stéréotypes ni d'idées reçues."
     },
     {
       "id": "G19",
       "label": "Ethnocentrisme",
       "operation": "définir ; reconnaître une représentation ethnocentrique ; distinguer une direction et une convention de représentation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Tendance à prendre pour une règle valable partout les façons de voir et de représenter le monde propres à sa culture ; le nord en haut de la carte est une convention, pas une évidence ; comparer plusieurs cartes aide à distinguer repères spatiaux et habitudes de représentation ; les découpages du monde (limite de l'Europe, continents) sont des choix."
     },
     {
       "id": "G20",
       "label": "Quatre enjeux prioritaires pour enseigner la géographie",
       "operation": "citer les quatre enjeux et relier chacun à sa notion",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Connaître les pratiques de référence des géographes ; faire preuve de vigilance épistémologique ; connaître les différents régimes de savoirs ; déconstruire les discours et faire preuve de distance critique."
     },
     {
       "id": "G20.1",
       "label": "Pratiques de référence des géographes",
       "operation": "dire ce que sont les pratiques de référence et à quoi elles servent pour construire des tâches",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Les façons dont les géographes travaillent concrètement (cartes et géovisualisations, conseil en urbanisme, enquêtes auprès des acteurs, projets de développement, débats publics) ; elles offrent questions, méthodes et points de vue pour construire des tâches qui ont du sens."
     },
     {
       "id": "G21",
       "label": "Géographie spontanée, raisonnée et expérientielle",
       "operation": "définir ; distinguer les trois ; dire la fonction de la démarche expérientielle (partir du vécu pour aller vers la géographie raisonnée)",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Géographie spontanée : représentations et savoirs d'expérience construits dans la pratique quotidienne, vision utilitaire et intérêt individuel ; géographie raisonnée : notions, concepts et méthodes géographiques pour analyser l'espace au-delà de l'intérêt individuel ; géographie expérientielle : démarche qui fait questionner ses pratiques et représentations puis les relire avec les savoirs de la classe ; l'enjeu est d'articuler spontanée et raisonnée."
     },
     {
       "id": "G22",
       "label": "Expérience spatiale directe ou indirecte",
       "operation": "reconnaître une expérience spatiale et sa forme",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Une expérience spatiale porte sur une pratique ou une représentation de l'espace ; directe quand on part de l'espace vécu avant le cours (représentations endogènes) ou pendant (terrain, excursion), indirecte quand on part du discours d'autres acteurs (exogènes) ou d'une simulation (jeu de rôle) ; sortir sur le terrain n'est qu'une possibilité ; à l'école, la géographie par l'expérience spatiale donne du sens aux apprentissages."
     },
     {
       "id": "G23",
       "label": "Démarche des 4I (géographie expérientielle)",
       "operation": "définir la démarche ; dire la fonction de chaque phase ; reconnaître une phase dans une situation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Quatre phases : immersion (confrontation à une expérience spatiale, expression des pratiques et représentations), interaction (confronter et questionner avec des outils géographiques), institutionnalisation (passer aux savoirs géographiques avec l'enseignant ; phase indispensable, au-delà de la trace écrite), implémentation (réinvestir, validation par l'expérience)."
     },
     {
       "id": "G24",
       "label": "Carte sensible",
       "operation": "définir ; distinguer d'une carte topographique",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Représentation graphique des perceptions, émotions, ambiances et usages vécus d'un espace, depuis le point de vue subjectif ; priorité à l'expression de l'expérience, pas à la précision géométrique."
     },
     {
       "id": "G25",
       "label": "Pensée spontanée et pensée scientifique",
       "operation": "définir ; appliquer le critère décisif à un propos ou une activité d'élève",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Pensée spontanée : observation subjective, mots-étiquettes, vécu immédiat, explications égocentriques ou mécanistes, vision figée, présentisme ; pensée scientifique : observation critériée, concepts, enquêtes, autres vécus, complexité des décisions, transformations de l'espace, durées. Critère décisif : ce que les élèves font de leur expérience (la décrire et dire leurs préférences / la mettre à distance en comparant, en expliquant, en mobilisant plusieurs facteurs)."
     },
     {
       "id": "G25.1",
       "label": "Couple : mode de pensée spontané → mode scientifique à développer",
       "operation": "couple : pour un propos ou une activité d'élève, le mode spontané et le mode scientifique à développer ; une question à choix appariés par déplacement (sept au total), étiquetée « adapté » quand elle reprend 2022 Q6 ; usage du tableau de la feuille de notes, pas restitution",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Les sept déplacements du tableau (guide CIIP 3–4) : observation subjective → critériée ; mots-étiquettes → concepts définis par des attributs ; espace et temps vécus → autres vécus ; explications égocentriques et symboliques → fondées sur des enquêtes ; conception mécaniste → processus de décision complexes ; vision figée → évolutive ; présentisme → inscription dans des durées."
     },
     {
       "id": "G26",
       "label": "Pensée complexe et ses dix relations",
       "operation": "définir ; reconnaître une relation dans une explication ; dire pourquoi une explication est complexe plutôt que linéaire ou binaire",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Manière d'analyser les acteurs, les facteurs, leurs relations et la dynamique d'une situation ; grille : liens causaux et logiques (linéaire, causalités multiples, effets multiples, chaîne causale, syllogisme), action–rétroaction, boucle de récursivité, tension dialogique, principe hologrammique, mode de pensée disciplinaire ; les premiers liens causaux servent d'appuis ; dépasser le raisonnement linéaire et binaire."
     },
     {
       "id": "G27",
       "label": "Construire un concept (progressivement, par plusieurs cas et le transfert)",
       "operation": "dire comment un concept se construit ; reconnaître une idée reçue sur l'enseignement des concepts ; définir le transfert",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Un concept se construit progressivement ; cela ne dépend pas de l'âge mais de la manière de présenter ; une définition donnée ne suffit pas ; un seul cas ne garantit pas la compréhension : mettre en tension plusieurs situations et généraliser par le transfert (mobilisation des acquis pour changer de contexte et en stabiliser le sens) ; on peut partir de situations concrètes qui amènent à prendre de la distance."
     },
     {
       "id": "G28",
       "label": "Concept scientifique ≠ mot-étiquette",
       "operation": "définir ; distinguer d'un mot-étiquette",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Concept scientifique : outil de pensée défini par des attributs et, en sciences sociales, construit dans ses relations avec d'autres concepts (Bruner : concepts relationnels) ; un mot-étiquette est un nom ou un exemple sans attributs ; connaître le nom et un exemple ne suffit pas."
     },
     {
       "id": "G29",
       "label": "Catégories et discours situé (Audigier)",
       "operation": "dire ce que l'enseignant doit comprendre des mots et des catégories",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Catégoriser oriente le regard (« migrants », « réfugiés », « sans-papiers ») ; pour Audigier, tout discours sur le monde social est situé : garder une posture critique envers les catégories."
     },
     {
       "id": "G30",
       "label": "Trois familles de mots",
       "operation": "reconnaître la famille d'un mot",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Classement des mots selon ce qu'ils désignent : objet perceptible, objet absent rendu présent, construction abstraite non directement perceptible (quartier, cours d'eau, aménagement, environnement)."
     },
     {
       "id": "G31",
       "label": "Modèle d'enquête CIIP 1–4H (six étapes)",
       "operation": "dire ce que fait le modèle et ce qui le distingue de celui de Hertig ; reconnaître une étape dans une situation (usage du tableau de la feuille de notes)",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Amorce, organisation du questionnement, démarche de vérification, mise en commun, bilan ou synthèse, relance sur une nouvelle question ; l'enseignant adapte la durée aux apports des élèves, les fonctions restent distinctes ; le travail change d'une étape à l'autre (expression libre, rigueur, retour au problème)."
     },
     {
       "id": "G32",
       "label": "Modèle d'enquête de Hertig (cinq étapes)",
       "operation": "dire ce que fait le modèle et ce que permet chaque étape ; le distinguer du CIIP 1–4H ; reconnaître une étape dans une séquence",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Élément déclencheur (intérêt, représentations, questions), problématique géographique (question ouverte), unités d'apprentissage (une sous-question chacune), synthèse générale (répond à la problématique, relie les aspects, conduit à la conceptualisation et à l'institutionnalisation ; dépasse une suite de comptes rendus), action, prise de position et réinvestissement (utilité sociale, formation citoyenne ; par exemple un débat)."
     },
     {
       "id": "G33",
       "label": "Modèle d'enquête CIIP 5–8H",
       "operation": "reconnaître le modèle ; le distinguer du modèle de Fabre",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Démarche organisée en problématisation (amorce et questionnement), recherche d'informations, puis synthèse qui répond au questionnement et institutionnalise ; regroupement en trois ensembles, différent des six étapes du 1–4H."
     },
     {
       "id": "G34",
       "label": "Modèle d'enquête de Fabre",
       "operation": "reconnaître le modèle (l'énigme née d'un écart entre explication et données)",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Une tension entre explication et données fait naître une énigme ; questions et hypothèses transforment les informations en indices et construisent un savoir de niveau supérieur ; trois plans : l'objet, l'enquête, notre manière de comprendre le monde (exemple de Charmey)."
     },
     {
       "id": "G35",
       "label": "Problématisation et ses trois étapes",
       "operation": "définir ; ordonner et reconnaître les étapes dans une situation ; distinguer problématisation et problématique",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Construction progressive d'un problème à enquêter : 1. donner une tâche (élément déclencheur) ; 2. exploiter les productions (mise en commun, débat) ; 3. élaborer un questionnement qui fasse sens pour les élèves ; elle construit un questionnement avec les élèves (ce n'est pas une évaluation des connaissances) ; sa qualité conditionne la suite de l'enquête ; la problématique en est le résultat."
     },
     {
       "id": "G36",
       "label": "Élément déclencheur",
       "operation": "définir ; reconnaître un bon élément déclencheur et un contre-exemple",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Tâche de départ appuyée sur un support qui met en jeu le vécu des élèves et suscite des questions (surprise, dilemme, idée reçue) ; un bon élément déclencheur crée un lien avec le vécu, peut étonner, poser un problème ou un dilemme, proposer une énigme, mettre en cause une idée reçue, développe la créativité, favorise le débat, peut ouvrir sur l'actualité ; contre-exemples : discussion générale, exposé du maître, liste de définitions, présentation de l'enquête et de son plan."
     },
     {
       "id": "G37",
       "label": "Savoir des questions et tensions d'aménagement",
       "operation": "reconnaître une question géographique ; dire pourquoi un problème d'aménagement n'a pas de solution unique",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Apprendre à poser les bonnes questions compte davantage qu'accumuler les réponses ; « où, et pourquoi à cet endroit ? » relève de la géographie (vues de Berne) ; un problème d'aménagement n'a pas de solution unique : on pèse des besoins en tension."
     },
     {
       "id": "G38",
       "label": "Canevas pour formuler une consigne (Hertig, 2005)",
       "operation": "appliquer : repérer ce qui manque dans une consigne ; distinguer « quand » et « pour quand » (usage de la feuille de notes)",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Sept questions : qui ? (élèves, mode de travail), quoi ? (opérations mentales), quand ? (durée), où ? (conditions spatiales), pour quand ? (terme de la tâche), comment ? (documents et outils), pourquoi ? (sens du travail, ce qu'il faut apprendre) ; il sert à repérer ce qui manque dans une consigne ; quand ≠ pour quand."
     },
     {
       "id": "G39",
       "label": "Dévolution",
       "operation": "définir",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Processus par lequel l'enseignant fait en sorte que l'élève se sente responsable d'obtenir le résultat et accepte que la solution dépende de l'usage de ce qu'il sait déjà."
     },
     {
       "id": "G40",
       "label": "Conception du savoir (Morin)",
       "operation": "définir ; opposer à l'accumulation d'informations",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Connaître, c'est organiser les informations, les relier et les replacer dans leur contexte ; Morin l'oppose à l'accumulation d'informations dispersées ; en géographie, cela suppose de mettre en relation les quatre composantes du savoir."
     },
     {
       "id": "G41",
       "label": "Cadre conceptuel : quatre composantes du savoir (Hertig, 2009)",
       "operation": "définir ; nommer les quatre composantes et leur relation ; ranger un élément dans sa composante",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Organisation des savoirs à enseigner en quatre composantes liées : connaissances factuelles (vocabulaire, faits, processus), concepts intégrateurs, outils (supports à exploiter ou construire), capacités transversales (exploiter les supports, effectuer les tâches, rendre compte)."
     },
     {
       "id": "G41.1",
       "label": "Concept intégrateur",
       "operation": "définir ; distinguer d'une notion de vocabulaire",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Outil de pensée qui organise les connaissances géographiques et auquel sont associées les questions centrales de la discipline ; ce sont les quatre concepts centraux ; à ne pas confondre avec une notion de vocabulaire (mot qui désigne un objet, un fait, un processus)."
     },
     {
       "id": "G42",
       "label": "Synthétiser, conceptualiser, institutionnaliser",
       "operation": "définir l'institutionnalisation ; distinguer et ordonner les trois opérations ; reconnaître l'opération d'une situation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Trois opérations qui se suivent : synthèse (rassembler les éléments en un ensemble cohérent), conceptualisation (organiser les connaissances en réseau par les concepts intégrateurs), institutionnalisation (l'enseignant montre que les connaissances construites font partie des savoirs de la discipline et invite les élèves à prendre la responsabilité de les maîtriser ; un moment en fin de cours) ; l'institutionnalisation n'est pas la trace écrite."
     },
     {
       "id": "G43",
       "label": "Trace écrite (Meunier et Sala, 2016)",
       "operation": "définir ; citer ses trois dimensions ; reconnaître ses rôles",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Écrit ou représentation qui garde des éléments du travail pour mémoriser, comprendre ou conceptualiser ; trois dimensions : usages, formes (repérages, schéma, résumé), moments (début, pendant, fin) ; elle fixe les savoirs construits et les relie à la discipline, aide à structurer et hiérarchiser, garde une trace personnelle du raisonnement ; elle se construit avec la classe."
     },
     {
       "id": "G44",
       "label": "Modèle du détour / retour (Fierz ; Audigier et al.)",
       "operation": "définir ; dire ce que fait chacun des deux temps",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Démarche qui passe par les connaissances et raisonnements des disciplines pour analyser un problème lié au développement durable (le détour), puis revient au problème pour se positionner en citoyen (débattre, décider, agir ; imaginer des solutions, choisir ses valeurs, accepter l'incertitude)."
     },
     {
       "id": "G45",
       "label": "Quatre dispositifs de réinvestissement des savoirs",
       "operation": "citer les quatre dispositifs ; définir chacun ; reconnaître un dispositif ; distinguer débat et jeu de rôle, scénario prospectif et prévision",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Débat (échange argumenté, classe entière ou groupes), jeu de rôle (incarner des acteurs et argumenter depuis leurs intérêts), scénario prospectif (futur possible d'un territoire, imaginé à partir du passé, du présent et des enjeux des acteurs), représentation des territoires (mise en forme graphique de l'organisation d'un espace ou de ses transformations)."
     },
     {
       "id": "G46",
       "label": "Habiter (Lussault) : habitat et habitabilité",
       "operation": "distinguer habitat et logement ; dire ce qu'est l'habitabilité",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Habitat : les espaces de vie reliés entre eux, au-delà du seul logement ; habitabilité : conditions sociales, culturelles, économiques, écologiques et politiques qui rendent cette vie possible ; une enquête sur les manières d'habiter examine des idées reçues."
     },
     {
       "id": "G47",
       "label": "Lien : les concepts intégrateurs sont les quatre concepts centraux",
       "operation": "relier le cadre conceptuel (cours 03) aux concepts centraux (introduction)",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Le cadre conceptuel du cours 03 nomme « concepts intégrateurs » les quatre concepts centraux de l'introduction (acteurs, localisation, organisation de l'espace, échelle)."
     },
     {
       "id": "G48",
       "label": "Lien : le fil d'une enquête, de la problématique au réinvestissement",
       "operation": "relier problématique, synthèse et réinvestissement ; dire ce qu'une étape apporte à la suivante",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La problématique relie les recherches, la synthèse répond à cette problématique et le réinvestissement mobilise les acquis : une succession d'activités devient un raisonnement (introduction, modèle de Hertig, gestes du cours 03)."
     },
     {
       "id": "G49",
       "label": "Lien : la synthèse générale de Hertig conduit à conceptualiser et institutionnaliser",
       "operation": "relier l'étape de synthèse générale aux trois opérations du cours 03",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Dans le modèle de Hertig (cours 02), la synthèse générale répond à la problématique, relie les aspects du thème et conduit à la conceptualisation et à l'institutionnalisation (cours 03)."
     },
     {
       "id": "G50",
       "label": "Lien : l'élément déclencheur, première étape de Hertig et de la problématisation",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "L'élément déclencheur ouvre le modèle de Hertig (cours 02) et constitue la première étape de la problématisation (cours 03 : « Donner une tâche aux élèves (élément déclencheur) »)."
     },
     {
       "id": "G51",
       "label": "Lien : la prise de position de Hertig et les dispositifs de réinvestissement",
       "operation": "relier la dernière étape de Hertig à un dispositif de réinvestissement",
-      "weight": 3
+      "weight": 3,
+      "savoir": "L'étape « action, prise de position et réinvestissement » de Hertig (cours 02) peut prendre la forme d'un débat appuyé sur les acquis de l'enquête, l'un des quatre dispositifs du cours 03."
     },
     {
       "id": "G52",
       "label": "Lien : l'institutionnalisation des 4I dépasse la trace écrite",
       "operation": "relier la phase des 4I et l'opération du cours 03 ; ne pas réduire l'institutionnalisation à la trace",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Dans les 4I (cours 02), l'institutionnalisation formalise le savoir et le reconnaît comme à maîtriser, et « dépasse la seule trace écrite » ; au cours 03, institutionnalisation ≠ trace écrite."
     },
     {
       "id": "G53",
       "label": "Lien : le mode de pensée disciplinaire mobilise les quatre concepts",
       "operation": "relier une relation de la pensée complexe aux concepts centraux",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Dans la grille de la pensée complexe (cours 02), les relations fondées sur le mode de pensée disciplinaire sont, en géographie, acteurs, localisation, organisation de l'espace et échelles (introduction)."
     },
     {
       "id": "G54",
       "label": "Savoir d'expérience et géographie spontanée (écart non tranché)",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Le cours 01 étiquette le savoir d'expérience « géographie spontanée » et le savoir à enseigner « géographie raisonnée » ; la synthèse du cours 02 tient ces registres pour distincts des notions plus larges ; le bloc donne les deux séries sans les assimiler."
     },
     {
       "id": "G55",
       "label": "Trois gestes pour analyser une activité (conseil proposé)",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Relier l'activité à la définition et à un concept, la classer (paradigme, manière), justifier le lien."
     },
     {
       "id": "G56",
       "label": "Cycle 3 : champs thématiques selon les trois pôles du développement durable",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Au cycle 3, les champs thématiques suivent les trois pôles du développement durable (environnement, économie, social) et leurs interdépendances."
     },
     {
       "id": "G57",
       "label": "Référencer un modèle d'enquête",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Un modèle d'enquête utilisé se référence toujours : on nomme sa source."
     },
     {
       "id": "G58",
       "label": "Mise à niveau des savoirs disciplinaires",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Les savoirs disciplinaires de géographie doivent être maîtrisés en début de formation ; sinon, mise à jour personnelle."
     }
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18SHS_S1_GEOGRAPHIE",
     "version": "v03"
   },
-  "bankRevision": "872ec59ae353857d"
+  "bankRevision": "16488eff72c9a82e"
 }

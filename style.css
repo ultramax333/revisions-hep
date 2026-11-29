@@ -839,3 +839,11 @@ body:has(.qcm-oral-home, .qcm-focus) .app-version-bar { max-width: 800px; }
 .aide-text summary { display: flex; align-items: center; min-height: 48px; padding: 8px 14px; font-weight: 750; cursor: pointer; }
 .aide-text ol, .aide-text ul { margin: 0; padding: 0 14px 14px 36px; line-height: 1.5; }
 .aide-page :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+/* Savoir visé et « À retenir », affichés après la réponse (jamais avant). Titres en texte : pas de couleur seule. */
+.retain-box { margin-top: 14px; padding: 14px 16px; border: 1.5px solid var(--border-strong, var(--border)); border-left: 6px solid var(--action); border-radius: 14px; background: var(--tint); color: var(--text); }
+.retain-box p { margin: 0; }
+.retain-kicker { margin-top: 10px !important; font-size: 0.8125rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tint-text, var(--text)); }
+.retain-kicker:first-child { margin-top: 0 !important; }
+.retain-label { margin-top: 2px !important; font-size: 1rem; font-weight: 800; }
+.retain-text { margin-top: 2px !important; font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }

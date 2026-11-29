@@ -20,3 +20,15 @@
 .qcm-level-filter { display: flex; gap: .45rem; margin: .45rem 0 .7rem; }
 .qcm-level-filter .btn { padding: .35rem .7rem; min-height: 44px; }
 .qcm-level-filter [aria-pressed="true"] { background: var(--selected, #ffc83d); color: var(--text-on-selected, #3a2a00); }
+
+/* Motif en un toucher sous « À revoir » : boutons de 44 px au moins, choix marqué par un fond plein et une coche. */
+.quick-motifs { margin-top: 12px; }
+.quick-motifs[hidden] { display: none; }
+.quick-motifs-label { display: block; font-weight: 750; font-size: 1rem; }
+.quick-motifs-opt { font-weight: 500; font-size: .875rem; color: var(--muted, inherit); }
+.quick-motifs-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.quick-motif { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 8px 14px; border: 2px solid var(--border-strong, #b6bfca); border-radius: 999px; background: var(--bg-card-2, #e9edf2); color: var(--text, #111827); font: inherit; font-size: .9375rem; font-weight: 700; line-height: 1.25; cursor: pointer; transition: transform 80ms ease, background-color 120ms ease; }
+.quick-motif:active { transform: scale(.97); background: var(--bg-press, #dde3ea); }
+.quick-motif[aria-pressed="true"] { background: var(--selected, #ffc83d); border-color: var(--text, #111827); color: var(--text-on-selected, #3a2a00); }
+.quick-motif[aria-pressed="true"]::before { content: "✓"; content: "✓" / ""; font-weight: 900; }
+.quick-motif:focus-visible { outline: 3px solid var(--focus, #1f55d6); outline-offset: 3px; }

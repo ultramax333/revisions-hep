@@ -4,7 +4,7 @@
   let generation = 0, sending = false, unsubscribe;
   let groupMessage = '', activeRefresh = () => {};
   function thumbs() {
-    return '<section class="quick-vote" aria-label="Ton avis sur cette question"><span class="quick-vote-label">Cette question…</span><div class="quick-vote-buttons"><button type="button" class="quick-thumb quick-up" data-quick-value="up" aria-pressed="false"><span aria-hidden="true">👍</span> Utile et claire</button><button type="button" class="quick-thumb quick-down" data-quick-value="down" aria-pressed="false"><span aria-hidden="true">👎</span> À revoir</button></div><p class="help-text quick-vote-state" data-quick-vote-status role="status" aria-live="polite">Ton avis part automatiquement à Maxim. En cas d’échec, il reste sur cet appareil.</p><p class="help-text quick-vote-privacy">Avec l’avis part un numéro d’appareil tiré au hasard, sans nom : il sert à compter les appareils qui utilisent le site.</p><details data-quick-comment-wrap hidden><summary>Ajouter un commentaire (facultatif)</summary><label class="field-label" for="quick-vote-comment">Ce qui serait à revoir</label><textarea id="quick-vote-comment" class="feedback-textarea" maxlength="8000" rows="3"></textarea><p class="help-text" data-quick-comment-status role="status"></p></details></section>';
+    return '<section class="quick-vote" aria-label="Ton avis sur cette question"><span class="quick-vote-label">Cette question…</span><div class="quick-vote-buttons"><button type="button" class="quick-thumb quick-up" data-quick-value="up" aria-pressed="false"><span aria-hidden="true">👍</span> Utile et claire</button><button type="button" class="quick-thumb quick-down" data-quick-value="down" aria-pressed="false"><span aria-hidden="true">👎</span> À revoir</button></div><div class="quick-motifs" data-quick-motifs role="group" aria-labelledby="quick-motifs-label" hidden><span class="quick-motifs-label" id="quick-motifs-label">Pourquoi ? <span class="quick-motifs-opt">(un seul choix, facultatif)</span></span><div class="quick-motifs-buttons">' + S.MOTIFS.map(m => '<button type="button" class="quick-motif" data-quick-motif="' + m.replace(/"/g, '&quot;') + '" aria-pressed="false">' + m + '</button>').join('') + '</div></div><p class="help-text quick-vote-state" data-quick-vote-status role="status" aria-live="polite">Ton avis part automatiquement à Maxim. En cas d’échec, il reste sur cet appareil.</p><p class="help-text quick-vote-privacy">Avec l’avis part un numéro d’appareil tiré au hasard, sans nom : il sert à compter les appareils qui utilisent le site.</p><details data-quick-comment-wrap hidden><summary>Ajouter un commentaire (facultatif)</summary><label class="field-label" for="quick-vote-comment">Ce qui serait à revoir</label><textarea id="quick-vote-comment" class="feedback-textarea" maxlength="7900" rows="3"></textarea><p class="help-text" data-quick-comment-status role="status"></p></details></section>';
   }
   function sendLabel() { return window.HEPQuickLevel ? 'Envoyer mes avis rapides' : 'Envoyer mes avis'; }
   function group() {
@@ -22,7 +22,8 @@
     unsubscribe?.();
     const root = document.getElementById('app'), voteBox = root.querySelector('.quick-vote');
     const comment = root.querySelector('#quick-vote-comment'), commentWrap = root.querySelector('[data-quick-comment-wrap]');
-    let editorVersion = null, ownWrite = false, commentQueue = Promise.resolve(), sequence = 0, voteError = '', otherMode = false;
+    let editorVersion = null, ownWrite = false, commentQueue = Promise.resolve(), sequence = 0, voteError = '', otherMode = false, motifNow = '';
+    const motifBox = root.querySelector('[data-quick-motifs]');
     const snapshotMode = snapshot => snapshot.question.startsWith('Sans les choix\n\n') ? 'sans-choix' : 'qcm';
     const message = (selector, text) => { if (gen === generation) { const node = root.querySelector(selector); if (node) node.textContent = text; } };
     const refresh = async () => {
@@ -37,10 +38,13 @@
         if (voteBox) {
           otherMode = !!thread && snapshotMode(thread.current.snapshot) !== mode;
           voteBox.querySelectorAll('[data-quick-value]').forEach(button => button.setAttribute('aria-pressed', String(!otherMode && thread?.current.value === button.dataset.quickValue)));
-          message('[data-quick-vote-status]', voteError || (otherMode ? 'Un avis est conservé en mode ' + (mode === 'qcm' ? 'Sans les choix' : 'QCM') + '. Un clic sur un pouce le remplace pour ce mode-ci, sans reprendre son commentaire. Les intentions déjà préparées restent conservées.' : thread ? (thread.current.value === 'up' ? '👍 Utile et claire. ' : '👎 À revoir. ') + (S.currentReceived(state, thread) ? 'Avis reçu.' : 'Avis enregistré ici ; il part automatiquement à Maxim.') : 'Ton avis part automatiquement à Maxim. En cas d’échec, il reste sur cet appareil.'));
-          commentWrap.hidden = otherMode || !thread || (thread.current.value !== 'down' && !thread.current.comment);
+          const parsed = thread ? S.splitComment(thread.current.comment) : { motif: '', free: '' };
+          if (!ownWrite) motifNow = otherMode ? '' : parsed.motif;
+          if (motifBox) { motifBox.hidden = otherMode || !thread || thread.current.value !== 'down'; motifBox.querySelectorAll('[data-quick-motif]').forEach(button => button.setAttribute('aria-pressed', String(motifNow === button.dataset.quickMotif))); }
+          message('[data-quick-vote-status]', voteError || (otherMode ? 'Un avis est conservé en mode ' + (mode === 'qcm' ? 'Sans les choix' : 'QCM') + '. Un clic sur un pouce le remplace pour ce mode-ci, sans reprendre son commentaire. Les intentions déjà préparées restent conservées.' : thread ? (thread.current.value === 'up' ? '👍 Utile et claire. ' : '👎 À revoir' + (parsed.motif ? ' · ' + parsed.motif : '') + '. ') + (S.currentReceived(state, thread) ? 'Avis reçu.' : 'Avis enregistré ici ; il part automatiquement à Maxim.') : 'Ton avis part automatiquement à Maxim. En cas d’échec, il reste sur cet appareil.'));
+          commentWrap.hidden = otherMode || !thread || (thread.current.value !== 'down' && !parsed.free);
           comment.disabled = otherMode;
-          if (thread && document.activeElement !== comment && !ownWrite) { comment.value = thread.current.comment; editorVersion = thread.version; }
+          if (thread && document.activeElement !== comment && !ownWrite) { comment.value = parsed.free; editorVersion = thread.version; }
           if (thread && editorVersion === null) editorVersion = thread.version;
         }
         const list = root.querySelector('[data-quick-list]');
@@ -68,16 +72,27 @@
       // Snapshot synchronously, before any storage wait or another tab refresh.
       const snap = getSnapshot();
       ownWrite = true;
-      try { const t = await S.setVote(question, button.dataset.quickValue, snap); voteError = ''; editorVersion = t.version; if (comment && document.activeElement !== comment) comment.value = t.current.comment; }
+      try { const t = await S.setVote(question, button.dataset.quickValue, snap); voteError = ''; editorVersion = t.version; if (comment && document.activeElement !== comment) comment.value = S.splitComment(t.current.comment).free; motifNow = S.splitComment(t.current.comment).motif; }
       catch (error) { voteError = error.message; }
       finally { ownWrite = false; refresh(); }
+    }));
+    voteBox?.querySelectorAll('[data-quick-motif]').forEach(button => button.addEventListener('click', () => {
+      if (otherMode) return;
+      // Un seul motif, facultatif : un second toucher sur le motif choisi le retire. Le texte écrit est conservé.
+      const chosen = motifNow === button.dataset.quickMotif ? '' : button.dataset.quickMotif;
+      motifNow = chosen; ownWrite = true;
+      commentQueue = commentQueue.then(async () => {
+        try { const t = await S.setComment(question, editorVersion, S.composeComment(chosen, comment.value)); editorVersion = t.version; voteError = ''; }
+        catch (error) { voteError = error.message; }
+      }).finally(() => { ownWrite = false; refresh(); });
+      refresh();
     }));
     comment?.addEventListener('input', () => {
       if (otherMode) return;
       const value = comment.value;
       ownWrite = true;
       commentQueue = commentQueue.then(async () => {
-        try { const t = await S.setComment(question, editorVersion, value); editorVersion = t.version; message('[data-quick-comment-status]', 'Commentaire enregistré sur cet appareil.'); }
+        try { const t = await S.setComment(question, editorVersion, S.composeComment(motifNow, value)); editorVersion = t.version; message('[data-quick-comment-status]', 'Commentaire enregistré sur cet appareil.'); }
         catch (error) { message('[data-quick-comment-status]', error.message); }
       }).finally(() => { ownWrite = false; refresh(); });
     });

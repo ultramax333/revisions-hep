@@ -10183,444 +10183,517 @@
       "id": "CL01",
       "label": "Ce que l'épreuve évalue (critères du document-cadre)",
       "operation": "savoir ce qu'une réponse d'examen doit contenir : les pratiques efficaces autant que les problématiques, un apport nommé, une alternative et ses effets",
-      "weight": 2
+      "weight": 2,
+      "savoir": "L'épreuve évalue quatre critères : analyser des pratiques efficaces et problématiques (identifier les données pertinentes) ; se référer aux connaissances du module (liens explicites avec cours, séminaires et lectures obligatoires) ; proposer des alternatives concrètes, précises, argumentées, avec l'identification de leurs effets ; communiquer par écrit (ne peut pas faire échouer seul). La compétence clé n° 6 relie les choix d'organisation aux apprentissages et à la vie collective."
     },
     {
       "id": "CL02",
       "label": "Grille d'analyse en quatre étapes (provisoire)",
       "operation": "appliquer la démarche à un cas : savoir à quoi sert chaque étape et ce qu'elle apporte à la suivante ; repérer l'étape qui manque dans une analyse",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Quatre étapes : 1. relever les pratiques problématiques (et ce qui fonctionne), avec les faits et leurs conséquences ; 2. analyser avec des concepts théoriques (l'apport qui explique, son auteur) ; 3. proposer des pistes d'action ; 4. anticiper les effets positifs et négatifs. La démarche va du constat aux effets de l'action ; elle est provisoire (la démarche officielle est annoncée pour la séance 6)."
     },
     {
       "id": "CL03",
       "label": "Relever : faits pertinents, données et hypothèses, pratiques efficaces",
       "operation": "dans un cas, distinguer un fait d'une explication ou d'une hypothèse ; reconnaître une pratique efficace à conserver",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Relever, c'est citer les faits pertinents et leurs conséquences observées, repérer aussi ce qui fonctionne et distinguer une donnée d'une hypothèse sur sa cause : ce que le cas dit s'affirme ; ce qu'il ne dit pas se formule comme une question ou un « si » (« La leçon a débordé » constate ; « la durée ne comptait pas les transitions » explique)."
     },
     {
       "id": "CL04",
       "label": "Analyser : expliquer le mécanisme par un apport nommé",
       "operation": "choisir, parmi plusieurs phrases d'analyse, celle qui explique le mécanisme avec un apport (et non celle qui étiquette, juge ou paraphrase)",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Analyser, c'est expliquer le lien entre le fait et le problème avec l'apport qui l'explique, pas seulement qui le nomme, en nommant l'apport et son auteur ; on explique le mécanisme qui aide ou gêne l'apprentissage au lieu de qualifier globalement l'enseignant."
     },
     {
       "id": "CL05",
       "label": "Proposer une alternative concrète, reliée au problème",
       "operation": "choisir, pour un problème analysé, l'alternative qui est concrète, reliée à l'analyse et qui garde ce qui fonctionne",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Une piste d'action dit ce que fait l'enseignant, avec quels élèves, à quel moment et avec quel support ; elle est reliée au problème et à l'apprentissage à préserver, réalisable, et conserve les pratiques efficaces."
     },
     {
       "id": "CL06",
       "label": "Anticiper les effets positifs et négatifs de l'action",
       "operation": "pour une alternative donnée, choisir l'observation qui permet de juger son effet, ou reconnaître son coût",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Anticiper, c'est dire ce qu'on cherche à améliorer, quel coût ou risque l'action entraîne et ce qu'on observera pour décider si elle convient."
     },
     {
       "id": "CL07",
       "label": "Choisir l'apport selon la nature du fait",
       "operation": "devant un fait de cas, désigner l'apport du module qui l'explique d'abord",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Le choix de l'apport suit la nature du fait : un aménagement appelle les fonctions du local, une durée qui ne tient pas les composantes du temps scolaire, un passage d'activité les transitions, une règle affichée les catégories et les pistes de rédaction (« L'essentiel », question 5). Rapprochements proposés par le bloc (tableau 3) : des événements simultanés ou publics appellent les caractéristiques de la complexité, un élève en retrait les besoins psychologiques, une consigne que certains ne suivent pas la CUA, l'arrivée des élèves l'accueil, un geste répété les routines, la façon de faire travailler les modalités de travail, la présentation d'une règle les types d'actions de Moner."
     },
     {
       "id": "CL08",
       "label": "Relier un apport à une lecture",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Le tableau du bloc rapproche chaque lecture obligatoire ou facultative des apports qu'elle éclaire (par exemple Marsollier : relation pédagogique et besoins ; Rey : modalités ; Harper : routines ; Gaudreau 2024, espace : ressources à ajuster, stresseurs, coin en retrait, disposition, classe flexible)."
     },
     {
       "id": "CL09",
       "label": "Roue des couleurs et élève mystère (fonction)",
       "operation": "reconnaître ce qu'un dispositif fait travailler (rendre visibles ou faire pratiquer les comportements attendus par toute la classe)",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Deux alternatives proposées au séminaire 04 : la roue des couleurs, repère visuel qui montre à toute la classe les comportements attendus selon le moment ; l'élève mystère, défi lancé à toute la classe sur un comportement attendu, dont l'élève désigné n'est connu qu'à la fin."
     },
     {
       "id": "CL10",
       "label": "Gestion de classe (définition)",
       "operation": "définir ; dire pourquoi la gestion de classe dépasse la discipline",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Ensemble des actes réfléchis, successifs ou simultanés, que l'enseignant planifie et met en œuvre pour et avec les élèves afin d'établir, de maintenir ou de restaurer un climat favorable au bien-être de tous et à leur engagement dans le développement de leurs compétences (Gaudreau, 2024) ; elle va bien au-delà de la gestion des écarts de conduite, qui n'en sont qu'une partie."
     },
     {
       "id": "CL10.1",
       "label": "Définition de Doyle (1999)",
       "operation": "reconnaître la définition de Doyle comme un éclairage de la même notion",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Pour Doyle, la gestion de classe réunit les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage ; elle éclaire la définition commune de Gaudreau."
     },
     {
       "id": "CL11",
       "label": "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003)",
       "operation": "expliquer les contraintes d'une situation : reconnaître la caractéristique en jeu dans un fait ; distinguer les caractéristiques voisines",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Six propriétés de la vie de classe : multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public, historicité. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence, et pourquoi il faut établir dès les premières semaines un fonctionnement cohérent, puis le rappeler et l'ajuster."
     },
     {
       "id": "CL12",
       "label": "Dimensions préactive, interactive et postactive (hors liste)",
       "operation": "situer un geste professionnel avant, pendant ou après",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Trois moments reliés de l'acte d'enseignement : avant (réflexion et décision), pendant (réflexion et intervention), après (évaluation et ajustement) ; le bilan nourrit les décisions suivantes."
     },
     {
       "id": "CL13",
       "label": "Modèle des 6 composantes de la gestion de classe (Gaudreau, 2016 ; 2024)",
       "operation": "nommer les six composantes et dire ce que l'enseignant fait dans chacune ; les distinguer des caractéristiques de la classe",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Cadre qui distingue six composantes, domaines d'action de l'enseignant : la personne enseignante (la paume de la main) ; gérer les ressources ; établir des attentes claires ; développer des relations positives ; capter et maintenir l'attention et l'engagement ; intervenir face à l'indiscipline. Chaque composante recouvre des gestes précis (tableau 5) ; une même pratique peut relever de plusieurs composantes."
     },
     {
       "id": "CL13.1",
       "label": "Relations positives : la composante la plus importante",
       "operation": "dire quelle composante est la plus importante et ce qu'elle recouvre ; reconnaître ses quatre plans dans des pratiques",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Développer des relations positives est la composante la plus importante : communiquer efficacement (verbal et non verbal), prendre le temps de la relation, soutenir les relations entre élèves, entretenir une relation harmonieuse avec les familles."
     },
     {
       "id": "CL13.2",
       "label": "La personne enseignante : efficacité personnelle et styles d'autorité",
       "operation": "reconnaître le sentiment d'efficacité personnelle ; reconnaître un style d'autorité",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La personne enseignante engage ses attitudes, son ouverture, ses compétences socio-émotionnelles et son sentiment d'efficacité personnelle (croyance en sa capacité de gérer la classe) ; son style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
     },
     {
       "id": "CL14",
       "label": "Situer une pratique dans une composante",
       "operation": "appliquer : classer une pratique décrite dans sa composante et justifier",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Devant un cas, on range chaque pratique observée dans la composante qui lui correspond, on explique ses effets sur le travail des élèves, puis on choisit un ajustement cohérent avec les autres composantes."
     },
     {
       "id": "CL15",
       "label": "Règle, procédure et routine (attentes claires)",
       "operation": "distinguer règle, procédure et routine ; les reconnaître dans des énoncés",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La règle fixe une attente, la procédure précise comment accomplir une action, la routine stabilise un fonctionnement qui revient régulièrement (respecter le matériel : règle ; ranger le matériel : procédure ; fin des cours : routine). Établir des attentes claires passe par des règles de conduite, des routines et des procédures, et par l'enseignement explicite des comportements attendus."
     },
     {
       "id": "CL16",
       "label": "Prévention et correction : moyens proactifs et réactifs",
       "operation": "dans un cas, juger si l'enseignant agit surtout avant les écarts ou seulement après ; distinguer proactif et réactif",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Les interventions préventives devraient couvrir 80 % des interventions, contre 20 % de correctives (Gaudreau, 2024). Les moyens proactifs agissent avant le problème ; les moyens réactifs répondent à un comportement déjà survenu et n'encouragent pas les comportements désirés. Nommer le comportement inapproprié avec un exemple du comportement attendu vaut mieux que la réprimande seule ; les comportements sont appris et ont une fonction (analyse fonctionnelle plutôt que seuil de tolérance). Certains comportements dépassent la gestion de classe et demandent des interventions ciblées ; la cohérence et la collaboration entre acteurs scolaires, familles et communauté en sont une condition essentielle (Gaudreau et al., 2016)."
     },
     {
       "id": "CL17",
       "label": "Relation pédagogique (Marsollier, 2012)",
       "operation": "définir ; reconnaître que la relation est la dimension prioritaire de l'action enseignante",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Relation contractuelle entre l'enseignant et les élèves, dans l'établissement, qui les engage dans des rôles et des postures orientés vers des objectifs d'apprentissage ; l'enseignant la crée et la recrée par ses attitudes, sa communication et ses choix. Elle est dissymétrique et prioritaire : sans confiance, même une maîtrise didactique parfaite échoue."
     },
     {
       "id": "CL18",
       "label": "Besoins psychologiques pour apprendre (Marsollier, 2012)",
       "operation": "argumenter un fait de cas par un besoin : reconnaître le besoin en jeu, relier une pratique de l'adulte à un besoin",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Besoins fondamentaux de nature psychologique, essentiels au bien-être des élèves, dont le poids varie selon l'élève : neuf besoins (se sentir en sécurité ; motivé, stimulé ; justice et respect ; aidé, guidé ; estime de soi ; reconnu, intégré, considéré, c'est-à-dire avoir une place parmi ses pairs ; droit à l'erreur ; liberté d'exprimer ses opinions ; conquérir son autonomie), chacun avec ce qu'il signifie pour l'élève et des pratiques qui y répondent. Un retrait ou un refus de participer peut conduire à examiner la sécurité, la compréhension, le respect ou l'aide dont l'élève bénéficie : la même organisation n'est pas vécue de la même manière par tous."
     },
     {
       "id": "CL18.1",
       "label": "Besoins prioritaires et secondaires",
       "operation": "reconnaître qu'un besoin est prioritaire ; savoir qu'un seul besoin prioritaire négligé peut provoquer le retrait",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Le classement repris au cours 02 (d'après Marsollier, p. 65–69) range respect et justice ; sécurité ; sens et compréhension, motivation interne et plaisir d'apprendre ; droit à l'erreur parmi les besoins prioritaires, et appartenance ; aide et respect du rythme ; valorisation, estime de soi, écoute, reconnaissance, stimulation et motivation externe ; liberté, autonomie, pensée personnelle et réalisation de soi parmi les secondaires. Un manquement à un seul besoin prioritaire peut suffire à provoquer un repli."
     },
     {
       "id": "CL18.2",
       "label": "Enjeux selon le cycle (1–2P et 7–8P)",
       "operation": "reconnaître l'enjeu propre à un moment de la scolarité",
-      "weight": 3
+      "weight": 3,
+      "savoir": "En 1–2P, l'entrée à l'école est une transition entre famille et école (vivre avec ses pairs, accepter une autorité extérieure, suivre des règles) ; en 7–8P, adolescence, motivation qui peut baisser et poids du programme demandent des attentes compréhensibles, du sens et des relations qui soutiennent l'engagement."
     },
     {
       "id": "CL19",
       "label": "Conception universelle des apprentissages (Bergeron et al., 2011)",
       "operation": "distinguer CUA, adaptation et non-considération ; reconnaître la CUA dans une pratique",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Approche qui anticipe les besoins des divers apprenants et intègre au curriculum des stratégies qui rendent l'apprentissage plus accessible, en prévoyant plusieurs chemins d'accès. Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
     },
     {
       "id": "CL20",
       "label": "L'accueil (Staquet, 1999)",
       "operation": "analyser un moment d'accueil : reconnaître ses fonctions, dire ce qu'il prépare, proposer un accueil pour un nouvel élève",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Démarche préparée avant l'arrivée des élèves, fondée sur une communication positive de soi et une écoute active des autres ; geste de gestion de classe important à tout moment (rentrée, retours, début de journée ou de leçon, nouvel élève…). Deux fonctions : relationnelle et affective (appartenance, cohésion, confiance, sécurité) et pédagogique (transition claire, entrée dans les apprentissages). Il touche trois composantes (ressources, attentes claires, relations positives) et peut être ritualisé."
     },
     {
       "id": "CL20.1",
       "label": "Quatre critères pour penser son accueil (Papillon, 2003)",
       "operation": "reconnaître le critère en jeu dans un geste d'accueil",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Outil pour penser l'accueil au quotidien : qualité relationnelle (chaleur, assertivité), qualité de la communication (mots qui valorisent et donnent confiance), qualité de la présentation (tenue, attitudes, postures), qualité de l'environnement matériel (fonctionnel, sécurisant, stimulant)."
     },
     {
       "id": "CL21",
       "label": "Les 6 fonctions d'un local d'enseignement (Steele, 1973)",
       "operation": "nommer et définir les six fonctions ; distinguer les fonctions voisines ; distinguer fonctions et composantes",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Rôles que l'aménagement d'un local doit assurer pour la vie et les apprentissages : sécurité physique et affective, développement intellectuel, socialisation, instrumentation, sentiment d'appartenance et plaisir. Elles examinent ce que le lieu rend possible aux élèves, alors que les six composantes situent l'action enseignante."
     },
     {
       "id": "CL22",
       "label": "Juger un aménagement avec les six fonctions",
       "operation": "appliquer : dans un cas, dire quelle fonction un aménagement favorise ou gêne",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Pour chaque fonction, on se demande si l'aménagement la favorise ou la gêne ; un même choix peut soutenir plusieurs fonctions, mais chaque lien s'explique. L'instrumentation repose sur trois moyens (repères visuels, accessibilité du matériel autorisé, régularité des emplacements)."
     },
     {
       "id": "CL23",
       "label": "Espace et temps : des ressources à ajuster en premier",
       "operation": "dans un cas, envisager le lieu et le temps comme cause d'un comportement ; relier espace et temps à « Gérer les ressources »",
-      "weight": 2
+      "weight": 2,
+      "savoir": "L'espace, le matériel et le temps relèvent de la composante « Gérer les ressources » ; pour Gaudreau (2024), la gestion de l'espace et du temps est le premier élément à ajuster quand on observe des lacunes : pertes de temps, local surchargé, enseignant qui ne peut pas s'approcher ou circulation difficile peuvent à eux seuls expliquer des comportements perturbateurs. Le problème peut venir du lieu plutôt que des élèves ; l'organisation de la classe influence la sécurité et le bien-être."
     },
     {
       "id": "CL24",
       "label": "Stresseurs de l'environnement (Morval, 2007)",
       "operation": "définir ; reconnaître un stresseur dans un local décrit",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Élément de l'environnement, nocif ou non, qui provoque un état de stress. Cinq stresseurs : surcharge environnementale, désordre, affichages, densité, bruit ; l'environnement physique (température, aération, lumière, angles des meubles, hauteur des rangements) est un autre point de vigilance."
     },
     {
       "id": "CL25",
       "label": "Les 3 grands types d'espace dans la classe (April et Vayer, 1997)",
       "operation": "reconnaître un type d'espace ; le distinguer d'une zone de la proxémie",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Catégorie d'espace selon son usage : intime pour se retirer, de groupe pour agir avec quelques élèves, collectif pour réunir la classe. La possibilité de bouger doit coexister avec ces usages."
     },
     {
       "id": "CL25.1",
       "label": "Coin en retrait présenté comme une aide",
       "operation": "choisir comment présenter un coin en retrait",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Un coin de travail en retrait se présente comme une mesure d'aide et non comme un lieu de punition : la perception que les élèves ont de leur environnement influence leur propension à utiliser les ressources (Gaudreau, 2024)."
     },
     {
       "id": "CL26",
       "label": "La proxémie (Moles et Rohmer, 1977)",
       "operation": "définir ; distinguer distance intime et espace intime",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Relation entre l'individu et l'espace qui l'entoure, décrite par les distances intime, personnelle, sociale et publique, qui varient avec des facteurs individuels, interpersonnels, situationnels et culturels. « Intime » désigne ici une distance, pas l'espace intime de la classe."
     },
     {
       "id": "CL27",
       "label": "Disposer les places selon l'activité (classe fixe, hors liste)",
       "operation": "choisir ou critiquer une disposition au regard d'une activité",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Dans une classe fixe, ou traditionnelle, le mobilier est stable et chaque élève a une place assignée. On choisit la disposition d'après ce que l'on veut faire avec les élèves : ils doivent voir et entendre, l'enseignant circuler et accéder à tous. Chaque disposition a des atouts et des contraintes ; on met en regard l'objectif de l'activité et le plan en vérifiant la circulation ; les plans restent temporaires. Préparer l'espace : tables selon l'objectif, matériel et emplacement, repères, déplacements, puis contrôle par les six fonctions."
     },
     {
       "id": "CL27.1",
       "label": "Atouts et contraintes de trois dispositions",
       "operation": "associer une disposition à son atout et à sa contrainte",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Rangées individuelles : concentration facilitée, coopération difficile ; îlots : travail coopératif, déplacements limités en petit local ; cercle : échanges favorisés, pas de vue d'ensemble du groupe."
     },
     {
       "id": "CL28",
       "label": "Classe flexible : définition et conditions (Connac, 2022)",
       "operation": "définir ; dire à quelles conditions elle soutient les élèves",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Organisation pensée selon une logique pédagogique centrée sur l'élève et son confort, sans modèle prédéfini ; diversité de stations que les élèves choisissent selon l'activité et leurs besoins. Elle n'est pas un déterminant essentiel des apprentissages : pratiques pédagogiques et climat relationnel d'abord ; sa mise en œuvre demande des règles claires, une formation à la coopération et un enseignement explicite de l'usage des assises."
     },
     {
       "id": "CL28.1",
       "label": "Classe flexible observée : entraide et moments distincts (Herz et al., 2023)",
       "operation": "reconnaître un effet ou une condition observés de la classe flexible",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Elle facilite l'entraide discrète entre pairs et fait prendre conscience des besoins des camarades ; comme la liberté peut accroître les bavardages, les enseignantes observées organisent des moments distincts (consigne collective, installation, travail flexible individuel puis coopératif, retour collectif)."
     },
     {
       "id": "CL29",
       "label": "Principes de la classe flexible (Laquerre, 2018, dans Gaudreau, 2024)",
       "operation": "nommer les cinq principes ; reconnaître le principe en jeu",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Cinq principes guident l'aménagement et le fonctionnement : le choix, le mouvement, le confort, la vie en communauté et la coopération."
     },
     {
       "id": "CL30",
       "label": "Coins d'activités : conditions (Dupuis Brouillette et Saint-Jean, 2020)",
       "operation": "reconnaître une condition qui rend un coin utile",
-      "weight": 3
+      "weight": 3,
+      "savoir": "La présence de coins ne garantit pas l'initiative des élèves : leur variété, leur emplacement, leur accessibilité et la durabilité du matériel comptent, et l'adulte observe, accompagne et questionne."
     },
     {
       "id": "CL31",
       "label": "Effets d'un local attrayant (Weinstein et Mignano)",
       "operation": "argumenter la fonction « plaisir » par ses effets",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Les élèves d'un local attrayant tendent à persister davantage dans la tâche, avec une meilleure attention, une plus grande cohésion et une participation active aux discussions."
     },
     {
       "id": "CL32",
       "label": "Gestion du temps (Gaudreau, 2024, hors liste)",
       "operation": "juger si une planification est réaliste ; dire ce qu'elle doit compter en plus des activités",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Utilisation efficace du temps disponible conformément aux priorités et aux objectifs des programmes. L'enseignant ne gère pas le temps mais son utilisation : maîtriser le programme, planifier, informer les élèves des durées. Une préparation réaliste compte le fonctionnement réel (accueil, écoute, rangement, transitions, pauses, conflits, élèves qui terminent plus vite) ; le temps des transitions et des relations se planifie autant que celui des activités."
     },
     {
       "id": "CL32.1",
       "label": "Six stratégies de gestion du temps (cours 03, d48)",
       "operation": "choisir une stratégie concrète pour une perte de temps donnée",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Repères temporels variés ; rappel fréquent des échéanciers ; outils de gestion du temps pour les élèves (agenda, tableaux de progression, listes de vérification) enseignés explicitement ; transitions planifiées ; activités d'enrichissement ; responsable du temps dans chaque équipe en travail coopératif."
     },
     {
       "id": "CL33",
       "label": "Composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003)",
       "operation": "dans un cas, situer à quel passage le temps se perd et choisir le levier correspondant",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Temps alloué (prévu), temps d'enseignement (effectivement consacré à enseigner), temps d'engagement (l'élève travaille dans la tâche), temps d'apprentissage scolaire (part de l'engagement consacrée à une tâche adaptée). Interruptions, transitions, démarrages lents et fins prématurées réduisent le temps d'enseignement ; dérangements et inattention le temps d'engagement ; une tâche inappropriée le temps d'apprentissage. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
     },
     {
       "id": "CL34",
       "label": "Chronobiologie et chronopsychologie (Revaz, 2003)",
       "operation": "définir la chronobiologie et la chronopsychologie séparément",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Chronobiologie : étude de l'organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : étude des variations périodiques des comportements. La disponibilité pour apprendre varie : on planifie selon les rythmes, puis on ajuste à l'observation des élèves."
     },
     {
       "id": "CL35",
       "label": "Placer les exigences selon les rythmes (repères de la journée et de la semaine)",
       "operation": "dans un cas, juger si une tâche exigeante est bien placée dans la journée ou la semaine",
-      "weight": 2
+      "weight": 2,
+      "savoir": "La disponibilité pour apprendre varie au cours du temps : une planification tient compte des rythmes, puis s'ajuste à l'observation des élèves. Repères : 8 h 30–9 h performances faibles (rituels, rappels) ; 9 h–11 h 30 meilleures performances (nouvelles notions), pic d'instabilité vers 10 h 30–11 h ; après le repas baisse de vigilance (arts, chant, lecture, jeux) ; 15 h–17 h nouvelle période d'efficience. Lundi désorganisé (éviter évaluations et notions nouvelles complexes) ; mardi et jeudi favorables ; mercredi bénéfique ; vendredi fatigue accumulée."
     },
     {
       "id": "CL36",
       "label": "Les transitions (Gauthier et al., 2003)",
       "operation": "dans un cas, reconnaître une transition qui dérape et ce qui la rend efficace",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Moment de passage entre deux activités ou deux temps de la journée, flou et moins structuré ; délais trop longs et changements brusques favorisent la dispersion (comportements inacceptables presque deux fois plus fréquents, Nault, 1994). Une transition gagne à être courte, flexible et facile à discerner : signaux de départ et d'arrêt non équivoques, durée prévue (une chanson pendant laquelle le rangement se termine)."
     },
     {
       "id": "CL37",
       "label": "Les routines (Harper et al., 2017)",
       "operation": "dans un cas, dire ce qu'une routine apporte, pourquoi elle échoue et quelle étape modifier",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Suite organisée de consignes pour accomplir une tâche, suivie de façon stable et cohérente ; elle apporte stabilité, cohérence, autonomie et responsabilisation. Efficace si son objectif et son résultat sont clairs, facile à apprendre, devenue automatique (une trentaine de jours) ; en cas d'échec, on examine signal, routine et récompense. Elle s'installe en étapes (présenter, modeler, s'entraîner, maîtriser, bonifier) ou avec la classe (présenter un problème, suggérer, choisir, puis modeler, s'entraîner, bonifier). Le rituel porte en plus une signification."
     },
     {
       "id": "CL38",
       "label": "Modalités de travail : collectif, individuel, groupe (Rey, 2016)",
       "operation": "choisir une modalité selon sa fonction ; reconnaître une condition du travail de groupe qui manque dans un cas",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Collectif : toute la classe avec l'enseignant (consignes, mise en commun, institutionnalisation) ; individuel : chacun sans échange (recherche, entraînement) ; groupe : collaborer à une même tâche en petits groupes (confrontation). Chaque modalité a ses points de vigilance. Le groupe fait apprendre par le conflit sociocognitif et demande des conditions (tâche qui est un problème pour tous, travail individuel avant, trois à cinq élèves, rapporteur tournant, habitude). On choisit la modalité selon sa fonction ; chaque changement disperse l'attention et prend du temps."
     },
     {
       "id": "CL39",
       "label": "La pause active (Dubé ; Chesnais et al., 2023 ; Ruhland et Lang, 2021)",
       "operation": "définir ; dire quand et comment la placer",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Brève interruption de l'enseignement pendant laquelle les élèves bougent ; selon le mouvement, elle stimule ou apaise, améliore ensuite l'attention ; à planifier quand les élèves en ont besoin (fatigue, agitation, baisse de concentration), avec un retour clair à l'activité (gymnastique des pouces, combinaison de chiffres au pupitre)."
     },
     {
       "id": "CL40",
       "label": "La notion de temps chez l'enfant (Droit-Volet, 2001)",
       "operation": "distinguer temps subjectif et conventionnel ; expliquer pourquoi une durée annoncée n'a pas le même sens pour tous",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Temps subjectif : temps personnel de l'expérience vécue, concret, affectif, intuitif. Temps conventionnel : temps mesuré, objectif, codifié, pensé avec des repères communs. Jusque vers 4–5 ans l'enfant vit le temps sans le penser ; vers 8 ans il s'approche du temps conventionnel, intégré vers 11 ans : annoncer une durée ne suffit pas à lui donner le même sens pour tous. Deux actions : construire les notions par des situations progressives ; aider à se repérer par des outils médiateurs."
     },
     {
       "id": "CL41",
       "label": "Les médiateurs externes (Bodrova et Leong, 2012)",
       "operation": "définir ; dire à quelle condition un médiateur aide",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Support extérieur qui soutient temporairement la mémorisation et l'action de l'élève (objet, dessin, liste, chanson, minuteur, sablier, grille de planification). Un outil ne devient utile que si l'élève apprend à s'en servir (enseignement explicite) ; risque d'une logique de consommation : une case cochée ne renseigne pas à elle seule sur l'apprentissage."
     },
     {
       "id": "CL41.1",
       "label": "Outils temporels et ce qu'ils rendent accessible",
       "operation": "associer un besoin de repérage à l'outil qui y répond",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Calendrier ou frise (succession des jours, périodes) ; horloge visuelle, minuteur, sablier (durée qui s'écoule) ; menu du jour (activités de la journée) ; feuille de route ou plan de travail (activités d'une période, choix) ; tableau des activités (ateliers)."
     },
     {
       "id": "CL42",
       "label": "Les fonctions de la loi (Maheu, 2018)",
       "operation": "nommer les trois fonctions ; reconnaître celle qu'une règle remplit",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Rôle du cadre dans la vie de l'individu et du collectif : social (organiser le groupe et sécuriser), psychologique (aider l'enfant à se séparer de la fusion avec l'adulte), politique (instaurer le cadre d'une société et protéger de la loi du plus fort). L'enfant a des libertés et le droit d'être protégé ; l'adulte garantit les deux."
     },
     {
       "id": "CL43",
       "label": "Les 3 objectifs de l'établissement d'un cadre (Blin et Gallais, 2001)",
       "operation": "nommer les trois objectifs ; les distinguer des fonctions de la loi ; lire une règle avec eux",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Sécuriser pour apprendre, structurer par la maîtrise intellectuelle et sociale de règles, socialiser par l'intériorisation de règles et de valeurs. Les fonctions de la loi disent ce que la loi apporte à une société et à ses membres ; les objectifs disent ce que l'école cherche à obtenir en établissant un cadre."
     },
     {
       "id": "CL44",
       "label": "Le cadre stable (Robbes, 2022)",
       "operation": "définir ; reconnaître un cadre stable face à un cadre rigide ou fluctuant",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Cadre éducatif suffisamment contenant et fiable : constant dans l'exigence, rigoureux sans être rigide, à la fois ferme et souple ; on apprend à le poser et à le tenir en analysant ses gestes et en travaillant son propre rapport au cadre et à l'autorité."
     },
     {
       "id": "CL45",
       "label": "De l'hétéronomie à l'autonomie, de l'égocentrisme à la décentration (hors liste)",
       "operation": "dans un cas, reconnaître une obéissance pour l'adulte ou une règle comprise pour elle-même ; dire ce que fait l'adulte pour accompagner",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Hétéronomie : dépendance à l'autorité de l'adulte pour respecter la règle ; autonomie : perception de la légitimité de la règle pour elle-même. Égocentrisme : absence de distinction entre son point de vue et celui d'autrui ; décentration : capacité à se mettre à la place d'autrui. La progression demande l'accompagnement de l'adulte ; la manière dont il pose des limites peut aider la socialisation ou la freiner. Les âges de 6–7 ans et 10–11 ans sont des repères de ces deux déplacements."
     },
     {
       "id": "CL45.1",
       "label": "Âges repères de l'autonomie et de la décentration",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Les âges de 6–7 ans et de 10–11 ans sont des repères dans le développement de l'autonomie et de la décentration (le support donne aussi 2–3 ans)."
     },
     {
       "id": "CL45.2",
       "label": "Égocentrisme et décentration",
       "operation": "reconnaître une conduite égocentrique ou décentrée ; dire ce que fait l'adulte pour accompagner la décentration",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Égocentrisme : absence de distinction entre son propre point de vue et celui d'autrui ; décentration : capacité à prendre de la distance, à se mettre à la place d'autrui et à comprendre son point de vue. L'adulte accompagne ce passage (échanges en groupe, cadre social verbalisé en situation)."
     },
     {
       "id": "CL46",
       "label": "Les types d'actions de l'enseignant·e (Moner, 2010)",
       "operation": "dans un cas, reconnaître la manière dont une règle est présentée et prévoir son effet ; distinguer négociation et masquage",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Quatre manières de présenter une règle : imposition (sans motif explicité ; résistances et refus, utile transitoirement face à un rejet ouvert) ; argumentation (justifie la règle par ses buts et motifs ; engagement) ; négociation (accueille réellement les propositions des élèves ; initiatives autonomes) ; masquage (règle déjà fixée présentée comme une négociation, questions resserrées). L'intériorisation dépend du sens que l'élève attribue à la règle ; faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
     },
     {
       "id": "CL47",
       "label": "Les repères clairs (Guérin, 2023)",
       "operation": "dans un cas, juger si les règles sont connues, hiérarchisées et appliquées avec constance",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Indication compréhensible de ce qui est attendu et des limites : l'adulte fait connaître les règles, explique leur sens, les hiérarchise et les fait respecter. Connaître une règle est la première condition pour la respecter ; une règle enfreinte sans conséquence fait perdre confiance dans l'adulte ; les règles s'appliquent avec constance, sans fluctuer selon l'humeur ; trop de règles tuent les règles ; hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent si elles sont justes, respectueuses des besoins et capacités, et si l'adulte réagit aux infractions."
     },
     {
       "id": "CL47.1",
       "label": "Réagir à une infraction en quatre éléments (Guérin, 2023)",
       "operation": "dans un cas, repérer l'élément manquant d'une réaction à une infraction",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Exprimer son désaccord avec le comportement ; vérifier que l'enfant connaît la règle (la rappeler s'il ne la connaît pas) ; vérifier qu'il est capable de la respecter ; sanctionner ou annoncer une conséquence, la sanction venant en dernier recours."
     },
     {
       "id": "CL48",
       "label": "Autorité éducative : potestas et auctoritas (Guérin)",
       "operation": "reconnaître une posture d'autorité éducative face à l'autoritarisme et à la permissivité",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Potestas : pouvoir attaché au statut ; auctoritas : ascendant, influence et autorité personnelle. L'autorité éducative associe les deux : un pouvoir du statut intermédiaire, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et la permissivité (peu de l'un et de l'autre). Exemple : arrêter l'élève qui court en vertu de sa fonction et lui expliquer le danger."
     },
     {
       "id": "CL49",
       "label": "Règle de vie : traduire une valeur en comportement attendu",
       "operation": "distinguer une valeur d'une règle de vie ; reformuler une valeur en comportement attendu",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Repère qui fixe des limites au comportement en société et concrétise les valeurs d'un groupe en comportements attendus : dire « respect » ne précise pas encore la conduite (règle de vie ≠ valeur). Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer."
     },
     {
       "id": "CL50",
       "label": "Les quatre catégories de règles",
       "operation": "classer une règle dans sa catégorie ; dire ce qui est négociable",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Règle essentielle (fondamentale, non négociable), règle légale (non négociable, LEO, RLEO, PER), règle normative (organise le vivre ensemble ; trois domaines : fonctionnement général, relations interpersonnelles, bien public et bonne marche des activités), règle pratique (routines et procédures). Les élèves participent dans les limites des règles essentielles et légales."
     },
     {
       "id": "CL51",
       "label": "Rédiger les règles : sept pistes",
       "operation": "juger la formulation d'une règle affichée et la réécrire",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Utiliser « je » ; formuler positivement ; employer le présent ; consigne courte et facile à mémoriser ; comportement observable et mesurable, sans jugement ; éviter les adverbes imprécis ; limiter à 4–6 règles (une ou deux de plus au cycle 2). « Je marche » dit ce qu'il faut faire, « je ne cours pas » laisse l'enfant le chercher."
     },
     {
       "id": "CL52",
       "label": "Établir les règles : huit pistes",
       "operation": "proposer une manière d'établir une règle avec les élèves, au-delà de l'affichage",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Expérimenter (un jeu fait rencontrer des impasses qui montrent à quoi servent les règles) ; verbaliser et expliciter ; démontrer le comportement ; débattre quand le type de règle le permet ; hiérarchiser ; apprendre et laisser du temps ; afficher ; faire évoluer."
     },
     {
       "id": "CL53",
       "label": "Niveaux emboîtés des règles ; charte et règlement",
       "operation": "distinguer charte et règlement ; situer une règle dans son niveau",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant), canton (LEO, RLEO, PER), établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat). Charte : bref écrit de ce qui est important pour un groupe à un moment donné ; règlement : ensemble de règles concrètes définissant droits et devoirs."
     },
     {
       "id": "CL54",
       "label": "Apprentissages ciblés par le PER sur les règles (cycles 1 et 2)",
       "operation": "reconnaître un apprentissage que le PER vise au cycle 1 ou 2",
-      "weight": 3
+      "weight": 3,
+      "savoir": "Cycle 1 : élaborer, adapter et enrichir les règles avec la vie de classe, identifier les conséquences de leur observation ou transgression. Cycle 2 : démocratie active, droits et devoirs, prise de responsabilité de rôles, explicitation des règles de politesse, de classe et d'établissement et des sanctions, description des rôles, attentes de l'établissement."
     },
     {
       "id": "CL55",
       "label": "Enseignement explicite des comportements attendus",
       "operation": "dans un cas, distinguer enseigner un comportement et l'afficher ; reconnaître les trois temps de l'enseignement explicite",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Enseignement des conduites précises attendues dans les situations quotidiennes : l'enseignant les montre (modelage), accompagne les essais (pratique guidée), puis les élèves les pratiquent sans aide (pratique autonome). Établir des attentes claires part de quelques valeurs traduites en comportements précis (matrice valeurs, situations, conduites) ; les comportements sont enseignés, repérés et renforcés. Cet enseignement fait partie de cinq axes préventifs (Bissonnette et Gauthier, 2017). Afficher une règle ne suffit pas à la faire apprendre."
     },
     {
       "id": "CL56",
       "label": "Lien : besoin de sécurité, sécurité du local, objectif « sécuriser »",
       "operation": "relier, dans une argumentation, un besoin, une fonction du local et un objectif du cadre",
-      "weight": 2
+      "weight": 2,
+      "savoir": "Les besoins de l'élève servent à argumenter la sécurité affective d'un local ; l'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre."
     },
     {
       "id": "CL57",
       "label": "Séance 5 : stratégies réactives, sanction éducative, gestion de crise",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Trois apports de la liste (Gaudreau, 2024 ; Prairat, 2003, 2020 et Galand, 2014 ; Fuchs et Fuchs, 2006 et Bissonnette, 2013), non traités par le bloc v05."
     },
     {
       "id": "CL58",
       "label": "Démarche officielle d'analyse (séance 6)",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "La démarche d'analyse propre à l'examen est annoncée pour la séance 6 ; la préparation à l'examen a lieu au séminaire 6."
     },
     {
       "id": "CL59",
       "label": "Termes à savoir écrire",
       "operation": "—",
-      "weight": null
+      "weight": null,
+      "savoir": "Orthographe de hétéronomie, décentration, égocentrisme, auctoritas, potestas, proxémie, chronopsychologie, chronobiologie, institutionnalisation, sociocognitif, enseignant·e."
     }
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v03"
   },
-  "bankRevision": "450a64123941f40c"
+  "bankRevision": "faf1630987ec65a8"
 }
