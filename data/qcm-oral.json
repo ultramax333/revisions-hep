@@ -872,7 +872,7 @@
       "prompt": "Analyse ce qui reste à construire pour rendre cette évocation compréhensible aux élèves de l’autre classe, en la comparant au langage en situation. Propose l’utilisation d’un album écho pour aider l’enfant à leur raconter la sortie. Précise une aide langagière et un signe de compréhension à vérifier auprès des auditeurs.",
       "hints": [
         "Compare ce que le locuteur et l’auditeur peuvent voir ou connaitre à chaque moment.\n• Langage en situation : Parler de ce que l’on voit, de ce qui a lieu dans l’instant présent : les énoncés ne prennent sens que parce qu’ils sont directement ancrés dans le vécu et correspondent à quelque chose de visible, à un sentiment ressenti ou à une action en train de se réaliser.\n• Langage d’évocation : Parler de situations que l’on n’est pas en train de vivre : l’enfant devient capable d’évoquer des évènements passés, imaginaires ou à venir, en leur absence.",
-        "• Album écho : Dispositif associant des photographies de l’enfant en activité à des textes oraux qui reprennent ses paroles en les améliorant légèrement. L’enfant raconte plusieurs fois son album avec l’aide de l’adulte.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\nL’image sert d’appui pour retrouver l’expérience. Le récit doit aussi donner à l’auditeur les personnes, les actions et les repères qu’il ne peut pas deviner. Pour examiner la compréhension, prévois ce que l’auditeur pourra redire ou faire à partir du message."
+        "• Album écho : Dispositif associant des photographies de l’enfant en activité à des textes oraux qui reprennent ses paroles en les améliorant légèrement. L’enfant raconte plusieurs fois son album avec l’aide de l’adulte.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\nL’image sert d’appui pour retrouver l’expérience. Le récit doit aussi donner à l’auditeur les personnes, les actions et les repères qu’il ne peut pas deviner. Pour examiner la compréhension, prévois ce que l’auditeur pourra redire ou faire à partir du message."
       ],
       "criteria": [
         {
@@ -1148,7 +1148,7 @@
       "prompt": "Analyse le lien manquant et le rôle possible des cartes sans inventer une solution imposée. Propose une aide fondée sur les schémas narratif et actantiel, une relance laissant choisir l’enfant et un critère de compréhension du nouveau récit.",
       "hints": [
         "• Cartes à raconter : Jeu de cartes illustrées à interprétation ouverte (personnages, objets, lieux), créé à partir du schéma actantiel : aide matérielle qui structure le récit que l’élève invente et stimule son imaginaire.\n• Schéma narratif : Outil d’analyse en cinq moments : situation initiale, complication, actions, résolution, situation finale. Il repère la transformation entre l’avant et l’après.\nDans le schéma de Larivaille d’après Propp, l’avant est un état initial (équilibre), le pendant une transformation agie ou subie (provocation ou déclencheur, action, sanction ou conséquence), et l’après un état final (équilibre). Il fait comprendre le passage d’un équilibre initial à un nouvel équilibre final. La ligne présentée dans le support comme « Dans le PER » nomme ces cinq moments : situation initiale, complication, actions, résolution, situation finale.\nLe schéma actantiel relie les fonctions dans une quête : un sujet cherche un objet, concret ou symbolique ; un destinateur motive cette quête et un destinataire en bénéficie ; des adjuvants aident le sujet et des opposants l’entravent. Un actant peut être une personne, un animal, un objet ou une force de la nature.",
-        "• Cohérence : Organisation logique des évènements et des informations qui rend l’histoire compréhensible.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\nDans l’organisation narrative, la complication rompt la situation initiale ; les actions ou tentatives répondent à la difficulté ; la résolution en donne l’issue. Pour aider, fais chercher un lien ou un rôle encore à construire, puis laisse l’enfant décider de l’histoire. Le schéma narratif examine l’enchainement des événements ; le schéma actantiel examine les buts, les aides et les obstacles. Une même image peut recevoir différents rôles selon l’histoire."
+        "• Cohérence : Organisation logique des évènements et des informations qui rend l’histoire compréhensible.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\nDans l’organisation narrative, la complication rompt la situation initiale ; les actions ou tentatives répondent à la difficulté ; la résolution en donne l’issue. Pour aider, fais chercher un lien ou un rôle encore à construire, puis laisse l’enfant décider de l’histoire. Le schéma narratif examine l’enchainement des événements ; le schéma actantiel examine les buts, les aides et les obstacles. Une même image peut recevoir différents rôles selon l’histoire."
       ],
       "criteria": [
         {
@@ -1427,7 +1427,7 @@
       "context": "Un élève doit expliquer oralement un petit montage à un autre groupe, séparé par un panneau. Seul, il dit : « Tu mets ça là », puis s’arrête. L’adulte lui demande de nommer les pièces et d’indiquer laquelle placer d’abord. L’élève fournit alors les noms et un ordre de placement. On ne sait pas encore s’il pourrait le refaire sans ces questions.",
       "prompt": "Analyse respectivement ce que la ZPD et l’étayage permettent de décrire. Relie les deux notions, puis propose une suite pour observer une prise en charge plus autonome de l’explication.",
       "hints": [
-        "• Zone proximale de développement : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.",
+        "• Zone proximale de développement : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.",
         "La ZPD compare des réussites ; l’étayage décrit des interventions.\nLe transfert de responsabilité vise une prise en charge croissante de l’activité par l’enfant. Le retrait de l’aide se fait progressivement selon les possibilités observées. Pour examiner l’autonomie, cherche ce qui serait réussi sans les mêmes relances ; une production accompagnée ne suffit pas à établir ce réemploi."
       ],
       "criteria": [
@@ -1965,7 +1965,7 @@
       "prompt": "Analyse les changements syntaxiques en les reliant au développement présenté au cours. Distingue allongement, dislocation et indice d’une phrase complexe ; relève le rôle des pronoms, de la préposition et du lien entre actions. Propose une aide ciblée et un signe de réinvestissement.",
       "hints": [
         "• Syntaxe : Ensemble des règles par lesquelles on combine les mots en phrases.\n• Explosion syntaxique : Développement rapide des constructions de phrases vers 2 ans et demi : allongement, dislocation à gauche et émergence de phrases complexes.\nLa progression de Boisseau décrit le développement de la syntaxe orale selon quatre axes : les pronoms, les temps, les complexités (phrases complexes) et les prépositions. Elle sert à choisir les constructions à faire travailler.\nCompare les constructions, pas seulement la longueur. Les pronoms désignent les personnes ou reprennent un référent ; les prépositions établissent des relations, notamment de lieu ou d’accompagnement. Les âges restent des repères de progression.",
-        "• Dislocation : Construction du français parlé qui répète le sujet : un groupe nominal est repris par un pronom (dislocation à gauche : le groupe précède le pronom) ou annoncé par lui (dislocation à droite : il le suit).\n• Phrase complexe : Dans la progression de Boisseau, phrase construite avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme, ou une relative en que ou en où.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\nLe sens de phrase complexe est celui de la progression de Boisseau retenue par le cours. Examine le rapport entre les actions et les ressources qui précisent personnes, lieux et accompagnement. Pour examiner le réemploi d’une aide, observe une autre production en précisant les conditions.\nComplément des notes originales S02 (repère d12) : elles relèvent aussi une double thématisation du sujet dans la reprise d’un pronom tonique par un pronom sujet, comme moi/je. Ce complément précise une reprise pronominale ; il ne remplace pas la définition commune ci-dessus et n’est pas attribué comme exemple exact à Surcouf et Gagnon."
+        "• Dislocation : Construction du français parlé qui répète le sujet : un groupe nominal est repris par un pronom (dislocation à gauche : le groupe précède le pronom) ou annoncé par lui (dislocation à droite : il le suit).\n• Phrase complexe : Dans la progression de Boisseau, phrase construite avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme, ou une relative en que ou en où.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\nLe sens de phrase complexe est celui de la progression de Boisseau retenue par le cours. Examine le rapport entre les actions et les ressources qui précisent personnes, lieux et accompagnement. Pour examiner le réemploi d’une aide, observe une autre production en précisant les conditions.\nComplément des notes originales S02 (repère d12) : elles relèvent aussi une double thématisation du sujet dans la reprise d’un pronom tonique par un pronom sujet, comme moi/je. Ce complément précise une reprise pronominale ; il ne remplace pas la définition commune ci-dessus et n’est pas attribué comme exemple exact à Surcouf et Gagnon."
       ],
       "criteria": [
         {
@@ -2253,7 +2253,7 @@
       "prompt": "Propose deux reformulations orales : l’une explicitant la cause de la première décision, l’autre le but de la seconde. Justifie les liens et leur complexification dans la progression du cours. Explique comment soutenir puis observer une construction produite par l’enfant.",
       "hints": [
         "• Syntaxe : Ensemble des règles par lesquelles on combine les mots en phrases.\n• Phrase complexe : Dans la progression de Boisseau, phrase construite avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme, ou une relative en que ou en où.\nDans ce cadre, parce que exprime une cause ; pour + infinitif ou pour que, un but ; quand, un rapport temporel ; si, une condition. Une préposition de lieu situe un élément mais ne construit pas, à elle seule, le rapport entre deux actions. Une phrase plus longue n’est pas forcément plus complexe.",
-        "• Dislocation : Construction du français parlé qui répète le sujet : un groupe nominal est repris par un pronom (dislocation à gauche : le groupe précède le pronom) ou annoncé par lui (dislocation à droite : il le suit).\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\nRepère le rapport de sens explicité par le contexte, puis propose une formulation qui le conserve. L’aide laisse à l’enfant une part de construction ; son réemploi s’observe dans un nouvel énoncé sans modèle immédiat."
+        "• Dislocation : Construction du français parlé qui répète le sujet : un groupe nominal est repris par un pronom (dislocation à gauche : le groupe précède le pronom) ou annoncé par lui (dislocation à droite : il le suit).\n• Reformulation : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\nRepère le rapport de sens explicité par le contexte, puis propose une formulation qui le conserve. L’aide laisse à l’enfant une part de construction ; son réemploi s’observe dans un nouvel énoncé sans modèle immédiat."
       ],
       "criteria": [
         {
@@ -2356,7 +2356,7 @@
       "prompt": "Compare la façon dont les deux récits organisent complication et résolution. Situe leurs organisations par rapport aux récits du quotidien et d’imagination du cours. Relie la différence aux repères de développement sans attribuer un âge aux enfants. Propose une aide au récit A et indique comment observer son réinvestissement.",
       "hints": [
         "Terwagne et Vanesse (2008) distinguent deux organisations du récit à l’école maternelle selon la présence d’une complication et le moment de sa résolution.\n• Récit du quotidien : Récit d’actions familières, sous forme de script sans complication ou avec une complication aussitôt résolue.\n• Récit d’imagination : Récit qui installe une complication et suspend sa résolution, créant une attente chez le destinataire.\n• Cohérence : Organisation logique des évènements et des informations qui rend l’histoire compréhensible.\n• Cohésion : Ensemble des moyens linguistiques qui relient les éléments du récit, notamment les connecteurs et les pronoms de reprise.\nCes catégories décrivent ici l’organisation des récits dans le cadre du cours : une histoire inventée peut présenter la forme d’un script ou d’une complication vite résolue. On ne les classe donc pas uniquement selon vécu ou inventé.",
-        "La complication introduit une difficulté ; les actions ou tentatives lui répondent ; la résolution en donne l’issue. Préparer une solution ne signifie pas encore l’accomplir.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\nLes notes originales C02 (repère d52) et Frossard, Panchout-Dubois et Gagnon (p.1) donnent des repères pour observer l’organisation : évènement isolé ou énoncés juxtaposés, construction de liens entre les actions, représentation d’ensemble du récit. Les marques temporelles et les liens de causalité contribuent à articuler les actions et le plan global. Une suite brève peut déjà être cohérente ; une histoire plus longue ne démontre pas à elle seule une organisation d’ensemble. Ces repères sont des horizons d’attente, pas un barème permettant d’attribuer un âge à un enfant à partir d’un court extrait. Distingue aussi ce que l’enfant construit spontanément de ce qui apparaît après les relances."
+        "La complication introduit une difficulté ; les actions ou tentatives lui répondent ; la résolution en donne l’issue. Préparer une solution ne signifie pas encore l’accomplir.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\nLes notes originales C02 (repère d52) et Frossard, Panchout-Dubois et Gagnon (p.1) donnent des repères pour observer l’organisation : évènement isolé ou énoncés juxtaposés, construction de liens entre les actions, représentation d’ensemble du récit. Les marques temporelles et les liens de causalité contribuent à articuler les actions et le plan global. Une suite brève peut déjà être cohérente ; une histoire plus longue ne démontre pas à elle seule une organisation d’ensemble. Ces repères sont des horizons d’attente, pas un barème permettant d’attribuer un âge à un enfant à partir d’un court extrait. Distingue aussi ce que l’enfant construit spontanément de ce qui apparaît après les relances."
       ],
       "criteria": [
         {
@@ -3037,7 +3037,7 @@
       "prompt": "Compare les deux situations d’énonciation et les moyens langagiers observés. Explique en quoi le jeu relève de la parodie au sens du cours. Propose une aide pour faire poursuivre l’échange dans le rôle et un signe d’apprentissage. Distingue le rôle énonciatif joué d’une responsabilité langagière dans l’organisation d’un échange.",
       "hints": [
         "• Parodie : Situation jouée dans laquelle on parle à la manière d’une personne ou comme on le ferait dans une situation donnée.\n• Rôle énonciatif : Place que prend celui qui parle : l’élève s’exprime comme un personnage dans la situation jouée.\n• Rôle langagier : Responsabilité définie dans les échanges : animer, présider, reformuler, synthétiser, rendre compte, discuter ou observer.\n• Théâtralisation : Mise en jeu d’un texte ou d’une situation par des personnages, des voix, des gestes et des actions.\nLe jeu de rôles n’exige pas un effet comique. Le personnage joué donne une position d’énonciation ; présider, reformuler ou synthétiser sont d’autres responsabilités. Un album doit avoir été lu et compris avant le travail théâtral présenté par le cours.",
-        "• Script langagier : Trame d’une scène à jouer qui fournit une structure et des contenus adaptés aux objectifs et au niveau des élèves.\n• Syntaxe : Ensemble des règles par lesquelles on combine les mots en phrases.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité.\nParce que peut exprimer un motif ; si peut présenter une condition. Compare les relations réellement formulées dans et hors rôle, sans assimiler brièveté et incapacité. Les voix et gestes ne s’analysent que s’ils sont décrits. Une aide prépare une nouvelle formulation, pas seulement la récitation des répliques."
+        "• Script langagier : Trame d’une scène à jouer qui fournit une structure et des contenus adaptés aux objectifs et au niveau des élèves.\n• Syntaxe : Ensemble des règles par lesquelles on combine les mots en phrases.\n• Étayage : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant.\nParce que peut exprimer un motif ; si peut présenter une condition. Compare les relations réellement formulées dans et hors rôle, sans assimiler brièveté et incapacité. Les voix et gestes ne s’analysent que s’ils sont décrits. Une aide prépare une nouvelle formulation, pas seulement la récitation des répliques."
       ],
       "criteria": [
         {
@@ -8024,7 +8024,10 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "L7"
+          "attenteId": "L7",
+          "compatibleRevisions": [
+            "64a068afb96d0d92"
+          ]
         },
         {
           "id": "Q2",
@@ -8050,7 +8053,7 @@
             {
               "id": "d",
               "text": "Les complexités syntaxiques",
-              "explanation": "L'axe des complexités syntaxiques porte sur les liens entre propositions, comme parce que, que, quand, si. Or, ici, les formes verbales situent les moments les uns par rapport aux autres : ce n'est pas ce que cette catégorie décrit d'abord."
+              "explanation": "L'axe des complexités syntaxiques porte sur les liens entre propositions, comme parce que, que, quand, si. Or, ici, les formes verbales situent les moments les uns par rapport aux autres, et « je vais les cuire » est un futur avec aller : aller y sert à former un temps, pas une phrase complexe."
             }
           ],
           "level": "essentiel-approfondi",
@@ -8086,7 +8089,10 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "L7"
+          "attenteId": "L7",
+          "compatibleRevisions": [
+            "64a068afb96d0d92"
+          ]
         },
         {
           "id": "Q4",
@@ -8117,10 +8123,13 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "L7"
+          "attenteId": "L7",
+          "compatibleRevisions": [
+            "64a068afb96d0d92"
+          ]
         }
       ],
-      "qcmRevision": "64a068afb96d0d92"
+      "qcmRevision": "d620265d426c8e35"
     },
     {
       "id": "ORAL-P-F44",
@@ -8230,7 +8239,7 @@
       "prompt": "",
       "hints": [
         "Chaque approche met en avant un facteur : le milieu, les dispositions innées, le développement cognitif, la médiation de l'adulte dans la pensée, ou la relation et l'étayage. Cherche lequel domine dans l'énoncé.",
-        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
+        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
       ],
       "sources": [
         {
@@ -8362,7 +8371,7 @@
       "prompt": "",
       "hints": [
         "Chaque approche met en avant un facteur : le milieu, les dispositions innées, le développement cognitif, la médiation de l'adulte dans la pensée, ou la relation et l'étayage. Cherche lequel domine dans l'énoncé.",
-        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
+        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
       ],
       "sources": [
         {
@@ -8493,7 +8502,7 @@
       "prompt": "",
       "hints": [
         "Chaque approche met en avant un facteur : le milieu, les dispositions innées, le développement cognitif, la médiation de l'adulte dans la pensée, ou la relation et l'étayage. Cherche lequel domine dans l'énoncé.",
-        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
+        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
       ],
       "sources": [
         {
@@ -8589,7 +8598,7 @@
       "prompt": "",
       "hints": [
         "Chaque approche met en avant un facteur : le milieu, les dispositions innées, le développement cognitif, la médiation de l'adulte dans la pensée, ou la relation et l'étayage. Cherche lequel domine dans l'énoncé.",
-        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
+        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
       ],
       "sources": [
         {
@@ -8685,7 +8694,7 @@
       "prompt": "",
       "hints": [
         "Chaque approche met en avant un facteur : le milieu, les dispositions innées, le développement cognitif, la médiation de l'adulte dans la pensée, ou la relation et l'étayage. Cherche lequel domine dans l'énoncé.",
-        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
+        "▲ Approche behavioriste (Skinner, 1957 ; cours 01) : Explication du développement du langage par le milieu : le cerveau de l’enfant est une page blanche (tabula rasa), le langage est une réponse à des stimuli externes, l’enfant apprend par imitation et sa réaction est récompensée (renforcement). Conditionnement opérant (Skinner, cours) : Apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences : stimulus, réponse, renforcement. ▲ Approche innéiste (Chomsky, 1965 ; cours 01) : Explication de l’acquisition du langage par des dispositions innées et des capacités universelles, dont un dispositif inné d’acquisition du langage, le LAD (Language acquisition device). LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. ▲ Approche constructiviste (Piaget, 1945, 1976 ; cours 01) : Explication du développement du langage à partir des stades de développement cognitif : le développement cognitif détermine le développement verbal, qui dépend de la capacité d’abstraction et de décentration de l’enfant. ▲ Approche historico-culturelle (Vygotsky, 1935, 1985 ; cours 01) : Explication socioconstructiviste du développement du langage : l’adulte intervient comme médiateur dans la zone proximale de développement de l’enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. ▲ Approche interactionniste (Bruner, 1983, 1987 ; cours 01) : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l’adulte soutient l’enfant par l’étayage, dans des formats d’interaction qui sont des scénarios prévisibles. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Format d’interaction (Bruner, cours ; Abdelilah-Bauer, 2015, p. 26) : Scénario d’échange prévisible entre l’adulte et l’enfant, qui se répète et que l’enfant reconnait."
       ],
       "sources": [
         {
@@ -9910,7 +9919,7 @@
       "prompt": "",
       "hints": [
         "Ces notions viennent des approches du langage (Chomsky, Vygotski, Bruner) et de de Weck : relie chaque nom à ce qu'il organise.",
-        "LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Reprise (de Weck, cours) : Réaction de l’adulte qui reprend tout ou partie d’un énoncé de l’enfant, par répétition ou reformulation. Répétition totale (de Weck, 2010 ; cours 01) : Reprise de tout l’énoncé de l’enfant, sans modification, pour l’attester. Répétition partielle (de Weck, 2010 ; cours 01) : Reprise d’une partie de l’énoncé de l’enfant, sans modification, pour l’attester. Reformulation (de Weck, 2010 ; cours 01) : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message. Reformulation sans extension (de Weck, 2010 ; cours 01) : Reprise qui modifie la forme sans ajouter d’information au message. Reformulation avec extension (de Weck, 2010 ; cours 01) : Reprise qui modifie l’énoncé et ajoute des informations pour enrichir le message."
+        "LAD (Chomsky, cours) : Dispositif inné d’acquisition du langage proposé pour expliquer les capacités de l’enfant à acquérir une langue. Zone proximale de développement ; ZPD (concept de Vygotsky ; définition reprise de Bruner, 1998, p. 287, cours) : Distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Reprise (de Weck, cours) : Réaction de l’adulte qui reprend tout ou partie d’un énoncé de l’enfant, par répétition ou reformulation. Répétition totale (de Weck, 2010 ; cours 01) : Reprise de tout l’énoncé de l’enfant, sans modification, pour l’attester. Répétition partielle (de Weck, 2010 ; cours 01) : Reprise d’une partie de l’énoncé de l’enfant, sans modification, pour l’attester. Reformulation (de Weck, 2010 ; cours 01) : Reprise qui vise à enrichir le langage de l’enfant : correction implicite, avec ou sans extension (ajout d’informations), pour se mettre d’accord sur l’intelligibilité du message. Reformulation sans extension (de Weck, 2010 ; cours 01) : Reprise qui modifie la forme sans ajouter d’information au message. Reformulation avec extension (de Weck, 2010 ; cours 01) : Reprise qui modifie l’énoncé et ajoute des informations pour enrichir le message."
       ],
       "sources": [
         {
@@ -9951,7 +9960,8 @@
           "attenteId": "L2",
           "compatibleRevisions": [
             "3bdc88526e6ee996",
-            "2c305a5ae23eea26"
+            "2c305a5ae23eea26",
+            "0ac7907486d99306"
           ]
         },
         {
@@ -9973,7 +9983,7 @@
             {
               "id": "c",
               "text": "La ZPD situe l'écart entre ce que l'enfant réussit seul et avec aide ; l'étayage est l'aide apportée.",
-              "explanation": "La ZPD est la distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé : elle situe la tâche accessible avec aide. L'étayage est l'aide de l'adulte qui, par ses interventions verbales et non verbales, assume la part encore difficile pour l'enfant, puis lui en laisse progressivement la responsabilité. L'une situe la tâche, l'autre est l'aide."
+              "explanation": "La ZPD est la distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé : elle situe la tâche accessible avec aide. L'étayage est l'aide de l'adulte qui, par ses interventions verbales et non verbales, assume la part encore difficile pour l'enfant ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. L'une situe la tâche, l'autre est l'aide."
             },
             {
               "id": "d",
@@ -9983,10 +9993,7 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "attenteId": "L3",
-          "compatibleRevisions": [
-            "2c305a5ae23eea26"
-          ]
+          "attenteId": "L3"
         },
         {
           "id": "Q5",
@@ -9996,23 +10003,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "L'aide de l'adulte qui prend en charge la part encore difficile, puis en laisse peu à peu la responsabilité à l'enfant.",
-              "explanation": "L'étayage est l'aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques de la tâche, avant de lui en laisser progressivement la responsabilité. Il accompagne l'élève vers l'autonomie."
+              "text": "L'aide de l'adulte qui assume la part encore difficile pour l'enfant et met en évidence ce que demande la tâche.",
+              "explanation": "L'étayage est l'aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. Il accompagne l'élève vers l'autonomie."
             },
             {
               "id": "b",
               "text": "L'aide de l'adulte qui parle à la place de l'enfant, pour qu'il réussisse la tâche sans effort.",
-              "explanation": "Ce n'est pas de l'étayage : l'adulte n'y prend pas en charge seulement la part encore difficile et n'en laisse pas peu à peu la responsabilité à l'enfant. Parler à sa place l'empêche de construire sa propre parole."
+              "explanation": "Ce n'est pas de l'étayage : l'adulte n'y assume pas seulement la part encore difficile, il fait à la place de l'enfant, alors que par l'étayage on espère un transfert progressif des capacités et des responsabilités vers l'enfant. Parler à sa place l'empêche de construire sa propre parole."
             },
             {
               "id": "c",
               "text": "Le dispositif inné d'acquisition du langage, présent dès la naissance chez tous les enfants.",
-              "explanation": "C'est le LAD, le dispositif inné de l'approche innéiste (Chomsky). L'étayage n'a rien d'inné : c'est l'aide de l'adulte, qui prend en charge une part de la tâche puis la rend à l'enfant."
+              "explanation": "C'est le LAD, le dispositif inné de l'approche innéiste (Chomsky). L'étayage n'a rien d'inné : c'est l'aide de l'adulte, qui assume la part encore difficile de la tâche pour l'enfant."
             },
             {
               "id": "d",
               "text": "La récompense que l'adulte donne à chaque réponse attendue, pour que l'enfant la reproduise plus souvent.",
-              "explanation": "C'est le renforcement de l'approche behavioriste : la réponse est récompensée pour être reproduite. L'étayage ne récompense pas une réponse ; il prend en charge une part de la tâche puis la rend à l'enfant."
+              "explanation": "C'est le renforcement de l'approche behavioriste : la réponse est récompensée pour être reproduite. L'étayage ne récompense pas une réponse ; l'adulte y assume la part encore difficile de la tâche pour l'enfant."
             }
           ],
           "level": "essentiel",
@@ -10052,7 +10059,8 @@
           "attenteId": "L4",
           "compatibleRevisions": [
             "3bdc88526e6ee996",
-            "2c305a5ae23eea26"
+            "2c305a5ae23eea26",
+            "0ac7907486d99306"
           ]
         },
         {
@@ -10087,11 +10095,12 @@
           "attenteId": "L4.1",
           "compatibleRevisions": [
             "3bdc88526e6ee996",
-            "2c305a5ae23eea26"
+            "2c305a5ae23eea26",
+            "0ac7907486d99306"
           ]
         }
       ],
-      "qcmRevision": "0ac7907486d99306"
+      "qcmRevision": "f414dcacd3d4b828"
     },
     {
       "id": "ORAL-P-F59",
@@ -11039,7 +11048,7 @@
       "prompt": "",
       "hints": [
         "Ces quatre notions appartiennent à des parties différentes du bloc : articulation, syntaxe, échanges quotidiens.",
-        "Triangle vocalique : les trois voyelles extrêmes [i], [a] et [u], points d'appui des distinctions plus fines. Explosion syntaxique : développement rapide des constructions de phrases vers 2 ans et demi. Activité ritualisée (MER) : activité proposée pour faire parler les élèves au quotidien. Faire la causette : activité ritualisée des MER de 1re-2e où les élèves parlent à tour de rôle en binôme puis rapportent les propos du camarade."
+        "Triangle vocalique : les trois voyelles extrêmes [i], [a] et [u], points d'appui des distinctions plus fines. Explosion syntaxique : développement rapide des constructions de phrases vers 2 ans et demi. Activité ritualisée (MER) : activité des MER que l'on refait régulièrement, comme un rituel ; les MER 1re–2e les rangent en quatre rubriques (parler, écouter, lire, écrire), et celles de la rubrique « Parler » servent à faire parler les élèves au quotidien. Faire la causette : activité ritualisée des MER de 1re-2e où les élèves parlent à tour de rôle en binôme puis rapportent les propos du camarade."
       ],
       "sources": [
         {
@@ -11083,7 +11092,8 @@
           "sansChoix": true,
           "attenteId": "L5",
           "compatibleRevisions": [
-            "1084455f29feb0ec"
+            "1084455f29feb0ec",
+            "82d21a133eb9739f"
           ]
         },
         {
@@ -11115,7 +11125,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "attenteId": "L7"
+          "attenteId": "L7",
+          "compatibleRevisions": [
+            "82d21a133eb9739f"
+          ]
         },
         {
           "id": "Q3",
@@ -11131,7 +11144,7 @@
             {
               "id": "b",
               "text": "Une activité reprise régulièrement pour donner des occasions de parler et d'écouter.",
-              "explanation": "Les MER proposent ces activités pour faire parler les élèves au quotidien ; elles sont rangées en rubriques (parler, écouter, lire, écrire)."
+              "explanation": "Une activité ritualisée est une activité des MER que l'on refait régulièrement, comme un rituel ; les MER 1re–2e les rangent en quatre rubriques (parler, écouter, lire, écrire). Dans les activités de parole, elle donne des occasions répétées de parler et d'écouter."
             },
             {
               "id": "c",
@@ -11146,10 +11159,7 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "attenteId": "P3",
-          "compatibleRevisions": [
-            "1084455f29feb0ec"
-          ]
+          "attenteId": "P3"
         },
         {
           "id": "Q4",
@@ -11182,11 +11192,12 @@
           "sansChoix": false,
           "attenteId": "O6",
           "compatibleRevisions": [
-            "1084455f29feb0ec"
+            "1084455f29feb0ec",
+            "82d21a133eb9739f"
           ]
         }
       ],
-      "qcmRevision": "82d21a133eb9739f"
+      "qcmRevision": "56f2a3db36e8f5dc"
     },
     {
       "id": "ORAL-P-F65",
@@ -12118,7 +12129,7 @@
       "prompt": "",
       "hints": [
         "Distingue ce que fait l'adulte (l'aide), ce que l'enfant peut faire avec aide (l'écart) et le cadre d'échange prévisible.",
-        "Conditionnement opérant (Skinner) : apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences (stimulus, réponse, renforcement). Étayage (de Weck, Reuter) : aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Zone proximale de développement (Vygotski ; définition reprise de Bruner) : distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé ; l’étayage désigne les interventions qui apportent cette aide. Format d’interaction (Bruner) : scénario prévisible d’échanges, comme les moments répétitifs (bain, repas, endormissement) où l’adulte interagit avec l’enfant selon un schéma que celui-ci reconnaît aisément. Reprise (de Weck) : réaction de l’adulte qui reprend tout ou partie d’un énoncé de l’enfant, par répétition ou reformulation."
+        "Conditionnement opérant (Skinner) : apprentissage dans lequel une réponse à une situation est renforcée par ses conséquences (stimulus, réponse, renforcement). Étayage (de Weck, Reuter) : aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Zone proximale de développement (Vygotski ; définition reprise de Bruner) : distance entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé ; l’étayage désigne les interventions qui apportent cette aide. Format d’interaction (Bruner) : scénario prévisible d’échanges, comme les moments répétitifs (bain, repas, endormissement) où l’adulte interagit avec l’enfant selon un schéma que celui-ci reconnaît aisément. Reprise (de Weck) : réaction de l’adulte qui reprend tout ou partie d’un énoncé de l’enfant, par répétition ou reformulation."
       ],
       "sources": [
         {
@@ -12146,7 +12157,7 @@
             {
               "id": "c",
               "text": "L'étayage",
-              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant, avant de lui en laisser progressivement la responsabilité. Cette notion voisine n'est pas ce que la question désigne ici : on situe l'écart entre la réussite seul et la réussite avec aide."
+              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. Cette notion voisine n'est pas ce que la question désigne ici : on situe l'écart entre la réussite seul et la réussite avec aide."
             },
             {
               "id": "d",
@@ -12172,7 +12183,7 @@
             {
               "id": "b",
               "text": "L'étayage",
-              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant, avant de lui en laisser progressivement la responsabilité. Cette notion voisine n'est pas ce que la question désigne ici : le scénario est prévisible et l'adulte y soutient l'enfant."
+              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. Cette notion voisine n'est pas ce que la question désigne ici : le scénario est prévisible et l'adulte y soutient l'enfant."
             },
             {
               "id": "c",
@@ -12191,29 +12202,29 @@
         },
         {
           "id": "Q4",
-          "prompt": "Pour un puzzle, l'adulte pose les premières pièces, puis laisse l'enfant poser seul les suivantes, et ainsi de suite jusqu'à ce que l'enfant termine seul. Quelle notion décrit cette manière de passer la responsabilité à l'enfant ?",
+          "prompt": "Pour un puzzle, l'adulte pose les premières pièces, puis laisse l'enfant poser seul les suivantes, et ainsi de suite jusqu'à ce que l'enfant termine seul. Quelle notion décrit ce que fait l'adulte dans cette scène ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
             {
               "id": "a",
               "text": "Le format d'interaction",
-              "explanation": "Un format d'interaction est un scénario prévisible d'échanges dans lequel l'adulte soutient l'enfant. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile puis laisse progressivement la responsabilité à l'enfant."
+              "explanation": "Un format d'interaction est un scénario prévisible d'échanges dans lequel l'adulte soutient l'enfant. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile, puis l'enfant prend peu à peu la suite seul."
             },
             {
               "id": "b",
               "text": "La zone proximale de développement",
-              "explanation": "La zone proximale de développement est la distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile puis laisse progressivement la responsabilité à l'enfant."
+              "explanation": "La zone proximale de développement est la distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile, puis l'enfant prend peu à peu la suite seul."
             },
             {
               "id": "c",
               "text": "L'étayage",
-              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant, avant de lui en laisser progressivement la responsabilité. Ici, l'adulte assume la part difficile puis laisse progressivement la responsabilité à l'enfant."
+              "explanation": "L'étayage est l'aide de l'adulte qui assume, dans l'interaction, la part encore difficile pour l'enfant ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. Ici, l'adulte assume la part difficile (les premières pièces), puis l'enfant prend peu à peu la suite seul : c'est le transfert espéré."
             },
             {
               "id": "d",
               "text": "Le conditionnement opérant",
-              "explanation": "Le conditionnement opérant est un apprentissage où une réponse est renforcée par ses conséquences : stimulus, réponse, renforcement. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile puis laisse progressivement la responsabilité à l'enfant."
+              "explanation": "Le conditionnement opérant est un apprentissage où une réponse est renforcée par ses conséquences : stimulus, réponse, renforcement. Cette notion voisine n'est pas ce que la question désigne ici : l'adulte assume la part difficile, puis l'enfant prend peu à peu la suite seul."
             }
           ],
           "level": "essentiel-approfondi",
@@ -12221,7 +12232,7 @@
           "attenteId": "L3"
         }
       ],
-      "qcmRevision": "eb7199b2190fc2e5"
+      "qcmRevision": "fe64dc6fcc78e40a"
     },
     {
       "id": "ORAL-P-F74",
@@ -13448,7 +13459,7 @@
       "prompt": "",
       "hints": [
         "Ces principes valent en famille comme à l'école : cherche celui que la situation décrite met en œuvre (donner du temps et une place, proposer des situations, soutenir ce que l'enfant essaie de dire, observer ce qu'il sait).",
-        "Quatre principes aident les élèves à parler, en famille comme à l’école : la prise de parole, les activités, l’étayage et l’évaluation. La prise de parole demande du temps, une place dans le groupe et une raison de communiquer. Pour les activités, on propose des situations de langage d’évocation, comme l’album écho, et des comptines pour travailler la prononciation des sons. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité ; ici, il répond à ce que l’enfant essaie d’exprimer. Pour l’évaluation, il ne faut pas sous-estimer ce que les élèves allophones savent déjà en français."
+        "Quatre principes aident les élèves à parler, en famille comme à l’école : la prise de parole, les activités, l’étayage et l’évaluation. La prise de parole demande du temps, une place dans le groupe et une raison de communiquer. Pour les activités, on propose des situations de langage d’évocation, comme l’album écho, et des comptines pour travailler la prononciation des sons. Étayage (de Weck, 2010, p. 152 ; Reuter, 1996 ; cours 01) : Aide de l’adulte qui, par ses interventions verbales et non verbales, assume dans l’interaction la part encore difficile pour l’enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l’enfant. Ici, il répond à ce que l’enfant essaie d’exprimer. Pour l’évaluation, il ne faut pas sous-estimer ce que les élèves allophones savent déjà en français."
       ],
       "sources": [
         {
@@ -15805,7 +15816,7 @@
       "prompt": "",
       "hints": [
         "Pour chaque approche, demande-toi quel facteur elle met au premier plan (le milieu, l'inné, la pensée, la médiation, la relation) et ce qu'elle laisse faire à l'adulte. L'école retient surtout ce sur quoi l'enseignant peut agir.",
-        "Approche interactionniste : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l'adulte soutient l'enfant par l'étayage, dans des formats d'interaction qui sont des scénarios prévisibles. (Bruner) Approche historico-culturelle : Explication socioconstructiviste du développement du langage : l'adulte intervient comme médiateur dans la zone proximale de développement de l'enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. (Vygotsky) Approche constructiviste : le développement cognitif détermine le développement verbal. (Piaget) Approche behavioriste : imitation et renforcement par le milieu. (Skinner) Approche innéiste : dispositions innées et LAD. (Chomsky) ZPD : Distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité."
+        "Approche interactionniste : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l'adulte soutient l'enfant par l'étayage, dans des formats d'interaction qui sont des scénarios prévisibles. (Bruner) Approche historico-culturelle : Explication socioconstructiviste du développement du langage : l'adulte intervient comme médiateur dans la zone proximale de développement de l'enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. (Vygotsky) Approche constructiviste : le développement cognitif détermine le développement verbal. (Piaget) Approche behavioriste : imitation et renforcement par le milieu. (Skinner) Approche innéiste : dispositions innées et LAD. (Chomsky) ZPD : Distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant."
       ],
       "sources": [
         {
@@ -16251,7 +16262,7 @@
       "prompt": "",
       "hints": [
         "Demande-toi qui agit quand l'élève réemploie le mot : l'enseignante, l'élève, et quel savoir (le mot et sa construction).",
-        "Triangle didactique : Modèle à trois pôles (savoirs, enseignant·e, élève·s) : l'enseignant·e sélectionne, transpose, planifie, transmet le savoir ; l'élève construit ses connaissances et développe ses savoir-faire ; l'enseignant·e interagit, accompagne, enseigne, observe, évalue. Pédagogie : Approche centrée d'abord sur la relation entre l'enseignant et l'élève, quelle que soit la matière étudiée. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité."
+        "Triangle didactique : Modèle à trois pôles (savoirs, enseignant·e, élève·s) : l'enseignant·e sélectionne, transpose, planifie, transmet le savoir ; l'élève construit ses connaissances et développe ses savoir-faire ; l'enseignant·e interagit, accompagne, enseigne, observe, évalue. Pédagogie : Approche centrée d'abord sur la relation entre l'enseignant et l'élève, quelle que soit la matière étudiée. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant."
       ],
       "sources": [
         {
@@ -16550,7 +16561,7 @@
             {
               "id": "a",
               "text": "Une phrase construite avec parce que, qui, pour + infinitif, quand… ; « parce que » apparait d'abord, dès 2–3 ans.",
-              "explanation": "Dans la progression de Boisseau, une phrase complexe se construit avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme ou une relative en que ou en où. « Parce que » vient d'abord, dès 2–3 ans ; que, qui et pour + infinitif dès 4–5 ans ; pour que, quand, si et les relatives en que et en où dès 5–6 ans."
+              "explanation": "Dans la progression de Boisseau, une phrase complexe se construit avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme ou une relative en que ou en où : une autre construction verbale s'ajoute au verbe principal. Le futur avec aller (« je vais faire ») n'en est pas une : aller y sert à former un temps. « Parce que » vient d'abord, dès 2–3 ans ; que, qui et pour + infinitif dès 4–5 ans ; pour que, quand, si et les relatives en que et en où dès 5–6 ans."
             },
             {
               "id": "b",
@@ -16574,7 +16585,7 @@
           "attenteId": "L7"
         }
       ],
-      "qcmRevision": "f14804425df1381d"
+      "qcmRevision": "eb4614e00b3c5948"
     },
     {
       "id": "ORAL-L-F01",
@@ -16729,7 +16740,7 @@
       "prompt": "",
       "hints": [
         "Pour chaque approche, demande-toi quel facteur elle met au premier plan (le milieu, l'inné, la pensée, la médiation, la relation) et ce qu'elle laisse faire à l'adulte. L'école retient surtout ce sur quoi l'enseignant peut agir.",
-        "Approche interactionniste : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l'adulte soutient l'enfant par l'étayage, dans des formats d'interaction qui sont des scénarios prévisibles. (Bruner) Approche historico-culturelle : Explication socioconstructiviste du développement du langage : l'adulte intervient comme médiateur dans la zone proximale de développement de l'enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. (Vygotsky) Approche constructiviste : le développement cognitif détermine le développement verbal. (Piaget) Approche behavioriste : imitation et renforcement par le milieu. (Skinner) Approche innéiste : dispositions innées et LAD. (Chomsky) ZPD : Distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité."
+        "Approche interactionniste : Explication du développement du langage dans la relation, dans une perspective pragmatique (stratégies verbales et non verbales) : l'adulte soutient l'enfant par l'étayage, dans des formats d'interaction qui sont des scénarios prévisibles. (Bruner) Approche historico-culturelle : Explication socioconstructiviste du développement du langage : l'adulte intervient comme médiateur dans la zone proximale de développement de l'enfant ; le langage est constitutif de la pensée et aide à résoudre des problèmes. (Vygotsky) Approche constructiviste : le développement cognitif détermine le développement verbal. (Piaget) Approche behavioriste : imitation et renforcement par le milieu. (Skinner) Approche innéiste : dispositions innées et LAD. (Chomsky) ZPD : Distance entre ce que l'enfant réussit seul et ce qu'il réussit avec l'aide d'un adulte ou d'un enfant plus avancé. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant."
       ],
       "sources": [
         {
@@ -17287,7 +17298,7 @@
       "prompt": "",
       "hints": [
         "Une analyse de récit ne s'arrête pas aux constats : elle sert à décider de la suite. Demande-toi aussi ce que l'élève a réussi seul et ce qu'il a réussi parce qu'on l'a aidé.",
-        "Méthode d'analyse d'un récit (cours 4) : 1. Situer la production (genre, destinataire, but, supports) ; 2. Examiner les contenus et la construction (personnages, évènements, liens, organisation, fin) ; 3. Observer les ressources linguistiques et l'oralité (désignations, pronoms, organisateurs, temps verbaux, voix et corps) ; 4. Relier les constats à l'étayage et à la progression. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche, avant de lui en laisser progressivement la responsabilité. Oral récité ; écrit oralisé : Mise en voix d'un texte écrit mémorisé, dont la langue suit les normes de l'écrit. Les repères d'âge n'attribuent pas un niveau global à un enfant."
+        "Méthode d'analyse d'un récit (cours 4) : 1. Situer la production (genre, destinataire, but, supports) ; 2. Examiner les contenus et la construction (personnages, évènements, liens, organisation, fin) ; 3. Observer les ressources linguistiques et l'oralité (désignations, pronoms, organisateurs, temps verbaux, voix et corps) ; 4. Relier les constats à l'étayage et à la progression. Étayage : Aide de l'adulte qui, par ses interventions verbales et non verbales, assume dans l'interaction la part encore difficile pour l'enfant et met en évidence les caractéristiques cognitives, langagières et interactionnelles de la tâche ; on en espère un transfert progressif des capacités et des responsabilités vers l'enfant. Oral récité ; écrit oralisé : Mise en voix d'un texte écrit mémorisé, dont la langue suit les normes de l'écrit. Les repères d'âge n'attribuent pas un niveau global à un enfant."
       ],
       "sources": [
         {
@@ -19628,5 +19639,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v14"
   },
-  "bankRevision": "d0af0cf611ea"
+  "bankRevision": "05dbcfbe43dd"
 }
