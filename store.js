@@ -142,6 +142,32 @@
     if (right.sessionUpdatedAt > out.sessionUpdatedAt) { out.session = right.session; out.sessionUpdatedAt = right.sessionUpdatedAt; }
     return out;
   }
+  // Reprise espacée de « Mes erreurs et difficiles » (décision de Maxim, 02.12.2026). Fonctions pures, sans stockage :
+  // le jour d'une réponse est sa date LOCALE ; `tries` est la suite chronologique des tentatives d'une question,
+  // [{ at: date ISO ou null, ok: vrai si juste }], la première réponse en tête.
+  //  - dernière tentative fausse : la question est dans la liste ;
+  //  - réussie le jour même de sa dernière erreur : hors de la liste pour ce jour (restToday), puis de retour
+  //    dans la liste, « à confirmer », les jours suivants ;
+  //  - réussie un autre jour que celui de sa dernière erreur : hors de la liste, pour de bon ;
+  //  - jour de l'erreur inconnu (ancienne réponse sans date) : règle d'avant, une réussite suffit.
+  const localDay = value => {
+    if (typeof value !== 'string' && typeof value !== 'number') return null;
+    const date = new Date(value);
+    return Number.isFinite(date.getTime()) ? date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0') : null;
+  };
+  function errorReview(tries, today = localDay(Date.now())) {
+    const list = Array.isArray(tries) ? tries : [], out = { wrong: false, confirm: false, restToday: false };
+    if (!list.length) return out;
+    if (!list[list.length - 1].ok) return { ...out, wrong: true };
+    let last = list.length - 1;
+    while (last >= 0 && list[last].ok) last--;
+    if (last < 0) return out;
+    const errorDay = localDay(list[last].at);
+    if (errorDay === null) return out;
+    if (list.slice(last + 1).some(item => { const day = localDay(item.at); return day !== null && day !== errorDay; })) return out;
+    if (today === null || errorDay >= today) return { ...out, restToday: true };
+    return { ...out, wrong: true, confirm: true };
+  }
   const later = (a, b) => !a || b.updatedAt > a.updatedAt || (b.updatedAt === a.updatedAt && stable(b) > stable(a));
   function latestFeedback(state) {
     const byQuestion = Object.create(null);
@@ -238,5 +264,5 @@
       this.state.feedback[event.id] = { ...event, originId: event.id }; this.save(); return event;
     }
   }
-  return { SCHEMA, KEY, uuid, empty, normalize, merge, stable, fingerprint, latestFeedback, feedbackThreads, currentFeedback, attemptsFor, mastery, feedbackBundle, Repository };
+  return { SCHEMA, KEY, uuid, empty, normalize, merge, stable, fingerprint, localDay, errorReview, latestFeedback, feedbackThreads, currentFeedback, attemptsFor, mastery, feedbackBundle, Repository };
 }));

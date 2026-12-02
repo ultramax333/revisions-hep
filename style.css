@@ -742,6 +742,10 @@ pre.exercise-text { white-space: pre-wrap; overflow-wrap: anywhere; font: inheri
 .segment[aria-pressed="true"] .segment-help { font-weight: 650; opacity: 1; }
 /* Étiquette « Déjà vue » : très lisible, sans dire si la réponse était juste. */
 .seen-badge { display: inline-flex; align-items: center; padding: 4px 12px; border: 1.5px solid var(--text); border-radius: 999px; background: var(--text); color: var(--bg); font-size: 0.875rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
+/* « À confirmer » : question réussie le jour de son erreur, de retour dans « Mes erreurs et difficiles » (mot + signe, jamais la couleur seule). */
+.confirm-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 2px dashed var(--tier-line); border-radius: 999px; background: var(--tier-soft); color: var(--text); font-size: 0.875rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
+.confirm-note, .exit-note { margin: 0 0 10px; padding: 10px 12px; border: 1.5px solid var(--tier-line); border-radius: 14px; background: var(--tier-soft); color: var(--text); font-size: 0.9375rem; line-height: 1.4; }
+.exit-note { margin: 6px 0 8px; }
 .review-row { margin: 12px 0 4px; }
 .review-row > .btn { width: 100%; }
 .review-row .actions { margin: 0; }
