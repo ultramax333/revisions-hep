@@ -705,7 +705,7 @@
       "prompt": "",
       "hints": [
         "La reproduction ne copie pas à l'identique : elle s'accompagne de beaucoup d'erreurs génétiques, qui produisent de la variation. L'environnement compte aussi.",
-        "Pour décider : la diversité produite par la reproduction crée des variantes, probablement une « stratégie » utile dans l'évolution ; un caryotype présente les chromosomes d'un individu, regroupés par paires, et on peut examiner leur nombre. L'existence d'un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler."
+        "Pour décider : la diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants ; elle crée des variantes, probablement une « stratégie » utile dans l'évolution ; un caryotype présente les chromosomes d'un individu, regroupés par paires, et on peut examiner leur nombre. L'existence d'un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler."
       ],
       "sources": [
         {
@@ -716,13 +716,13 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Selon le cours, à quoi peut servir la diversité produite par la reproduction ?",
+          "prompt": "Selon le cours, à quoi peut servir la diversité génétique ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
             {
               "id": "a",
-              "text": "À créer des variantes qui sont utiles à l'évolution.",
+              "text": "À créer des variantes, probablement utiles à l'évolution.",
               "explanation": "La reproduction s'accompagne de beaucoup d'erreurs génétiques, qui produisent de la variation. Cette diversité crée des variantes : c'est probablement une « stratégie » utile dans l'évolution."
             },
             {
@@ -738,7 +738,7 @@
             {
               "id": "d",
               "text": "À isoler le signal nerveux et à accélérer sa propagation.",
-              "explanation": "C'est le rôle de la gaine de myéline autour des axones : elle isole le signal nerveux. Il n'a pas de lien avec les variantes que produit la reproduction."
+              "explanation": "C'est le rôle de la gaine de myéline autour des axones : elle isole le signal nerveux et accélère sa propagation. Ce n'est pas le rôle que le cours donne à la diversité génétique."
             }
           ],
           "level": "essentiel",
@@ -774,7 +774,11 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N06"
+          "notionId": "N06",
+          "compatibleRevisions": [
+            "fdbdad3092b62162",
+            "2d1f90c63325ca41"
+          ]
         },
         {
           "id": "Q3",
@@ -805,10 +809,14 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N53"
+          "notionId": "N53",
+          "compatibleRevisions": [
+            "fdbdad3092b62162",
+            "2d1f90c63325ca41"
+          ]
         }
       ],
-      "qcmRevision": "fdbdad3092b62162"
+      "qcmRevision": "86074e0884d1da79"
     },
     {
       "id": "DEV-A-F04",
@@ -1793,7 +1801,7 @@
       "prompt": "",
       "hints": [
         "Le stress vécu pendant l'enfance peut laisser des effets biologiques durables, notamment sur la manière dont les gènes sont utilisés.",
-        "Pour décider : l'épigénétique est la régulation continue de l'expression des gènes par des processus moléculaires ; la diversité génétique est produite par la reproduction ; la plasticité réorganise les connexions du cerveau ; la charge allostatique est un coût cumulé."
+        "Pour décider : l'épigénétique est la régulation continue de l'expression des gènes par des processus moléculaires ; la diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants ; la plasticité réorganise les connexions du cerveau ; la charge allostatique est un coût cumulé."
       ],
       "sources": [
         {
@@ -1825,13 +1833,16 @@
             },
             {
               "id": "d",
-              "text": "La production de variations génétiques, avec beaucoup d'erreurs, lors de la reproduction.",
-              "explanation": "C'est la diversité génétique produite par la reproduction, qui est probablement une « stratégie » utile dans l'évolution."
+              "text": "La variabilité des gènes au sein d'un même groupe d'organismes vivants.",
+              "explanation": "C'est la diversité génétique. Les erreurs génétiques de la reproduction y apportent de la variation, et cette diversité est probablement une « stratégie » utile dans l'évolution."
             }
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N17"
+          "notionId": "N17",
+          "compatibleRevisions": [
+            "aefd79c1296652bf"
+          ]
         },
         {
           "id": "Q2",
@@ -1847,7 +1858,7 @@
             {
               "id": "b",
               "text": "Une variation génétique",
-              "explanation": "Elle naît de la reproduction et de ses erreurs. Elle ne dépend pas d'une expérience de stress vécue par l'enfant."
+              "explanation": "Elle relève de la diversité génétique, la variabilité des gènes au sein d'un même groupe d'organismes vivants, à laquelle contribuent les erreurs de la reproduction. Le cas porte sur l'usage de l'information des gènes."
             },
             {
               "id": "c",
@@ -1865,7 +1876,7 @@
           "notionId": "N17"
         }
       ],
-      "qcmRevision": "6bb9facf6247c12a"
+      "qcmRevision": "4efe3ef745230809"
     },
     {
       "id": "DEV-A-F11",
@@ -11488,5 +11499,5 @@
       "qcmRevision": "b1e7ac31240f94ad"
     }
   ],
-  "bankRevision": "e1d2b55a9dea82ce"
+  "bankRevision": "f5e9303061196780"
 }
