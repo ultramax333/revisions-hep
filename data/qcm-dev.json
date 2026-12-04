@@ -341,7 +341,7 @@
       "prompt": "",
       "hints": [
         "Pensez à l'échelle de la transformation : la vie d'un individu ou l'histoire d'une espèce.",
-        "Pour décider : l'ontogenèse est le développement d'un individu, de l'œuf fécondé à l'état adulte ; la phylogenèse est la filiation des espèces vivantes au cours de l'évolution ; en 1866, Haeckel a proposé la loi biogénétique fondamentale, ou loi de récapitulation (le développement de l'individu reproduirait l'histoire évolutive de son espèce), une idée rejetée. Le développement, la maturation et l'apprentissage sont d'autres notions."
+        "Pour décider. Ontogenèse : Développement d'un individu de la conception à la maturité. Phylogenèse : Évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu. En 1866, Haeckel a proposé la loi biogénétique fondamentale, ou loi de récapitulation (le développement de l'individu reproduirait l'histoire évolutive de son espèce), une idée rejetée. Le développement, la maturation et l'apprentissage sont d'autres notions."
       ],
       "sources": [
         {
@@ -492,7 +492,7 @@
       "prompt": "",
       "hints": [
         "Chaque notion répond à une question : ce qui se transforme (développement), ce qui s'acquiert par l'interaction avec le milieu (apprentissage), ce qui évolue de l'intérieur (maturation).",
-        "Pour décider : le développement est l'ensemble des processus de transformation qui affectent soit les organismes vivants, soit les institutions humaines (société, culture, économie), soit leurs différentes propriétés. Ce n'est pas une série d'étapes vers un plein épanouissement : c'est un phénomène continu. L'apprentissage est une modification des capacités ou du comportement qui résulte d'une interaction avec le milieu et enrichit ce que l'organisme peut faire. La maturation est le processus par lequel un organisme ou une fonction atteint la maturité, par une évolution interne qui correspond à un programme de développement caractéristique de l'espèce, comme la puberté (une étape programmée) ; elle implique toujours, sinon exclusivement, cette évolution interne. Un apprentissage élémentaire dépend directement d'un stimulus ; un apprentissage complexe fait intervenir des représentations symboliques."
+        "Pour décider. Développement : Ensemble des processus de transformation qui touchent les organismes vivants, les institutions humaines (société, culture, économie) ou leurs propriétés ; c'est un processus continu, pas une suite d'étapes vers un plein épanouissement. Apprentissage : Changement du comportement (activités motrices ou mentales) qui résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme ; il se distingue des changements dus à la maturation. Maturation : Processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; il implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce. La puberté en est un exemple. Un apprentissage élémentaire dépend directement d'un stimulus ; un apprentissage complexe fait intervenir des représentations symboliques."
       ],
       "sources": [
         {
@@ -833,7 +833,7 @@
       "prompt": "",
       "hints": [
         "La myélinisation concerne la communication nerveuse : une gaine autour des axones, des cellules qui la produisent, et deux directions de progression dans le corps.",
-        "Pour décider : la myélinisation est la formation d'une gaine de myéline autour des axones ; cette gaine isole le signal nerveux, accélère sa conduction et réduit son coût énergétique. Dans le système nerveux central (cerveau et moelle épinière), les oligodendrocytes produisent la myéline ; dans les nerfs périphériques, les cellules de Schwann. Céphalo-caudale : de la tête vers le bas du corps ; proximo-distale : du centre du corps vers les extrémités. La plasticité réorganise connexions et réseaux ; l'habituation diminue la libération de neurotransmetteurs."
+        "Pour décider. Myélinisation : Formation d'une gaine de graisse, la myéline, autour des axones des neurones ; elle isole le signal et accélère fortement sa conduction ; elle commence avant la naissance, se poursuit jusqu'au début de l'âge adulte et progresse de la tête vers le bas, puis du centre vers les extrémités. La première direction est dite céphalo-caudale, la seconde proximo-distale. La gaine réduit aussi le coût énergétique de la transmission. Dans le système nerveux central (cerveau et moelle épinière), les oligodendrocytes produisent la myéline ; dans les nerfs périphériques, les cellules de Schwann. La plasticité réorganise connexions et réseaux ; l'habituation diminue la libération de neurotransmetteurs."
       ],
       "sources": [
         {
@@ -851,7 +851,7 @@
             {
               "id": "a",
               "text": "La réorganisation des connexions et des réseaux de neurones sous l'effet d'expériences.",
-              "explanation": "C'est la plasticité cérébrale (Inserm), un mécanisme plus large que la formation de la gaine de myéline."
+              "explanation": "C'est la plasticité cérébrale, un mécanisme plus large que la formation de la gaine de myéline."
             },
             {
               "id": "b",
@@ -902,7 +902,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "3ab54ec6315e3c6d"
+          ]
         },
         {
           "id": "Q3",
@@ -933,7 +936,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "3ab54ec6315e3c6d"
+          ]
         },
         {
           "id": "Q4",
@@ -964,7 +970,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N09"
+          "notionId": "N09",
+          "compatibleRevisions": [
+            "3ab54ec6315e3c6d"
+          ]
         },
         {
           "id": "Q5",
@@ -995,10 +1004,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N09"
+          "notionId": "N09",
+          "compatibleRevisions": [
+            "3ab54ec6315e3c6d"
+          ]
         }
       ],
-      "qcmRevision": "3ab54ec6315e3c6d"
+      "qcmRevision": "125ab4f42d822ee9"
     },
     {
       "id": "DEV-A-F05",
@@ -1014,8 +1026,8 @@
       "context": "",
       "prompt": "",
       "hints": [
-        "La plasticité désigne la capacité du cerveau à se modifier ; la myélinisation reste sensible à l'expérience.",
-        "Pour décider : selon le cours, la myélinisation semble rester sensible à l'expérience et à l'apprentissage tout au long du développement ; plus largement, selon l'Inserm, la plasticité cérébrale désigne les mécanismes par lesquels le cerveau se modifie en réorganisant ses connexions et ses réseaux de neurones. Des influences positives favorisent la myélinisation ; des influences négatives peuvent entraîner des anomalies de la myélinisation."
+        "Pensez à la plasticité du cerveau : la myélinisation reste sensible à l'expérience.",
+        "Pour décider : selon le cours, la myélinisation semble rester sensible à l'expérience et à l'apprentissage tout au long du développement ; c'est un exemple de plasticité. Plasticité (hors cours : OQLF, 2018) : Capacité du cerveau de créer, de défaire ou de réorganiser des réseaux de neurones afin de compenser une blessure ou une maladie, ou de s'adapter à une situation. Des influences positives favorisent la myélinisation ; des influences négatives peuvent entraîner des anomalies de la myélinisation."
       ],
       "sources": [
         {
@@ -1026,7 +1038,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Qu'est-ce que la plasticité cérébrale (Inserm) ?",
+          "prompt": "Qu'est-ce que la plasticité cérébrale ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -1042,8 +1054,8 @@
             },
             {
               "id": "c",
-              "text": "Les mécanismes par lesquels le cerveau se modifie en réorganisant ses connexions et ses réseaux de neurones.",
-              "explanation": "Selon l'Inserm, la plasticité cérébrale désigne les mécanismes par lesquels le cerveau se modifie en réorganisant connexions et réseaux, pendant le développement embryonnaire ou lors d'apprentissages."
+              "text": "La capacité du cerveau de réorganiser des réseaux de neurones pour compenser une blessure ou s'adapter.",
+              "explanation": "Plasticité (hors cours : OQLF, 2018) : Capacité du cerveau de créer, de défaire ou de réorganiser des réseaux de neurones afin de compenser une blessure ou une maladie, ou de s'adapter à une situation. La myélinisation semble rester sensible à l'expérience : c'en est un exemple."
             },
             {
               "id": "d",
@@ -1084,10 +1096,13 @@
           ],
           "level": "essentiel",
           "sansChoix": false,
-          "notionId": "N11"
+          "notionId": "N11",
+          "compatibleRevisions": [
+            "61a7fa0794684e82"
+          ]
         }
       ],
-      "qcmRevision": "61a7fa0794684e82"
+      "qcmRevision": "07785abc1c012eb9"
     },
     {
       "id": "DEV-A-F06",
@@ -1224,7 +1239,7 @@
       "prompt": "",
       "hints": [
         "Dans les deux cas, la réponse à un stimulus change avec l'expérience : elle diminue ou elle augmente.",
-        "Pour décider : l'habituation est la diminution progressive d'une réponse face à un stimulus répété ou constant ; elle concerne un signal inoffensif et l'effet reste très spécifique au stimulus. La sensibilisation est l'augmentation ou l'amplification d'une réponse à un stimulus souvent intense ou menaçant ; l'effet peut s'étendre à d'autres stimuli, même neutres. Ce sont deux apprentissages élémentaires : dans l'habituation la libération de neurotransmetteurs diminue (dépression synaptique à court ou à long terme), dans la sensibilisation elle augmente (facilitation synaptique)."
+        "Pour décider. Habituation : Apprentissage élémentaire : diminution progressive, voire disparition, d'une réponse face à un stimulus répété ou constant, neutre et inoffensif ; elle est très spécifique à ce stimulus. Sensibilisation : Apprentissage élémentaire : augmentation ou amplification de la réponse face à un stimulus, souvent intense ou menaçant ; elle se généralise à d'autres stimuli neutres. Dans l'habituation, la libération de neurotransmetteurs diminue (dépression synaptique à court ou à long terme) ; dans la sensibilisation, elle augmente (facilitation synaptique)."
       ],
       "sources": [
         {
@@ -1468,7 +1483,7 @@
       "prompt": "",
       "hints": [
         "Certaines expériences de l'enfance fragilisent la sécurité, la stabilité et les liens de l'enfant.",
-        "Pour décider : les expériences adverses précoces (EAP) sont des événements potentiellement traumatisants survenus pendant l'enfance, de 0 à 17 ans, notamment maltraitances, négligences et difficultés importantes du foyer, ainsi que des adversités du contexte de vie. La charge allostatique est un coût cumulé pour l'organisme ; la co-régulation est un soutien de l'adulte ; l'épigénétique règle l'usage des gènes."
+        "Pour décider. Expérience adverse précoce (EAP) : Ensemble d'expériences négatives vécues pendant l'enfance, associées à des effets nuisibles sur la santé physique et mentale à l'âge adulte. Elles comprennent la maltraitance, la négligence, les difficultés du foyer et d'autres adversités. La charge allostatique est un coût cumulé pour l'organisme ; la co-régulation est un soutien de l'adulte ; l'épigénétique règle l'usage des gènes."
       ],
       "sources": [
         {
@@ -1500,7 +1515,7 @@
             },
             {
               "id": "d",
-              "text": "Des événements potentiellement traumatisants vécus pendant l'enfance, de 0 à 17 ans.",
+              "text": "Des événements négatifs de l'enfance, associés à des effets nuisibles à l'âge adulte.",
               "explanation": "Les EAP englobent notamment maltraitances, négligences et difficultés importantes du foyer, ainsi que des adversités du contexte de vie. Le cours les relie au stress."
             }
           ],
@@ -1509,7 +1524,7 @@
           "notionId": "N15"
         }
       ],
-      "qcmRevision": "69711619400c5a97"
+      "qcmRevision": "2ce3ad8d083bfac0"
     },
     {
       "id": "DEV-A-F09",
@@ -1526,7 +1541,7 @@
       "prompt": "",
       "hints": [
         "Trois idées différentes : garder l'équilibre, s'adapter au changement, subir le coût d'adaptations répétées.",
-        "Pour décider : l'homéostasie est la capacité de l'organisme à maintenir ses constantes internes à un niveau stable malgré les variations de l'environnement (température, pH sanguin, glycémie). L'allostasie est le processus par lequel l'organisme atteint la stabilité par le changement : il modifie ses paramètres physiologiques ou ses comportements pour répondre de manière adaptative à des situations de stress, parfois par anticipation. La charge allostatique est le coût cumulé pour l'organisme lorsque ces adaptations sont trop intenses ou trop prolongées."
+        "Pour décider. Homéostasie : Capacité d'un système (cellule, organisme) à maintenir ses constantes internes (température, pH du sang, glycémie) à un niveau stable et optimal pour sa survie, malgré les variations de l'environnement ; retour à la normale. Allostasie : Processus par lequel l’organisme atteint la stabilité (ou homéostasie) par le changement, en modifiant ses paramètres physiologiques ou comportementaux pour répondre de manière adaptative à des situations de stress. Elle peut aussi intervenir par anticipation. Charge allostatique : Usure, coût métabolique cumulé pour l'organisme, lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée."
       ],
       "sources": [
         {
@@ -1801,7 +1816,7 @@
       "prompt": "",
       "hints": [
         "Le stress vécu pendant l'enfance peut laisser des effets biologiques durables, notamment sur la manière dont les gènes sont utilisés.",
-        "Pour décider : l'épigénétique est la régulation continue de l'expression des gènes par des processus moléculaires ; la diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants ; la plasticité réorganise les connexions du cerveau ; la charge allostatique est un coût cumulé."
+        "Pour décider. Épigénétique : Régulation continue de l'activité (l'expression) des gènes par des processus moléculaires, par exemple des modifications post-traductionnelles des histones et la méthylation de l'ADN. Diversité génétique : Variabilité des gènes au sein d'un même groupe d'organismes vivants. La plasticité réorganise les connexions du cerveau ; la charge allostatique est un coût cumulé."
       ],
       "sources": [
         {
@@ -1893,7 +1908,7 @@
       "prompt": "",
       "hints": [
         "L'adulte soutient l'enfant pour qu'il retrouve le calme après le stress ; l'affiche du cours présente cinq familles de stratégies.",
-        "Pour décider : la co-régulation est le soutien à la régulation du stress de l'enfant. Cinq familles : montrer une régulation calme (respiration, voix posée, posture, présence) ; accompagner la respiration et l'attention aux sensations présentes ; proposer un soutien sensoriel et corporel (mouvement) ; rendre l'environnement plus prévisible (espace calme, moins de stimulations) ; ajuster la communication verbale et non verbale."
+        "Pour décider. Co-régulation : Fait d'aider l'enfant à redescendre après le stress, pour éviter que l'adaptation ne devienne une usure (charge allostatique). Cinq familles : montrer une régulation calme (respiration, voix posée, posture, présence) ; accompagner la respiration et l'attention aux sensations présentes ; proposer un soutien sensoriel et corporel (mouvement) ; rendre l'environnement plus prévisible (espace calme, moins de stimulations) ; ajuster la communication verbale et non verbale."
       ],
       "sources": [
         {
@@ -2106,7 +2121,7 @@
       "prompt": "",
       "hints": [
         "L'approche comportementaliste s'appuie sur ce qui s'observe ; le conditionnement opérant relie un comportement à ses conséquences.",
-        "Pour décider : le béhaviorisme, aussi appelé approche comportementaliste ou behaviourisme, est une approche qui étudie le seul comportement observable et définit l'apprentissage comme une modification durable de ce comportement. Un apprentissage complexe peut se décomposer en apprentissages élémentaires ; l'enseignement repose sur la stimulation (entraînement, renforcement, motivation, répétition, drill) et vise un apprentissage sans erreur, adapté à chaque élève. La définition de l'Office québécois de la langue française insiste sur le fondement de l'étude scientifique du fonctionnement psychologique : les seules données observables du comportement. Le conditionnement opérant, aussi appelé instrumental, est un apprentissage qui explique les comportements volontaires : les conséquences d'un comportement (récompense, punition) modifient la probabilité de sa répétition ; les renforcements l'augmentent, les punitions la diminuent, par ajout ou retrait d'un élément. L'analyse fonctionnelle examine les antécédents (ce qui précède), le comportement observable et les conséquences (ce qui suit). La maturation est le processus par lequel un organisme ou une fonction atteint la maturité ; ce processus implique toujours, sinon exclusivement, une évolution interne correspondant à un programme de développement caractéristique de l'espèce. Le QI standard est un score qui situe des performances à des tests par rapport à une population de référence. L'approche écosystémique comprend le développement par les relations entre l'enfant et ses contextes : microsystèmes proches, mésosystème de leurs relations, exosystème, macrosystème culturel et chronosystème temporel."
+        "Pour décider. Béhaviorisme, aussi appelé approche comportementaliste ou behaviourisme : Approche qui étudie le seul comportement observable et définit l'apprentissage comme une modification durable de ce comportement. Un apprentissage complexe peut se décomposer en apprentissages élémentaires ; l'enseignement repose sur la stimulation (entraînement, renforcement, motivation, répétition, drill) et vise un apprentissage sans erreur, adapté à chaque élève. Conditionnement opérant, aussi appelé instrumental : Apprentissage d'un comportement volontaire par ses conséquences, lu en trois temps (antécédents, comportement, conséquences) : un renforcement augmente le comportement, une punition le diminue ; « positif » veut dire qu'on ajoute quelque chose, « négatif » qu'on retire quelque chose. Un renforcement négatif (quelque chose de désagréable cesse) augmente donc le comportement. Cette lecture en trois temps est l'analyse fonctionnelle : les antécédents précèdent le comportement observable, les conséquences le suivent. Maturation : Processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; il implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce. Le QI standard est un score qui situe des performances à des tests par rapport à une population de référence. Approche écosystémique : Étude scientifique de l'accommodation (l'ajustement) progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels il vit ; ce processus est influencé par les relations entre ces milieux et par les contextes qui les englobent. Ses niveaux : microsystèmes proches, mésosystème de leurs relations, exosystème, macrosystème culturel et chronosystème temporel."
       ],
       "sources": [
         {
@@ -2134,7 +2149,7 @@
             {
               "id": "c",
               "text": "Sur les seules données observables du comportement.",
-              "explanation": "Selon l'OQLF, le behaviourisme fonde l'étude scientifique du fonctionnement psychologique sur les données observables du comportement. Le cours l'illustre par les antécédents et les conséquences."
+              "explanation": "Le béhaviorisme étudie le seul comportement observable. Le cours l'illustre par les antécédents et les conséquences."
             },
             {
               "id": "d",
@@ -2175,7 +2190,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N21"
+          "notionId": "N21",
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         },
         {
           "id": "Q3",
@@ -2206,7 +2224,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N21"
+          "notionId": "N21",
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         },
         {
           "id": "Q4",
@@ -2237,7 +2258,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N21"
+          "notionId": "N21",
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         },
         {
           "id": "Q5",
@@ -2268,7 +2292,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N21"
+          "notionId": "N21",
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         },
         {
           "id": "Q6",
@@ -2299,7 +2326,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N21"
+          "notionId": "N21",
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         },
         {
           "id": "Q7",
@@ -2336,10 +2366,13 @@
             "annee": null,
             "question": "7",
             "page": 1
-          }
+          },
+          "compatibleRevisions": [
+            "3af8df583d0e2e90"
+          ]
         }
       ],
-      "qcmRevision": "3af8df583d0e2e90"
+      "qcmRevision": "83929ff0a242d861"
     },
     {
       "id": "DEV-A-F13",
@@ -3331,7 +3364,7 @@
       "prompt": "",
       "hints": [
         "Trois idées à ne pas mêler : un niveau exprimé par un âge, un quotient entre deux âges, un score situé par rapport à une population.",
-        "Pour décider : l'âge mental est le niveau de performance exprimé par l'âge auquel ces performances sont habituellement réussies (l'âge chronologique est le temps écoulé depuis la naissance) ; le QI classique est le quotient âge mental ÷ âge chronologique × 100 (Stern propose le quotient en 1912, Terman ajoute × 100) ; le QI standard situe des performances par rapport à une population de référence."
+        "Pour décider. Âge mental : Niveau de développement intellectuel d'une personne mesuré en fonction de ses résultats à des tests standardisés. Dans le test de Binet et Simon, il s'exprime par l'âge dont l'enfant réussit les épreuves. L'âge chronologique est le temps écoulé depuis la naissance. QI classique : Rapport entre l'âge mental et l'âge chronologique, multiplié par 100. La formule est âge mental ÷ âge chronologique × 100 (Stern propose le quotient en 1912, Terman ajoute × 100). Le QI standard situe des performances par rapport à une population de référence."
       ],
       "sources": [
         {
@@ -4485,7 +4518,7 @@
       "prompt": "",
       "hints": [
         "Deux conceptions s'opposent : une intelligence qui peut progresser par l'éducation, une intelligence fixée à la naissance.",
-        "Pour décider : l'éducabilité cognitive de Binet est la possibilité de développer l'intelligence par l'éducation, que Binet affirme très fortement, y compris chez des enfants présentant une déficience intellectuelle ; l'orthopédie mentale vise à apprendre à apprendre. Galton affirme que l'éducation ne peut guère changer les capacités reçues à la naissance."
+        "Pour décider. Éducabilité : Capacité à tirer profit d'une action éducative. Binet affirme très fortement l'éducabilité de l'intelligence : elle peut se développer par l'éducation, y compris chez des enfants présentant une déficience intellectuelle ; l'orthopédie mentale vise à apprendre à apprendre. Galton affirme que l'éducation ne peut guère changer les capacités reçues à la naissance."
       ],
       "sources": [
         {
@@ -4880,7 +4913,7 @@
       "prompt": "",
       "hints": [
         "Piaget décrit des transformations de l'action et du raisonnement au fil de quatre périodes.",
-        "Pour décider : un schème est la structure ou l'organisation des actions, qui se transfère ou se généralise lorsque l'action est répétée dans des circonstances semblables ou analogues ; l'adaptation repose sur l'assimilation, l'accommodation et l'équilibration. La permanence de l'objet (l'objet continue d'exister même lorsqu'il n'est plus perçu) apparaît à la période sensorimotrice. À la période préopératoire, l'animisme attribue une vie ou des intentions aux choses, l'égocentrisme est la difficulté de quitter son propre point de vue et la conservation (maintien d'une quantité malgré une transformation perceptive) n'est pas encore assurée. La classification regroupe selon un critère (sa forme hiérarchique n'est pas encore maîtrisée à la période préopératoire), la sériation range selon un ordre. Périodes : sensorimotrice, préopératoire, opérations concrètes, opérations formelles."
+        "Pour décider : un schème est la structure ou l'organisation des actions, qui se transfère ou se généralise lorsque l'action est répétée dans des circonstances semblables ou analogues ; l'adaptation repose sur l'assimilation, l'accommodation et l'équilibration. La permanence de l'objet (l'objet continue d'exister même lorsqu'il n'est plus perçu) apparaît à la période sensorimotrice. À la période préopératoire, l'animisme attribue une vie ou des intentions aux choses. Égocentrisme : Centration de la pensée sur son propre point de vue, dans le parcours de développement présenté par Tartas à propos de Piaget. L'égocentrisme est présent à la période préopératoire. Conservation : Capacité à comprendre que certaines propriétés (nombre, matière, poids, volume) restent identiques malgré une transformation de l'apparence. La conservation n'est pas encore assurée à cette période. Classification : Capacité à se représenter les objets en les regroupant en catégories. Elle coordonne la catégorisation (appartenance selon un critère qualitatif) et l'énumération (nombre d'éléments de la catégorie). La classification hiérarchique n'est pas encore maîtrisée à cette période. Sériation : Capacité à ordonner des éléments selon une dimension, en coordonnant les relations entre eux. Périodes : sensorimotrice, préopératoire, opérations concrètes, opérations formelles."
       ],
       "sources": [
         {
@@ -5000,7 +5033,7 @@
       "prompt": "",
       "hints": [
         "Vygotski met en relation le développement, les interactions sociales et les outils culturels.",
-        "Pour décider : la zone proximale de développement distingue ce que l'apprenant peut faire actuellement et ce qu'il peut atteindre avec une aide appropriée ; l'échafaudage social désigne cet appui apporté dans l'interaction."
+        "Pour décider. Zone de développement prochain, ou zone proximale de développement : Écart entre le niveau de développement établi par les problèmes que l'enfant résout seul et le niveau qu'il atteint lorsqu'il résout des problèmes en collaboration avec autrui. L'échafaudage social désigne l'appui apporté dans l'interaction."
       ],
       "sources": [
         {
@@ -6012,7 +6045,7 @@
       "prompt": "",
       "hints": [
         "La neurodiversité change le regard : on s'interroge sur les conditions dans lesquelles des fonctionnements différents trouvent leur place.",
-        "Pour décider : la neurodiversité envisage les différences de fonctionnement neurologique comme une dimension de la diversité humaine ; le terme est attribué à Judith Singer, qui l'aurait employé la première ; le cours pose aussi l'exigence d'assurer à chaque enfant un environnement protecteur et sécurisant, quelle que soit l'ampleur du défi."
+        "Pour décider. Neurodiversité : Idée que des fonctionnements comme l'autisme ou le TDAH sont des variations normales de l'espèce humaine. Le terme est attribué à Judith Singer, qui l'aurait employé la première ; le cours pose aussi l'exigence d'assurer à chaque enfant un environnement protecteur et sécurisant, quelle que soit l'ampleur du défi."
       ],
       "sources": [
         {
@@ -6101,7 +6134,7 @@
       "prompt": "",
       "hints": [
         "Spitz compare deux institutions où les soins matériels sont présentés comme identiques. Demande-toi ce qui les différencie, et ce que Spitz met en cause dans la dégradation du développement.",
-        "Hospitalisme : ensemble de troubles physiques et psychiques dus à une carence affective par privation d'échanges (retards du développement, émotions appauvries, apathie, voire mort). Apathie : perte de motivation, de désirs et d'émotions, avec indifférence émotionnelle. L'hospitalisme survient chez de jeunes enfants placés en institution dans les dix-huit premiers mois. Harlow compare deux substituts de mère chez le singe : la sécurité du contact prime l’apport alimentaire. Profil sécurisé (Ainsworth) : exploration libre, recherche de réconfort, reprise de l’exploration. Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif construit progressivement à partir d’expériences relationnelles répétées, qui représente soi, autrui et les attentes d’interaction et guide l’anticipation, l’interprétation et le comportement."
+        "Hospitalisme : Ensemble des troubles physiques et psychiques (retards de développement, émotions appauvries, apathie, voire mort) dus à une carence affective par privation d'échanges, surtout chez de jeunes enfants placés en institution au cours de leurs 18 premiers mois. Apathie : perte de motivation, de désirs et d'émotions, avec indifférence émotionnelle. Harlow compare deux substituts de mère chez le singe : la sécurité du contact prime l’apport alimentaire. Profil sécurisé (Ainsworth) : exploration libre, recherche de réconfort, reprise de l’exploration. Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif, construit progressivement à partir d'expériences relationnelles répétées, qui représente soi, les autres et ce qu'on peut attendre des interactions ; il sert à anticiper, interpréter et adapter son comportement."
       ],
       "sources": [
         {
@@ -6390,7 +6423,7 @@
       "prompt": "",
       "hints": [
         "Sépare toujours le lien, relativement stable, de ce qu'on observe à un moment précis. Pour chaque énoncé, demande-toi : est-ce un lien, un comportement, une façon de se lier ou un modèle mental ?",
-        "Attachement : lien émotionnel fort, spécifique et durable avec une figure principale d'attachement (FPA), qui reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de la FPA favorisent la sécurité intérieure, base de l'exploration. Conduite d'attachement : comportement observable qui recherche ou maintient la proximité avec la FPA, surtout sous stress ou inconfort, et qui varie selon l'enfant, les interactions et le contexte. Profil : façon dont l'enfant se lie à sa FPA, repérée par ses comportements (sécurisé, évitant, ambivalent, désorganisé). modèle opérationnel interne (MOI) : modèle mental cognitif et affectif, construit à partir d'expériences relationnelles répétées, qui représente soi, autrui et les attentes d'une relation et guide l'anticipation, l'interprétation et le comportement. L'éthologie étudie et quantifie les comportements des espèces animales."
+        "Attachement : Lien émotionnel durable et permanent avec la figure principale d'attachement (FPA). Ce lien est fort et spécifique, et reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de la FPA favorisent la sécurité intérieure, base de l'exploration. Conduite d'attachement : Comportement observable par lequel l'enfant cherche ou maintient la proximité avec sa figure principale d'attachement ; activé surtout par le stress ou l'inconfort, il varie selon l'enfant, les interactions et le contexte. Type d'attachement, ou profil : Façon dont l'enfant se lie à sa figure principale d'attachement, repérée par ses comportements : sécurisé (B), évitant (A), ambivalent (C), et désorganisé. Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif, construit progressivement à partir d'expériences relationnelles répétées, qui représente soi, les autres et ce qu'on peut attendre des interactions ; il sert à anticiper, interpréter et adapter son comportement. L'éthologie étudie et quantifie les comportements des espèces animales."
       ],
       "sources": [
         {
@@ -6418,7 +6451,7 @@
             {
               "id": "c",
               "text": "Un lien fort, spécifique et durable avec une figure principale d'attachement.",
-              "explanation": "Pour Bowlby, l'attachement est un lien émotionnel fort, spécifique et durable avec une figure principale d'attachement (FPA), lien qui reste relativement stable. Quand elle répond avec sensibilité et cohérence, l'enfant gagne une sécurité intérieure qui soutient son exploration."
+              "explanation": "Pour Bowlby, l'attachement est un lien émotionnel durable et permanent avec la figure principale d'attachement (FPA) ; ce lien est fort et spécifique, et reste relativement stable. Quand elle répond avec sensibilité et cohérence, l'enfant gagne une sécurité intérieure qui soutient son exploration."
             },
             {
               "id": "d",
@@ -6459,7 +6492,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N05"
+          "notionId": "N05",
+          "compatibleRevisions": [
+            "696dd6391b333267"
+          ]
         },
         {
           "id": "Q3",
@@ -6490,7 +6526,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N05"
+          "notionId": "N05",
+          "compatibleRevisions": [
+            "696dd6391b333267"
+          ]
         },
         {
           "id": "Q4",
@@ -6521,7 +6560,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N06"
+          "notionId": "N06",
+          "compatibleRevisions": [
+            "696dd6391b333267"
+          ]
         },
         {
           "id": "Q5",
@@ -6552,7 +6594,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N04"
+          "notionId": "N04",
+          "compatibleRevisions": [
+            "696dd6391b333267"
+          ]
         },
         {
           "id": "Q6",
@@ -6578,7 +6623,7 @@
             {
               "id": "d",
               "text": "Au lien émotionnel fort, spécifique et durable avec une figure principale d’attachement.",
-              "explanation": "Dans la théorie de Bowlby, l’attachement est un lien émotionnel fort, spécifique et durable avec une figure principale d’attachement ; il reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de cette figure favorisent la sécurité intérieure, base de l’exploration. Les conduites d’attachement en sont les manifestations observables, variables selon le contexte."
+              "explanation": "Dans la théorie de Bowlby, l’attachement est un lien émotionnel durable et permanent avec la figure principale d’attachement ; ce lien est fort et spécifique, et reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de cette figure favorisent la sécurité intérieure, base de l’exploration. Les conduites d’attachement en sont les manifestations observables, variables selon le contexte."
             }
           ],
           "level": "essentiel",
@@ -6600,7 +6645,7 @@
           }
         }
       ],
-      "qcmRevision": "696dd6391b333267"
+      "qcmRevision": "a719cf792c12756f"
     },
     {
       "id": "DEV-B-F04",
@@ -6617,7 +6662,7 @@
       "prompt": "",
       "hints": [
         "Pense au dispositif : lieu inconnu, personne inconnue, départs puis retours de la figure principale d'attachement. Demande-toi à quoi sert cet enchaînement, et quel moment livre le plus d'information.",
-        "Situation étrange : dispositif d'observation, chez les enfants de 12 à 18 mois, qui alterne exploration, séparations et retrouvailles avec la figure principale d'attachement. Le lieu inconnu, la personne inconnue et les départs augmentent progressivement le besoin de sécurité et activent les conduites d'attachement. Les retrouvailles sont le moment le plus informatif sur la qualité du lien. L'observation porte sur les comportements de l'enfant, notamment la fréquence et la durée des interactions, ainsi que les éventuelles résistances."
+        "Situation étrange : Dispositif d'observation d'enfants de 12 à 18 mois qui alterne exploration, séparations et retrouvailles avec la figure principale d'attachement, pour activer les conduites d'attachement ; les retrouvailles sont le moment le plus informatif. Elles renseignent sur la qualité du lien. Le lieu inconnu, la personne inconnue et les départs augmentent progressivement le besoin de sécurité. L'observation porte sur les comportements de l'enfant, notamment la fréquence et la durée des interactions, ainsi que les éventuelles résistances."
       ],
       "sources": [
         {
@@ -6813,7 +6858,7 @@
       "prompt": "",
       "hints": [
         "Pour chaque enfant, compare quatre indices : l'exploration, la recherche de réconfort aux retrouvailles, la détresse visible et la stabilité des réponses.",
-        "Profil d'attachement : façon dont l'enfant se lie à sa figure principale d'attachement, repérée à partir de ses comportements. Sécurisé (B) : explore librement, recherche le réconfort, reprend l'exploration. Évitant (A) : explore seul, évite le contact, montre peu de détresse visible. Ambivalent (C) : explore peu, recherche le contact puis résiste, manifeste une forte détresse. Désorganisé (Main et Solomon, 1990) : comportements contradictoires, pas de réponse stable. Attachement (Bowlby) : Lien émotionnel fort, spécifique et durable avec une figure principale d’attachement ; il reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de cette figure favorisent la sécurité intérieure, base de l’exploration. Conduite d’attachement : Comportement observable visant à rechercher ou maintenir la proximité avec la figure principale d’attachement, surtout sous stress ou inconfort, et variable selon l’enfant, les interactions et le contexte. Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif construit progressivement à partir d’expériences relationnelles répétées, qui représente soi, autrui et les attentes d’interaction et guide l’anticipation, l’interprétation et le comportement."
+        "Type d'attachement, ou profil d'attachement : Façon dont l'enfant se lie à sa figure principale d'attachement, repérée par ses comportements : sécurisé (B), évitant (A), ambivalent (C), et désorganisé. Sécurisé (B) : explore librement, recherche le réconfort, reprend l'exploration. Évitant (A) : explore seul, évite le contact, montre peu de détresse visible. Ambivalent (C) : explore peu, recherche le contact puis résiste, manifeste une forte détresse. Désorganisé (Main et Solomon, 1990) : comportements contradictoires, pas de réponse stable. Attachement (Bowlby, 1969/1982, 1988, cité au cours) : Lien émotionnel durable et permanent avec la figure principale d'attachement (FPA). Ce lien est fort et spécifique, et reste relativement stable. La recherche de proximité vise protection, réconfort et sécurité ; des réponses sensibles et cohérentes de la FPA favorisent la sécurité intérieure, base de l'exploration. Conduite d’attachement : Comportement observable par lequel l'enfant cherche ou maintient la proximité avec sa figure principale d'attachement ; activé surtout par le stress ou l'inconfort, il varie selon l'enfant, les interactions et le contexte. Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif, construit progressivement à partir d'expériences relationnelles répétées, qui représente soi, les autres et ce qu'on peut attendre des interactions ; il sert à anticiper, interpréter et adapter son comportement."
       ],
       "sources": [
         {
@@ -6851,7 +6896,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q2",
@@ -6882,7 +6930,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q3",
@@ -6913,7 +6964,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q4",
@@ -6944,7 +6998,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q5",
@@ -6975,7 +7032,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q6",
@@ -7006,7 +7066,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q7",
@@ -7037,7 +7100,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q8",
@@ -7068,7 +7134,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q9",
@@ -7099,7 +7168,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N08"
+          "notionId": "N08",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q10",
@@ -7130,7 +7202,10 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "notionId": "N09"
+          "notionId": "N09",
+          "compatibleRevisions": [
+            "78c38578ab874bdd"
+          ]
         },
         {
           "id": "Q11",
@@ -7146,7 +7221,7 @@
             {
               "id": "b",
               "text": "Au lien d’attachement.",
-              "explanation": "L’attachement est le lien émotionnel fort, spécifique et durable avec la figure principale. Les comportements observables qui cherchent la proximité sont les conduites par lesquelles ce lien se manifeste."
+              "explanation": "L’attachement est le lien émotionnel durable et permanent avec la figure principale ; ce lien est fort et spécifique. Les comportements observables qui cherchent la proximité sont les conduites par lesquelles ce lien se manifeste."
             },
             {
               "id": "c",
@@ -7178,7 +7253,7 @@
           }
         }
       ],
-      "qcmRevision": "78c38578ab874bdd"
+      "qcmRevision": "01ae73c55578a51f"
     },
     {
       "id": "DEV-B-F06",
@@ -7195,7 +7270,7 @@
       "prompt": "",
       "hints": [
         "Un modèle opérationnel interne (MOI) n'est ni un comportement ni un lien : c'est ce que l'enfant s'attend à trouver chez les autres, à force d'expériences. Demande-toi ce qui change entre deux enfants dans la même situation.",
-        "Modèle opérationnel interne (MOI) : modèle mental cognitif et affectif, construit progressivement à partir d'expériences relationnelles répétées, qui représente soi, autrui (d'abord les figures d'attachement) et les attentes d'une relation. Il sert à anticiper et à interpréter les interactions et guide le comportement. Le profil d’attachement est la façon dont l’enfant se lie à sa figure principale, repérée par ses comportements : sécurisé, évitant, ambivalent ou désorganisé. Émotion primaire : Une des premières émotions, universelles et largement fondées biologiquement : joie, surprise, peur, colère, dégoût ou tristesse. Elles ont des fonctions adaptatives, jouent un rôle dans le lien avec autrui et sont liées au développement cognitif. Les émotions secondaires sont liées à la conscience de soi et comprennent les émotions auto-conscientes et auto-évaluatives."
+        "Modèle opérationnel interne (MOI) : Modèle mental cognitif et affectif, construit progressivement à partir d'expériences relationnelles répétées, qui représente soi, les autres et ce qu'on peut attendre des interactions ; il sert à anticiper, interpréter et adapter son comportement. Les autres, ce sont d'abord les figures d'attachement. Type d'attachement, ou profil : Façon dont l'enfant se lie à sa figure principale d'attachement, repérée par ses comportements : sécurisé (B), évitant (A), ambivalent (C), et désorganisé. Émotion primaire : Première émotion de l'enfant, universelle et largement fondée sur la biologie : joie, surprise, peur, colère, dégoût, tristesse. Elle se manifeste dès la naissance par des réactions physiologiques et comportementales, se différencie progressivement et a des fonctions adaptatives. Les émotions primaires jouent un rôle dans le lien avec autrui et sont liées au développement cognitif. Émotion secondaire : Émotion qui apparaît après les émotions primaires, grâce à la conscience de soi : d'abord les émotions auto-conscientes, puis les émotions auto-évaluatives."
       ],
       "sources": [
         {
@@ -7237,7 +7312,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N10"
+          "notionId": "N10",
+          "compatibleRevisions": [
+            "c7620dabfcbc8b32"
+          ]
         },
         {
           "id": "Q2",
@@ -7268,7 +7346,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N10"
+          "notionId": "N10",
+          "compatibleRevisions": [
+            "c7620dabfcbc8b32"
+          ]
         },
         {
           "id": "Q3",
@@ -7299,7 +7380,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N10"
+          "notionId": "N10",
+          "compatibleRevisions": [
+            "c7620dabfcbc8b32"
+          ]
         },
         {
           "id": "Q4",
@@ -7330,7 +7414,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N10"
+          "notionId": "N10",
+          "compatibleRevisions": [
+            "c7620dabfcbc8b32"
+          ]
         },
         {
           "id": "Q5",
@@ -7346,7 +7433,7 @@
             {
               "id": "b",
               "text": "Des modèles mentaux cognitifs et affectifs, construits par des expériences relationnelles répétées, qui servent à anticiper et interpréter les interactions.",
-              "explanation": "Un modèle opérationnel interne est un modèle mental cognitif et affectif construit progressivement à partir d’expériences relationnelles répétées, qui représente soi, autrui et les attentes d’interaction et guide l’anticipation, l’interprétation et le comportement. Il organise des prédictions et des attentes, plutôt que des vérités sur ce que les autres feront."
+              "explanation": "Un modèle opérationnel interne est un modèle mental cognitif et affectif construit progressivement à partir d’expériences relationnelles répétées, qui représente soi, les autres et ce qu’on peut attendre des interactions ; il sert à anticiper, interpréter et adapter son comportement. Il organise des prédictions et des attentes, plutôt que des vérités sur ce que les autres feront."
             },
             {
               "id": "c",
@@ -7378,7 +7465,7 @@
           }
         }
       ],
-      "qcmRevision": "c7620dabfcbc8b32"
+      "qcmRevision": "534e9c6884f5b4c8"
     },
     {
       "id": "DEV-B-F07",
@@ -7560,7 +7647,7 @@
       "prompt": "",
       "hints": [
         "Pense à ce qui rend une émotion primaire : elle est présente très tôt, largement biologique et universelle, avant que l'enfant se représente comme une personne distincte. Pour chaque situation, cherche la fonction de l'émotion : se protéger d'un danger, réagir à un obstacle, signaler l'inattendu.",
-        "Émotions primaires : les premières émotions, largement fondées biologiquement et universelles (joie, surprise, peur, colère, dégoût, tristesse), aux fonctions adaptatives, qui jouent un rôle important dans l'établissement du lien avec autrui et sont liées au développement cognitif. La peur sert à se protéger d'un danger, la colère à faire face à un obstacle, la surprise à détecter l'inattendu. Émotion auto-consciente : émotion secondaire liée à la conscience de soi : empathie, embarras ou jalousie. Émotion auto-évaluative (Lewis) : Émotion secondaire issue de l’évaluation de ses actions selon des normes, règles et objectifs intériorisés et d’une attribution causale interne. Une attribution globale conduit à la honte pour l’échec et à l’orgueil pour la réussite ; une attribution spécifique conduit à la culpabilité pour l’échec et à la fierté pour la réussite. Expérience émotionnelle : prise de conscience subjective de l’émotion ressentie ; elle se distingue de la réaction biologique et comportementale observable."
+        "Émotion primaire : Première émotion de l'enfant, universelle et largement fondée sur la biologie : joie, surprise, peur, colère, dégoût, tristesse. Elle se manifeste dès la naissance par des réactions physiologiques et comportementales, se différencie progressivement et a des fonctions adaptatives. Les émotions primaires jouent un rôle important dans l'établissement du lien avec autrui et sont liées au développement cognitif. La peur sert à se protéger d'un danger, la colère à faire face à un obstacle, la surprise à détecter l'inattendu. Émotion auto-consciente : Émotion secondaire, liée à la conscience de soi, qui apparaît au milieu de la deuxième année : empathie, embarras, jalousie. Émotion auto-évaluative (Lewis) : Émotion secondaire, après la deuxième année, qui naît quand l'enfant évalue ses actions au regard des normes, règles et objectifs (NRO) qu'il a intériorisés : honte, culpabilité, orgueil, fierté. Elle repose sur trois processus : l'intériorisation des NRO, l'auto-évaluation et l'attribution causale interne. Une attribution globale conduit à la honte pour l’échec et à l’orgueil pour la réussite ; une attribution spécifique conduit à la culpabilité pour l’échec et à la fierté pour la réussite. Expérience émotionnelle : Prise de conscience subjective de l'émotion ressentie ; elle suppose la conscience de soi. Elle se distingue de la réaction biologique et comportementale observable."
       ],
       "sources": [
         {
@@ -7791,7 +7878,7 @@
       "prompt": "",
       "hints": [
         "L'un s'observe de l'extérieur, l'autre se vit de l'intérieur. Demande-toi qui peut le constater : un observateur, ou l'enfant lui-même ?",
-        "État émotionnel : réaction biologique et comportementale observable liée à une émotion (par exemple les pleurs). Expérience émotionnelle : prise de conscience subjective de l'émotion ressentie."
+        "État émotionnel : réaction biologique et comportementale observable liée à une émotion (par exemple les pleurs). Expérience émotionnelle : Prise de conscience subjective de l'émotion ressentie ; elle suppose la conscience de soi."
       ],
       "sources": [
         {
@@ -7973,7 +8060,7 @@
       "prompt": "",
       "hints": [
         "Se représenter soi-même comme une personne distincte est un seuil du développement. Demande-toi ce qu'il rend possible ensuite.",
-        "Conscience de soi : capacité à se représenter mentalement comme une personne distincte et unique, et à exprimer cette identité. Elle apparaît vers 18-24 mois et s'étudie notamment avec l'expérience du miroir de Lewis et Brooks-Gunn (1979). La conscience de soi est une étape clé : elle rend possibles la différenciation entre soi et autrui, les émotions auto-conscientes et l'évaluation de ses propres comportements. La représentation de soi rend possibles des émotions secondaires : les émotions auto-conscientes (empathie, embarras, jalousie) apparaissent vers le milieu de la deuxième année."
+        "Conscience de soi : Capacité à se représenter mentalement comme une entité distincte et unique, et à exprimer cette identité ; elle apparaît vers 18 à 24 mois. Elle s'étudie notamment avec l'expérience du miroir de Lewis et Brooks-Gunn (1979). La conscience de soi est une étape clé : elle rend possibles la différenciation entre soi et autrui, les émotions auto-conscientes et l'évaluation de ses propres comportements. La représentation de soi rend possibles des émotions secondaires : les émotions auto-conscientes (empathie, embarras, jalousie) apparaissent vers le milieu de la deuxième année."
       ],
       "sources": [
         {
@@ -8138,7 +8225,7 @@
       "prompt": "",
       "hints": [
         "Ces émotions secondaires demandent de se représenter soi et autrui, mais pas encore de juger ses actes selon des normes.",
-        "Émotion auto-consciente : émotion secondaire liée à la conscience de soi. Empathie : identification et compréhension de l'émotion d'autrui. Embarras : lié à l'exposition ; l'enfant comprend qu'il est l'objet de l'attention d'autrui. Jalousie : vouloir pour soi ce que l'autre détient ou reçoit. Lewis distingue ces émotions des émotions auto-évaluatives : Émotion secondaire issue de l’évaluation de ses actions selon des normes, règles et objectifs intériorisés et d’une attribution causale interne. Une attribution globale conduit à la honte pour l’échec et à l’orgueil pour la réussite ; une attribution spécifique conduit à la culpabilité pour l’échec et à la fierté pour la réussite. Émotion primaire : Une des premières émotions, universelles et largement fondées biologiquement : joie, surprise, peur, colère, dégoût ou tristesse. Elles ont des fonctions adaptatives, jouent un rôle dans le lien avec autrui et sont liées au développement cognitif. La colère aide à faire face à un obstacle ; la culpabilité porte sur l’action jugée mauvaise, la fierté sur l’action réussie."
+        "Émotion auto-consciente : Émotion secondaire, liée à la conscience de soi, qui apparaît au milieu de la deuxième année : empathie, embarras, jalousie. Empathie : identification et compréhension de l'émotion d'autrui. Embarras : lié à l'exposition ; l'enfant comprend qu'il est l'objet de l'attention d'autrui. Jalousie : vouloir pour soi ce que l'autre détient ou reçoit. Lewis distingue ces émotions des émotions auto-évaluatives. Émotion auto-évaluative : Émotion secondaire, après la deuxième année, qui naît quand l'enfant évalue ses actions au regard des normes, règles et objectifs (NRO) qu'il a intériorisés : honte, culpabilité, orgueil, fierté. Elle repose sur trois processus : l'intériorisation des NRO, l'auto-évaluation et l'attribution causale interne. Une attribution globale conduit à la honte pour l’échec et à l’orgueil pour la réussite ; une attribution spécifique conduit à la culpabilité pour l’échec et à la fierté pour la réussite. Émotion primaire : Première émotion de l'enfant, universelle et largement fondée sur la biologie : joie, surprise, peur, colère, dégoût, tristesse. Elle se manifeste dès la naissance par des réactions physiologiques et comportementales, se différencie progressivement et a des fonctions adaptatives. La colère aide à faire face à un obstacle ; la culpabilité porte sur l’action jugée mauvaise, la fierté sur l’action réussie."
       ],
       "sources": [
         {
@@ -8524,7 +8611,7 @@
       "prompt": "",
       "hints": [
         "Une émotion auto-évaluative ajoute un jugement sur ses propres actions. Cherche ce que l'enfant doit avoir pour juger : des repères, une capacité de jugement, une explication de la cause.",
-        "Émotion auto-évaluative : émotion secondaire issue de l'évaluation de ses actions selon des normes, règles et objectifs (NRO) intériorisés et d'une attribution causale interne ; elle apparaît après la deuxième année. NRO : repères que l'enfant a faits siens et auxquels il compare son comportement. Attribution causale interne : explication qui situe en soi la cause d'un événement ; globale lorsqu'elle vise l'ensemble de la personne (« je suis »), spécifique lorsqu'elle vise ce que la personne a fait (« j'ai fait »). L'enfant cherche d'abord l'origine de l'événement, puis évalue le résultat (échec ou réussite selon les NRO), puis explique celui-ci par sa personne ou son action. Lewis articule résultat et attribution : honte = échec avec attribution globale à la personne ; culpabilité = échec avec attribution spécifique à l’action ; orgueil = réussite avec attribution globale ; fierté = réussite avec attribution spécifique. Les émotions auto-conscientes, liées à la conscience de soi, comprennent l’empathie (identifier et comprendre l’émotion d’autrui), l’embarras (être l’objet de l’attention d’autrui) et la jalousie (vouloir pour soi ce que l’autre détient ou reçoit). La peur est une émotion primaire, universelle et largement fondée biologiquement, qui aide à se protéger d’un danger."
+        "Émotion auto-évaluative : Émotion secondaire, après la deuxième année, qui naît quand l'enfant évalue ses actions au regard des normes, règles et objectifs (NRO) qu'il a intériorisés : honte, culpabilité, orgueil, fierté. Elle repose sur trois processus : l'intériorisation des NRO, l'auto-évaluation et l'attribution causale interne. NRO : repères que l'enfant a faits siens et auxquels il compare son comportement. Attribution causale interne : L'enfant cherche l'origine de l'événement : « Est-ce à cause de moi ? » Ensuite, il évalue le résultat (échec ou réussite selon les NRO), puis explique celui-ci par sa personne ou son action. Attribution globale : Attribution causale interne qui porte sur toute la personne (« je suis ») : elle mène à la honte après un échec, à l'orgueil après une réussite. Attribution spécifique : Attribution causale interne qui porte sur l'action (« j'ai fait ») : elle mène à la culpabilité après un échec, à la fierté après une réussite ; elle favorise l'apprentissage et la motivation. Les émotions auto-conscientes, liées à la conscience de soi, comprennent l’empathie (identifier et comprendre l’émotion d’autrui), l’embarras (être l’objet de l’attention d’autrui) et la jalousie (vouloir pour soi ce que l’autre détient ou reçoit). La peur est une émotion primaire, universelle et largement fondée biologiquement, qui aide à se protéger d’un danger."
       ],
       "sources": [
         {
@@ -9243,7 +9330,7 @@
       "prompt": "",
       "hints": [
         "Demande-toi qui agit : l'adulte avec l'enfant, ou l'enfant seul avec ses propres stratégies ?",
-        "Régulation émotionnelle : processus qui permet d'identifier une émotion, de lui donner du sens et de retrouver un équilibre : d'abord avec l'adulte, qui aide l'enfant à le faire (corégulation), puis grâce aux stratégies d'autorégulation que l'enfant a intériorisées."
+        "Régulation émotionnelle : Processus par lequel l'enfant identifie une émotion, lui donne du sens et retrouve un équilibre : d'abord avec l'aide de l'adulte, dans leurs interactions (co-régulation), puis seul, grâce à des stratégies qu'il a intériorisées (autorégulation)."
       ],
       "sources": [
         {
@@ -9425,7 +9512,7 @@
       "prompt": "",
       "hints": [
         "Le comportement est un point de départ, pas une explication. Cherche ce qui relève de ce que l'enfant ressent, croit ou attend, plutôt que du seul comportement.",
-        "Mentaliser : chercher les états mentaux qui expliquent un comportement. Une même conduite peut conduire à plusieurs questions sur les états mentaux : on cherche des interprétations à partir des indices de la situation."
+        "Mentaliser : Chercher les états mentaux (ce que la personne ressent, comment elle interprète la situation, ce qu'elle attend) qui expliquent un comportement. Une même conduite peut conduire à plusieurs questions sur les états mentaux : on cherche des interprétations à partir des indices de la situation."
       ],
       "sources": [
         {
@@ -9545,7 +9632,7 @@
       "prompt": "",
       "hints": [
         "On ne voit pas les pensées : on les déduit d'indices. Distingue la capacité (théorie de l'esprit), l'ensemble plus large (cognition sociale) et le mécanisme (décentration).",
-        "Théorie de l'esprit (ToM) : capacité d'attribuer à autrui des états mentaux non directement observables, inférés à partir d'indices et du contexte. Cognition sociale : ensemble plus large de processus de compréhension des situations sociales. Décentration : capacité d'adopter la perspective d'autrui en distinguant son point de vue du sien. Repères d'appui, pas à réciter : l'inhibition permet de mettre de côté son propre savoir lorsqu'on raisonne sur autrui ; la flexibilité, de changer de point de vue ou de manière d'aborder un problème. Représentation : ce que je sais d’une situation, autrement dit l’idée que je m’en fais. La mémoire de travail sert à garder des informations à l’esprit tout en les utilisant. Le langage et les échanges mettent les états mentaux en mots : pensées, croyances, savoirs, intentions et émotions ; ils nourrissent leur compréhension sans définir à eux seuls la théorie de l’esprit."
+        "Théorie de l'esprit (ToM) : Capacité d'attribuer à autrui des états mentaux qui ne sont pas directement observables (croyances, pensées, savoirs, intentions, émotions), en les inférant à partir d'indices observables (gestes, paroles, comportements, expressions). Le contexte aide aussi à les inférer. Cognition sociale : Ensemble des processus mentaux qui permettent d'interpréter et de comprendre les situations sociales. C'est un ensemble plus large que la théorie de l'esprit. Décentration (perspective d'autrui) : Capacité à adopter la perspective d'autrui, en distinguant son point de vue du sien. Repères d'appui, pas à réciter : l'inhibition permet de mettre de côté son propre savoir lorsqu'on raisonne sur autrui ; la flexibilité, de changer de point de vue ou de manière d'aborder un problème. Représentation : Ma propre représentation d'une situation : l'idée que je m'en fais moi-même ; quand je connais la réalité, ce que je sais de la réalité. La mémoire de travail sert à garder des informations à l’esprit tout en les utilisant. Le langage et les échanges mettent les états mentaux en mots : pensées, croyances, savoirs, intentions et émotions ; ils nourrissent leur compréhension sans définir à eux seuls la théorie de l’esprit."
       ],
       "sources": [
         {
@@ -9714,7 +9801,7 @@
       "prompt": "",
       "hints": [
         "Une capacité peut exister sans que l'enfant sache l'expliquer. Compare ce que chaque tâche exige : comprendre une intention, attribuer un savoir ou une incertitude, attribuer une fausse croyance, relier croyance et émotion.",
-        "Warneken et Tomasello : compréhension de certaines intentions d'autrui dès environ 18 mois. Les tâches de théorie de l'esprit placent l'enfant dans des situations où son propre savoir peut différer de celui qu'il doit attribuer à autrui. Tâche de la poupée, de premier ordre : l'enfant attribue un savoir ou une incertitude selon l'accès de la poupée à l'information. Sally et Anne : l'enfant attribue une croyance différente de la réalité qu'il connaît (fausse croyance). Incertitude : plusieurs croyances restent possibles faute d'information. Ces capacités émergent progressivement, et les repères d'âge se comprennent avec les exigences de chaque tâche. Raisonnement de premier ordre : Attribution d’un état mental à une autre personne : je pense qu’elle pense, croit ou ressent quelque chose. Raisonnement de deuxième ordre : Attribution à une personne d’un état mental concernant celui d’une autre personne : je pense qu’elle pense qu’une autre pense, croit ou ressent quelque chose. Les tâches mixtes articulent une croyance (état mental cognitif) et une émotion (état mental affectif) : ce que l’autre ressent peut dépendre de ce qu’il croit. Distinguer emplacement réel, savoir de l’enfant et croyance du personnage permet de reconnaître la capacité évaluée dans une tâche de fausse croyance."
+        "Warneken et Tomasello : compréhension de certaines intentions d'autrui dès environ 18 mois. Les tâches de théorie de l'esprit placent l'enfant dans des situations où son propre savoir peut différer de celui qu'il doit attribuer à autrui. Tâche de la poupée, de premier ordre : l'enfant attribue un savoir ou une incertitude selon l'accès de la poupée à l'information. Sally et Anne : l'enfant attribue une croyance différente de la réalité qu'il connaît (fausse croyance). Incertitude : plusieurs croyances restent possibles faute d'information. Ces capacités émergent progressivement, et les repères d'âge se comprennent avec les exigences de chaque tâche. Premier ordre : Niveau de raisonnement où j'attribue un état mental à une autre personne : « je pense que A pense, croit ou ressent… ». Deuxième ordre : Niveau de raisonnement où je me représente l'état mental qu'une personne attribue à une autre : « je pense que A pense que B pense… ». Les tâches mixtes articulent une croyance (état mental cognitif) et une émotion (état mental affectif) : ce que l’autre ressent peut dépendre de ce qu’il croit. Distinguer emplacement réel, savoir de l’enfant et croyance du personnage permet de reconnaître la capacité évaluée dans une tâche de fausse croyance."
       ],
       "sources": [
         {
@@ -9888,7 +9975,7 @@
       "prompt": "",
       "hints": [
         "Demande-toi ce que vise la pensée : la situation elle-même, ou la façon dont quelqu'un d'autre se la représente.",
-        "Représentation : ce que je sais d'une situation, l'idée que je m'en fais. Méta-représentation : la représentation que j'attribue à autrui (ce que je pense qu'il pense, croit ou ressent). Pour Duval et al. (2011), construire une méta-représentation est le mécanisme central de la théorie de l'esprit."
+        "Représentation : Ma propre représentation d'une situation : l'idée que je m'en fais moi-même ; quand je connais la réalité, ce que je sais de la réalité. Méta-représentation : Représentation que j'attribue à autrui : je me représente ce que l'autre pense, croit ou ressent de la situation. Pour Duval et al. (2011), construire une méta-représentation est le mécanisme central de la théorie de l'esprit."
       ],
       "sources": [
         {
@@ -9906,7 +9993,7 @@
             {
               "id": "a",
               "text": "Ce qu'une personne ressent ou éprouve.",
-              "explanation": "C'est l'état mental affectif. Une représentation désigne ce que je sais d'une situation, non ce que quelqu'un éprouve."
+              "explanation": "C'est l'état mental affectif. Une représentation désigne l'idée que je me fais moi-même d'une situation, non ce que quelqu'un éprouve."
             },
             {
               "id": "b",
@@ -9920,8 +10007,8 @@
             },
             {
               "id": "d",
-              "text": "Ce que je sais d'une situation, l'idée que je m'en fais.",
-              "explanation": "Une représentation est ce que je sais d'une situation, l'idée que je m'en fais. Elle vise la situation elle-même, et non la manière dont quelqu'un d'autre se la représente."
+              "text": "L'idée que je me fais moi-même d'une situation.",
+              "explanation": "Une représentation est l'idée que je me fais moi-même d'une situation ; quand je connais la réalité, c'est ce que j'en sais. Elle vise la situation elle-même, et non la manière dont quelqu'un d'autre se la représente."
             }
           ],
           "level": "essentiel",
@@ -9936,7 +10023,7 @@
           "choices": [
             {
               "id": "a",
-              "text": "Ce que je sais d'une situation, l'idée que je m'en fais.",
+              "text": "L'idée que je me fais moi-même d'une situation.",
               "explanation": "C'est la représentation : elle vise la situation elle-même."
             },
             {
@@ -9988,7 +10075,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N27"
+          "notionId": "N27",
+          "compatibleRevisions": [
+            "f2897306158e2b9b"
+          ]
         },
         {
           "id": "Q4",
@@ -10019,7 +10109,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N28"
+          "notionId": "N28",
+          "compatibleRevisions": [
+            "f2897306158e2b9b"
+          ]
         },
         {
           "id": "Q5",
@@ -10050,7 +10143,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N28"
+          "notionId": "N28",
+          "compatibleRevisions": [
+            "f2897306158e2b9b"
+          ]
         },
         {
           "id": "Q6",
@@ -10081,10 +10177,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N27"
+          "notionId": "N27",
+          "compatibleRevisions": [
+            "f2897306158e2b9b"
+          ]
         }
       ],
-      "qcmRevision": "f2897306158e2b9b"
+      "qcmRevision": "98fa872619b4cf1f"
     },
     {
       "id": "DEV-B-F20",
@@ -10101,7 +10200,7 @@
       "prompt": "",
       "hints": [
         "Compte les points de vue emboîtés : une personne qui pense à l'état mental d'une autre, ou une personne qui pense à ce qu'une autre pense d'une troisième.",
-        "Ordre zéro : une situation, sans attribuer ici de pensée à quelqu’un d’autre. Raisonnement de premier ordre : Attribution d’un état mental à une autre personne : je pense qu’elle pense, croit ou ressent quelque chose. Raisonnement de deuxième ordre : Attribution à une personne d’un état mental concernant celui d’une autre personne : je pense qu’elle pense qu’une autre pense, croit ou ressent quelque chose. Le deuxième ordre ajoute un emboîtement de perspectives. Fausse croyance : Croyance attribuée à autrui qui diffère de la réalité que l’on connaît soi-même. Le nombre de perspectives emboîtées et l’accord d’une croyance avec la réalité sont deux distinctions différentes."
+        "Ordre zéro : une situation, sans attribuer ici de pensée à quelqu’un d’autre. Premier ordre : Niveau de raisonnement où j'attribue un état mental à une autre personne : « je pense que A pense, croit ou ressent… ». Deuxième ordre : Niveau de raisonnement où je me représente l'état mental qu'une personne attribue à une autre : « je pense que A pense que B pense… ». Le deuxième ordre ajoute un emboîtement de perspectives. Fausse croyance : Croyance que l'on attribue à autrui et qui diffère de la réalité que l'on connaît soi-même. L'attribuer suppose d'inhiber son propre savoir pour activer la croyance de l'autre. Le nombre de perspectives emboîtées et l’accord d’une croyance avec la réalité sont deux distinctions différentes."
       ],
       "sources": [
         {
@@ -10359,7 +10458,7 @@
       "prompt": "",
       "hints": [
         "Deux questions différentes : combien de points de vue (ordre) et quel type d'état mental (cognitif ou affectif) ?",
-        "État mental cognitif (épistémique) : ce qu'une personne pense, croit, sait, veut, souhaite ou imagine, y compris ses intentions. État mental affectif : ce qu'une personne ressent ou éprouve. Premier ordre : j'attribue un état mental à une autre personne. Deuxième ordre : j'attribue à une personne un état mental concernant celui d'une autre. L'ordre indique l'emboîtement des perspectives ; le type indique la nature de l'état mental."
+        "État mental cognitif (épistémique) : Ce qu'une personne pense ou croit, sait, veut ou souhaite, imagine : ses pensées, croyances, savoirs et intentions. État mental affectif : Ce qu'une personne ressent ou éprouve : ses émotions. Premier ordre : Niveau de raisonnement où j'attribue un état mental à une autre personne : « je pense que A pense, croit ou ressent… ». Deuxième ordre : Niveau de raisonnement où je me représente l'état mental qu'une personne attribue à une autre : « je pense que A pense que B pense… ». L'ordre indique l'emboîtement des perspectives ; le type indique la nature de l'état mental."
       ],
       "sources": [
         {
@@ -10634,7 +10733,7 @@
       "prompt": "",
       "hints": [
         "Distingue ce que sait l'enfant de la représentation qu'il attribue à la poupée. Le QCM demande de comprendre la réponse de l'enfant, pas de répondre à sa place.",
-        "Réponse réaliste : attribuer à autrui une représentation conforme à mon propre savoir de la réalité. Réponse de pseudo-nécessité : comprendre qu'elle n'a pas vu, mais lui attribuer alors nécessairement une croyance fausse. Réponse d'incertitude : comprendre que plusieurs croyances sont possibles, puisqu'elle n'a pas l'information."
+        "Réponse réaliste : Réponse où l'enfant attribue à autrui une représentation conforme à son propre savoir de la réalité. Réponse de pseudo-nécessité : comprendre qu'elle n'a pas vu, mais lui attribuer alors nécessairement une croyance fausse. Réponse d'incertitude : comprendre que plusieurs croyances sont possibles, puisqu'elle n'a pas l'information."
       ],
       "sources": [
         {
@@ -10940,7 +11039,7 @@
       "prompt": "",
       "hints": [
         "Distingue trois choses : où est la bille, ce que l'enfant sait, et ce que Sally croit.",
-        "Fausse croyance : croyance attribuée à autrui qui diffère de la réalité que l'on connaît soi-même. L'enfant doit distinguer la réalité, son propre savoir et la croyance de l'autre, et inhiber son propre savoir ou sa propre croyance, c'est-à-dire les mettre de côté, pour activer le savoir ou la croyance qu'il attribue à autrui (Wimmer et Perner, 1983). Réponse réaliste : attribuer à autrui une représentation conforme à mon propre savoir de la réalité. Incertitude : plusieurs croyances restent possibles faute d'information."
+        "Fausse croyance : Croyance que l'on attribue à autrui et qui diffère de la réalité que l'on connaît soi-même. L'attribuer suppose d'inhiber son propre savoir pour activer la croyance de l'autre. Dans la tâche, l'enfant doit distinguer la réalité, son propre savoir et la croyance de l'autre (Wimmer et Perner, 1983). Réponse réaliste : Réponse où l'enfant attribue à autrui une représentation conforme à son propre savoir de la réalité. Incertitude : plusieurs croyances restent possibles faute d'information."
       ],
       "sources": [
         {
@@ -10972,7 +11071,7 @@
             },
             {
               "id": "d",
-              "text": "Ce que je sais d'une situation, l'idée que je m'en fais.",
+              "text": "L'idée que je me fais moi-même d'une situation.",
               "explanation": "C'est la représentation, qui vise la situation elle-même et non une croyance attribuée à quelqu'un."
             }
           ],
@@ -11009,7 +11108,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N34"
+          "notionId": "N34",
+          "compatibleRevisions": [
+            "2291ee28a8197f56"
+          ]
         },
         {
           "id": "Q3",
@@ -11040,7 +11142,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N34"
+          "notionId": "N34",
+          "compatibleRevisions": [
+            "2291ee28a8197f56"
+          ]
         },
         {
           "id": "Q4",
@@ -11071,7 +11176,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N34"
+          "notionId": "N34",
+          "compatibleRevisions": [
+            "2291ee28a8197f56"
+          ]
         },
         {
           "id": "Q5",
@@ -11102,10 +11210,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N34"
+          "notionId": "N34",
+          "compatibleRevisions": [
+            "2291ee28a8197f56"
+          ]
         }
       ],
-      "qcmRevision": "2291ee28a8197f56"
+      "qcmRevision": "72477b639443b185"
     },
     {
       "id": "DEV-B-F24",
@@ -11393,7 +11504,7 @@
       "prompt": "",
       "hints": [
         "Pour chaque proposition, distingue les faits observés, les états mentaux envisagés et les informations dont dispose chaque personne.",
-        "À l'école, la théorie de l'esprit contribue à comprendre les intentions, les émotions et les points de vue d'autrui et intervient dans de nombreuses situations sociales : coopérer, s'ajuster à l'autre, traiter conflits et malentendus. Théorie de l'esprit : capacité d'attribuer à autrui des états mentaux non directement observables, inférés à partir d'indices et du contexte. Implicites sociaux : ce qui n'est pas formulé directement dans la situation. Pour favoriser la prise en compte des états mentaux, l'enseignant explicite intentions, attentes et points de vue."
+        "À l'école, la théorie de l'esprit contribue à comprendre les intentions, les émotions et les points de vue d'autrui et intervient dans de nombreuses situations sociales : coopérer, s'ajuster à l'autre, traiter conflits et malentendus. Théorie de l'esprit : Capacité d'attribuer à autrui des états mentaux qui ne sont pas directement observables (croyances, pensées, savoirs, intentions, émotions), en les inférant à partir d'indices observables (gestes, paroles, comportements, expressions). Le contexte aide aussi à les inférer. Implicites sociaux : ce qui n'est pas formulé directement dans la situation. Pour favoriser la prise en compte des états mentaux, l'enseignant explicite intentions, attentes et points de vue."
       ],
       "sources": [
         {
@@ -11499,5 +11610,5 @@
       "qcmRevision": "b1e7ac31240f94ad"
     }
   ],
-  "bankRevision": "f5e9303061196780"
+  "bankRevision": "43119049612d6933"
 }

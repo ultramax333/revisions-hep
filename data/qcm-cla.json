@@ -590,7 +590,7 @@
       "prompt": "",
       "hints": [
         "Pensez à tout ce que l'enseignant prépare et fait pour et avec les élèves, au-delà de ce qu'il fait quand un élève perturbe.",
-        "Gestion de classe (Gaudreau, 2024) : ensemble des actes réfléchis, successifs ou simultanés, que l'enseignant planifie et met en œuvre pour et avec les élèves afin d'établir, de maintenir ou de restaurer un climat favorable au bien-être de tous et à leur engagement dans le développement de leurs compétences ; elle ne se réduit pas à la discipline. Relation pédagogique (Marsollier, 2012) : relation entre l'enseignant et les élèves autour de savoirs à acquérir et de compétences à construire, dans des rôles orientés vers des objectifs d'apprentissage ; la relation éducative est plus large. Conception universelle des apprentissages (CUA) : anticiper les besoins des divers apprenants et prévoir plusieurs chemins d'accès. Pour décider, comparez l'objet de chaque proposition à ces définitions."
+        "Gestion de classe (Gaudreau, 2024) : L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences. Elle ne se réduit pas à la discipline. Relation pédagogique (Marsollier, 2012) : La relation pédagogique s’opère principalement en rapport avec des savoirs à acquérir et des compétences à construire. Elle met en situation contractuelle, dans ce lieu spécifique qu’est l’établissement scolaire, des personnes – un enseignant et des élèves – liés par un contrat qui les engage dans des rôles et des postures à tenir, principalement soutenus par des objectifs d’apprentissage à atteindre. La relation éducative est plus large. Conception universelle des apprentissages (CUA) : La conception universelle de l’apprentissage consiste à anticiper les besoins des divers apprenants et à intégrer des stratégies efficaces à son curriculum afin de rendre l’apprentissage plus accessible. Elle prévoit plusieurs chemins d'accès. Pour décider, comparez l'objet de chaque proposition à ces définitions."
       ],
       "sources": [
         {
@@ -627,7 +627,7 @@
             {
               "id": "d",
               "text": "Des actes réfléchis que l'enseignant planifie et met en œuvre pour et avec les élèves, afin d'établir, de maintenir ou de restaurer un climat favorable au bien-être de tous et à leur engagement.",
-              "explanation": "Gaudreau (2024) la définit par des actes réfléchis, successifs ou simultanés, menés pour et avec les élèves, dont le but est un climat favorable au bien-être de tous et à leur engagement dans le développement de leurs compétences. Elle englobe l'organisation, les relations et la réaction aux écarts."
+              "explanation": "Gaudreau (2024) la définit par des actes réfléchis, séquentiels et simultanés, menés pour et avec les élèves, dont le but est un climat favorable au bien-être de tous et à leur engagement dans le développement de leurs compétences. Elle englobe l'organisation, les relations et la réaction aux écarts."
             }
           ],
           "level": "essentiel",
@@ -665,10 +665,13 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N02",
-          "attenteId": "CL17"
+          "attenteId": "CL17",
+          "compatibleRevisions": [
+            "33fd08377abac1c7"
+          ]
         }
       ],
-      "qcmRevision": "33fd08377abac1c7"
+      "qcmRevision": "0d249ec68d8333bc"
     },
     {
       "id": "CLA-C-F02",
@@ -685,7 +688,7 @@
       "prompt": "",
       "hints": [
         "Archambault et Chouinard (2003) décrivent six propriétés de la vie de classe qui expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence.",
-        "Les six caractéristiques (Archambault et Chouinard, 2003) : multiplicité = beaucoup d'événements et de personnes aux buts, capacités et intérêts distincts ; simultanéité = plusieurs événements au même moment ; immédiateté = des événements qui demandent une réponse très rapide ; imprévisibilité = une activité qui prend une tournure inattendue ; caractère public (notoriété) = des événements connus de tout le groupe, dont les faits et gestes de l'enseignant ; historicité = un groupe qui accumule des expériences communes, des habitudes et des normes. La régularité des repères, la surcharge environnementale et la dissymétrie des positions viennent d'autres outils du module."
+        "Les six caractéristiques (Archambault et Chouinard, 2003). Multiplicité : Le fait qu’un nombre impressionnant d’événements se produit dans une salle de classe, que de nombreuses activités y ont lieu, que la densité humaine y est forte et que les individus qui s’y trouvent ont des antécédents, des buts, des capacités et des intérêts distincts ; de plus, les ressources pour atteindre les objectifs sont limitées, et un même événement peut avoir des conséquences différentes d’une fois à l’autre ou d’un élève à l’autre. Simultanéité : La simultanéité est le fait que plusieurs événements se produisent en même temps dans la classe et demandent à l’enseignant de suivre plusieurs choses à la fois. Immédiateté : L’immédiateté est la nécessité, pour l’enseignant, de prendre souvent des décisions et de réagir rapidement aux événements de la classe, sans toujours avoir le temps de réfléchir avant d’agir. Imprévisibilité : Le fait qu’il est impossible de prédire tout ce qui peut arriver dans une classe, que les événements prennent fréquemment une tournure imprévue ; de plus, les événements étant engendrés conjointement par l’enseignant et par les élèves, il est souvent difficile de prévoir, à un moment donné et pour un groupe d’élèves donné, le fonctionnement d’une activité. Caractère public (notoriété) : Le fait que la plupart des événements qui surviennent dans une classe sont connus de l’ensemble des individus qui s’y trouvent, ce qui est particulièrement vrai pour les événements qui concernent l’enseignant. Historicité : L’historicité est l’histoire commune qu’une classe construit au fil des mois ; ses expériences, habitudes et normes influencent les situations suivantes. La régularité des repères, la surcharge environnementale et la dissymétrie des positions viennent d'autres outils du module."
       ],
       "sources": [
         {
@@ -1176,7 +1179,7 @@
       "prompt": "",
       "hints": [
         "Cherchez ce que la pratique organise ou règle : le temps, l'espace ou le matériel ; ce que les élèves savent devoir faire ; la relation avec chacun ; l'intérêt et la mise au travail ; la réaction à un écart ; la posture de l'adulte.",
-        "Gérer les ressources : organiser le temps, l'espace, le matériel, les moyens technologiques et les ressources humaines. Établir des attentes claires : règles, comportements attendus enseignés explicitement (démonstration, pratique guidée, pratique autonome), consignes compréhensibles, routines et procédures, rétroaction positive. Développer des relations positives : communication, temps avec chaque élève, relations entre élèves, liens avec les familles. Capter et maintenir l'attention et l'engagement : intérêt, sens et utilité de l'activité, participation, suivi des progrès, différenciation, tâche morcelée. Intervenir face à l'indiscipline : rester calme, chercher ce qui explique le comportement, enseigner le comportement attendu. La personne enseignante : attitudes, compétences socio-émotionnelles, façon d'exercer l'autorité, sentiment d'efficacité personnelle. Une pratique peut relever de plusieurs composantes (organiser le matériel peut soutenir l'autonomie et l'attention) : on cherche celle que le geste décrit vise directement."
+        "Gérer les ressources : Pour bien gérer une classe, il faut d’abord prendre connaissance des ressources disponibles pour accomplir la mission éducative. Celles-ci peuvent être classées en cinq catégories : le temps, l’espace, le matériel, les ressources technologiques et les ressources humaines. Établir des attentes claires : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive. Développer des relations positives : Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. Capter et maintenir l'attention et l'engagement : Composante de la gestion de classe qui vise l’entrée et le maintien des élèves dans la tâche : capter leur attention, leur faire percevoir l’activité comme intéressante, signifiante ou utile, maximiser leur participation active, superviser la progression des apprentissages et différencier. Gaudreau et al. (2016) citent aussi : morceler la tâche. Intervenir face à l'indiscipline : Composante de la gestion de classe qui porte sur la prévention des comportements d’indiscipline et la réaction à ces comportements, selon des principes de base : rester calme et respectueux en préservant la relation, agir dans l’intérêt de l’élève, demeurer impliqué, enseigner les comportements attendus, faire preuve de cohérence et de constance. Personne enseignante : Composante de la gestion de classe qui porte sur ce que l’enseignant apporte personnellement : profil de gestion de classe, style d’autorité, ouverture ou fermeture à la diversité, attitudes, sentiment d’efficacité personnelle et compétences socio-émotionnelles. Une pratique peut relever de plusieurs composantes (organiser le matériel peut soutenir l'autonomie et l'attention) : on cherche celle que le geste décrit vise directement."
       ],
       "sources": [
         {
@@ -1462,7 +1465,7 @@
       "prompt": "",
       "hints": [
         "Établir des attentes claires, c'est faire connaître aux élèves ce qui est attendu et comment s'y prendre.",
-        "Règle = fixe une attente (respecter le matériel). Procédure = précise comment accomplir une action (ranger le matériel). Routine = stabilise un fonctionnement qui revient régulièrement (la fin des cours). Rituel = des étapes qui portent une signification. Rétroaction positive = attention donnée de manière sincère aux élèves qui respectent les attentes (par exemple « tu as remis les ciseaux à leur place »). Cherchez ce que la phrase ou le critère fait : fixer une attente, détailler une manière de faire, stabiliser un fonctionnement ou constater une réussite."
+        "Règle = fixe une attente (respecter le matériel). Procédure = précise comment accomplir une action (ranger le matériel). Routine : Une routine est une suite de consignes établie pour effectuer une tâche. Elle stabilise un fonctionnement qui revient régulièrement (la fin des cours). Rituel : Un rituel, tout comme une routine, comporte aussi une suite d’étapes, mais une signification plus grande est rattachée aux actions. Rétroaction positive : Attention donnée de manière sincère et enthousiaste aux élèves qui respectent les attentes comportementales. Par exemple : « tu as remis les ciseaux à leur place ». Cherchez ce que la phrase ou le critère fait : fixer une attente, détailler une manière de faire, stabiliser un fonctionnement ou constater une réussite."
       ],
       "sources": [
         {
@@ -1658,7 +1661,7 @@
       "prompt": "",
       "hints": [
         "Une même notion, la gestion de classe, a plusieurs définitions : celle de Doyle éclaire la définition commune de Gaudreau (2024).",
-        "Gaudreau (2024) : ensemble des actes réfléchis, successifs ou simultanés, que l'enseignant planifie et met en œuvre pour et avec les élèves afin d'établir, de maintenir ou de restaurer un climat favorable au bien-être de tous et à leur engagement. Pour Doyle (1999), la gestion de classe réunit les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage. La discipline, la relation pédagogique et la CUA sont d'autres notions."
+        "Gestion de classe (Gaudreau, 2024) : L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences. Pour Doyle (1999), la gestion de classe réunit les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage. La discipline, la relation pédagogique et la CUA sont d'autres notions."
       ],
       "sources": [
         {
@@ -1717,7 +1720,7 @@
       "prompt": "",
       "hints": [
         "Six propriétés de la vie de classe, communes à toutes les classes, décrivent la situation que l'enseignant doit gérer.",
-        "Caractéristiques de la complexité (Archambault et Chouinard, 2003) : multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public, historicité. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence. Les composantes sont ses domaines d'action ; les dimensions préactive, interactive et postactive sont trois moments de l'acte d'enseignement ; les besoins psychologiques concernent l'élève. Pour la raison d'être d'un fonctionnement installé tôt, demandez-vous ce que ces caractéristiques imposent à l'enseignant."
+        "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003) : Six propriétés de la vie de classe : multiplicité des événements, des activités et des personnes ; simultanéité de ce qui arrive ; immédiateté des réponses nécessaires ; imprévisibilité du déroulement ; caractère public des événements ; inscription dans une histoire commune. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence. Les composantes sont ses domaines d'action ; les dimensions préactive, interactive et postactive sont trois moments de l'acte d'enseignement ; les besoins psychologiques concernent l'élève. Pour la raison d'être d'un fonctionnement installé tôt, demandez-vous ce que ces caractéristiques imposent à l'enseignant."
       ],
       "sources": [
         {
@@ -1867,7 +1870,7 @@
       "prompt": "",
       "hints": [
         "Le modèle de Gaudreau ne met pas les six composantes sur le même plan : l'une d'elles est désignée comme la plus importante.",
-        "Ce que recouvre chaque composante (tableau 5) : la personne enseignante = attitudes, compétences socio-émotionnelles, sentiment d'efficacité personnelle, style d'autorité ; gérer les ressources = temps, espace, matériel, moyens technologiques, ressources humaines ; établir des attentes claires = règles de conduite, enseignement explicite des comportements attendus, consignes claires, routines et procédures, rétroaction positive ; développer des relations positives = communication verbale et non verbale, temps de la relation, relations entre élèves, familles ; capter et maintenir l'attention et l'engagement = intérêt, sens, utilité, participation, suivi des progrès, tâche morcelée ; intervenir face à l'indiscipline = rester calme, enseigner le comportement attendu, cohérence et constance."
+        "Ce que recouvrent les composantes proposées. Établir des attentes claires : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive. Développer des relations positives : Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. Capter et maintenir l'attention et l'engagement : Composante de la gestion de classe qui vise l’entrée et le maintien des élèves dans la tâche : capter leur attention, leur faire percevoir l’activité comme intéressante, signifiante ou utile, maximiser leur participation active, superviser la progression des apprentissages et différencier. Intervenir face à l'indiscipline : Composante de la gestion de classe qui porte sur la prévention des comportements d’indiscipline et la réaction à ces comportements, selon des principes de base : rester calme et respectueux en préservant la relation, agir dans l’intérêt de l’élève, demeurer impliqué, enseigner les comportements attendus, faire preuve de cohérence et de constance."
       ],
       "sources": [
         {
@@ -1926,7 +1929,7 @@
       "prompt": "",
       "hints": [
         "Une pratique peut toucher plusieurs composantes : la question dit laquelle regarder.",
-        "Gérer les ressources = organiser le temps, l'espace, le matériel, les moyens technologiques et les ressources humaines. Établir des attentes claires = règles, consignes, routines, procédures. Développer des relations positives = communication, temps de la relation, relations entre élèves, familles. Capter et maintenir l'attention et l'engagement = intérêt, sens, participation. Repérez la partie de la pratique que la question désigne, puis la composante qui la décrit directement."
+        "Gérer les ressources : Pour bien gérer une classe, il faut d’abord prendre connaissance des ressources disponibles pour accomplir la mission éducative. Celles-ci peuvent être classées en cinq catégories : le temps, l’espace, le matériel, les ressources technologiques et les ressources humaines. Établir des attentes claires : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive. Développer des relations positives : Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. Capter et maintenir l'attention et l'engagement : Composante de la gestion de classe qui vise l’entrée et le maintien des élèves dans la tâche : capter leur attention, leur faire percevoir l’activité comme intéressante, signifiante ou utile, maximiser leur participation active, superviser la progression des apprentissages et différencier. Repérez la partie de la pratique que la question désigne, puis la composante qui la décrit directement."
       ],
       "sources": [
         {
@@ -2108,7 +2111,7 @@
       "prompt": "",
       "hints": [
         "Les besoins de l'élève aident à comprendre un comportement et à choisir une pratique de l'adulte ; certains besoins se ressemblent et se distinguent par ce que chacun signifie.",
-        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève : se sentir en sécurité = compter sur une relation stable et un cadre rassurant, avec des limites compréhensibles ; se sentir motivé, stimulé = trouver de l'intérêt, du sens ou du plaisir dans les activités ; éprouver des sentiments de justice et de respect = percevoir comme légitimes et acceptables les actions, décisions, paroles et évaluations de l'adulte ; se sentir aidé, guidé = recevoir l'accompagnement et le temps nécessaires pour apprendre ; ressentir l'estime de soi = pouvoir travailler avec confiance dans ses aptitudes ; se sentir reconnu, intégré, considéré = avoir une place dans le groupe et être accepté pour ce que l'on est ; disposer d'un droit à l'erreur = pouvoir essayer, ne pas savoir encore et comprendre ses difficultés ; se sentir libre d'exprimer ses opinions = pouvoir partager ses idées, sentiments ou hypothèses ; pouvoir conquérir son autonomie = apprendre progressivement à penser et à agir par soi-même. Une même pratique peut soutenir plusieurs besoins : la question dit lequel regarder."
+        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève. Besoin de se sentir en sécurité en présence de l’enseignant : bénéficier d’une relation stable avec lui et d’un cadre de confiance structurant, rassurant et bien délimité en termes de droits, de devoirs et d’interdits. Se sentir motivé, stimulé : trouver de l'intérêt, du sens ou du plaisir dans les activités. Besoin d’éprouver des sentiments de justice et de respect dans les actions, les décisions, les paroles et les évaluations de l’enseignant : qu’elles semblent légitimes et acceptables. Se sentir aidé, guidé et donc respecté dans ses rythmes d’apprentissage : disposer de temps suffisant pour comprendre et apprendre. Ressentir l'estime de soi : pouvoir travailler avec confiance dans ses aptitudes. Se sentir reconnu, intégré, considéré : avoir une place dans le groupe et être accepté pour ce que l'on est. Besoin de disposer d’un droit à l’erreur et de la possibilité de pouvoir tâtonner, et de connaître le sens et l’origine de ses difficultés et de ses compétences. Se sentir libre d'exprimer ses opinions : pouvoir partager ses idées, sentiments ou hypothèses. Pouvoir conquérir son autonomie : apprendre progressivement à penser et à agir par soi-même. Une même pratique peut soutenir plusieurs besoins : la question dit lequel regarder."
       ],
       "sources": [
         {
@@ -2294,7 +2297,7 @@
       "prompt": "",
       "hints": [
         "Marsollier (2012) s'intéresse aux besoins de l'élève qui conditionnent son bien-être et son engagement dans les apprentissages.",
-        "Besoins psychologiques pour apprendre (Marsollier, 2012) = besoins fondamentaux de nature psychologique, essentiels au bien-être des élèves ; l'enseignant y prête attention pour créer des conditions d'apprentissage pertinentes ; leur poids varie selon l'élève. Les besoins de nature physique (sommeil, alimentation) sont d'un autre ordre. Les fonctions d'un local (Steele) sont les rôles qu'assure un aménagement ; les caractéristiques de la complexité (Archambault et Chouinard) sont des propriétés de la vie de classe."
+        "Besoin psychologique (Marsollier, 2012) : Besoins psychologiques fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d’une classe. L'enseignant y prête attention pour créer des conditions d'apprentissage pertinentes ; leur poids varie selon l'élève. Les besoins de nature physique (sommeil, alimentation) sont d'un autre ordre. Les fonctions d'un local (Steele) portent sur l'aménagement ; les caractéristiques de la complexité (Archambault et Chouinard) sont des propriétés de la vie de classe."
       ],
       "sources": [
         {
@@ -2357,7 +2360,7 @@
       "prompt": "",
       "hints": [
         "Marsollier (2012) décrit neuf besoins psychologiques ; chacun a sa signification pour l'élève.",
-        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève : se sentir en sécurité = compter sur une relation stable et un cadre rassurant, avec des limites compréhensibles ; se sentir motivé, stimulé = trouver de l'intérêt, du sens ou du plaisir dans les activités ; éprouver des sentiments de justice et de respect = percevoir comme légitimes et acceptables les actions, décisions, paroles et évaluations de l'adulte ; se sentir aidé, guidé = recevoir l'accompagnement et le temps nécessaires pour apprendre ; ressentir l'estime de soi = pouvoir travailler avec confiance dans ses aptitudes ; se sentir reconnu, intégré, considéré = avoir une place dans le groupe et être accepté pour ce que l'on est ; disposer d'un droit à l'erreur = pouvoir essayer, ne pas savoir encore et comprendre ses difficultés ; se sentir libre d'exprimer ses opinions = pouvoir partager ses idées, sentiments ou hypothèses ; pouvoir conquérir son autonomie = apprendre progressivement à penser et à agir par soi-même. Partez du nom du besoin, puis écartez les significations qui correspondent à un autre besoin."
+        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève. Besoin de se sentir en sécurité en présence de l’enseignant : bénéficier d’une relation stable avec lui et d’un cadre de confiance structurant, rassurant et bien délimité en termes de droits, de devoirs et d’interdits. Se sentir motivé, stimulé : trouver de l'intérêt, du sens ou du plaisir dans les activités. Besoin d’éprouver des sentiments de justice et de respect dans les actions, les décisions, les paroles et les évaluations de l’enseignant : qu’elles semblent légitimes et acceptables. Se sentir aidé, guidé et donc respecté dans ses rythmes d’apprentissage : disposer de temps suffisant pour comprendre et apprendre. Ressentir l'estime de soi : pouvoir travailler avec confiance dans ses aptitudes. Se sentir reconnu, intégré, considéré : avoir une place dans le groupe et être accepté pour ce que l'on est. Besoin de disposer d’un droit à l’erreur et de la possibilité de pouvoir tâtonner, et de connaître le sens et l’origine de ses difficultés et de ses compétences. Se sentir libre d'exprimer ses opinions : pouvoir partager ses idées, sentiments ou hypothèses. Pouvoir conquérir son autonomie : apprendre progressivement à penser et à agir par soi-même. Partez du nom du besoin, puis écartez les significations qui correspondent à un autre besoin."
       ],
       "sources": [
         {
@@ -2420,7 +2423,7 @@
       "prompt": "",
       "hints": [
         "Chaque besoin se reconnaît à ce qu'il signifie pour l'élève : la question porte sur la signification décrite, même si une pratique peut en satisfaire plusieurs.",
-        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève : se sentir en sécurité = compter sur une relation stable et un cadre rassurant, avec des limites compréhensibles ; se sentir motivé, stimulé = trouver de l'intérêt, du sens ou du plaisir dans les activités ; éprouver des sentiments de justice et de respect = percevoir comme légitimes et acceptables les actions, décisions, paroles et évaluations de l'adulte ; se sentir aidé, guidé = recevoir l'accompagnement et le temps nécessaires pour apprendre ; ressentir l'estime de soi = pouvoir travailler avec confiance dans ses aptitudes ; se sentir reconnu, intégré, considéré = avoir une place dans le groupe et être accepté pour ce que l'on est ; disposer d'un droit à l'erreur = pouvoir essayer, ne pas savoir encore et comprendre ses difficultés ; se sentir libre d'exprimer ses opinions = pouvoir partager ses idées, sentiments ou hypothèses ; pouvoir conquérir son autonomie = apprendre progressivement à penser et à agir par soi-même. Comparez la situation à ces significations : une pratique peut satisfaire plusieurs besoins, la question porte sur la signification décrite."
+        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève. Besoin de se sentir en sécurité en présence de l’enseignant : bénéficier d’une relation stable avec lui et d’un cadre de confiance structurant, rassurant et bien délimité en termes de droits, de devoirs et d’interdits. Se sentir motivé, stimulé : trouver de l'intérêt, du sens ou du plaisir dans les activités. Besoin d’éprouver des sentiments de justice et de respect dans les actions, les décisions, les paroles et les évaluations de l’enseignant : qu’elles semblent légitimes et acceptables. Se sentir aidé, guidé et donc respecté dans ses rythmes d’apprentissage : disposer de temps suffisant pour comprendre et apprendre. Ressentir l'estime de soi : pouvoir travailler avec confiance dans ses aptitudes. Se sentir reconnu, intégré, considéré : avoir une place dans le groupe et être accepté pour ce que l'on est. Besoin de disposer d’un droit à l’erreur et de la possibilité de pouvoir tâtonner, et de connaître le sens et l’origine de ses difficultés et de ses compétences. Se sentir libre d'exprimer ses opinions : pouvoir partager ses idées, sentiments ou hypothèses. Pouvoir conquérir son autonomie : apprendre progressivement à penser et à agir par soi-même. Comparez la situation à ces significations : une pratique peut satisfaire plusieurs besoins, la question porte sur la signification décrite."
       ],
       "sources": [
         {
@@ -2483,7 +2486,7 @@
       "prompt": "",
       "hints": [
         "Certains besoins se ressemblent : on les distingue par ce que chacun signifie pour l'élève.",
-        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève : se sentir en sécurité = compter sur une relation stable et un cadre rassurant, avec des limites compréhensibles ; se sentir motivé, stimulé = trouver de l'intérêt, du sens ou du plaisir dans les activités ; éprouver des sentiments de justice et de respect = percevoir comme légitimes et acceptables les actions, décisions, paroles et évaluations de l'adulte ; se sentir aidé, guidé = recevoir l'accompagnement et le temps nécessaires pour apprendre ; ressentir l'estime de soi = pouvoir travailler avec confiance dans ses aptitudes ; se sentir reconnu, intégré, considéré = avoir une place dans le groupe et être accepté pour ce que l'on est ; disposer d'un droit à l'erreur = pouvoir essayer, ne pas savoir encore et comprendre ses difficultés ; se sentir libre d'exprimer ses opinions = pouvoir partager ses idées, sentiments ou hypothèses ; pouvoir conquérir son autonomie = apprendre progressivement à penser et à agir par soi-même. Comparez les significations, pas les pratiques, et écartez les propositions dont un critère appartient à un autre besoin."
+        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève. Besoin de se sentir en sécurité en présence de l’enseignant : bénéficier d’une relation stable avec lui et d’un cadre de confiance structurant, rassurant et bien délimité en termes de droits, de devoirs et d’interdits. Se sentir motivé, stimulé : trouver de l'intérêt, du sens ou du plaisir dans les activités. Besoin d’éprouver des sentiments de justice et de respect dans les actions, les décisions, les paroles et les évaluations de l’enseignant : qu’elles semblent légitimes et acceptables. Se sentir aidé, guidé et donc respecté dans ses rythmes d’apprentissage : disposer de temps suffisant pour comprendre et apprendre. Ressentir l'estime de soi : pouvoir travailler avec confiance dans ses aptitudes. Se sentir reconnu, intégré, considéré : avoir une place dans le groupe et être accepté pour ce que l'on est. Besoin de disposer d’un droit à l’erreur et de la possibilité de pouvoir tâtonner, et de connaître le sens et l’origine de ses difficultés et de ses compétences. Se sentir libre d'exprimer ses opinions : pouvoir partager ses idées, sentiments ou hypothèses. Pouvoir conquérir son autonomie : apprendre progressivement à penser et à agir par soi-même. Comparez les significations, pas les pratiques, et écartez les propositions dont un critère appartient à un autre besoin."
       ],
       "sources": [
         {
@@ -2894,7 +2897,7 @@
       "prompt": "",
       "hints": [
         "Cherchez ce que chaque pratique fait : fixer ou faire connaître l'attente, faire produire le comportement attendu, soutenir ce comportement par un retour, ou agir sur un écart.",
-        "Établir des attentes claires est une composante de la gestion de classe (Gaudreau, 2024) : règles, comportements attendus enseignés, consignes compréhensibles, routines et procédures, rétroaction positive. Enseignement explicite des comportements attendus : montrer la conduite demandée, puis la faire pratiquer avec aide et enfin de manière autonome. Rétroaction positive : attention donnée de manière sincère et enthousiaste aux élèves qui respectent les attentes comportementales. Les autres composantes du modèle sont gérer les ressources, développer des relations positives, capter et maintenir l'attention et l'engagement, intervenir face à l'indiscipline, et la personne enseignante. Gérer les ressources porte sur l'organisation du temps, de l'espace, du matériel et des ressources humaines ou technologiques. Développer des relations positives porte sur la qualité des liens avec les élèves, entre élèves et avec les familles. Capter et maintenir l'attention et l'engagement consiste notamment à susciter l'intérêt pour les activités et à soutenir la participation aux apprentissages."
+        "Établir des attentes claires, composante de la gestion de classe (Gaudreau, 2024) : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive. Enseignement explicite des comportements attendus : L’enseignement explicite des comportements attendus consiste à montrer la conduite demandée, puis à la faire pratiquer avec aide et enfin de manière autonome. Les autres composantes du modèle sont gérer les ressources, développer des relations positives, capter et maintenir l'attention et l'engagement, intervenir face à l'indiscipline, et la personne enseignante. Gérer les ressources : Pour bien gérer une classe, il faut d’abord prendre connaissance des ressources disponibles pour accomplir la mission éducative. Celles-ci peuvent être classées en cinq catégories : le temps, l’espace, le matériel, les ressources technologiques et les ressources humaines. Développer des relations positives : Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. Capter et maintenir l'attention et l'engagement : Composante de la gestion de classe qui vise l’entrée et le maintien des élèves dans la tâche : capter leur attention, leur faire percevoir l’activité comme intéressante, signifiante ou utile, maximiser leur participation active, superviser la progression des apprentissages et différencier."
       ],
       "sources": [
         {
@@ -3578,7 +3581,7 @@
       "prompt": "",
       "hints": [
         "Le choix de l'apport suit la nature du fait : demande-toi sur quoi porte le fait (un lieu, un temps, un passage, un texte, une règle), puis quel apport du module traite cet objet.",
-        "Apports du module (liste des apports remise à l'examen) : fonctions d'un local d'enseignement (Steele, 1973) = rôles que l'aménagement doit assurer ; stresseurs de l'environnement (Morval, 2007) = éléments du cadre de vie qui provoquent du stress ; gestion du temps (Gaudreau, 2024) = utilisation du temps disponible selon les priorités des programmes ; composantes du temps scolaire (Elliott et al., 1996) = temps alloué, d'enseignement, d'engagement et d'apprentissage scolaire ; transition = moment de passage entre deux activités ; routine = suite de consignes suivie de façon stable ; types d'actions de l'enseignant (Moner, 2010) = manières de présenter une règle ; catégories de règles = règle essentielle, légale, normative, pratique, avec les pistes de rédaction ; besoins psychologiques (Marsollier, 2012) = besoins fondamentaux de l'élève. Le rapprochement fait/apport du bloc est une proposition, pas un corrigé officiel."
+        "Apports du module (liste des apports remise à l'examen). Fonction d'un local d'enseignement (Steele, 1973) : Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Stresseurs de l'environnement (Morval, 2007) : éléments du cadre de vie qui provoquent du stress. Gestion du temps (Kelly, 2002, cité par Gaudreau, 2024) : Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. Composantes du temps scolaire (Elliott et al., 1996) : temps alloué, d'enseignement, d'engagement et d'apprentissage scolaire. Transition : La période entre deux activités. Routine : Une routine est une suite de consignes établie pour effectuer une tâche. Types d'actions de l'enseignant (Moner, 2010) : manières de présenter une règle. Catégories de règles : règle essentielle, légale, normative, pratique, avec les pistes de rédaction. Besoin psychologique (Marsollier, 2012) : Besoins psychologiques fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d’une classe. Le rapprochement fait/apport du bloc est une proposition, pas un corrigé officiel."
       ],
       "sources": [
         {
@@ -3760,7 +3763,7 @@
       "prompt": "",
       "hints": [
         "Le cours donne six fonctions pour examiner un local ; il faut savoir ce qu'est une fonction avant de les appliquer.",
-        "Fonction d'un local = rôle que son aménagement doit assurer pour soutenir la vie et les apprentissages des élèves (Steele, 1973). Type d'espace = manière d'occuper le lieu (se retirer, agir en petit groupe, se réunir). Stresseur = élément du cadre de vie qui provoque un état de stress. Principe de la classe flexible = fondement qui guide son aménagement et son fonctionnement. Pour Gaudreau (2024), la gestion des ressources spatio-temporelles est sans contredit le premier élément de la gestion de classe qui doit être ajusté lorsqu'on y observe des lacunes. Demandez-vous ce que la notion prend pour objet."
+        "Fonction d'un local d'enseignement (Steele, 1973) : Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Type d'espace dans la classe (April et Vayer, 1997) : 3 grands types d’espace dans la classe : intime, de groupe, collectif. Stresseur = élément du cadre de vie qui provoque un état de stress. Pour Gaudreau (2024), la gestion des ressources spatio-temporelles est sans contredit le premier élément de la gestion de classe qui doit être ajusté lorsqu'on y observe des lacunes. Demandez-vous ce que la notion prend pour objet."
       ],
       "sources": [
         {
@@ -3777,8 +3780,8 @@
           "choices": [
             {
               "id": "a",
-              "text": "Une fonction dit ce que l'aménagement cherche à assurer ; un type d'espace organise une manière d'occuper le lieu.",
-              "explanation": "La fonction répond à la question « que doit assurer l'aménagement ? » (sécurité, appartenance, plaisir…). Le type d'espace répond à « comment le lieu est-il occupé ? » (se retirer, travailler à quelques-uns, se réunir)."
+              "text": "Une fonction dit ce que l'aménagement cherche à assurer ; un type d'espace est une sorte de lieu à l'intérieur de la classe.",
+              "explanation": "La fonction répond à la question « que doit assurer l'aménagement ? » (sécurité, appartenance, plaisir…). Le type d'espace désigne un lieu de la classe : intime, de groupe ou collectif."
             },
             {
               "id": "b",
@@ -3792,7 +3795,7 @@
             },
             {
               "id": "d",
-              "text": "Une fonction désigne un élément qui provoque du stress chez l'élève ; un type d'espace organise une manière d'occuper le lieu.",
+              "text": "Une fonction désigne un élément qui provoque du stress chez l'élève ; un type d'espace est une sorte de lieu à l'intérieur de la classe.",
               "explanation": "Un élément qui provoque du stress est un stresseur de l'environnement, non une fonction du local. La seconde moitié est juste."
             }
           ],
@@ -3802,7 +3805,7 @@
           "attenteId": "CL21"
         }
       ],
-      "qcmRevision": "f6d4c1383e36a7db"
+      "qcmRevision": "0f9f1768d66ca5e0"
     },
     {
       "id": "CLA-C-F21",
@@ -3819,7 +3822,7 @@
       "prompt": "",
       "hints": [
         "Steele (1973), repris dans le cours, propose six fonctions pour examiner un local dans son ensemble.",
-        "Les six fonctions d'un local (Steele, 1973, cours 02) : sécurité physique et affective = protection, confort, environnement visuel et sonore, déplacements et espace personnel ; développement intellectuel = espace et matériel au service de l'apprentissage, de la découverte, de l'expérimentation et de l'observation ; socialisation = interactions entre élèves et avec l'enseignant, intégration de chacun ; instrumentation = accessibilité et rangement du matériel pour développer l'autonomie ; sentiment d'appartenance = identité symbolique du lieu, pouvoir se reconnaître dans « ma classe » ; plaisir = cadre et ambiance sensorielle attrayants. Repérez de quoi parle la proposition ; les noms des autres outils du module n'en font pas partie."
+        "Les six fonctions d'un local (Steele, 1973, cours 02). Sécurité physique et affective : Fonction du local qui concerne la protection et le confort des élèves, par l’environnement visuel et sonore, les déplacements et l’espace personnel. Développement intellectuel : Fonction du local qui concerne le matériel et l’organisation de l’espace pour apprendre, découvrir, expérimenter et observer. Socialisation : Fonction du local qui concerne les interactions entre élèves, entre enseignant et élèves, et l’intégration de chacun. Instrumentation : Fonction du local qui concerne l’accessibilité et le rangement du matériel pour développer l’autonomie des élèves. Sentiment d'appartenance : Fonction du local qui concerne l’identité symbolique de la classe, reconnue comme la sienne, et le fait d’y avoir une place. Plaisir : Fonction du local qui concerne son cadre, son ambiance sensorielle et son attractivité. Repérez de quoi parle la proposition ; les noms des autres outils du module n'en font pas partie."
       ],
       "sources": [
         {
@@ -3913,7 +3916,7 @@
       "prompt": "",
       "hints": [
         "Pour justifier une décision, on relie un fait précis à une fonction du local, puis on explique son effet.",
-        "Les six fonctions d'un local (Steele, 1973, cours 02) : sécurité physique et affective = protection, confort, environnement visuel et sonore, déplacements et espace personnel ; développement intellectuel = espace et matériel au service de l'apprentissage, de la découverte, de l'expérimentation et de l'observation ; socialisation = interactions entre élèves et avec l'enseignant, intégration de chacun ; instrumentation = accessibilité et rangement du matériel pour développer l'autonomie ; sentiment d'appartenance = identité symbolique du lieu, pouvoir se reconnaître dans « ma classe » ; plaisir = cadre et ambiance sensorielle attrayants. Prenez le fait tel qu'il est décrit, sans y ajouter d'intention, et cherchez la fonction qu'il favorise ou gêne ; les faits d'une même scène peuvent éclairer des fonctions différentes."
+        "Les six fonctions d'un local (Steele, 1973, cours 02). Sécurité physique et affective : Fonction du local qui concerne la protection et le confort des élèves, par l’environnement visuel et sonore, les déplacements et l’espace personnel. Développement intellectuel : Fonction du local qui concerne le matériel et l’organisation de l’espace pour apprendre, découvrir, expérimenter et observer. Socialisation : Fonction du local qui concerne les interactions entre élèves, entre enseignant et élèves, et l’intégration de chacun. Instrumentation : Fonction du local qui concerne l’accessibilité et le rangement du matériel pour développer l’autonomie des élèves. Sentiment d'appartenance : Fonction du local qui concerne l’identité symbolique de la classe, reconnue comme la sienne, et le fait d’y avoir une place. Plaisir : Fonction du local qui concerne son cadre, son ambiance sensorielle et son attractivité. Prenez le fait tel qu'il est décrit, sans y ajouter d'intention, et cherchez la fonction qu'il favorise ou gêne ; les faits d'une même scène peuvent éclairer des fonctions différentes."
       ],
       "sources": [
         {
@@ -4007,7 +4010,7 @@
       "prompt": "",
       "hints": [
         "Le cours oppose deux façons d'organiser la classe, l'une souple, l'autre stable.",
-        "Classe flexible (Connac, 2022) = organisation pensée selon une logique pédagogique centrée sur l'élève et son confort, sans modèle prédéfini ; ses aménagements varient selon les besoins et les styles pédagogiques des enseignants, et les élèves choisissent et changent de station de travail. Classe fixe = mobilier organisé de manière stable et place assignée à chaque élève. Pour soutenir réellement le bien-être et l'engagement à l'égard de l'objet d'apprentissage, la classe flexible doit répondre aux besoins physiques, sociaux et cognitifs des élèves (Sorrell, 2019, repris par Gaudreau, 2024). Cette condition porte sur la classe flexible dans son ensemble. Plans de tables, types d'espace et coins d'activités sont d'autres notions."
+        "Classe flexible (Connac et al., 2022) : Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. Les élèves choisissent et changent de station de travail. Classe fixe (Gaudreau, 2024) : Une classe fixe attribue une place à chaque élève, généralement conservée pendant la période ; le plan peut être modifié selon les activités et les besoins. Pour soutenir réellement le bien-être et l'engagement à l'égard de l'objet d'apprentissage, la classe flexible doit répondre aux besoins physiques, sociaux et cognitifs des élèves (Sorrell, 2019, repris par Gaudreau, 2024). Cette condition porte sur la classe flexible dans son ensemble. Plans de tables, types d'espace et coins d'activités sont d'autres notions."
       ],
       "sources": [
         {
@@ -4034,8 +4037,8 @@
             },
             {
               "id": "c",
-              "text": "Une répartition du local en lieux de retrait, de travail en petit groupe et de rassemblement de la classe.",
-              "explanation": "Il s'agit des trois types d'espace de la classe : ils organisent des usages du local, pas une logique pédagogique."
+              "text": "Une répartition de la classe en trois grands types d'espace : l'espace intime, de groupe et collectif.",
+              "explanation": "Il s'agit des trois types d'espace (April et Vayer, 1997) : des lieux de la classe, pas une logique pédagogique."
             },
             {
               "id": "d",
@@ -4049,7 +4052,7 @@
           "attenteId": "CL28"
         }
       ],
-      "qcmRevision": "930dddec73604fa1"
+      "qcmRevision": "9cf5c49c8f97feb4"
     },
     {
       "id": "CLA-C-F22",
@@ -4066,7 +4069,7 @@
       "prompt": "",
       "hints": [
         "Cherchez ce que le geste d'aménagement cherche à assurer : protéger, faire apprendre, faire échanger, rendre le matériel accessible, donner une identité au lieu ou le rendre agréable.",
-        "Les six fonctions d'un local (Steele, 1973, cours 02) : sécurité physique et affective = protection, confort, environnement visuel et sonore, déplacements et espace personnel ; développement intellectuel = espace et matériel au service de l'apprentissage, de la découverte, de l'expérimentation et de l'observation ; socialisation = interactions entre élèves et avec l'enseignant, intégration de chacun ; instrumentation = accessibilité et rangement du matériel pour développer l'autonomie ; sentiment d'appartenance = identité symbolique du lieu, pouvoir se reconnaître dans « ma classe » ; plaisir = cadre et ambiance sensorielle attrayants. Prenez le fait tel qu'il est décrit et cherchez la fonction qu'il vise surtout ; un choix peut en soutenir plusieurs."
+        "Les six fonctions d'un local (Steele, 1973, cours 02). Sécurité physique et affective : Fonction du local qui concerne la protection et le confort des élèves, par l’environnement visuel et sonore, les déplacements et l’espace personnel. Développement intellectuel : Fonction du local qui concerne le matériel et l’organisation de l’espace pour apprendre, découvrir, expérimenter et observer. Socialisation : Fonction du local qui concerne les interactions entre élèves, entre enseignant et élèves, et l’intégration de chacun. Instrumentation : Fonction du local qui concerne l’accessibilité et le rangement du matériel pour développer l’autonomie des élèves. Sentiment d'appartenance : Fonction du local qui concerne l’identité symbolique de la classe, reconnue comme la sienne, et le fait d’y avoir une place. Plaisir : Fonction du local qui concerne son cadre, son ambiance sensorielle et son attractivité. Prenez le fait tel qu'il est décrit et cherchez la fonction qu'il vise surtout ; un choix peut en soutenir plusieurs."
       ],
       "sources": [
         {
@@ -4253,8 +4256,8 @@
       "context": "",
       "prompt": "",
       "hints": [
-        "Le cours distingue trois types d'espace d'après l'usage que l'on fait du lieu.",
-        "Trois types d'espace (cours 02) : intime = possibilité de retrait, par exemple un poste plus calme à l'écart, présenté comme une aide et non comme un lieu de punition ; de groupe = échanges et travail entre quelques élèves, par exemple autour d'une table commune ; collectif = groupe classe réuni pour une activité partagée, avec une disposition qui permet de voir et d'entendre. Une distance entre des personnes relève de la proxémie, une autre notion."
+        "Le cours nomme trois grands types d'espace dans la classe ; ne les confondez pas avec les distances entre les personnes.",
+        "Type d'espace dans la classe (April et Vayer, 1997) : 3 grands types d’espace dans la classe : intime, de groupe, collectif. Le cours nomme ces trois types sans les décrire. Une distance entre des personnes relève de la proxémie, une autre notion."
       ],
       "sources": [
         {
@@ -4265,29 +4268,29 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Un poste calme à l'écart des stimulations est prévu pour qu'un élève puisse se retirer. Quelle notion du cours décrit cet usage du local ?",
+          "prompt": "Selon April et Vayer (1997), quels sont les trois grands types d'espace dans la classe ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
             {
               "id": "a",
-              "text": "L'espace intime",
-              "explanation": "L'espace intime offre une possibilité de retrait, par exemple un poste plus calme à l'écart des stimulations et des pairs. Il se présente comme une aide, non comme un lieu de punition."
+              "text": "Intime, de groupe et collectif",
+              "explanation": "Ce sont les trois types qu'April et Vayer (1997) distinguent dans la classe ; le cours les nomme sans les décrire. Ils ne sont ni les zones de la proxémie, qui sont des distances entre personnes, ni les modalités de travail (individuel, groupe, collectif), qui disent comment les élèves travaillent."
             },
             {
               "id": "b",
-              "text": "L'espace de groupe",
-              "explanation": "L'espace de groupe accueille des échanges et un travail entre quelques élèves. Ici, un seul élève se retire."
+              "text": "Intime, personnel et social",
+              "explanation": "« Personnel » et « social » nomment des zones de distance de la proxémie, pas des types d'espace de la classe, qui sont intime, de groupe et collectif."
             },
             {
               "id": "c",
-              "text": "L'espace collectif",
-              "explanation": "L'espace collectif réunit le groupe classe pour une activité partagée. Ici, l'élève s'écarte du groupe."
+              "text": "Individuel, de groupe et collectif",
+              "explanation": "Individuel, groupe et collectif désignent les modalités de travail (Rey, 2016) ; les types d'espace sont intime, de groupe et collectif."
             },
             {
               "id": "d",
-              "text": "La distance personnelle de la proxémie",
-              "explanation": "La distance personnelle est l'une des quatre zones de la proxémie (intime, personnelle, sociale, publique) : elle décrit une distance entre personnes, non un usage du local."
+              "text": "Personnel, social et public",
+              "explanation": "« Personnel », « social » et « public » nomment des zones de distance de la proxémie, pas des types d'espace de la classe."
             }
           ],
           "level": "essentiel",
@@ -4296,7 +4299,7 @@
           "attenteId": "CL25"
         }
       ],
-      "qcmRevision": "a65eedad9566c12e"
+      "qcmRevision": "21d094158590b4d8"
     },
     {
       "id": "CLA-C-F27",
@@ -4313,7 +4316,7 @@
       "prompt": "",
       "hints": [
         "Le cours distingue la proxémie des types d'espace et des fonctions du local.",
-        "Proxémie = relation entre un individu et l'espace qui l'entoure, notamment les distances avec les autres personnes. Quatre zones : intime, personnelle, sociale, publique. Les distances varient selon des facteurs individuels, interpersonnels (positions entre les personnes), situationnels (rôles dans la situation) et culturels. Les types d'espace décrivent des usages du local ; les fonctions décrivent des rôles de l'aménagement. Des conditions matérielles peuvent influencer la situation vécue sans former la liste de ces catégories."
+        "Proxémie (Moles et Rohmer, 1977 ; Hall, 1966) : Relation entre l’individu et l’espace qui l’entoure, décrite par quatre zones de distance : intime, personnelle, sociale et publique. Ces distances varient selon des facteurs individuels, interpersonnels, situationnels et culturels. Les facteurs interpersonnels tiennent aux positions entre les personnes, les facteurs situationnels aux rôles dans la situation. Les types d'espace sont des lieux de la classe ; les fonctions du local disent ce que l'aménagement cherche à assurer. Des conditions matérielles peuvent influencer la situation vécue sans former la liste de ces catégories."
       ],
       "sources": [
         {
@@ -4330,8 +4333,8 @@
           "choices": [
             {
               "id": "a",
-              "text": "Les manières d'occuper le local : se retirer, agir en petit groupe ou se réunir collectivement en classe.",
-              "explanation": "Cela désigne les trois types d'espace de la classe : ils décrivent des usages, non des distances autour de la personne."
+              "text": "Les trois grands types d'espace de la classe : l'espace intime, l'espace de groupe et l'espace collectif.",
+              "explanation": "Ce sont les trois types d'espace (April et Vayer, 1997) : des lieux de la classe, non des distances autour de la personne."
             },
             {
               "id": "b",
@@ -4355,7 +4358,7 @@
           "attenteId": "CL26"
         }
       ],
-      "qcmRevision": "daf5910996834782"
+      "qcmRevision": "130cce552cf7f311"
     },
     {
       "id": "CLA-C-F30",
@@ -4434,7 +4437,7 @@
       "prompt": "",
       "hints": [
         "L'instrumentation soutient l'autonomie de l'élève par trois moyens complémentaires.",
-        "Instrumentation = accessibilité et rangement du matériel pour développer l'autonomie. Trois moyens complémentaires : repères visuels (où agir et où ranger : emplacement de l'agenda, affichage des règles) ; accessibilité (passages, visibilité du matériel, hauteur des rangements) ; régularité (stabilité des repères et des emplacements, pour retrouver et remettre le matériel). Demandez-vous ce qui rend l'autonomie possible dans le fait décrit."
+        "Instrumentation : Fonction du local qui concerne l’accessibilité et le rangement du matériel pour développer l’autonomie des élèves. Trois moyens complémentaires : repères visuels (où agir et où ranger : emplacement de l'agenda, affichage des règles) ; accessibilité (passages, visibilité du matériel, hauteur des rangements) ; régularité (stabilité des repères et des emplacements, pour retrouver et remettre le matériel). Demandez-vous ce qui rend l'autonomie possible dans le fait décrit."
       ],
       "sources": [
         {
@@ -4555,7 +4558,7 @@
       "prompt": "",
       "hints": [
         "Une classe flexible laisse des choix aux élèves ; cherche ce que cette liberté peut produire et ce que l'enseignante organise pour le gérer.",
-        "Classe flexible (Connac, 2022) : organisation pensée selon une logique pédagogique centrée sur l'élève et son confort, sans modèle prédéfini ; les élèves choisissent et changent de station selon l'activité et leurs besoins. Elle facilite l'entraide discrète entre pairs ; comme la liberté peut accroître les bavardages et la perte d'attention ou de repères, les enseignantes observées organisent des moments distincts."
+        "Classe flexible (Connac et al., 2022) : Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. Les élèves choisissent et changent de station selon l'activité et leurs besoins. La classe flexible facilite l'entraide discrète entre pairs ; comme la liberté peut accroître les bavardages et la perte d'attention ou de repères, les enseignantes observées organisent des moments distincts."
       ],
       "sources": [
         {
@@ -4673,7 +4676,7 @@
       "prompt": "",
       "hints": [
         "Le temps vécu par l'enfant et le temps mesuré par des repères communs ne sont pas la même chose.",
-        "Temps subjectif (Droit-Volet, 2001) = temps personnel de l'expérience vécue, concret, affectif et intuitif. Temps conventionnel = temps mesuré, objectif, codifié et notionnel : il est pensé à l'aide de repères communs comme les heures et le calendrier. Le temps de l'enfant est d'abord affectif et intuitif : jusque vers 4–5 ans, il vit le temps mais ne le pense pas ; vers 8 ans, il s'approche d'une notion du temps conventionnel, réellement intégrée vers 11 ans environ. Alloué et engagement sont des composantes du temps scolaire, une autre notion."
+        "Temps subjectif (Droit-Volet, 2001) : Concret, personnel, vécu, affectif, intuitif. Temps conventionnel : Mesuré, objectif, codifié, notionnel. Le temps conventionnel est pensé à l'aide de repères communs comme les heures et le calendrier. Le temps de l'enfant est d'abord affectif et intuitif : jusque vers 4–5 ans, il vit le temps mais ne le pense pas ; vers 8 ans, il s'approche d'une notion du temps conventionnel, réellement intégrée vers 11 ans environ. Alloué et engagement sont des composantes du temps scolaire, une autre notion."
       ],
       "sources": [
         {
@@ -4706,19 +4709,16 @@
             {
               "id": "d",
               "text": "Du temps d'engagement",
-              "explanation": "Le temps d'engagement mesure le temps où l'élève travaille dans la tâche, non une durée ressentie."
+              "explanation": "Le temps d'engagement est une composante du temps scolaire, non une durée ressentie."
             }
           ],
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N511",
-          "attenteId": "CL40",
-          "compatibleRevisions": [
-            "7f5483a8f0acdb0c"
-          ]
+          "attenteId": "CL40"
         }
       ],
-      "qcmRevision": "67bd6e8710bd9908"
+      "qcmRevision": "010b8997b9d6fa78"
     },
     {
       "id": "CLA-C-F37",
@@ -4735,7 +4735,7 @@
       "prompt": "",
       "hints": [
         "Les composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003) s'emboîtent : de la durée prévue à ce que l'élève apprend.",
-        "Les quatre temps scolaires (Elliott et al., 1996, cités par Gauthier et al., 2003) s'emboîtent : le temps alloué est la durée prévue pour l'enseignement ; le temps d'enseignement est la part effectivement consacrée à enseigner (interruptions, transitions, démarrages lents et fins prématurées la réduisent) ; le temps d'engagement est la part où l'élève travaille dans la tâche (dérangements et inattention la réduisent) ; le temps d'apprentissage scolaire est la part de l'engagement consacrée à une tâche qui lui convient. Chaque temps est inclus dans le précédent : une perte peut se répercuter sur les temps qui suivent. Demandez-vous quel facteur réduit le passage d'un temps au suivant."
+        "Composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003) : Temps alloué (T.A.) ; réduit par : interruptions, transitions, départs lents, fins de leçons prématurées, etc. → temps d’enseignement (T.E.), 50 % à 90 % du T.A. ; réduit par : dérangements et inattention → temps d’engagement (T.En.), 45 % à 90 % du T.E. ; réduit par : caractère inapproprié de la tâche pour les élèves → temps d’apprentissage scolaire (T.A.S.), 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. Une perte peut se répercuter sur les temps qui suivent. Demandez-vous quel facteur réduit le passage d'un temps au suivant."
       ],
       "sources": [
         {
@@ -4752,23 +4752,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "La durée prévue pour l'enseignement dans l'horaire de la classe.",
+              "text": "La durée de départ, prévue à l'horaire, avant toute réduction.",
               "explanation": "Cela désigne le temps alloué, point de départ de l'emboîtement."
             },
             {
               "id": "b",
-              "text": "La part du temps alloué effectivement consacrée à enseigner aux élèves.",
-              "explanation": "C'est le temps d'enseignement : les interruptions, transitions et démarrages lents en réduisent la part."
+              "text": "Ce qui reste du temps alloué une fois ôtées les interruptions et les transitions.",
+              "explanation": "C'est le temps d'enseignement : ce qui reste du temps alloué sans les interruptions, les transitions, les départs lents et les fins de leçons prématurées."
             },
             {
               "id": "c",
-              "text": "Le temps que réduit une tâche inappropriée, même quand l'élève travaille avec attention et sérieux.",
-              "explanation": "C'est le temps d'apprentissage scolaire : il suppose une tâche adaptée, alors que le temps d'engagement concerne l'élève qui travaille dans la tâche."
+              "text": "Ce qui reste du travail attentif quand la tâche convient aux élèves.",
+              "explanation": "C'est le temps d'apprentissage scolaire. Un travail attentif sur une tâche inappropriée compte encore dans le temps d'engagement."
             },
             {
               "id": "d",
-              "text": "La part du temps d'enseignement pendant laquelle l'élève travaille dans la tâche.",
-              "explanation": "Dans le temps d'enseignement, les dérangements et l'inattention réduisent encore le temps pendant lequel l'élève est engagé dans la tâche : c'est le temps d'engagement."
+              "text": "Ce qui reste du temps d'enseignement une fois ôtés les dérangements et l'inattention.",
+              "explanation": "Du temps d'enseignement, les dérangements et l'inattention ôtent une part : ce qui reste est le temps d'engagement."
             }
           ],
           "level": "essentiel-approfondi",
@@ -4784,13 +4784,13 @@
           "choices": [
             {
               "id": "a",
-              "text": "Le temps que réduisent les dérangements et l'inattention des élèves.",
-              "explanation": "C'est le temps d'engagement : dérangements et inattention le réduisent. Le temps d'apprentissage scolaire retient en plus le critère d'une tâche qui convient à l'élève."
+              "text": "La part du temps d'enseignement pendant laquelle les élèves restent attentifs.",
+              "explanation": "C'est le temps d'engagement : il compte encore le travail sur une tâche qui ne convient pas, ce que le temps d'apprentissage scolaire ne fait pas."
             },
             {
               "id": "b",
-              "text": "La part du temps d'engagement consacrée à une tâche qui convient à l'élève.",
-              "explanation": "Une tâche inappropriée peut limiter ce que l'élève apprend, même s'il travaille : le temps d'apprentissage scolaire ne compte que la part de l'engagement consacrée à une tâche qui lui convient."
+              "text": "Ce qui reste du temps d'engagement quand la tâche proposée convient bien aux élèves.",
+              "explanation": "Une tâche inappropriée peut limiter ce que l'élève apprend, même s'il travaille : le temps d'apprentissage scolaire est ce qui reste du temps d'engagement quand la tâche convient."
             },
             {
               "id": "c",
@@ -4799,7 +4799,7 @@
             },
             {
               "id": "d",
-              "text": "La part du temps alloué effectivement consacrée à enseigner aux élèves de la classe.",
+              "text": "Ce qui reste du temps alloué sans les interruptions, les transitions ni les départs lents.",
               "explanation": "Il s'agit du temps d'enseignement, deuxième composante."
             }
           ],
@@ -4810,61 +4810,29 @@
         },
         {
           "id": "Q3",
-          "prompt": "Dans le modèle des quatre temps scolaires (Elliott et al., 1996), quel temps les interruptions, les transitions et les démarrages lents réduisent-ils ?",
+          "prompt": "Dans le modèle des quatre temps scolaires (Elliott et al., 1996), quel temps reste-t-il quand on ôte de la durée prévue à l'horaire les interruptions, les transitions et les départs lents ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
             {
               "id": "a",
               "text": "Le temps d'enseignement",
-              "explanation": "Les interruptions, les transitions, les démarrages lents et les fins prématurées réduisent le temps effectivement consacré à enseigner : c'est le temps d'enseignement, deuxième composante de l'emboîtement."
+              "explanation": "Ce qui reste du temps alloué une fois ôtées ces pertes est le temps d'enseignement, deuxième composante de l'emboîtement."
             },
             {
               "id": "b",
               "text": "Le temps d'apprentissage scolaire",
-              "explanation": "Le temps d'apprentissage scolaire est inclus dans les précédents et peut aussi diminuer ; il désigne la part de l'engagement consacrée à une tâche qui convient à l'élève."
+              "explanation": "Le temps d'apprentissage scolaire vient deux niveaux plus bas : il faut encore ôter les dérangements, l'inattention et le travail sur une tâche qui ne convient pas."
             },
             {
               "id": "c",
               "text": "Le temps d'engagement",
-              "explanation": "Le temps d'engagement est une part du temps d'enseignement : les pertes d'enseignement peuvent aussi le réduire, mais il désigne le temps où l'élève travaille dans la tâche, non la part consacrée à enseigner."
+              "explanation": "Le temps d'engagement vient un niveau plus bas : c'est ce qui reste du temps d'enseignement une fois ôtés les dérangements et l'inattention."
             },
             {
               "id": "d",
               "text": "Le temps alloué",
-              "explanation": "Le temps alloué est la durée prévue, avant les pertes décrites ; c'est de lui que part l'emboîtement."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N503",
-          "attenteId": "CL33"
-        },
-        {
-          "id": "Q4",
-          "prompt": "Dans le modèle des quatre temps scolaires (Elliott et al., 1996), quel temps les dérangements et l'inattention des élèves réduisent-ils ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le temps d'enseignement",
-              "explanation": "Interruptions, transitions et démarrages lents réduisent le temps d'enseignement ; les dérangements et l'inattention jouent ensuite, sur l'engagement."
-            },
-            {
-              "id": "b",
-              "text": "Le temps alloué",
-              "explanation": "Le temps alloué est la durée prévue : ces causes ne le réduisent pas, elles réduisent ce qu'on en tire."
-            },
-            {
-              "id": "c",
-              "text": "Le temps d'engagement",
-              "explanation": "Dans le temps d'enseignement, les dérangements et l'inattention réduisent encore le temps pendant lequel l'élève est engagé dans la tâche : c'est le temps d'engagement."
-            },
-            {
-              "id": "d",
-              "text": "Le temps d'apprentissage scolaire",
-              "explanation": "Le temps d'apprentissage scolaire est inclus dans l'engagement et peut aussi diminuer, mais d'abord par une tâche inadaptée ; il ajoute le critère d'une tâche qui convient."
+              "explanation": "Le temps alloué est cette durée prévue, celle dont on ôte ces pertes ; la question demande ce qui en reste."
             }
           ],
           "level": "essentiel-approfondi",
@@ -4874,7 +4842,7 @@
         },
         {
           "id": "Q5",
-          "prompt": "Des élèves travaillent avec attention sur une tâche inappropriée pour eux. Quel temps est ainsi limité ?",
+          "prompt": "Des élèves travaillent avec attention sur une tâche inappropriée pour eux. Dans quel temps ce travail n'est-il **pas** compté ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -4886,29 +4854,26 @@
             {
               "id": "b",
               "text": "Le temps d'enseignement",
-              "explanation": "Le temps d'enseignement est consacré à enseigner. La situation ne décrit ni interruption ni démarrage lent."
+              "explanation": "Ce travail est compté dans le temps d'enseignement : la situation ne décrit ni interruption, ni transition, ni démarrage lent."
             },
             {
               "id": "c",
               "text": "Le temps d'engagement",
-              "explanation": "Les élèves travaillent avec attention : leur engagement est préservé. Le temps d'apprentissage scolaire, qui en est une part, peut en revanche diminuer si la tâche ne convient pas."
+              "explanation": "Les élèves travaillent avec attention : ce travail compte dans le temps d'engagement. Il ne compte pas dans le temps d'apprentissage scolaire, parce que la tâche ne convient pas."
             },
             {
               "id": "d",
               "text": "Le temps alloué",
-              "explanation": "Le temps alloué est la durée prévue, qui n'est pas modifiée par l'inadéquation de la tâche."
+              "explanation": "Ce travail est compté dans le temps alloué, la durée prévue, qui contient les autres temps."
             }
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N503",
-          "attenteId": "CL33",
-          "compatibleRevisions": [
-            "708fadd7fe8bf874"
-          ]
+          "attenteId": "CL33"
         }
       ],
-      "qcmRevision": "5b8a1aed257d5ed1"
+      "qcmRevision": "6d664cd376db4b8b"
     },
     {
       "id": "CLA-C-F38",
@@ -4925,7 +4890,7 @@
       "prompt": "",
       "hints": [
         "Deux disciplines étudient la façon dont la disponibilité pour apprendre varie dans le temps.",
-        "Chronobiologie = étude de l'organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie = étude des variations périodiques des comportements. Proxémie (relation à l'espace) et temps subjectif (temps vécu) sont d'autres notions. Appuyez-vous sur la définition de chaque discipline plutôt que sur la ressemblance des noms."
+        "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : Examen des variations périodiques des comportements, comme l’attention, la vigilance et les performances. Proxémie (relation à l'espace) et temps subjectif (temps vécu) sont d'autres notions. Appuyez-vous sur la définition de chaque discipline plutôt que sur la ressemblance des noms."
       ],
       "sources": [
         {
@@ -4984,7 +4949,7 @@
       "prompt": "",
       "hints": [
         "Une transition est un moment de passage dans la journée scolaire ; elle se distingue de la routine, du rituel et de la pause active.",
-        "Transition = moment de passage entre deux activités ou deux temps de la journée scolaire, flou et moins structuré. Routine = suite organisée de consignes suivie de façon stable et cohérente. Rituel = suite d'étapes dont les actions portent une signification particulière. Pause active = brève interruption de l'enseignement pendant laquelle les élèves bougent. Une routine peut faciliter une transition. Pour Gauthier et al. (2003), une transition gagne à être courte, flexible et facile à discerner, avec des signaux de départ et d'arrêt non équivoques et une durée prévue pour le passage."
+        "Transition : La période entre deux activités. C'est un moment flou et moins structuré. Routine : Une routine est une suite de consignes établie pour effectuer une tâche. Elle est suivie de façon stable et cohérente. Rituel : Un rituel, tout comme une routine, comporte aussi une suite d’étapes, mais une signification plus grande est rattachée aux actions. Pause active : Les pauses actives sont des pauses dynamiques. Les élèves y bougent pendant une brève interruption de l'enseignement. Une routine peut faciliter une transition. Pour Gauthier et al. (2003), une transition gagne à être courte, flexible et facile à discerner, avec des signaux de départ et d'arrêt non équivoques et une durée prévue pour le passage."
       ],
       "sources": [
         {
@@ -5142,7 +5107,7 @@
       "prompt": "",
       "hints": [
         "Une routine s'enseigne et s'ajuste.",
-        "Routine (Harper et al., 2017) = suite organisée de consignes suivie de façon stable et cohérente ; elle s'enseigne, devient progressivement automatique et reste pertinente. Rituel = actions porteuses d'une signification particulière. Transition = moment de passage. Médiateur externe = support extérieur. Enchaînement signal, routine, récompense : un signal mal perçu, une routine peu claire ou une récompense vague peut expliquer un échec ; il s'agit de modifier la bonne étape plutôt que de multiplier les rappels. Il faut généralement 30 jours pour acquérir une nouvelle habitude et développer des automatismes : mettre en place une routine qu'on modifie ou qu'on abandonne la semaine suivante est désastreux (Harper et al., 2017) ; la pertinence de la routine doit néanmoins être évaluée."
+        "Routine (Harper et al., 2017) : Une routine est une suite de consignes établie pour effectuer une tâche. Elle est suivie de façon stable et cohérente ; elle s'enseigne, devient progressivement automatique et reste pertinente. Rituel : Un rituel, tout comme une routine, comporte aussi une suite d’étapes, mais une signification plus grande est rattachée aux actions. Transition : La période entre deux activités. Médiateur externe = support extérieur. Enchaînement signal, routine, récompense : un signal mal perçu, une routine peu claire ou une récompense vague peut expliquer un échec ; il s'agit de modifier la bonne étape plutôt que de multiplier les rappels. Il faut généralement 30 jours pour acquérir une nouvelle habitude et développer des automatismes : mettre en place une routine qu'on modifie ou qu'on abandonne la semaine suivante est désastreux (Harper et al., 2017) ; la pertinence de la routine doit néanmoins être évaluée."
       ],
       "sources": [
         {
@@ -5415,7 +5380,7 @@
       "prompt": "",
       "hints": [
         "Le cours cite plusieurs notions voisines qui touchent au déroulement de la journée scolaire.",
-        "Pause active = brève interruption de l'enseignement pendant laquelle les élèves bougent ; elle peut stimuler ou apaiser selon le mouvement proposé (DSBG et fit4future). Formes données au cours : gymnastique des doigts, activité corporelle adaptée à la classe. Transition = passage ; routine = suite de consignes stable ; médiateur = support. Ses effets sont bénéfiques, mais dépendent de sa longueur et du contexte de la classe (Ruhland et Lange, 2021)."
+        "Pause active : Les pauses actives sont des pauses dynamiques. Les élèves y bougent pendant une brève interruption de l'enseignement ; elle peut stimuler ou apaiser selon le mouvement proposé (DSBG et fit4future). Formes données au cours : gymnastique des doigts, activité corporelle adaptée à la classe. Transition = passage ; routine = suite de consignes stable ; médiateur = support. Ses effets sont bénéfiques, mais dépendent de sa longueur et du contexte de la classe (Ruhland et Lange, 2021)."
       ],
       "sources": [
         {
@@ -5474,7 +5439,7 @@
       "prompt": "",
       "hints": [
         "Choisir une modalité revient à organiser qui travaille avec qui.",
-        "Modalités (Rey, 2016) : travail en collectif = toute la classe collabore avec l'enseignant, avec des échanges possibles entre élèves ; travail individuel = chaque élève accomplit une tâche sans échange avec les autres ; travail de groupe = les élèves collaborent à une même tâche en petits groupes. Chaque passage d'une modalité à l'autre disperse l'attention et prend plus de temps qu'on ne le pense."
+        "Modalités (Rey, 2016). Travail en collectif : Modalité de travail où toute la classe collabore avec le maître. Des échanges entre élèves y sont possibles. Travail individuel : Modalité de travail où chaque élève accomplit une tâche sans échange avec les autres. Travail de groupe : Modalité de travail où les élèves collaborent à une tâche, par groupes de quatre ou cinq. Chaque passage d'une modalité à l'autre disperse l'attention et prend plus de temps qu'on ne le pense."
       ],
       "sources": [
         {
@@ -5592,7 +5557,7 @@
       "prompt": "",
       "hints": [
         "Le travail de groupe et le travail en collectif ont chacun leurs mécanismes propres.",
-        "Un conflit sociocognitif est un désaccord entre conceptions qui peut conduire chacun à revoir son raisonnement ; il suppose que chacun se soit d'abord engagé dans la recherche. L'institutionnalisation formule le savoir élaboré avec la classe et lui donne sa forme et son nom de référence : c'est un usage du travail en collectif. Demandez-vous quelle définition la question appelle."
+        "Conflit sociocognitif : Le conflit sociocognitif est un désaccord entre personnes qui portent des jugements différents sur un même problème. Il peut conduire chacun à revoir son raisonnement ; il suppose que chacun se soit d'abord engagé dans la recherche. L'institutionnalisation formule le savoir élaboré avec la classe et lui donne sa forme et son nom de référence : c'est un usage du travail en collectif. Demandez-vous quelle définition la question appelle."
       ],
       "sources": [
         {
@@ -5625,7 +5590,7 @@
             {
               "id": "d",
               "text": "Une activité où toute la classe collabore avec l'enseignant, avec des échanges possibles.",
-              "explanation": "C'est le travail en collectif, une modalité de travail ; le conflit sociocognitif est un désaccord entre conceptions, non une modalité."
+              "explanation": "C'est le travail en collectif, une modalité de travail ; le conflit sociocognitif est un désaccord entre personnes sur un même problème, non une modalité."
             }
           ],
           "level": "essentiel-approfondi",
@@ -5663,10 +5628,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N509",
-          "attenteId": "CL38"
+          "attenteId": "CL38",
+          "compatibleRevisions": [
+            "3b3e2555d88df45e"
+          ]
         }
       ],
-      "qcmRevision": "3b3e2555d88df45e"
+      "qcmRevision": "0e470715629e1270"
     },
     {
       "id": "CLA-C-F48",
@@ -5683,7 +5651,7 @@
       "prompt": "",
       "hints": [
         "Un médiateur externe est un support extérieur qui aide temporairement l'élève ; chaque outil temporel rend accessible une information différente.",
-        "Médiateur externe (Bodrova et Leong, 2012) = support extérieur utilisé temporairement pour soutenir la mémorisation et guider l'action de l'élève (objet, dessin, liste, chanson, minuteur, sablier, grille de planification). Outils : calendrier ou frise = situation des événements et succession des jours, saisons ou périodes ; horloge visuelle, minuteur, sablier = durée disponible ou qui s'écoule ; menu du jour = liste commune des activités de la journée, en mots, symboles ou dessins ; feuille de route ou plan de travail = activités prévues pour une période, choix, projet personnel et trace pour l'évaluation ; tableau des activités = organisation des ateliers et des jeux."
+        "Médiateur externe (Bodrova et Leong, 2012) : Ce qu’on peut utiliser pour soutenir temporairement la mémorisation et l’action des élèves : des objets, des stylos, des pincettes, des bracelets ; des dessins, des listes écrites, des symboles, des photos ; des chansons, des comptines, une minuterie, un sablier ; des grilles de planification de travail… Outils : calendrier ou frise = situation des événements et succession des jours, saisons ou périodes ; horloge visuelle, minuteur, sablier = durée disponible ou qui s'écoule ; menu du jour = liste commune des activités de la journée, en mots, symboles ou dessins ; feuille de route ou plan de travail = activités prévues pour une période, choix, projet personnel et trace pour l'évaluation ; tableau des activités = organisation des ateliers et des jeux."
       ],
       "sources": [
         {
@@ -5837,7 +5805,7 @@
       "prompt": "",
       "hints": [
         "Pense au chemin entre la durée prévue et ce que l'élève apprend : où se perd le temps ?",
-        "Les composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003) s'emboîtent : le temps alloué est prévu pour l'enseignement ; le temps d'enseignement est effectivement consacré à enseigner ; le temps d'engagement est celui où l'élève travaille dans la tâche ; le temps d'apprentissage scolaire est la part de cet engagement consacrée à une tâche adaptée. Pour améliorer l'organisation, on cherche à quel passage le temps se perd ; ajouter des minutes à l'horaire ne règle pas ces problèmes."
+        "Composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003) : Temps alloué (T.A.) ; réduit par : interruptions, transitions, départs lents, fins de leçons prématurées, etc. → temps d’enseignement (T.E.), 50 % à 90 % du T.A. ; réduit par : dérangements et inattention → temps d’engagement (T.En.), 45 % à 90 % du T.E. ; réduit par : caractère inapproprié de la tâche pour les élèves → temps d’apprentissage scolaire (T.A.S.), 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. Pour améliorer l'organisation, on cherche à quel passage le temps se perd ; ajouter des minutes à l'horaire ne règle pas ces problèmes."
       ],
       "sources": [
         {
@@ -5963,7 +5931,7 @@
       "prompt": "",
       "hints": [
         "Pense à ce que la loi apporte à la vie en société et à l'enfant.",
-        "Fonction de la loi : rôle du cadre dans la vie de l'individu et du collectif : social, pour organiser le groupe et sécuriser ; psychologique, pour aider l'enfant à se séparer de la fusion avec l'adulte ; politique, pour instaurer le cadre d'une société, dont les valeurs diffèrent d'une société à l'autre, et protéger de la loi du plus fort. L'enfant possède des libertés (pouvoir et participation) et le droit d'être protégé ; l'adulte garantit les deux."
+        "Fonction de la loi : Rôle que joue la loi pour l’enfant et pour le groupe : fonction sociale (sécurité, répartition des responsabilités et des statuts), psychologique (aider l’enfant à se séparer de la fusion avec les adultes qui s’occupent de lui) et politique (instaurer le cadre et les valeurs d’une société, protéger de la loi du plus fort). L'enfant possède des libertés (pouvoir et participation) et le droit d'être protégé ; l'adulte garantit les deux."
       ],
       "sources": [
         {
@@ -6089,7 +6057,7 @@
       "prompt": "",
       "hints": [
         "Pense à ce qui rend un cadre fiable pour les élèves sans le rendre dur.",
-        "Cadre stable : cadre éducatif suffisamment contenant et fiable, c'est-à-dire constant dans l'exigence, rigoureux sans être rigide, à la fois ferme et souple. On apprend à le poser et à le tenir en analysant ses gestes professionnels et en travaillant son propre rapport au cadre éducatif et à l'autorité."
+        "Cadre stable : Cadre éducatif suffisamment contenant et fiable : constant dans l’exigence, rigoureux sans être rigide, à la fois ferme et souple ; l’enseignant apprend à le poser et à le tenir en analysant ses gestes professionnels et en travaillant son propre rapport au cadre et à l’autorité."
       ],
       "sources": [
         {
@@ -6152,7 +6120,7 @@
       "prompt": "",
       "hints": [
         "Demande-toi pour quelle raison l'élève respecte la règle.",
-        "Hétéronomie : dépendance à l'autorité de l'adulte pour respecter la règle. Autonomie : perception de la légitimité de la règle pour elle-même. Le déplacement porte sur la raison de respecter la règle. Une autre autonomie, au sens d'agir seul avec moins d'interventions de l'adulte, est une idée voisine. La progression demande l'accompagnement de l'adulte : il tient compte des caractéristiques de ses élèves, encourage les échanges en groupe et construit le cadre social en situation en le verbalisant."
+        "Hétéronomie : Rapport à la règle dans lequel l’enfant dépend de l’autorité de l’adulte : il respecte la règle pour faire plaisir à l’adulte. Autonomie : Rapport à la règle dans lequel l’enfant perçoit la légitimité de la règle pour elle-même. Le déplacement porte sur la raison de respecter la règle. Une autre autonomie, au sens d'agir seul avec moins d'interventions de l'adulte, est une idée voisine. La progression demande l'accompagnement de l'adulte : il tient compte des caractéristiques de ses élèves, encourage les échanges en groupe et construit le cadre social en situation en le verbalisant."
       ],
       "sources": [
         {
@@ -6278,7 +6246,7 @@
       "prompt": "",
       "hints": [
         "Regarde si l'enseignant donne un motif, et si la décision est réellement ouverte aux élèves.",
-        "Type d'action de l'enseignant·e : manière de présenter une règle. Imposition : prescription sans explicitation du motif, éventuellement avec une menace ; associée à des résistances et des refus, elle peut convenir transitoirement face à un rejet ouvert de la règle. Argumentation : justifie la règle en reliant l'action à des buts et à des motifs ; souvent associée à l'engagement. Négociation : propose des alternatives ou des questions ouvertes à partir du motif, laisse les élèves chercher et formuler la règle et accepte leurs propositions ; souvent liée à des initiatives autonomes. Masquage : règle déjà fixée présentée sous l'apparence d'une négociation, par des questions resserrées vers la réponse attendue. Faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
+        "Type d'action de l'enseignant·e : manière de présenter une règle. Imposition : Présentation d’une règle sans en expliciter le motif ; elle peut s’accompagner d’une menace. Elle est associée à des résistances et des refus, et peut convenir transitoirement face à un rejet ouvert de la règle. Argumentation : Justification d’une règle par l’énoncé explicite de ses motifs, en rapportant l’action prescrite à des buts et à des raisons. Elle est souvent associée à l'engagement. Négociation : Négocier consiste à « ne pas tout dire aux élèves », à les laisser tâtonner pour qu’ils énoncent eux-mêmes la règle. L'enseignant propose des alternatives ou des questions ouvertes à partir du motif et accepte réellement les propositions des élèves ; elle est souvent liée à des initiatives autonomes. Masquage (simulacre de négociation) : Questionnement qui se resserre sur la réponse attendue par le professeur : la règle est d’abord masquée, puis prescrite, et les élèves doivent la découvrir. La règle, déjà fixée, est présentée sous l'apparence d'une négociation. Faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
       ],
       "sources": [
         {
@@ -6469,7 +6437,7 @@
       "prompt": "",
       "hints": [
         "Un repère clair se juge à ce que l'adulte fait pour que les règles soient connues et tenues.",
-        "Repère clair : indication compréhensible de ce qui est attendu et des limites à respecter ; l'adulte fait connaître les règles, explique leur sens, les hiérarchise et les fait respecter. Connaître une règle est la première condition pour la respecter. Une règle n'existe réellement que si elle est respectée : enfreinte sans conséquence, elle fait perdre à l'enfant confiance dans l'adulte. Les règles s'appliquent avec constance, sans fluctuer selon l'humeur de l'enseignant. Trop de règles tuent les règles, surtout lorsqu'elles sont toutes au même niveau : hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent l'enfant si elles sont justes et respectueuses de ses besoins et de ses capacités, et si les adultes réagissent lorsqu'ils ont connaissance d'une infraction."
+        "Repère clair (Guérin, 2023) : Repères que les adultes donnent, en respectant le cadre donné par la loi fixant ce qui est autorisé et interdit, et qui aident à se situer, grandir, apprendre et se maîtriser. Autour de ces repères, quatre gestes reviennent à l'adulte : faire connaître les règles, expliquer leur sens, les hiérarchiser et les faire respecter. Connaître une règle est la première condition pour la respecter. Une règle n'existe réellement que si elle est respectée : enfreinte sans conséquence, elle fait perdre à l'enfant confiance dans l'adulte. Les règles s'appliquent avec constance, sans fluctuer selon l'humeur de l'enseignant. Trop de règles tuent les règles, surtout lorsqu'elles sont toutes au même niveau : hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent l'enfant si elles sont justes et respectueuses de ses besoins et de ses capacités, et si les adultes réagissent lorsqu'ils ont connaissance d'une infraction."
       ],
       "sources": [
         {
@@ -6496,7 +6464,7 @@
             {
               "id": "b",
               "text": "Il fait connaître les règles, explique leur sens, les hiérarchise et les fait respecter.",
-              "explanation": "Un repère clair est une indication compréhensible de ce qui est attendu et des limites : connaître une règle est la première condition pour la respecter, et une règle enfreinte sans conséquence fait perdre à l'enfant confiance dans l'adulte."
+              "explanation": "Ce sont les quatre gestes qui reviennent à l'adulte autour des repères clairs : connaître une règle est la première condition pour la respecter, et une règle enfreinte sans conséquence fait perdre à l'enfant confiance dans l'adulte."
             },
             {
               "id": "c",
@@ -6544,7 +6512,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N407",
-          "attenteId": "CL47"
+          "attenteId": "CL47",
+          "compatibleRevisions": [
+            "6fc19d0ab0db3c21"
+          ]
         },
         {
           "id": "Q3",
@@ -6576,7 +6547,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N407",
-          "attenteId": "CL47"
+          "attenteId": "CL47",
+          "compatibleRevisions": [
+            "6fc19d0ab0db3c21"
+          ]
         },
         {
           "id": "Q4",
@@ -6608,10 +6582,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N407",
-          "attenteId": "CL47"
+          "attenteId": "CL47",
+          "compatibleRevisions": [
+            "6fc19d0ab0db3c21"
+          ]
         }
       ],
-      "qcmRevision": "6fc19d0ab0db3c21"
+      "qcmRevision": "1a41a238c8c543c8"
     },
     {
       "id": "CLA-C-F177",
@@ -6723,7 +6700,7 @@
       "prompt": "",
       "hints": [
         "Cherche ce sur quoi l'enseignant s'appuie pour intervenir : son statut, son influence personnelle, les deux ou aucun.",
-        "Potestas : pouvoir attaché au statut. Auctoritas : ascendant, influence et autorité personnelle. Autorité éducative : autorité qui associe le pouvoir du statut et l'autorité personnelle, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et que la permissivité (peu de statut et peu d'influence)."
+        "Potestas : Pouvoir que donne le statut, par exemple celui de l’enseignant. Auctoritas : Ascendant, influence, autorité personnelle. Autorité éducative : autorité qui associe le pouvoir du statut et l'autorité personnelle, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et que la permissivité (peu de statut et peu d'influence)."
       ],
       "sources": [
         {
@@ -6786,7 +6763,7 @@
       "prompt": "",
       "hints": [
         "Une valeur dit ce qui compte ; une règle dit ce que l'élève fait.",
-        "Règle de vie : repère qui fixe des limites au comportement en société et concrétise les valeurs d'un groupe en comportements attendus. Valeur : ce qui compte pour le groupe, sans préciser à elle seule une conduite. Une même valeur peut se concrétiser de plusieurs façons : dire « respect » ne précise pas encore le comportement attendu. Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer. Les trois objectifs du cadre sont sécuriser, structurer, socialiser."
+        "Règle de vie : repère qui fixe des limites au comportement en société et concrétise les valeurs d'un groupe en comportements attendus. Valeur : Concept abstrait porté par un groupe et concrétisé par ses règles. À elle seule, elle ne précise pas une conduite. Une même valeur peut se concrétiser de plusieurs façons : dire « respect » ne précise pas encore le comportement attendu. Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer. Les trois objectifs du cadre sont sécuriser, structurer, socialiser."
       ],
       "sources": [
         {
@@ -7294,7 +7271,7 @@
       "prompt": "",
       "hints": [
         "Une charte et un règlement n'écrivent pas la même chose : l'un dit ce qui compte, l'autre fixe des règles concrètes.",
-        "Charte : bref écrit qui résume ce qui est important pour un groupe à un moment donné. Règlement : ensemble de règles concrètes définissant des droits et des devoirs. Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant, législation), canton de Vaud (LEO, RLEO, PER), école ou établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat)."
+        "Charte : Petit écrit qui résume ce qui est important pour un groupe à un moment donné. Règlement : Ensemble de règles concrètes qui précisent les comportements attendus dans des situations précises et définissent des droits et des devoirs. Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant, législation), canton de Vaud (LEO, RLEO, PER), école ou établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat)."
       ],
       "sources": [
         {
@@ -7420,7 +7397,7 @@
       "prompt": "",
       "hints": [
         "Un comportement attendu s'enseigne comme un savoir : on le montre, on accompagne, puis on laisse faire.",
-        "Enseignement explicite des comportements attendus : l'enseignant montre les conduites précises attendues (modelage), accompagne de près les essais des élèves (pratique guidée), puis les élèves les pratiquent sans aide (pratique autonome). Établir des attentes claires part de trois à cinq valeurs, traduites en comportements précis dans les situations quotidiennes ; une matrice croise valeurs, situations et conduites (pour le respect, lever la main en plénière). Les comportements sont enseignés, puis repérés et renforcés. Établir des attentes claires passe par des règles de conduite, des routines et des procédures, et l'enseignement explicite des comportements attendus."
+        "Enseignement explicite des comportements attendus : L’enseignement explicite des comportements attendus consiste à montrer la conduite demandée, puis à la faire pratiquer avec aide et enfin de manière autonome. Il porte sur les conduites précises attendues : le modelage les montre, la pratique guidée accompagne de près les essais, puis vient la pratique autonome, sans aide. Établir des attentes claires part de trois à cinq valeurs, traduites en comportements précis dans les situations quotidiennes ; une matrice croise valeurs, situations et conduites (pour le respect, lever la main en plénière). Les comportements sont enseignés, puis repérés et renforcés. Établir des attentes claires passe par des règles de conduite, des routines et des procédures, et l'enseignement explicite des comportements attendus."
       ],
       "sources": [
         {
@@ -8197,7 +8174,7 @@
       "prompt": "",
       "hints": [
         "À l'étape d'analyse, il faut choisir l'apport du module qui éclaire le fait. Demande-toi sur quoi porte le fait avant de regarder les apports.",
-        "Apports du module : transition = moment de passage entre deux activités, flou et moins structuré ; routine = suite organisée de consignes suivie de façon stable et cohérente ; modalités de travail (Rey, 2016) = collectif, individuel, groupe ; gestion du temps (Gaudreau, 2024) = utilisation du temps disponible selon les priorités des programmes ; fonctions d'un local = rôles que l'aménagement doit assurer ; besoins psychologiques = besoins fondamentaux de l'élève ; catégories de règles = règles essentielles, légales, normatives, pratiques. Le rapprochement fait/apport est proposé par le bloc, pas un corrigé officiel."
+        "Apports du module. Transition : La période entre deux activités. C'est un moment flou et moins structuré. Routine : Une routine est une suite de consignes établie pour effectuer une tâche. Elle est suivie de façon stable et cohérente. Modalités de travail (Rey, 2016) : collectif, individuel, groupe. Gestion du temps (Kelly, 2002, cité par Gaudreau, 2024) : Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. Fonction d'un local d'enseignement : Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Besoin psychologique : Besoins psychologiques fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d’une classe. Catégories de règles : règles essentielles, légales, normatives, pratiques. Le rapprochement fait/apport est proposé par le bloc, pas un corrigé officiel."
       ],
       "sources": [
         {
@@ -8362,7 +8339,7 @@
       "prompt": "",
       "hints": [
         "Le séminaire 02 reprend six fonctions du local pour examiner un plan de classe et justifier des changements. Les six composantes de la gestion de classe situent, elles, les domaines de l'action enseignante.",
-        "Six fonctions d'un local (Steele, 1973) : sécurité physique et affective ; développement intellectuel ; socialisation ; instrumentation ; sentiment d'appartenance ; plaisir : elles examinent ce que le lieu rend possible aux élèves. Six composantes (Gaudreau, 2016 ; 2024) : la personne enseignante ; gérer les ressources (le temps, l'espace, le matériel, les moyens technologiques, les ressources humaines) ; établir des attentes claires (règles, consignes, routines) ; développer des relations positives ; capter et maintenir l'attention et l'engagement ; intervenir face à l'indiscipline."
+        "Fonction d'un local d'enseignement (Steele, 1973) : Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Elles examinent ce que le lieu rend possible aux élèves. Modèle des 6 composantes (Gaudreau, 2016 ; 2024) : Cadre qui distingue six composantes : la personne enseignante ; gérer les ressources ; établir des attentes claires ; développer des relations positives ; capter et maintenir l’attention et l’engagement des élèves sur la tâche ; intervenir face à l’indiscipline. Gérer les ressources : Pour bien gérer une classe, il faut d’abord prendre connaissance des ressources disponibles pour accomplir la mission éducative. Celles-ci peuvent être classées en cinq catégories : le temps, l’espace, le matériel, les ressources technologiques et les ressources humaines. Établir des attentes claires : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive."
       ],
       "sources": [
         {
@@ -8814,7 +8791,7 @@
       "prompt": "",
       "hints": [
         "Un même élément de la classe peut soutenir plusieurs fonctions, mais par des aspects différents. Cherche, pour chaque aspect, ce que le lieu rend possible aux élèves.",
-        "Les six fonctions d'un local (Steele, 1973) : sécurité physique et affective = protection et confort des élèves, environnement visuel et sonore, déplacements, espace personnel ; développement intellectuel = matériel et organisation de l'espace pour apprendre, découvrir, expérimenter et observer ; socialisation = interactions entre élèves et avec l'enseignant, intégration de chacun ; instrumentation = accessibilité et rangement du matériel pour développer l'autonomie ; sentiment d'appartenance = identité symbolique de la classe, reconnue comme la sienne ; plaisir = cadre, ambiance sensorielle et attractivité. Un même choix peut soutenir plusieurs fonctions, mais chaque lien s'explique."
+        "Les six fonctions d'un local (Steele, 1973). Sécurité physique et affective : Fonction du local qui concerne la protection et le confort des élèves, par l’environnement visuel et sonore, les déplacements et l’espace personnel. Développement intellectuel : Fonction du local qui concerne le matériel et l’organisation de l’espace pour apprendre, découvrir, expérimenter et observer. Socialisation : Fonction du local qui concerne les interactions entre élèves, entre enseignant et élèves, et l’intégration de chacun. Instrumentation : Fonction du local qui concerne l’accessibilité et le rangement du matériel pour développer l’autonomie des élèves. Sentiment d'appartenance : Fonction du local qui concerne l’identité symbolique de la classe, reconnue comme la sienne, et le fait d’y avoir une place. Plaisir : Fonction du local qui concerne son cadre, son ambiance sensorielle et son attractivité. Un même choix peut soutenir plusieurs fonctions, mais chaque lien s'explique."
       ],
       "sources": [
         {
@@ -9141,7 +9118,7 @@
       "prompt": "",
       "hints": [
         "Pense à ce que l'enseignant compte quand il prépare une séance, et à ce qui change quand on compte aussi le fonctionnement réel de la classe.",
-        "Gestion du temps (Gaudreau, 2024) = utilisation efficace du temps disponible, conformément aux priorités et aux objectifs des programmes. L'enseignant ne gère pas le temps lui-même mais l'utilisation qu'il en fait, en trois étapes : maîtriser le programme ; planifier globalement puis en détail les séquences, les séances et les activités ; informer les élèves du temps dont ils disposent, en annonçant les durées et en les rappelant pendant l'activité. Une préparation réaliste compte le fonctionnement réel de la classe : accueil, écoute, rangement, transitions, pauses, conflits, et ce que feront les élèves qui terminent plus vite. Pour la gestion du temps, trois composantes du modèle sont mises en évidence : gérer les ressources, développer des relations positives, capter et maintenir l'attention et l'engagement."
+        "Gestion du temps (Kelly, 2002, cité par Gaudreau, 2024) : Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. L'enseignant ne gère pas le temps lui-même mais l'utilisation qu'il en fait, en trois étapes : maîtriser le programme ; planifier globalement puis en détail les séquences, les séances et les activités ; informer les élèves du temps dont ils disposent, en annonçant les durées et en les rappelant pendant l'activité. Une préparation réaliste compte le fonctionnement réel de la classe : accueil, écoute, rangement, transitions, pauses, conflits, et ce que feront les élèves qui terminent plus vite. Pour la gestion du temps, trois composantes du modèle sont mises en évidence : gérer les ressources, développer des relations positives, capter et maintenir l'attention et l'engagement."
       ],
       "sources": [
         {
@@ -9268,7 +9245,7 @@
       "prompt": "",
       "hints": [
         "Chaque modalité de travail fait apprendre quelque chose de différent ; pense à ce que l'enseignant veut obtenir.",
-        "Modalités (Rey, 2016) : collectif = activité où toute la classe collabore avec l'enseignant (consignes, mise au travail, présentations, mise en commun, institutionnalisation) ; individuel = chaque élève accomplit une tâche sans échange (recherche, entraînement) ; groupe = les élèves collaborent à une même tâche en petits groupes (confrontation des démarches). Le groupe fait apprendre par le désaccord entre pairs (conflit sociocognitif) et demande des conditions : une tâche qui est un problème pour tous, un moment de travail individuel avant le groupe, trois à cinq élèves, des niveaux assez proches, un rapporteur que chacun assume à tour de rôle, une habitude du travail en groupe. On choisit la modalité selon sa fonction, puis on l'ajuste à l'état de la classe ; chaque passage d'une modalité à l'autre disperse l'attention et prend plus de temps qu'on ne le pense."
+        "Modalités (Rey, 2016). Travail en collectif : Modalité de travail où toute la classe collabore avec le maître. Des échanges entre élèves y sont possibles. Travail individuel : Modalité de travail où chaque élève accomplit une tâche sans échange avec les autres. Travail de groupe : Modalité de travail où les élèves collaborent à une tâche, par groupes de quatre ou cinq. Le collectif sert aux consignes, à la mise au travail, aux présentations, à la mise en commun et à l'institutionnalisation ; l'individuel, à la recherche et à l'entraînement ; le groupe, à la confrontation des démarches. Le groupe fait apprendre par le désaccord entre pairs (conflit sociocognitif) et demande des conditions : une tâche qui est un problème pour tous, un moment de travail individuel avant le groupe, un effectif de trois à cinq élèves jugé satisfaisant, des niveaux assez proches, un rapporteur que chacun assume à tour de rôle, une habitude du travail en groupe. On choisit la modalité selon sa fonction, puis on l'ajuste à l'état de la classe ; chaque passage d'une modalité à l'autre disperse l'attention et prend plus de temps qu'on ne le pense."
       ],
       "sources": [
         {
@@ -9975,10 +9952,6 @@
     },
     {
       "exerciseId": "CLA-C-F37",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "CLA-C-F37",
       "stepId": "Q5"
     },
     {
@@ -10247,7 +10220,7 @@
       "label": "Gestion de classe (définition)",
       "operation": "définir ; dire pourquoi la gestion de classe dépasse la discipline",
       "weight": 2,
-      "savoir": "Ensemble des actes réfléchis, successifs ou simultanés, que l'enseignant planifie et met en œuvre pour et avec les élèves afin d'établir, de maintenir ou de restaurer un climat favorable au bien-être de tous et à leur engagement dans le développement de leurs compétences (Gaudreau, 2024) ; elle va bien au-delà de la gestion des écarts de conduite, qui n'en sont qu'une partie."
+      "savoir": "L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences (Gaudreau, 2024). Elle va bien au-delà de la gestion des écarts de conduite, qui n'en sont qu'une partie."
     },
     {
       "id": "CL10.1",
@@ -10261,7 +10234,7 @@
       "label": "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003)",
       "operation": "expliquer les contraintes d'une situation : reconnaître la caractéristique en jeu dans un fait ; distinguer les caractéristiques voisines",
       "weight": 1,
-      "savoir": "Six propriétés de la vie de classe : multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public, historicité. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence, et pourquoi il faut établir dès les premières semaines un fonctionnement cohérent, puis le rappeler et l'ajuster."
+      "savoir": "Six propriétés de la vie de classe : multiplicité des événements, des activités et des personnes ; simultanéité de ce qui arrive ; immédiateté des réponses nécessaires ; imprévisibilité du déroulement ; caractère public des événements ; inscription dans une histoire commune. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence, et pourquoi il faut établir dès les premières semaines un fonctionnement cohérent, puis le rappeler et l'ajuster."
     },
     {
       "id": "CL12",
@@ -10275,21 +10248,21 @@
       "label": "Modèle des 6 composantes de la gestion de classe (Gaudreau, 2016 ; 2024)",
       "operation": "nommer les six composantes et dire ce que l'enseignant fait dans chacune ; les distinguer des caractéristiques de la classe",
       "weight": 1,
-      "savoir": "Cadre qui distingue six composantes, domaines d'action de l'enseignant : la personne enseignante (la paume de la main) ; gérer les ressources ; établir des attentes claires ; développer des relations positives ; capter et maintenir l'attention et l'engagement ; intervenir face à l'indiscipline. Chaque composante recouvre des gestes précis (tableau 5) ; une même pratique peut relever de plusieurs composantes."
+      "savoir": "Cadre qui distingue six composantes : la personne enseignante ; gérer les ressources ; établir des attentes claires ; développer des relations positives ; capter et maintenir l’attention et l’engagement des élèves sur la tâche ; intervenir face à l’indiscipline. Ce sont les domaines d'action de l'enseignant ; dans la figure, la personne enseignante est la paume de la main. Chaque composante recouvre des gestes précis (tableau 5) ; une même pratique peut relever de plusieurs composantes."
     },
     {
       "id": "CL13.1",
       "label": "Relations positives : la composante la plus importante",
       "operation": "dire quelle composante est la plus importante et ce qu'elle recouvre ; reconnaître ses quatre plans dans des pratiques",
       "weight": 2,
-      "savoir": "Développer des relations positives est la composante la plus importante : communiquer efficacement (verbal et non verbal), prendre le temps de la relation, soutenir les relations entre élèves, entretenir une relation harmonieuse avec les familles."
+      "savoir": "Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. C'est la composante la plus importante."
     },
     {
       "id": "CL13.2",
       "label": "La personne enseignante : efficacité personnelle et styles d'autorité",
       "operation": "reconnaître le sentiment d'efficacité personnelle ; reconnaître un style d'autorité",
       "weight": 2,
-      "savoir": "La personne enseignante engage ses attitudes, son ouverture, ses compétences socio-émotionnelles et son sentiment d'efficacité personnelle (croyance en sa capacité de gérer la classe) ; son style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
+      "savoir": "Composante de la gestion de classe qui porte sur ce que l’enseignant apporte personnellement : profil de gestion de classe, style d’autorité, ouverture ou fermeture à la diversité, attitudes, sentiment d’efficacité personnelle et compétences socio-émotionnelles. Le sentiment d'efficacité personnelle est la croyance en sa capacité de gérer la classe ; le style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
     },
     {
       "id": "CL14",
@@ -10317,14 +10290,14 @@
       "label": "Relation pédagogique (Marsollier, 2012)",
       "operation": "définir ; reconnaître que la relation est la dimension prioritaire de l'action enseignante",
       "weight": 2,
-      "savoir": "Relation contractuelle entre l'enseignant et les élèves, dans l'établissement, qui les engage dans des rôles et des postures orientés vers des objectifs d'apprentissage ; l'enseignant la crée et la recrée par ses attitudes, sa communication et ses choix. Elle est dissymétrique et prioritaire : sans confiance, même une maîtrise didactique parfaite échoue."
+      "savoir": "La relation pédagogique s’opère principalement en rapport avec des savoirs à acquérir et des compétences à construire. Elle met en situation contractuelle, dans ce lieu spécifique qu’est l’établissement scolaire, des personnes – un enseignant et des élèves – liés par un contrat qui les engage dans des rôles et des postures à tenir, principalement soutenus par des objectifs d’apprentissage à atteindre. L'enseignant la crée et la recrée par ses attitudes, sa communication et ses choix. Elle est dissymétrique et prioritaire : sans confiance, même une maîtrise didactique parfaite échoue."
     },
     {
       "id": "CL18",
       "label": "Besoins psychologiques pour apprendre (Marsollier, 2012)",
       "operation": "argumenter un fait de cas par un besoin : reconnaître le besoin en jeu, relier une pratique de l'adulte à un besoin",
       "weight": 1,
-      "savoir": "Besoins fondamentaux de nature psychologique, essentiels au bien-être des élèves, dont le poids varie selon l'élève : neuf besoins (se sentir en sécurité ; motivé, stimulé ; justice et respect ; aidé, guidé ; estime de soi ; reconnu, intégré, considéré, c'est-à-dire avoir une place parmi ses pairs ; droit à l'erreur ; liberté d'exprimer ses opinions ; conquérir son autonomie), chacun avec ce qu'il signifie pour l'élève et des pratiques qui y répondent. Un retrait ou un refus de participer peut conduire à examiner la sécurité, la compréhension, le respect ou l'aide dont l'élève bénéficie : la même organisation n'est pas vécue de la même manière par tous."
+      "savoir": "Besoins psychologiques fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d’une classe. Leur poids varie selon l'élève. Il y en a neuf (se sentir en sécurité ; motivé, stimulé ; justice et respect ; aidé, guidé ; estime de soi ; reconnu, intégré, considéré, c'est-à-dire avoir une place parmi ses pairs ; droit à l'erreur ; liberté d'exprimer ses opinions ; conquérir son autonomie), chacun avec ce qu'il signifie pour l'élève et des pratiques qui y répondent. Un retrait ou un refus de participer peut conduire à examiner la sécurité, la compréhension, le respect ou l'aide dont l'élève bénéficie : la même organisation n'est pas vécue de la même manière par tous."
     },
     {
       "id": "CL18.1",
@@ -10345,7 +10318,7 @@
       "label": "Conception universelle des apprentissages (Bergeron et al., 2011)",
       "operation": "distinguer CUA, adaptation et non-considération ; reconnaître la CUA dans une pratique",
       "weight": 2,
-      "savoir": "Approche qui anticipe les besoins des divers apprenants et intègre au curriculum des stratégies qui rendent l'apprentissage plus accessible, en prévoyant plusieurs chemins d'accès. Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
+      "savoir": "La conception universelle de l’apprentissage consiste à anticiper les besoins des divers apprenants et à intégrer des stratégies efficaces à son curriculum afin de rendre l’apprentissage plus accessible. Elle prévoit plusieurs chemins d'accès. Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
     },
     {
       "id": "CL20",
@@ -10366,7 +10339,7 @@
       "label": "Les 6 fonctions d'un local d'enseignement (Steele, 1973)",
       "operation": "nommer et définir les six fonctions ; distinguer les fonctions voisines ; distinguer fonctions et composantes",
       "weight": 1,
-      "savoir": "Rôles que l'aménagement d'un local doit assurer pour la vie et les apprentissages : sécurité physique et affective, développement intellectuel, socialisation, instrumentation, sentiment d'appartenance et plaisir. Elles examinent ce que le lieu rend possible aux élèves, alors que les six composantes situent l'action enseignante."
+      "savoir": "Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Elles examinent ce que le lieu rend possible aux élèves, alors que les six composantes situent l'action enseignante."
     },
     {
       "id": "CL22",
@@ -10392,9 +10365,9 @@
     {
       "id": "CL25",
       "label": "Les 3 grands types d'espace dans la classe (April et Vayer, 1997)",
-      "operation": "reconnaître un type d'espace ; le distinguer d'une zone de la proxémie",
+      "operation": "nommer les trois types d'espace ; les distinguer des zones de la proxémie",
       "weight": 2,
-      "savoir": "Catégorie d'espace selon son usage : intime pour se retirer, de groupe pour agir avec quelques élèves, collectif pour réunir la classe. La possibilité de bouger doit coexister avec ces usages."
+      "savoir": "3 grands types d’espace dans la classe : intime, de groupe, collectif. Le cours nomme ces trois types sans les décrire. Prévoir les trois permet à chaque élève de trouver le lieu qui convient à l'activité et à son besoin du moment."
     },
     {
       "id": "CL25.1",
@@ -10408,14 +10381,14 @@
       "label": "La proxémie (Moles et Rohmer, 1977)",
       "operation": "définir ; distinguer distance intime et espace intime",
       "weight": 2,
-      "savoir": "Relation entre l'individu et l'espace qui l'entoure, décrite par les distances intime, personnelle, sociale et publique, qui varient avec des facteurs individuels, interpersonnels, situationnels et culturels. « Intime » désigne ici une distance, pas l'espace intime de la classe."
+      "savoir": "Relation entre l’individu et l’espace qui l’entoure, décrite par quatre zones de distance : intime, personnelle, sociale et publique. Ces distances varient selon des facteurs individuels, interpersonnels, situationnels et culturels. « Intime » désigne ici une distance, pas l'espace intime de la classe."
     },
     {
       "id": "CL27",
       "label": "Disposer les places selon l'activité (classe fixe, hors liste)",
       "operation": "choisir ou critiquer une disposition au regard d'une activité",
       "weight": 2,
-      "savoir": "Dans une classe fixe, ou traditionnelle, le mobilier est stable et chaque élève a une place assignée. On choisit la disposition d'après ce que l'on veut faire avec les élèves : ils doivent voir et entendre, l'enseignant circuler et accéder à tous. Chaque disposition a des atouts et des contraintes ; on met en regard l'objectif de l'activité et le plan en vérifiant la circulation ; les plans restent temporaires. Préparer l'espace : tables selon l'objectif, matériel et emplacement, repères, déplacements, puis contrôle par les six fonctions."
+      "savoir": "Classe fixe, ou traditionnelle : Une classe fixe attribue une place à chaque élève, généralement conservée pendant la période ; le plan peut être modifié selon les activités et les besoins. On choisit la disposition d'après ce que l'on veut faire avec les élèves : ils doivent voir et entendre, l'enseignant circuler et accéder à tous. Chaque disposition a des atouts et des contraintes ; on met en regard l'objectif de l'activité et le plan en vérifiant la circulation ; les plans restent temporaires. Préparer l'espace : tables selon l'objectif, matériel et emplacement, repères, déplacements, puis contrôle par les six fonctions."
     },
     {
       "id": "CL27.1",
@@ -10429,7 +10402,7 @@
       "label": "Classe flexible : définition et conditions (Connac, 2022)",
       "operation": "définir ; dire à quelles conditions elle soutient les élèves",
       "weight": 2,
-      "savoir": "Organisation pensée selon une logique pédagogique centrée sur l'élève et son confort, sans modèle prédéfini ; diversité de stations que les élèves choisissent selon l'activité et leurs besoins. Elle n'est pas un déterminant essentiel des apprentissages : pratiques pédagogiques et climat relationnel d'abord ; sa mise en œuvre demande des règles claires, une formation à la coopération et un enseignement explicite de l'usage des assises."
+      "savoir": "Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. La classe flexible offre une diversité de stations que les élèves choisissent selon l'activité et leurs besoins. Elle n'est pas un déterminant essentiel des apprentissages : pratiques pédagogiques et climat relationnel d'abord ; sa mise en œuvre demande des règles claires, une formation à la coopération et un enseignement explicite de l'usage des assises."
     },
     {
       "id": "CL28.1",
@@ -10464,7 +10437,7 @@
       "label": "Gestion du temps (Gaudreau, 2024, hors liste)",
       "operation": "juger si une planification est réaliste ; dire ce qu'elle doit compter en plus des activités",
       "weight": 1,
-      "savoir": "Utilisation efficace du temps disponible conformément aux priorités et aux objectifs des programmes. L'enseignant ne gère pas le temps mais son utilisation : maîtriser le programme, planifier, informer les élèves des durées. Une préparation réaliste compte le fonctionnement réel (accueil, écoute, rangement, transitions, pauses, conflits, élèves qui terminent plus vite) ; le temps des transitions et des relations se planifie autant que celui des activités."
+      "savoir": "Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. L'enseignant ne gère pas le temps mais son utilisation : maîtriser le programme, planifier, informer les élèves des durées. Une préparation réaliste compte le fonctionnement réel (accueil, écoute, rangement, transitions, pauses, conflits, élèves qui terminent plus vite) ; le temps des transitions et des relations se planifie autant que celui des activités."
     },
     {
       "id": "CL32.1",
@@ -10478,14 +10451,14 @@
       "label": "Composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003)",
       "operation": "dans un cas, situer à quel passage le temps se perd et choisir le levier correspondant",
       "weight": 1,
-      "savoir": "Temps alloué (prévu), temps d'enseignement (effectivement consacré à enseigner), temps d'engagement (l'élève travaille dans la tâche), temps d'apprentissage scolaire (part de l'engagement consacrée à une tâche adaptée). Interruptions, transitions, démarrages lents et fins prématurées réduisent le temps d'enseignement ; dérangements et inattention le temps d'engagement ; une tâche inappropriée le temps d'apprentissage. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
+      "savoir": "Temps alloué (T.A.) ; réduit par : interruptions, transitions, départs lents, fins de leçons prématurées, etc. → temps d’enseignement (T.E.), 50 % à 90 % du T.A. ; réduit par : dérangements et inattention → temps d’engagement (T.En.), 45 % à 90 % du T.E. ; réduit par : caractère inapproprié de la tâche pour les élèves → temps d’apprentissage scolaire (T.A.S.), 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
     },
     {
       "id": "CL34",
       "label": "Chronobiologie et chronopsychologie (Revaz, 2003)",
       "operation": "définir la chronobiologie et la chronopsychologie séparément",
       "weight": 2,
-      "savoir": "Chronobiologie : étude de l'organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : étude des variations périodiques des comportements. La disponibilité pour apprendre varie : on planifie selon les rythmes, puis on ajuste à l'observation des élèves."
+      "savoir": "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : Examen des variations périodiques des comportements, comme l’attention, la vigilance et les performances. La disponibilité pour apprendre varie : on planifie selon les rythmes, puis on ajuste à l'observation des élèves."
     },
     {
       "id": "CL35",
@@ -10499,42 +10472,42 @@
       "label": "Les transitions (Gauthier et al., 2003)",
       "operation": "dans un cas, reconnaître une transition qui dérape et ce qui la rend efficace",
       "weight": 1,
-      "savoir": "Moment de passage entre deux activités ou deux temps de la journée, flou et moins structuré ; délais trop longs et changements brusques favorisent la dispersion (comportements inacceptables presque deux fois plus fréquents, Nault, 1994). Une transition gagne à être courte, flexible et facile à discerner : signaux de départ et d'arrêt non équivoques, durée prévue (une chanson pendant laquelle le rangement se termine)."
+      "savoir": "La période entre deux activités. C'est un moment flou et moins structuré ; délais trop longs et changements brusques favorisent la dispersion (comportements inacceptables presque deux fois plus fréquents, Nault, 1994). Une transition gagne à être courte, flexible et facile à discerner : signaux de départ et d'arrêt non équivoques, durée prévue (une chanson pendant laquelle le rangement se termine)."
     },
     {
       "id": "CL37",
       "label": "Les routines (Harper et al., 2017)",
       "operation": "dans un cas, dire ce qu'une routine apporte, pourquoi elle échoue et quelle étape modifier",
       "weight": 1,
-      "savoir": "Suite organisée de consignes pour accomplir une tâche, suivie de façon stable et cohérente ; elle apporte stabilité, cohérence, autonomie et responsabilisation. Efficace si son objectif et son résultat sont clairs, facile à apprendre, devenue automatique (une trentaine de jours) ; en cas d'échec, on examine signal, routine et récompense. Elle s'installe en étapes (présenter, modeler, s'entraîner, maîtriser, bonifier) ou avec la classe (présenter un problème, suggérer, choisir, puis modeler, s'entraîner, bonifier). Le rituel porte en plus une signification."
+      "savoir": "Une routine est une suite de consignes établie pour effectuer une tâche. Suivie de façon stable et cohérente, elle apporte stabilité, cohérence, autonomie et responsabilisation. Efficace si son objectif et son résultat sont clairs, facile à apprendre, devenue automatique (une trentaine de jours) ; en cas d'échec, on examine signal, routine et récompense. Elle s'installe en étapes (présenter, modeler, s'entraîner, maîtriser, bonifier) ou avec la classe (présenter un problème, suggérer, choisir, puis modeler, s'entraîner, bonifier). Le rituel porte en plus une signification."
     },
     {
       "id": "CL38",
       "label": "Modalités de travail : collectif, individuel, groupe (Rey, 2016)",
       "operation": "choisir une modalité selon sa fonction ; reconnaître une condition du travail de groupe qui manque dans un cas",
       "weight": 1,
-      "savoir": "Collectif : toute la classe avec l'enseignant (consignes, mise en commun, institutionnalisation) ; individuel : chacun sans échange (recherche, entraînement) ; groupe : collaborer à une même tâche en petits groupes (confrontation). Chaque modalité a ses points de vigilance. Le groupe fait apprendre par le conflit sociocognitif et demande des conditions (tâche qui est un problème pour tous, travail individuel avant, trois à cinq élèves, rapporteur tournant, habitude). On choisit la modalité selon sa fonction ; chaque changement disperse l'attention et prend du temps."
+      "savoir": "Collectif : Modalité de travail où toute la classe collabore avec le maître. Il sert aux consignes, à la mise en commun, à l'institutionnalisation. Individuel : Modalité de travail où chaque élève accomplit une tâche sans échange avec les autres. Il sert à la recherche, à l'entraînement. Groupe : Modalité de travail où les élèves collaborent à une tâche, par groupes de quatre ou cinq. Il sert à la confrontation. Chaque modalité a ses points de vigilance. Le groupe fait apprendre par le conflit sociocognitif et demande des conditions (tâche qui est un problème pour tous, travail individuel avant, un effectif de trois à cinq élèves jugé satisfaisant, rapporteur tournant, habitude). On choisit la modalité selon sa fonction ; chaque changement disperse l'attention et prend du temps."
     },
     {
       "id": "CL39",
       "label": "La pause active (Dubé ; Chesnais et al., 2023 ; Ruhland et Lang, 2021)",
       "operation": "définir ; dire quand et comment la placer",
       "weight": 2,
-      "savoir": "Brève interruption de l'enseignement pendant laquelle les élèves bougent ; selon le mouvement, elle stimule ou apaise, améliore ensuite l'attention ; à planifier quand les élèves en ont besoin (fatigue, agitation, baisse de concentration), avec un retour clair à l'activité (gymnastique des pouces, combinaison de chiffres au pupitre)."
+      "savoir": "Les pauses actives sont des pauses dynamiques. Les élèves y bougent pendant une brève interruption de l'enseignement ; selon le mouvement, elle stimule ou apaise, améliore ensuite l'attention ; à planifier quand les élèves en ont besoin (fatigue, agitation, baisse de concentration), avec un retour clair à l'activité (gymnastique des pouces, combinaison de chiffres au pupitre)."
     },
     {
       "id": "CL40",
       "label": "La notion de temps chez l'enfant (Droit-Volet, 2001)",
       "operation": "distinguer temps subjectif et conventionnel ; expliquer pourquoi une durée annoncée n'a pas le même sens pour tous",
       "weight": 2,
-      "savoir": "Temps subjectif : temps personnel de l'expérience vécue, concret, affectif, intuitif. Temps conventionnel : temps mesuré, objectif, codifié, pensé avec des repères communs. Jusque vers 4–5 ans l'enfant vit le temps sans le penser ; vers 8 ans il s'approche du temps conventionnel, intégré vers 11 ans : annoncer une durée ne suffit pas à lui donner le même sens pour tous. Deux actions : construire les notions par des situations progressives ; aider à se repérer par des outils médiateurs."
+      "savoir": "Temps subjectif : Concret, personnel, vécu, affectif, intuitif. Temps conventionnel : Mesuré, objectif, codifié, notionnel. Il est pensé avec des repères communs. Jusque vers 4–5 ans l'enfant vit le temps sans le penser ; vers 8 ans il s'approche du temps conventionnel, intégré vers 11 ans : annoncer une durée ne suffit pas à lui donner le même sens pour tous. Deux actions : construire les notions par des situations progressives ; aider à se repérer par des outils médiateurs."
     },
     {
       "id": "CL41",
       "label": "Les médiateurs externes (Bodrova et Leong, 2012)",
       "operation": "définir ; dire à quelle condition un médiateur aide",
       "weight": 2,
-      "savoir": "Support extérieur qui soutient temporairement la mémorisation et l'action de l'élève (objet, dessin, liste, chanson, minuteur, sablier, grille de planification). Un outil ne devient utile que si l'élève apprend à s'en servir (enseignement explicite) ; risque d'une logique de consommation : une case cochée ne renseigne pas à elle seule sur l'apprentissage."
+      "savoir": "Ce qu’on peut utiliser pour soutenir temporairement la mémorisation et l’action des élèves : des objets, des stylos, des pincettes, des bracelets ; des dessins, des listes écrites, des symboles, des photos ; des chansons, des comptines, une minuterie, un sablier ; des grilles de planification de travail… Un outil ne devient utile que si l'élève apprend à s'en servir (enseignement explicite) ; risque d'une logique de consommation : une case cochée ne renseigne pas à elle seule sur l'apprentissage."
     },
     {
       "id": "CL41.1",
@@ -10548,28 +10521,28 @@
       "label": "Les fonctions de la loi (Maheu, 2018)",
       "operation": "nommer les trois fonctions ; reconnaître celle qu'une règle remplit",
       "weight": 2,
-      "savoir": "Rôle du cadre dans la vie de l'individu et du collectif : social (organiser le groupe et sécuriser), psychologique (aider l'enfant à se séparer de la fusion avec l'adulte), politique (instaurer le cadre d'une société et protéger de la loi du plus fort). L'enfant a des libertés et le droit d'être protégé ; l'adulte garantit les deux."
+      "savoir": "Rôle que joue la loi pour l’enfant et pour le groupe : fonction sociale (sécurité, répartition des responsabilités et des statuts), psychologique (aider l’enfant à se séparer de la fusion avec les adultes qui s’occupent de lui) et politique (instaurer le cadre et les valeurs d’une société, protéger de la loi du plus fort). L'enfant a des libertés et le droit d'être protégé ; l'adulte garantit les deux."
     },
     {
       "id": "CL43",
       "label": "Les 3 objectifs de l'établissement d'un cadre (Blin et Gallais, 2001)",
       "operation": "nommer les trois objectifs ; les distinguer des fonctions de la loi ; lire une règle avec eux",
       "weight": 2,
-      "savoir": "Sécuriser pour apprendre, structurer par la maîtrise intellectuelle et sociale de règles, socialiser par l'intériorisation de règles et de valeurs. Les fonctions de la loi disent ce que la loi apporte à une société et à ses membres ; les objectifs disent ce que l'école cherche à obtenir en établissant un cadre."
+      "savoir": "Mise en place d’un cadre visant trois objectifs : sécuriser pour apprendre, structurer par la maîtrise intellectuelle et sociale de règles, socialiser par l’intériorisation de règles et de valeurs pour la vie collective. Les fonctions de la loi disent ce que la loi apporte à une société et à ses membres ; les objectifs disent ce que l'école cherche à obtenir en établissant un cadre."
     },
     {
       "id": "CL44",
       "label": "Le cadre stable (Robbes, 2022)",
       "operation": "définir ; reconnaître un cadre stable face à un cadre rigide ou fluctuant",
       "weight": 2,
-      "savoir": "Cadre éducatif suffisamment contenant et fiable : constant dans l'exigence, rigoureux sans être rigide, à la fois ferme et souple ; on apprend à le poser et à le tenir en analysant ses gestes et en travaillant son propre rapport au cadre et à l'autorité."
+      "savoir": "Cadre éducatif suffisamment contenant et fiable : constant dans l’exigence, rigoureux sans être rigide, à la fois ferme et souple ; l’enseignant apprend à le poser et à le tenir en analysant ses gestes professionnels et en travaillant son propre rapport au cadre et à l’autorité."
     },
     {
       "id": "CL45",
       "label": "De l'hétéronomie à l'autonomie, de l'égocentrisme à la décentration (hors liste)",
       "operation": "dans un cas, reconnaître une obéissance pour l'adulte ou une règle comprise pour elle-même ; dire ce que fait l'adulte pour accompagner",
       "weight": 2,
-      "savoir": "Hétéronomie : dépendance à l'autorité de l'adulte pour respecter la règle ; autonomie : perception de la légitimité de la règle pour elle-même. Égocentrisme : absence de distinction entre son point de vue et celui d'autrui ; décentration : capacité à se mettre à la place d'autrui. La progression demande l'accompagnement de l'adulte ; la manière dont il pose des limites peut aider la socialisation ou la freiner. Les âges de 6–7 ans et 10–11 ans sont des repères de ces deux déplacements."
+      "savoir": "Hétéronomie : Rapport à la règle dans lequel l’enfant dépend de l’autorité de l’adulte : il respecte la règle pour faire plaisir à l’adulte. Autonomie : Rapport à la règle dans lequel l’enfant perçoit la légitimité de la règle pour elle-même. Égocentrisme : Absence de distinction entre son propre point de vue et celui d’autrui. Décentration : Capacité à prendre de la distance, à se mettre à la place d’autrui et à comprendre son point de vue. La progression demande l'accompagnement de l'adulte ; la manière dont il pose des limites peut aider la socialisation ou la freiner. Les âges de 6–7 ans et 10–11 ans sont des repères de ces deux déplacements."
     },
     {
       "id": "CL45.1",
@@ -10590,14 +10563,14 @@
       "label": "Les types d'actions de l'enseignant·e (Moner, 2010)",
       "operation": "dans un cas, reconnaître la manière dont une règle est présentée et prévoir son effet ; distinguer négociation et masquage",
       "weight": 1,
-      "savoir": "Quatre manières de présenter une règle : imposition (sans motif explicité ; résistances et refus, utile transitoirement face à un rejet ouvert) ; argumentation (justifie la règle par ses buts et motifs ; engagement) ; négociation (accueille réellement les propositions des élèves ; initiatives autonomes) ; masquage (règle déjà fixée présentée comme une négociation, questions resserrées). L'intériorisation dépend du sens que l'élève attribue à la règle ; faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
+      "savoir": "Quatre manières de présenter une règle. Imposition : Présentation d’une règle sans en expliciter le motif ; elle peut s’accompagner d’une menace. Elle est associée à des résistances et des refus, et peut convenir transitoirement face à un rejet ouvert de la règle. Argumentation : Justification d’une règle par l’énoncé explicite de ses motifs, en rapportant l’action prescrite à des buts et à des raisons. Elle est souvent associée à l'engagement. Négociation : Négocier consiste à « ne pas tout dire aux élèves », à les laisser tâtonner pour qu’ils énoncent eux-mêmes la règle. Elle accueille réellement les propositions des élèves et est souvent liée à des initiatives autonomes. Masquage (simulacre de négociation) : Questionnement qui se resserre sur la réponse attendue par le professeur : la règle est d’abord masquée, puis prescrite, et les élèves doivent la découvrir. L'intériorisation dépend du sens que l'élève attribue à la règle ; faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
     },
     {
       "id": "CL47",
       "label": "Les repères clairs (Guérin, 2023)",
       "operation": "dans un cas, juger si les règles sont connues, hiérarchisées et appliquées avec constance",
       "weight": 1,
-      "savoir": "Indication compréhensible de ce qui est attendu et des limites : l'adulte fait connaître les règles, explique leur sens, les hiérarchise et les fait respecter. Connaître une règle est la première condition pour la respecter ; une règle enfreinte sans conséquence fait perdre confiance dans l'adulte ; les règles s'appliquent avec constance, sans fluctuer selon l'humeur ; trop de règles tuent les règles ; hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent si elles sont justes, respectueuses des besoins et capacités, et si l'adulte réagit aux infractions."
+      "savoir": "Repères que les adultes donnent, en respectant le cadre donné par la loi fixant ce qui est autorisé et interdit, et qui aident à se situer, grandir, apprendre et se maîtriser. Autour de ces repères, quatre gestes reviennent à l'adulte : faire connaître les règles, expliquer leur sens, les hiérarchiser et les faire respecter. Connaître une règle est la première condition pour la respecter ; une règle enfreinte sans conséquence fait perdre confiance dans l'adulte ; les règles s'appliquent avec constance, sans fluctuer selon l'humeur ; trop de règles tuent les règles ; hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent si elles sont justes, respectueuses des besoins et capacités, et si l'adulte réagit aux infractions."
     },
     {
       "id": "CL47.1",
@@ -10611,7 +10584,7 @@
       "label": "Autorité éducative : potestas et auctoritas (Guérin)",
       "operation": "reconnaître une posture d'autorité éducative face à l'autoritarisme et à la permissivité",
       "weight": 2,
-      "savoir": "Potestas : pouvoir attaché au statut ; auctoritas : ascendant, influence et autorité personnelle. L'autorité éducative associe les deux : un pouvoir du statut intermédiaire, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et la permissivité (peu de l'un et de l'autre). Exemple : arrêter l'élève qui court en vertu de sa fonction et lui expliquer le danger."
+      "savoir": "Potestas : Pouvoir que donne le statut, par exemple celui de l’enseignant. Auctoritas : Ascendant, influence, autorité personnelle. L'autorité éducative associe les deux : un pouvoir du statut intermédiaire, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et la permissivité (peu de l'un et de l'autre). Exemple : arrêter l'élève qui court en vertu de sa fonction et lui expliquer le danger."
     },
     {
       "id": "CL49",
@@ -10646,7 +10619,7 @@
       "label": "Niveaux emboîtés des règles ; charte et règlement",
       "operation": "distinguer charte et règlement ; situer une règle dans son niveau",
       "weight": 2,
-      "savoir": "Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant), canton (LEO, RLEO, PER), établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat). Charte : bref écrit de ce qui est important pour un groupe à un moment donné ; règlement : ensemble de règles concrètes définissant droits et devoirs."
+      "savoir": "Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant), canton (LEO, RLEO, PER), établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat). Charte : Petit écrit qui résume ce qui est important pour un groupe à un moment donné. Règlement : Ensemble de règles concrètes qui précisent les comportements attendus dans des situations précises et définissent des droits et des devoirs."
     },
     {
       "id": "CL54",
@@ -10660,7 +10633,7 @@
       "label": "Enseignement explicite des comportements attendus",
       "operation": "dans un cas, distinguer enseigner un comportement et l'afficher ; reconnaître les trois temps de l'enseignement explicite",
       "weight": 1,
-      "savoir": "Enseignement des conduites précises attendues dans les situations quotidiennes : l'enseignant les montre (modelage), accompagne les essais (pratique guidée), puis les élèves les pratiquent sans aide (pratique autonome). Établir des attentes claires part de quelques valeurs traduites en comportements précis (matrice valeurs, situations, conduites) ; les comportements sont enseignés, repérés et renforcés. Cet enseignement fait partie de cinq axes préventifs (Bissonnette et Gauthier, 2017). Afficher une règle ne suffit pas à la faire apprendre."
+      "savoir": "L’enseignement explicite des comportements attendus consiste à montrer la conduite demandée, puis à la faire pratiquer avec aide et enfin de manière autonome. Il porte sur les conduites précises attendues dans les situations quotidiennes (modelage, pratique guidée, pratique autonome). Établir des attentes claires part de quelques valeurs traduites en comportements précis (matrice valeurs, situations, conduites) ; les comportements sont enseignés, repérés et renforcés. Cet enseignement fait partie de cinq axes préventifs (Bissonnette et Gauthier, 2017). Afficher une règle ne suffit pas à la faire apprendre."
     },
     {
       "id": "CL56",
@@ -10693,7 +10666,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
-    "version": "v03"
+    "version": "v04"
   },
-  "bankRevision": "faf1630987ec65a8"
+  "bankRevision": "ef4a56d70c1668fb"
 }
