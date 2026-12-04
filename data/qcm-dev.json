@@ -8849,7 +8849,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N18"
+          "notionId": "N18",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q13",
@@ -8880,7 +8883,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q2",
@@ -8911,7 +8917,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q3",
@@ -8942,7 +8951,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q4",
@@ -8973,7 +8985,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q5",
@@ -9004,11 +9019,14 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q6",
-          "prompt": "Un enfant réussit une tâche et entend : « Tu es la meilleure ». Quelle émotion cette parole oriente-t-elle plutôt ?",
+          "prompt": "Une enfant réussit une tâche et entend : « Tu es la meilleure ». Quelle émotion cette parole oriente-t-elle plutôt ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -9066,7 +9084,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q8",
@@ -9097,7 +9118,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q9",
@@ -9128,7 +9152,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q10",
@@ -9159,7 +9186,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q11",
@@ -9190,7 +9220,10 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19"
+          "notionId": "N19",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         },
         {
           "id": "Q12",
@@ -9221,10 +9254,13 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N19b"
+          "notionId": "N19b",
+          "compatibleRevisions": [
+            "da67fd5296af3791"
+          ]
         }
       ],
-      "qcmRevision": "da67fd5296af3791"
+      "qcmRevision": "528139dbaf2cfb7d"
     },
     {
       "id": "DEV-B-F14",
@@ -11610,5 +11646,5 @@
       "qcmRevision": "b1e7ac31240f94ad"
     }
   ],
-  "bankRevision": "43119049612d6933"
+  "bankRevision": "dbd3235e71a46f2a"
 }
