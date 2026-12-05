@@ -19306,9 +19306,9 @@
     {
       "id": "T2",
       "label": "Concepts généraux de didactique, genres",
-      "operation": "définir, attribuer un énoncé à un pôle, définir le genre didactisé",
+      "operation": "définir",
       "weight": 1,
-      "savoir": "Concepts généraux : triangle didactique ▲, transposition, genre social / littéraire / didactisé"
+      "savoir": "Concepts généraux : triangle didactique ▲, transposition"
     },
     {
       "id": "T3",
@@ -19327,7 +19327,7 @@
     {
       "id": "T5",
       "label": "Médiation didactique pour différencier",
-      "operation": "définir la théâtralisation, reconnaître une différenciation par les tâches",
+      "operation": "reconnaître une différenciation par les tâches",
       "weight": 2,
       "savoir": "Médiation didactique pour différencier : théâtralisation, répartition des tâches, marionnettes"
     },
@@ -19358,6 +19358,13 @@
       "operation": "définir, distinguer ZPD et étayage, reconnaître dans une scène",
       "weight": 1,
       "savoir": "Rôle de l'adulte : ZPD, étayage, format d'interaction"
+    },
+    {
+      "id": "L3.1",
+      "label": "Ce qui favorise le développement du langage (lecture 02)",
+      "operation": "dire ce qui favorise le développement du langage, d'après la lecture",
+      "weight": 2,
+      "savoir": "Ce qui favorise le développement du langage des enfants, selon Abdelilah-Bauer (2015, ch. 1)"
     },
     {
       "id": "L4",
@@ -19391,7 +19398,7 @@
       "id": "L6b",
       "label": "Repères avant les explosions",
       "operation": "situer un comportement dans le développement",
-      "weight": 3,
+      "weight": null,
       "savoir": "Repères avant les explosions : babil, premiers mots"
     },
     {
@@ -19406,13 +19413,13 @@
       "label": "Systèmes temporels de Boisseau : idée et lecture d'un énoncé",
       "operation": "dire à quoi servent les systèmes, repérer le repère temporel d'un énoncé",
       "weight": 1,
-      "savoir": "À quoi servent les systèmes à trois temps (situer les évènements autour d'un temps de référence) et comment les lire dans un énoncé d'enfant"
+      "savoir": "À quoi servent les systèmes à trois temps (situer les évènements) et comment les lire dans un énoncé d'enfant"
     },
     {
       "id": "L7.2",
       "label": "Relations temporelles fines à l'intérieur d'un système",
       "operation": "situer une forme verbale par rapport au repère d'un système",
-      "weight": 2,
+      "weight": null,
       "savoir": "Antériorité, postériorité et simultanéité relatives au temps de référence d'un système"
     },
     {
@@ -19448,7 +19455,7 @@
       "label": "Première étape de l'allophone : la langue 1",
       "operation": "reconnaître l'étape « langue 1 »",
       "weight": 1,
-      "savoir": "Un élève allophone qui arrive parle d'abord sa langue 1, comme si elle suffisait pour communiquer"
+      "savoir": "Un élève allophone qui arrive parle d'abord sa langue 1"
     },
     {
       "id": "O1",
@@ -19467,7 +19474,7 @@
     {
       "id": "O3",
       "label": "Oral domaine disciplinaire, rapport à l'oral, régulation",
-      "operation": "définir rapport à l'oral et régulation émotionnelle ; les huit dimensions sont seulement nommées",
+      "operation": "expliquer en quoi l'oral est un domaine disciplinaire, y situer « parler – dire », dire son rôle dans la lecture et l'écriture",
       "weight": 2,
       "savoir": "Oral comme domaine disciplinaire : missions conjointes, rapport à l'oral, régulation émotionnelle ▲"
     },
@@ -19607,9 +19614,16 @@
     {
       "id": "A5",
       "label": "Caractéristiques des récits oraux",
-      "operation": "nommer, classer une observation dans une composante, situer un passage dans le schéma, distinguer schéma et modèle",
+      "operation": "nommer, classer une observation dans une composante, situer un passage dans le schéma",
       "weight": 1,
       "savoir": "Caractéristiques des récits oraux : quatre traits, raconter / relater, six composantes, schéma narratif (Larivaille), modèle didactique"
+    },
+    {
+      "id": "A6",
+      "label": "Genres textuels : social, littéraire, didactisé",
+      "operation": "définir, classer le genre d'un parcours MER comme social ou littéraire, dire ce que devient un genre didactisé",
+      "weight": 1,
+      "savoir": "Genre textuel (contenus, structure, textualisation) ; genre social, genre littéraire, genre didactisé"
     },
     {
       "id": "P1",
@@ -19633,6 +19647,13 @@
       "savoir": "Analyser des dispositifs : types d'oraux, activités ritualisées, cartes à raconter, conte de randonnée, théâtre et marionnettes, scripts, conseil de classe"
     },
     {
+      "id": "P3.1",
+      "label": "Cartes à raconter : des aides à la production de récits (lecture 04)",
+      "operation": "dire en quoi les cartes aident à produire un récit",
+      "weight": 2,
+      "savoir": "En quoi les cartes à raconter aident les jeunes élèves à produire des récits (Frossard, Panchout-Dubois et Gagnon, 2017)"
+    },
+    {
       "id": "P4",
       "label": "Analyser des interactions",
       "operation": "relier aide de l'adulte et productions ; voir T4, O6, L9",
@@ -19649,7 +19670,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
-    "version": "v15"
+    "version": "v17"
   },
-  "bankRevision": "be9dd6ec6c50"
+  "bankRevision": "cc1853834cfd"
 }

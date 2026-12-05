@@ -633,7 +633,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N01",
-          "attenteId": "CL10"
+          "attenteId": "CL13"
         },
         {
           "id": "Q2",
@@ -665,7 +665,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N02",
-          "attenteId": "CL17",
+          "attenteId": "CL18",
           "compatibleRevisions": [
             "33fd08377abac1c7"
           ]
@@ -1222,7 +1222,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         },
         {
           "id": "Q3",
@@ -1254,7 +1254,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         },
         {
           "id": "Q4",
@@ -1286,7 +1286,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         },
         {
           "id": "Q5",
@@ -1318,7 +1318,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         },
         {
           "id": "Q6",
@@ -1350,7 +1350,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         }
       ],
       "qcmRevision": "b93d93161aecac64"
@@ -1413,7 +1413,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N15",
-          "attenteId": "CL13.2"
+          "attenteId": "CL13"
         },
         {
           "id": "Q2",
@@ -1445,7 +1445,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N15",
-          "attenteId": "CL13.2"
+          "attenteId": "CL13"
         }
       ],
       "qcmRevision": "9ceab51849a2c2d7"
@@ -1508,7 +1508,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N17",
-          "attenteId": "CL15"
+          "attenteId": "CL50"
         },
         {
           "id": "Q3",
@@ -1606,7 +1606,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N14",
-          "attenteId": "CL13.1"
+          "attenteId": "CL13"
         },
         {
           "id": "Q3",
@@ -1638,7 +1638,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N14",
-          "attenteId": "CL13.1",
+          "attenteId": "CL13",
           "compatibleRevisions": [
             "316b02ecc9eafd6a"
           ]
@@ -1909,7 +1909,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N13",
-          "attenteId": "CL13.1"
+          "attenteId": "CL13"
         }
       ],
       "qcmRevision": "d63d40a9afeacb40"
@@ -1968,7 +1968,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14"
+          "attenteId": "CL13"
         }
       ],
       "qcmRevision": "3bb7811b1720cf66"
@@ -2814,7 +2814,7 @@
           "level": "approfondissement",
           "sansChoix": false,
           "notionId": "S1-N30",
-          "attenteId": "CL18.1"
+          "attenteId": "CL18"
         }
       ],
       "qcmRevision": "1ef5eb3e9fd0ba0e"
@@ -2948,7 +2948,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N16",
-          "attenteId": "CL14",
+          "attenteId": "CL13",
           "compatibleRevisions": [
             "1e07df0702732a07"
           ]
@@ -3042,7 +3042,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N301",
-          "attenteId": "CL01"
+          "attenteId": "CL58"
         }
       ],
       "qcmRevision": "2a46e57112692e3a"
@@ -3101,7 +3101,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N302",
-          "attenteId": "CL02"
+          "attenteId": "CL58"
         },
         {
           "id": "Q2",
@@ -3133,7 +3133,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N302",
-          "attenteId": "CL02"
+          "attenteId": "CL58"
         },
         {
           "id": "Q3",
@@ -3165,7 +3165,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N302",
-          "attenteId": "CL02"
+          "attenteId": "CL58"
         }
       ],
       "qcmRevision": "9468a0bb5209f801"
@@ -3224,7 +3224,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N303",
-          "attenteId": "CL03"
+          "attenteId": "CL58"
         },
         {
           "id": "Q2",
@@ -3256,7 +3256,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N303",
-          "attenteId": "CL03"
+          "attenteId": "CL58"
         }
       ],
       "qcmRevision": "1efc1579c3c5f5ed"
@@ -3955,7 +3955,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22",
+          "attenteId": "CL21",
           "compatibleRevisions": [
             "7cd693d0df567ec4"
           ]
@@ -3990,7 +3990,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22"
+          "attenteId": "CL21"
         }
       ],
       "qcmRevision": "7ecf7e7c333d58de"
@@ -4108,7 +4108,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22"
+          "attenteId": "CL21"
         },
         {
           "id": "Q3",
@@ -4140,7 +4140,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22",
+          "attenteId": "CL21",
           "compatibleRevisions": [
             "13da4a8608b5f0a2"
           ]
@@ -4175,7 +4175,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22",
+          "attenteId": "CL21",
           "compatibleRevisions": [
             "13da4a8608b5f0a2"
           ]
@@ -4476,7 +4476,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N315",
-          "attenteId": "CL22",
+          "attenteId": "CL21",
           "compatibleRevisions": [
             "d6c6e8c1ea15371e"
           ]
@@ -4597,7 +4597,7 @@
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N324",
-          "attenteId": "CL28.1"
+          "attenteId": "CL28"
         }
       ],
       "qcmRevision": "70a3b64ee8a90026"
@@ -4656,7 +4656,7 @@
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N327",
-          "attenteId": "CL31"
+          "attenteId": "CL21"
         }
       ],
       "qcmRevision": "e1c8451d2838591b"
@@ -5722,7 +5722,7 @@
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N513",
-          "attenteId": "CL41.1"
+          "attenteId": "CL41"
         }
       ],
       "qcmRevision": "1673fae0d6091e99"
@@ -5785,7 +5785,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N502",
-          "attenteId": "CL32.1"
+          "attenteId": "CL32"
         }
       ],
       "qcmRevision": "81afea5b6a131cd1"
@@ -5911,7 +5911,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N505",
-          "attenteId": "CL35"
+          "attenteId": "CL34"
         }
       ],
       "qcmRevision": "ebf7c9862a03a47a"
@@ -6226,7 +6226,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N405",
-          "attenteId": "CL45.2"
+          "attenteId": "CL45"
         }
       ],
       "qcmRevision": "f4effb38fbc1e17d"
@@ -6648,7 +6648,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N408",
-          "attenteId": "CL47.1"
+          "attenteId": "CL47"
         },
         {
           "id": "Q2",
@@ -6680,7 +6680,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N408",
-          "attenteId": "CL47.1"
+          "attenteId": "CL47"
         }
       ],
       "qcmRevision": "519fdc42e9bb7850"
@@ -6743,7 +6743,7 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "N409",
-          "attenteId": "CL48"
+          "attenteId": "CL47"
         }
       ],
       "qcmRevision": "88e0fcbf043bf440"
@@ -6806,7 +6806,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N410",
-          "attenteId": "CL49"
+          "attenteId": "CL51"
         },
         {
           "id": "Q2",
@@ -6838,7 +6838,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N410",
-          "attenteId": "CL49"
+          "attenteId": "CL51"
         },
         {
           "id": "Q3",
@@ -6870,7 +6870,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N410",
-          "attenteId": "CL49"
+          "attenteId": "CL51"
         }
       ],
       "qcmRevision": "0ec8c1a16a348a76"
@@ -7314,7 +7314,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N414",
-          "attenteId": "CL53"
+          "attenteId": "CL50"
         }
       ],
       "qcmRevision": "be169e01423c9933"
@@ -7377,7 +7377,7 @@
           "level": "approfondissement",
           "sansChoix": false,
           "notionId": "N415",
-          "attenteId": "CL54"
+          "attenteId": "CL52"
         }
       ],
       "qcmRevision": "948a610dbbfc0fe6"
@@ -7894,7 +7894,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N35",
-          "attenteId": "CL20.1",
+          "attenteId": "CL20",
           "compatibleRevisions": [
             "f015e99507dc76e2"
           ]
@@ -7929,7 +7929,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N35",
-          "attenteId": "CL20.1"
+          "attenteId": "CL20"
         }
       ],
       "qcmRevision": "afc959f8896f51cf"
@@ -8058,7 +8058,7 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "N303",
-          "attenteId": "CL03"
+          "attenteId": "CL58"
         },
         {
           "id": "Q2",
@@ -8090,7 +8090,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N303",
-          "attenteId": "CL03"
+          "attenteId": "CL58"
         },
         {
           "id": "Q3",
@@ -8414,7 +8414,7 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N316",
-          "attenteId": "CL23"
+          "attenteId": "CL16"
         }
       ],
       "qcmRevision": "d2682aabc9bab7db"
@@ -8532,7 +8532,7 @@
           "level": "approfondissement",
           "sansChoix": false,
           "notionId": "N322",
-          "attenteId": "CL27.1"
+          "attenteId": "CL27"
         }
       ],
       "qcmRevision": "aa4f5e55a4c05c24"
@@ -8650,7 +8650,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22",
+          "attenteId": "CL21",
           "compatibleRevisions": [
             "f620575a445f21d0"
           ]
@@ -8771,7 +8771,7 @@
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N319",
-          "attenteId": "CL25.1"
+          "attenteId": "CL25"
         }
       ],
       "qcmRevision": "d1158ffd43d0efea"
@@ -8830,7 +8830,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N314",
-          "attenteId": "CL22"
+          "attenteId": "CL21"
         }
       ],
       "qcmRevision": "341089c0146b738e"
@@ -8889,7 +8889,7 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N314",
-          "attenteId": "CL22"
+          "attenteId": "CL21"
         }
       ],
       "qcmRevision": "378451bf858451ce"
@@ -10156,166 +10156,173 @@
       "id": "CL01",
       "label": "Ce que l'épreuve évalue (critères du document-cadre)",
       "operation": "savoir ce qu'une réponse d'examen doit contenir : les pratiques efficaces autant que les problématiques, un apport nommé, une alternative et ses effets",
-      "weight": 2,
+      "weight": null,
       "savoir": "L'épreuve évalue quatre critères : analyser des pratiques efficaces et problématiques (identifier les données pertinentes) ; se référer aux connaissances du module (liens explicites avec cours, séminaires et lectures obligatoires) ; proposer des alternatives concrètes, précises, argumentées, avec l'identification de leurs effets ; communiquer par écrit (ne peut pas faire échouer seul). La compétence clé n° 6 relie les choix d'organisation aux apprentissages et à la vie collective."
     },
     {
       "id": "CL02",
       "label": "Grille d'analyse en quatre étapes (provisoire)",
       "operation": "appliquer la démarche à un cas : savoir à quoi sert chaque étape et ce qu'elle apporte à la suivante ; repérer l'étape qui manque dans une analyse",
-      "weight": 1,
+      "weight": null,
       "savoir": "Quatre étapes : 1. relever les pratiques problématiques (et ce qui fonctionne), avec les faits et leurs conséquences ; 2. analyser avec des concepts théoriques (l'apport qui explique, son auteur) ; 3. proposer des pistes d'action ; 4. anticiper les effets positifs et négatifs. La démarche va du constat aux effets de l'action ; elle est provisoire (la démarche officielle est annoncée pour la séance 6)."
     },
     {
       "id": "CL03",
       "label": "Relever : faits pertinents, données et hypothèses, pratiques efficaces",
       "operation": "dans un cas, distinguer un fait d'une explication ou d'une hypothèse ; reconnaître une pratique efficace à conserver",
-      "weight": 1,
+      "weight": null,
       "savoir": "Relever, c'est citer les faits pertinents et leurs conséquences observées, repérer aussi ce qui fonctionne et distinguer une donnée d'une hypothèse sur sa cause : ce que le cas dit s'affirme ; ce qu'il ne dit pas se formule comme une question ou un « si » (« La leçon a débordé » constate ; « la durée ne comptait pas les transitions » explique)."
     },
     {
       "id": "CL04",
-      "label": "Analyser : expliquer le mécanisme par un apport nommé",
+      "label": "Mobiliser un apport théorique",
       "operation": "choisir, parmi plusieurs phrases d'analyse, celle qui explique le mécanisme avec un apport (et non celle qui étiquette, juge ou paraphrase)",
       "weight": 1,
-      "savoir": "Analyser, c'est expliquer le lien entre le fait et le problème avec l'apport qui l'explique, pas seulement qui le nomme, en nommant l'apport et son auteur ; on explique le mécanisme qui aide ou gêne l'apprentissage au lieu de qualifier globalement l'enseignant."
+      "savoir": "Mobiliser un apport, c'est nommer le concept et son auteur·e, redire en une ou deux phrases ce qu'il dit et montrer ce qu'il explique de l'effet de la pratique sur les élèves. L'apport vient du module ; on ne cite pas deux fois le même auteur ni le même concept."
     },
     {
       "id": "CL05",
-      "label": "Proposer une alternative concrète, reliée au problème",
+      "label": "La piste d'action : alternative ou régulation",
       "operation": "choisir, pour un problème analysé, l'alternative qui est concrète, reliée à l'analyse et qui garde ce qui fonctionne",
       "weight": 1,
-      "savoir": "Une piste d'action dit ce que fait l'enseignant, avec quels élèves, à quel moment et avec quel support ; elle est reliée au problème et à l'apprentissage à préserver, réalisable, et conserve les pratiques efficaces."
+      "savoir": "Piste d’action : Proposition d’action professionnelle en réponse à la pratique problématique : une alternative, à la place de la pratique, ou une régulation, à la suite de la pratique. Elle est concrète, précise et réaliste, répond à la pratique analysée et se justifie par un apport nommé avec son auteur·e."
+    },
+    {
+      "id": "CL05.1",
+      "label": "Piste d'action : alternative ou régulation",
+      "operation": "distinguer une alternative d'une régulation et proposer l'une ou l'autre selon le moment",
+      "weight": null,
+      "savoir": "La piste d'action est une proposition d'action professionnelle en réponse à la pratique problématique : une alternative (à la place de la pratique) ou une régulation (à la suite de la pratique). Exemple du cours 06 : une enseignante se fâche et punit trois élèves qui parlent sans leur avoir fait de rappel ; l'alternative aurait été de prévenir, de faire un rappel et de graduer ; la régulation consiste, après coup, à afficher un panneau qui dit quand on parle, quand on chuchote et quand arrive la sanction."
     },
     {
       "id": "CL06",
-      "label": "Anticiper les effets positifs et négatifs de l'action",
+      "label": "Avantage et inconvénient de la piste d'action",
       "operation": "pour une alternative donnée, choisir l'observation qui permet de juger son effet, ou reconnaître son coût",
       "weight": 1,
       "savoir": "Anticiper, c'est dire ce qu'on cherche à améliorer, quel coût ou risque l'action entraîne et ce qu'on observera pour décider si elle convient."
     },
     {
       "id": "CL07",
-      "label": "Choisir l'apport selon la nature du fait",
+      "label": "Choisir l'apport qui convient au fait",
       "operation": "devant un fait de cas, désigner l'apport du module qui l'explique d'abord",
       "weight": 1,
-      "savoir": "Le choix de l'apport suit la nature du fait : un aménagement appelle les fonctions du local, une durée qui ne tient pas les composantes du temps scolaire, un passage d'activité les transitions, une règle affichée les catégories et les pistes de rédaction (« L'essentiel », question 5). Rapprochements proposés par le bloc (tableau 3) : des événements simultanés ou publics appellent les caractéristiques de la complexité, un élève en retrait les besoins psychologiques, une consigne que certains ne suivent pas la CUA, l'arrivée des élèves l'accueil, un geste répété les routines, la façon de faire travailler les modalités de travail, la présentation d'une règle les types d'actions de Moner."
+      "savoir": "Le thème du fait (espace et matériel, temps, règles de vie, réaction aux écarts de conduite) indique où chercher l'apport sur la feuille. On choisit celui dont le contenu explique le fait et on dit en une phrase ce qu'il explique ici."
     },
     {
       "id": "CL08",
       "label": "Relier un apport à une lecture",
-      "operation": "—",
+      "operation": "relier un fait du cas à une lecture obligatoire et redire la pensée de l'auteur·e",
       "weight": null,
-      "savoir": "Le tableau du bloc rapproche chaque lecture obligatoire ou facultative des apports qu'elle éclaire (par exemple Marsollier : relation pédagogique et besoins ; Rey : modalités ; Harper : routines ; Gaudreau 2024, espace : ressources à ajuster, stresseurs, coin en retrait, disposition, classe flexible)."
+      "savoir": "Le critère 2 de l'épreuve demande des liens explicites avec les contenus du cours, du séminaire et les lectures obligatoires. Pour mobiliser une lecture, on redit avec ses propres mots, en une ou deux phrases, ce que dit l'auteur·e, et on montre le lien avec la pratique analysée ou la piste proposée. Les lectures facultatives ne sont pas nécessaires pour l'examen."
     },
     {
       "id": "CL09",
       "label": "Roue des couleurs et élève mystère (fonction)",
       "operation": "reconnaître ce qu'un dispositif fait travailler (rendre visibles ou faire pratiquer les comportements attendus par toute la classe)",
-      "weight": 3,
+      "weight": null,
       "savoir": "Deux alternatives proposées au séminaire 04 : la roue des couleurs, repère visuel qui montre à toute la classe les comportements attendus selon le moment ; l'élève mystère, défi lancé à toute la classe sur un comportement attendu, dont l'élève désigné n'est connu qu'à la fin."
     },
     {
       "id": "CL10",
       "label": "Gestion de classe (définition)",
       "operation": "définir ; dire pourquoi la gestion de classe dépasse la discipline",
-      "weight": 2,
+      "weight": null,
       "savoir": "L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences (Gaudreau, 2024). Elle va bien au-delà de la gestion des écarts de conduite, qui n'en sont qu'une partie."
     },
     {
       "id": "CL10.1",
       "label": "Définition de Doyle (1999)",
       "operation": "reconnaître la définition de Doyle comme un éclairage de la même notion",
-      "weight": 3,
+      "weight": null,
       "savoir": "Pour Doyle, la gestion de classe réunit les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage ; elle éclaire la définition commune de Gaudreau."
     },
     {
       "id": "CL11",
-      "label": "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003)",
+      "label": "Les caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003)",
       "operation": "expliquer les contraintes d'une situation : reconnaître la caractéristique en jeu dans un fait ; distinguer les caractéristiques voisines",
-      "weight": 1,
+      "weight": 2,
       "savoir": "Six propriétés de la vie de classe : multiplicité des événements, des activités et des personnes ; simultanéité de ce qui arrive ; immédiateté des réponses nécessaires ; imprévisibilité du déroulement ; caractère public des événements ; inscription dans une histoire commune. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence, et pourquoi il faut établir dès les premières semaines un fonctionnement cohérent, puis le rappeler et l'ajuster."
     },
     {
       "id": "CL12",
       "label": "Dimensions préactive, interactive et postactive (hors liste)",
       "operation": "situer un geste professionnel avant, pendant ou après",
-      "weight": 3,
+      "weight": null,
       "savoir": "Trois moments reliés de l'acte d'enseignement : avant (réflexion et décision), pendant (réflexion et intervention), après (évaluation et ajustement) ; le bilan nourrit les décisions suivantes."
     },
     {
       "id": "CL13",
-      "label": "Modèle des 6 composantes de la gestion de classe (Gaudreau, 2016 ; 2024)",
+      "label": "Les 6 composantes de la gestion de classe (Gaudreau, 2016 ; 2024)",
       "operation": "nommer les six composantes et dire ce que l'enseignant fait dans chacune ; les distinguer des caractéristiques de la classe",
       "weight": 1,
-      "savoir": "Cadre qui distingue six composantes : la personne enseignante ; gérer les ressources ; établir des attentes claires ; développer des relations positives ; capter et maintenir l’attention et l’engagement des élèves sur la tâche ; intervenir face à l’indiscipline. Ce sont les domaines d'action de l'enseignant ; dans la figure, la personne enseignante est la paume de la main. Chaque composante recouvre des gestes précis (tableau 5) ; une même pratique peut relever de plusieurs composantes."
+      "savoir": "Les six composantes de la gestion de classe : la personne enseignante (paume de la main), gérer les ressources, établir des attentes claires, développer des relations positives, capter et maintenir l'attention et l'engagement des élèves sur la tâche, intervenir face à l'indiscipline. Ce module met au centre les ressources, les attentes claires et l'indiscipline. Une même pratique peut en toucher plusieurs."
     },
     {
       "id": "CL13.1",
       "label": "Relations positives : la composante la plus importante",
       "operation": "dire quelle composante est la plus importante et ce qu'elle recouvre ; reconnaître ses quatre plans dans des pratiques",
-      "weight": 2,
+      "weight": null,
       "savoir": "Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. C'est la composante la plus importante."
     },
     {
       "id": "CL13.2",
       "label": "La personne enseignante : efficacité personnelle et styles d'autorité",
       "operation": "reconnaître le sentiment d'efficacité personnelle ; reconnaître un style d'autorité",
-      "weight": 2,
+      "weight": null,
       "savoir": "Composante de la gestion de classe qui porte sur ce que l’enseignant apporte personnellement : profil de gestion de classe, style d’autorité, ouverture ou fermeture à la diversité, attitudes, sentiment d’efficacité personnelle et compétences socio-émotionnelles. Le sentiment d'efficacité personnelle est la croyance en sa capacité de gérer la classe ; le style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
     },
     {
       "id": "CL14",
       "label": "Situer une pratique dans une composante",
       "operation": "appliquer : classer une pratique décrite dans sa composante et justifier",
-      "weight": 1,
+      "weight": null,
       "savoir": "Devant un cas, on range chaque pratique observée dans la composante qui lui correspond, on explique ses effets sur le travail des élèves, puis on choisit un ajustement cohérent avec les autres composantes."
     },
     {
       "id": "CL15",
       "label": "Règle, procédure et routine (attentes claires)",
       "operation": "distinguer règle, procédure et routine ; les reconnaître dans des énoncés",
-      "weight": 2,
+      "weight": null,
       "savoir": "La règle fixe une attente, la procédure précise comment accomplir une action, la routine stabilise un fonctionnement qui revient régulièrement (respecter le matériel : règle ; ranger le matériel : procédure ; fin des cours : routine). Établir des attentes claires passe par des règles de conduite, des routines et des procédures, et par l'enseignement explicite des comportements attendus."
     },
     {
       "id": "CL16",
-      "label": "Prévention et correction : moyens proactifs et réactifs",
+      "label": "Prévenir 80 %, corriger 20 % (Gaudreau, 2024)",
       "operation": "dans un cas, juger si l'enseignant agit surtout avant les écarts ou seulement après ; distinguer proactif et réactif",
       "weight": 1,
-      "savoir": "Les interventions préventives devraient couvrir 80 % des interventions, contre 20 % de correctives (Gaudreau, 2024). Les moyens proactifs agissent avant le problème ; les moyens réactifs répondent à un comportement déjà survenu et n'encouragent pas les comportements désirés. Nommer le comportement inapproprié avec un exemple du comportement attendu vaut mieux que la réprimande seule ; les comportements sont appris et ont une fonction (analyse fonctionnelle plutôt que seuil de tolérance). Certains comportements dépassent la gestion de classe et demandent des interventions ciblées ; la cohérence et la collaboration entre acteurs scolaires, familles et communauté en sont une condition essentielle (Gaudreau et al., 2016)."
+      "savoir": "Prévenir pour 80 %, corriger pour 20 %. On anticipe l'espace, le temps et les règles de vie ; on corrige en sanctionnant les comportements perturbateurs. L'espace et le temps s'ajustent en premier ; le proactif vient d'abord, le réactif ensuite."
     },
     {
       "id": "CL17",
       "label": "Relation pédagogique (Marsollier, 2012)",
       "operation": "définir ; reconnaître que la relation est la dimension prioritaire de l'action enseignante",
-      "weight": 2,
+      "weight": null,
       "savoir": "La relation pédagogique s’opère principalement en rapport avec des savoirs à acquérir et des compétences à construire. Elle met en situation contractuelle, dans ce lieu spécifique qu’est l’établissement scolaire, des personnes – un enseignant et des élèves – liés par un contrat qui les engage dans des rôles et des postures à tenir, principalement soutenus par des objectifs d’apprentissage à atteindre. L'enseignant la crée et la recrée par ses attitudes, sa communication et ses choix. Elle est dissymétrique et prioritaire : sans confiance, même une maîtrise didactique parfaite échoue."
     },
     {
       "id": "CL18",
-      "label": "Besoins psychologiques pour apprendre (Marsollier, 2012)",
+      "label": "Les besoins psychologiques pour apprendre (Marsollier, 2012)",
       "operation": "argumenter un fait de cas par un besoin : reconnaître le besoin en jeu, relier une pratique de l'adulte à un besoin",
       "weight": 1,
-      "savoir": "Besoins psychologiques fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d’une classe. Leur poids varie selon l'élève. Il y en a neuf (se sentir en sécurité ; motivé, stimulé ; justice et respect ; aidé, guidé ; estime de soi ; reconnu, intégré, considéré, c'est-à-dire avoir une place parmi ses pairs ; droit à l'erreur ; liberté d'exprimer ses opinions ; conquérir son autonomie), chacun avec ce qu'il signifie pour l'élève et des pratiques qui y répondent. Un retrait ou un refus de participer peut conduire à examiner la sécurité, la compréhension, le respect ou l'aide dont l'élève bénéficie : la même organisation n'est pas vécue de la même manière par tous."
+      "savoir": "Marsollier retient des besoins psychologiques : sécurité, motivation, justice et respect, aide, estime de soi, appartenance, droit à l'erreur, liberté d'exprimer ses opinions, autonomie ; le cours les range en prioritaires et secondaires. Une pratique de l'adulte répond à un besoin ou le néglige, avec un effet sur l'élève."
     },
     {
       "id": "CL18.1",
       "label": "Besoins prioritaires et secondaires",
       "operation": "reconnaître qu'un besoin est prioritaire ; savoir qu'un seul besoin prioritaire négligé peut provoquer le retrait",
-      "weight": 3,
+      "weight": null,
       "savoir": "Le classement repris au cours 02 (d'après Marsollier, p. 65–69) range respect et justice ; sécurité ; sens et compréhension, motivation interne et plaisir d'apprendre ; droit à l'erreur parmi les besoins prioritaires, et appartenance ; aide et respect du rythme ; valorisation, estime de soi, écoute, reconnaissance, stimulation et motivation externe ; liberté, autonomie, pensée personnelle et réalisation de soi parmi les secondaires. Un manquement à un seul besoin prioritaire peut suffire à provoquer un repli."
     },
     {
       "id": "CL18.2",
       "label": "Enjeux selon le cycle (1–2P et 7–8P)",
       "operation": "reconnaître l'enjeu propre à un moment de la scolarité",
-      "weight": 3,
+      "weight": null,
       "savoir": "En 1–2P, l'entrée à l'école est une transition entre famille et école (vivre avec ses pairs, accepter une autorité extérieure, suivre des règles) ; en 7–8P, adolescence, motivation qui peut baisser et poids du programme demandent des attentes compréhensibles, du sens et des relations qui soutiennent l'engagement."
     },
     {
       "id": "CL19",
-      "label": "Conception universelle des apprentissages (Bergeron et al., 2011)",
+      "label": "La conception universelle des apprentissages (Bergeron et al., 2011)",
       "operation": "distinguer CUA, adaptation et non-considération ; reconnaître la CUA dans une pratique",
       "weight": 2,
       "savoir": "La conception universelle de l’apprentissage consiste à anticiper les besoins des divers apprenants et à intégrer des stratégies efficaces à son curriculum afin de rendre l’apprentissage plus accessible. Elle prévoit plusieurs chemins d'accès. Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
@@ -10325,13 +10332,13 @@
       "label": "L'accueil (Staquet, 1999)",
       "operation": "analyser un moment d'accueil : reconnaître ses fonctions, dire ce qu'il prépare, proposer un accueil pour un nouvel élève",
       "weight": 1,
-      "savoir": "Démarche préparée avant l'arrivée des élèves, fondée sur une communication positive de soi et une écoute active des autres ; geste de gestion de classe important à tout moment (rentrée, retours, début de journée ou de leçon, nouvel élève…). Deux fonctions : relationnelle et affective (appartenance, cohésion, confiance, sécurité) et pédagogique (transition claire, entrée dans les apprentissages). Il touche trois composantes (ressources, attentes claires, relations positives) et peut être ritualisé."
+      "savoir": "L'accueil vaut à tout moment de la journée, pas seulement à la rentrée. Il a des fonctions relationnelles et affectives, et des fonctions pédagogiques. Quatre critères aident à penser son accueil au quotidien (Papillon, 2003) : qualité relationnelle, de la communication, de la présentation, de l'environnement matériel."
     },
     {
       "id": "CL20.1",
       "label": "Quatre critères pour penser son accueil (Papillon, 2003)",
       "operation": "reconnaître le critère en jeu dans un geste d'accueil",
-      "weight": 2,
+      "weight": null,
       "savoir": "Outil pour penser l'accueil au quotidien : qualité relationnelle (chaleur, assertivité), qualité de la communication (mots qui valorisent et donnent confiance), qualité de la présentation (tenue, attitudes, postures), qualité de l'environnement matériel (fonctionnel, sécurisant, stimulant)."
     },
     {
@@ -10339,41 +10346,41 @@
       "label": "Les 6 fonctions d'un local d'enseignement (Steele, 1973)",
       "operation": "nommer et définir les six fonctions ; distinguer les fonctions voisines ; distinguer fonctions et composantes",
       "weight": 1,
-      "savoir": "Les 6 fonctions d’un local d’enseignement : la sécurité physique et affective, le développement intellectuel, la socialisation, l’instrumentation, l’appartenance, le plaisir. Elles examinent ce que le lieu rend possible aux élèves, alors que les six composantes situent l'action enseignante."
+      "savoir": "Six fonctions d'un local d'enseignement : sécurité physique et affective, développement intellectuel, socialisation, instrumentation, appartenance, plaisir. Pour un aménagement, on dit quelle fonction il favorise ou gêne, en quoi, et quel ajustement proposer."
     },
     {
       "id": "CL22",
       "label": "Juger un aménagement avec les six fonctions",
       "operation": "appliquer : dans un cas, dire quelle fonction un aménagement favorise ou gêne",
-      "weight": 1,
+      "weight": null,
       "savoir": "Pour chaque fonction, on se demande si l'aménagement la favorise ou la gêne ; un même choix peut soutenir plusieurs fonctions, mais chaque lien s'explique. L'instrumentation repose sur trois moyens (repères visuels, accessibilité du matériel autorisé, régularité des emplacements)."
     },
     {
       "id": "CL23",
       "label": "Espace et temps : des ressources à ajuster en premier",
       "operation": "dans un cas, envisager le lieu et le temps comme cause d'un comportement ; relier espace et temps à « Gérer les ressources »",
-      "weight": 2,
+      "weight": null,
       "savoir": "L'espace, le matériel et le temps relèvent de la composante « Gérer les ressources » ; pour Gaudreau (2024), la gestion de l'espace et du temps est le premier élément à ajuster quand on observe des lacunes : pertes de temps, local surchargé, enseignant qui ne peut pas s'approcher ou circulation difficile peuvent à eux seuls expliquer des comportements perturbateurs. Le problème peut venir du lieu plutôt que des élèves ; l'organisation de la classe influence la sécurité et le bien-être."
     },
     {
       "id": "CL24",
-      "label": "Stresseurs de l'environnement (Morval, 2007)",
+      "label": "Les stresseurs de l'environnement (Morval, 2007)",
       "operation": "définir ; reconnaître un stresseur dans un local décrit",
       "weight": 2,
-      "savoir": "Élément de l'environnement, nocif ou non, qui provoque un état de stress. Cinq stresseurs : surcharge environnementale, désordre, affichages, densité, bruit ; l'environnement physique (température, aération, lumière, angles des meubles, hauteur des rangements) est un autre point de vigilance."
+      "savoir": "Cinq stresseurs de l'environnement : surcharge environnementale, désordre, affichages, densité, bruit. Autre point de vigilance : l'environnement physique (température, aération, lumière, angles, hauteurs)."
     },
     {
       "id": "CL25",
-      "label": "Les 3 grands types d'espace dans la classe (April et Vayer, 1997)",
+      "label": "3 grands types d'espace dans la classe (April et Vayer, 1997)",
       "operation": "nommer les trois types d'espace ; les distinguer des zones de la proxémie",
       "weight": 2,
-      "savoir": "3 grands types d’espace dans la classe : intime, de groupe, collectif. Le cours nomme ces trois types sans les décrire. Prévoir les trois permet à chaque élève de trouver le lieu qui convient à l'activité et à son besoin du moment."
+      "savoir": "Trois grands types d'espace dans la classe : intime, de groupe, collectif. Un coin de travail en retrait se présente comme une aide, pas comme un lieu de punition."
     },
     {
       "id": "CL25.1",
       "label": "Coin en retrait présenté comme une aide",
       "operation": "choisir comment présenter un coin en retrait",
-      "weight": 3,
+      "weight": null,
       "savoir": "Un coin de travail en retrait se présente comme une mesure d'aide et non comme un lieu de punition : la perception que les élèves ont de leur environnement influence leur propension à utiliser les ressources (Gaudreau, 2024)."
     },
     {
@@ -10385,30 +10392,30 @@
     },
     {
       "id": "CL27",
-      "label": "Disposer les places selon l'activité (classe fixe, hors liste)",
+      "label": "Disposer les tables selon l'activité (Gaudreau, 2024)",
       "operation": "choisir ou critiquer une disposition au regard d'une activité",
       "weight": 2,
-      "savoir": "Classe fixe, ou traditionnelle : Une classe fixe attribue une place à chaque élève, généralement conservée pendant la période ; le plan peut être modifié selon les activités et les besoins. On choisit la disposition d'après ce que l'on veut faire avec les élèves : ils doivent voir et entendre, l'enseignant circuler et accéder à tous. Chaque disposition a des atouts et des contraintes ; on met en regard l'objectif de l'activité et le plan en vérifiant la circulation ; les plans restent temporaires. Préparer l'espace : tables selon l'objectif, matériel et emplacement, repères, déplacements, puis contrôle par les six fonctions."
+      "savoir": "Une classe fixe attribue une place à chaque élève, généralement conservée pendant la période ; le plan peut être modifié selon les activités et les besoins. On dispose les tables selon l'objectif de l'activité : les îlots favorisent le travail coopératif mais limitent les déplacements dans un petit local ; les rangées individuelles facilitent la concentration mais rendent le travail coopératif difficile. On anticipe aussi le matériel, les repères et les déplacements."
     },
     {
       "id": "CL27.1",
       "label": "Atouts et contraintes de trois dispositions",
       "operation": "associer une disposition à son atout et à sa contrainte",
-      "weight": 3,
+      "weight": null,
       "savoir": "Rangées individuelles : concentration facilitée, coopération difficile ; îlots : travail coopératif, déplacements limités en petit local ; cercle : échanges favorisés, pas de vue d'ensemble du groupe."
     },
     {
       "id": "CL28",
-      "label": "Classe flexible : définition et conditions (Connac, 2022)",
+      "label": "Définition de la classe flexible (Connac, 2022)",
       "operation": "définir ; dire à quelles conditions elle soutient les élèves",
       "weight": 2,
-      "savoir": "Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. La classe flexible offre une diversité de stations que les élèves choisissent selon l'activité et leurs besoins. Elle n'est pas un déterminant essentiel des apprentissages : pratiques pédagogiques et climat relationnel d'abord ; sa mise en œuvre demande des règles claires, une formation à la coopération et un enseignement explicite de l'usage des assises."
+      "savoir": "Classe flexible : Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. Herz et al. (2023) observent qu'elle facilite l'entraide entre pairs et la prise de conscience des besoins des autres. Elle n'est pas un déterminant essentiel des apprentissages (Gaudreau, 2024)."
     },
     {
       "id": "CL28.1",
       "label": "Classe flexible observée : entraide et moments distincts (Herz et al., 2023)",
       "operation": "reconnaître un effet ou une condition observés de la classe flexible",
-      "weight": 3,
+      "weight": null,
       "savoir": "Elle facilite l'entraide discrète entre pairs et fait prendre conscience des besoins des camarades ; comme la liberté peut accroître les bavardages, les enseignantes observées organisent des moments distincts (consigne collective, installation, travail flexible individuel puis coopératif, retour collectif)."
     },
     {
@@ -10420,51 +10427,58 @@
     },
     {
       "id": "CL30",
-      "label": "Coins d'activités : conditions (Dupuis Brouillette et Saint-Jean, 2020)",
+      "label": "Les coins d'activités (Dupuis Brouillette et Saint-Jean, 2020)",
       "operation": "reconnaître une condition qui rend un coin utile",
-      "weight": 3,
+      "weight": 2,
       "savoir": "La présence de coins ne garantit pas l'initiative des élèves : leur variété, leur emplacement, leur accessibilité et la durabilité du matériel comptent, et l'adulte observe, accompagne et questionne."
     },
     {
       "id": "CL31",
       "label": "Effets d'un local attrayant (Weinstein et Mignano)",
       "operation": "argumenter la fonction « plaisir » par ses effets",
-      "weight": 3,
+      "weight": null,
       "savoir": "Les élèves d'un local attrayant tendent à persister davantage dans la tâche, avec une meilleure attention, une plus grande cohésion et une participation active aux discussions."
     },
     {
+      "id": "CL70",
+      "label": "Le modèle théâtral et les périodes négociables (Caron, 1994)",
+      "operation": "reconnaître le modèle théâtral et l'organisation en périodes négociables et non négociables",
+      "weight": 3,
+      "savoir": "Caron (1994) décrit le modèle théâtral : un aménagement conçu en fonction de l'enseignant, avec un espace devant, son bureau au centre, et derrière, en rangées, les places des élèves. Il présente aussi une organisation du temps qui distingue des périodes non négociables (moment fixé par l'enseignant pour une activité commune ou une tâche obligatoire) et des périodes négociables (l'élève gère lui-même son temps), avec des appuis comme l'enseignement en sous-groupes, la table d'exploration et de manipulation ou le tableau d'enrichissement."
+    },
+    {
       "id": "CL32",
-      "label": "Gestion du temps (Gaudreau, 2024, hors liste)",
+      "label": "La gestion du temps (Gaudreau, 2024)",
       "operation": "juger si une planification est réaliste ; dire ce qu'elle doit compter en plus des activités",
-      "weight": 1,
-      "savoir": "Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. L'enseignant ne gère pas le temps mais son utilisation : maîtriser le programme, planifier, informer les élèves des durées. Une préparation réaliste compte le fonctionnement réel (accueil, écoute, rangement, transitions, pauses, conflits, élèves qui terminent plus vite) ; le temps des transitions et des relations se planifie autant que celui des activités."
+      "weight": 2,
+      "savoir": "Gestion du temps : Utilisation efficace du temps disponible conformément aux priorités et aux objectifs déterminés par les programmes. Une planification réaliste compte aussi l'accueil, les transitions, le rangement et les imprévus. Six stratégies (Gaudreau, 2024) : repères temporels variés, rappel des échéanciers, outils de gestion du temps pour les élèves, transitions planifiées, activités d'enrichissement, responsable du temps en coopératif."
     },
     {
       "id": "CL32.1",
       "label": "Six stratégies de gestion du temps (cours 03, d48)",
       "operation": "choisir une stratégie concrète pour une perte de temps donnée",
-      "weight": 2,
+      "weight": null,
       "savoir": "Repères temporels variés ; rappel fréquent des échéanciers ; outils de gestion du temps pour les élèves (agenda, tableaux de progression, listes de vérification) enseignés explicitement ; transitions planifiées ; activités d'enrichissement ; responsable du temps dans chaque équipe en travail coopératif."
     },
     {
       "id": "CL33",
-      "label": "Composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003)",
+      "label": "Les composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003)",
       "operation": "dans un cas, situer à quel passage le temps se perd et choisir le levier correspondant",
       "weight": 1,
       "savoir": "Temps alloué (T.A.) ; réduit par : interruptions, transitions, départs lents, fins de leçons prématurées, etc. → temps d’enseignement (T.E.), 50 % à 90 % du T.A. ; réduit par : dérangements et inattention → temps d’engagement (T.En.), 45 % à 90 % du T.E. ; réduit par : caractère inapproprié de la tâche pour les élèves → temps d’apprentissage scolaire (T.A.S.), 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
     },
     {
       "id": "CL34",
-      "label": "Chronobiologie et chronopsychologie (Revaz, 2003)",
+      "label": "Chronopsychologie et chronobiologie (Revaz, 2003)",
       "operation": "définir la chronobiologie et la chronopsychologie séparément",
       "weight": 2,
-      "savoir": "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : Examen des variations périodiques des comportements, comme l’attention, la vigilance et les performances. La disponibilité pour apprendre varie : on planifie selon les rythmes, puis on ajuste à l'observation des élèves."
+      "savoir": "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : Examen des variations périodiques des comportements, comme l’attention, la vigilance et les performances. Repères : 9 h–11 h 30, meilleures performances ; après le repas, baisse de vigilance ; 15 h–17 h, nouvelle efficience ; le lundi, éviter évaluations et notions nouvelles complexes ; mardi et jeudi favorables."
     },
     {
       "id": "CL35",
       "label": "Placer les exigences selon les rythmes (repères de la journée et de la semaine)",
       "operation": "dans un cas, juger si une tâche exigeante est bien placée dans la journée ou la semaine",
-      "weight": 2,
+      "weight": null,
       "savoir": "La disponibilité pour apprendre varie au cours du temps : une planification tient compte des rythmes, puis s'ajuste à l'observation des élèves. Repères : 8 h 30–9 h performances faibles (rituels, rappels) ; 9 h–11 h 30 meilleures performances (nouvelles notions), pic d'instabilité vers 10 h 30–11 h ; après le repas baisse de vigilance (arts, chant, lecture, jeux) ; 15 h–17 h nouvelle période d'efficience. Lundi désorganisé (éviter évaluations et notions nouvelles complexes) ; mardi et jeudi favorables ; mercredi bénéfique ; vendredi fatigue accumulée."
     },
     {
@@ -10483,7 +10497,7 @@
     },
     {
       "id": "CL38",
-      "label": "Modalités de travail : collectif, individuel, groupe (Rey, 2016)",
+      "label": "Travail en groupe, en individuel et en collectif : avantages et inconvénients (Rey, 2016)",
       "operation": "choisir une modalité selon sa fonction ; reconnaître une condition du travail de groupe qui manque dans un cas",
       "weight": 1,
       "savoir": "Collectif : Modalité de travail où toute la classe collabore avec le maître. Il sert aux consignes, à la mise en commun, à l'institutionnalisation. Individuel : Modalité de travail où chaque élève accomplit une tâche sans échange avec les autres. Il sert à la recherche, à l'entraînement. Groupe : Modalité de travail où les élèves collaborent à une tâche, par groupes de quatre ou cinq. Il sert à la confrontation. Chaque modalité a ses points de vigilance. Le groupe fait apprendre par le conflit sociocognitif et demande des conditions (tâche qui est un problème pour tous, travail individuel avant, un effectif de trois à cinq élèves jugé satisfaisant, rapporteur tournant, habitude). On choisit la modalité selon sa fonction ; chaque changement disperse l'attention et prend du temps."
@@ -10493,7 +10507,7 @@
       "label": "La pause active (Dubé ; Chesnais et al., 2023 ; Ruhland et Lang, 2021)",
       "operation": "définir ; dire quand et comment la placer",
       "weight": 2,
-      "savoir": "Les pauses actives sont des pauses dynamiques. Les élèves y bougent pendant une brève interruption de l'enseignement ; selon le mouvement, elle stimule ou apaise, améliore ensuite l'attention ; à planifier quand les élèves en ont besoin (fatigue, agitation, baisse de concentration), avec un retour clair à l'activité (gymnastique des pouces, combinaison de chiffres au pupitre)."
+      "savoir": "Les pauses actives sont des pauses dynamiques. Elles font décrocher de l'activité, ce qui améliore ensuite l'attention ; leur effet dépend de leur durée et du contexte de la classe. On les place quand les élèves en ont besoin."
     },
     {
       "id": "CL40",
@@ -10507,13 +10521,13 @@
       "label": "Les médiateurs externes (Bodrova et Leong, 2012)",
       "operation": "définir ; dire à quelle condition un médiateur aide",
       "weight": 2,
-      "savoir": "Ce qu’on peut utiliser pour soutenir temporairement la mémorisation et l’action des élèves : des objets, des stylos, des pincettes, des bracelets ; des dessins, des listes écrites, des symboles, des photos ; des chansons, des comptines, une minuterie, un sablier ; des grilles de planification de travail… Un outil ne devient utile que si l'élève apprend à s'en servir (enseignement explicite) ; risque d'une logique de consommation : une case cochée ne renseigne pas à elle seule sur l'apprentissage."
+      "savoir": "Médiateur externe : Ce qu’on peut utiliser pour soutenir temporairement la mémorisation et l’action des élèves : des objets, des stylos, des pincettes, des bracelets ; des dessins, des listes écrites, des symboles, des photos ; des chansons, des comptines, une minuterie, un sablier ; des grilles de planification de travail… Au cours : calendrier, horloges et frises, menu du jour, feuille de route, tableau des activités. Un avantage : un cadre de référence visuel ; un risque : une attitude de consommation, sans indication sur l'apprentissage réel."
     },
     {
       "id": "CL41.1",
       "label": "Outils temporels et ce qu'ils rendent accessible",
       "operation": "associer un besoin de repérage à l'outil qui y répond",
-      "weight": 3,
+      "weight": null,
       "savoir": "Calendrier ou frise (succession des jours, périodes) ; horloge visuelle, minuteur, sablier (durée qui s'écoule) ; menu du jour (activités de la journée) ; feuille de route ou plan de travail (activités d'une période, choix) ; tableau des activités (ateliers)."
     },
     {
@@ -10539,10 +10553,10 @@
     },
     {
       "id": "CL45",
-      "label": "De l'hétéronomie à l'autonomie, de l'égocentrisme à la décentration (hors liste)",
+      "label": "De l'hétéronomie à l'autonomie, de l'égocentrisme à la décentration",
       "operation": "dans un cas, reconnaître une obéissance pour l'adulte ou une règle comprise pour elle-même ; dire ce que fait l'adulte pour accompagner",
-      "weight": 2,
-      "savoir": "Hétéronomie : Rapport à la règle dans lequel l’enfant dépend de l’autorité de l’adulte : il respecte la règle pour faire plaisir à l’adulte. Autonomie : Rapport à la règle dans lequel l’enfant perçoit la légitimité de la règle pour elle-même. Égocentrisme : Absence de distinction entre son propre point de vue et celui d’autrui. Décentration : Capacité à prendre de la distance, à se mettre à la place d’autrui et à comprendre son point de vue. La progression demande l'accompagnement de l'adulte ; la manière dont il pose des limites peut aider la socialisation ou la freiner. Les âges de 6–7 ans et 10–11 ans sont des repères de ces deux déplacements."
+      "weight": 3,
+      "savoir": "Hétéronomie : Rapport à la règle dans lequel l’enfant dépend de l’autorité de l’adulte : il respecte la règle pour faire plaisir à l’adulte. Autonomie : Rapport à la règle dans lequel l’enfant perçoit la légitimité de la règle pour elle-même. Égocentrisme : Absence de distinction entre son propre point de vue et celui d’autrui. Décentration : Capacité à prendre de la distance, à se mettre à la place d’autrui et à comprendre son point de vue. La façon dont l'adulte pose des limites aide la socialisation ou la freine."
     },
     {
       "id": "CL45.1",
@@ -10555,91 +10569,91 @@
       "id": "CL45.2",
       "label": "Égocentrisme et décentration",
       "operation": "reconnaître une conduite égocentrique ou décentrée ; dire ce que fait l'adulte pour accompagner la décentration",
-      "weight": 2,
+      "weight": null,
       "savoir": "Égocentrisme : absence de distinction entre son propre point de vue et celui d'autrui ; décentration : capacité à prendre de la distance, à se mettre à la place d'autrui et à comprendre son point de vue. L'adulte accompagne ce passage (échanges en groupe, cadre social verbalisé en situation)."
     },
     {
       "id": "CL46",
       "label": "Les types d'actions de l'enseignant·e (Moner, 2010)",
       "operation": "dans un cas, reconnaître la manière dont une règle est présentée et prévoir son effet ; distinguer négociation et masquage",
-      "weight": 1,
+      "weight": 2,
       "savoir": "Quatre manières de présenter une règle. Imposition : Présentation d’une règle sans en expliciter le motif ; elle peut s’accompagner d’une menace. Elle est associée à des résistances et des refus, et peut convenir transitoirement face à un rejet ouvert de la règle. Argumentation : Justification d’une règle par l’énoncé explicite de ses motifs, en rapportant l’action prescrite à des buts et à des raisons. Elle est souvent associée à l'engagement. Négociation : Négocier consiste à « ne pas tout dire aux élèves », à les laisser tâtonner pour qu’ils énoncent eux-mêmes la règle. Elle accueille réellement les propositions des élèves et est souvent liée à des initiatives autonomes. Masquage (simulacre de négociation) : Questionnement qui se resserre sur la réponse attendue par le professeur : la règle est d’abord masquée, puis prescrite, et les élèves doivent la découvrir. L'intériorisation dépend du sens que l'élève attribue à la règle ; faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
     },
     {
       "id": "CL47",
-      "label": "Les repères clairs (Guérin, 2023)",
+      "label": "Les repères clairs : vers une autorité éducative (Guérin, 2023)",
       "operation": "dans un cas, juger si les règles sont connues, hiérarchisées et appliquées avec constance",
       "weight": 1,
-      "savoir": "Repères que les adultes donnent, en respectant le cadre donné par la loi fixant ce qui est autorisé et interdit, et qui aident à se situer, grandir, apprendre et se maîtriser. Autour de ces repères, quatre gestes reviennent à l'adulte : faire connaître les règles, expliquer leur sens, les hiérarchiser et les faire respecter. Connaître une règle est la première condition pour la respecter ; une règle enfreinte sans conséquence fait perdre confiance dans l'adulte ; les règles s'appliquent avec constance, sans fluctuer selon l'humeur ; trop de règles tuent les règles ; hiérarchiser fait ressortir les règles fondamentales. Les règles socialisent si elles sont justes, respectueuses des besoins et capacités, et si l'adulte réagit aux infractions."
+      "savoir": "Repères clairs : Repères que les adultes donnent, en respectant le cadre donné par la loi fixant ce qui est autorisé et interdit, et qui aident à se situer, grandir, apprendre et se maîtriser. L'autorité éducative associe le pouvoir du statut (potestas) et l'ascendant personnel (auctoritas). À l'infraction : dire son désaccord, vérifier que l'enfant connaît la règle et peut la respecter, puis sanction ou conséquence annoncée, en dernier recours."
     },
     {
       "id": "CL47.1",
       "label": "Réagir à une infraction en quatre éléments (Guérin, 2023)",
       "operation": "dans un cas, repérer l'élément manquant d'une réaction à une infraction",
-      "weight": 1,
+      "weight": null,
       "savoir": "Exprimer son désaccord avec le comportement ; vérifier que l'enfant connaît la règle (la rappeler s'il ne la connaît pas) ; vérifier qu'il est capable de la respecter ; sanctionner ou annoncer une conséquence, la sanction venant en dernier recours."
     },
     {
       "id": "CL48",
       "label": "Autorité éducative : potestas et auctoritas (Guérin)",
       "operation": "reconnaître une posture d'autorité éducative face à l'autoritarisme et à la permissivité",
-      "weight": 2,
+      "weight": null,
       "savoir": "Potestas : Pouvoir que donne le statut, par exemple celui de l’enseignant. Auctoritas : Ascendant, influence, autorité personnelle. L'autorité éducative associe les deux : un pouvoir du statut intermédiaire, avec davantage d'influence personnelle que l'autoritarisme (fort statut, peu d'influence) et la permissivité (peu de l'un et de l'autre). Exemple : arrêter l'élève qui court en vertu de sa fonction et lui expliquer le danger."
     },
     {
       "id": "CL49",
       "label": "Règle de vie : traduire une valeur en comportement attendu",
       "operation": "distinguer une valeur d'une règle de vie ; reformuler une valeur en comportement attendu",
-      "weight": 1,
+      "weight": null,
       "savoir": "Repère qui fixe des limites au comportement en société et concrétise les valeurs d'un groupe en comportements attendus : dire « respect » ne précise pas encore la conduite (règle de vie ≠ valeur). Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer."
     },
     {
       "id": "CL50",
-      "label": "Les quatre catégories de règles",
+      "label": "Les règles de vie : catégories et niveaux (Guérin, 2023)",
       "operation": "classer une règle dans sa catégorie ; dire ce qui est négociable",
-      "weight": 1,
-      "savoir": "Règle essentielle (fondamentale, non négociable), règle légale (non négociable, LEO, RLEO, PER), règle normative (organise le vivre ensemble ; trois domaines : fonctionnement général, relations interpersonnelles, bien public et bonne marche des activités), règle pratique (routines et procédures). Les élèves participent dans les limites des règles essentielles et légales."
+      "weight": 2,
+      "savoir": "Quatre catégories de règles : essentielles, légales, normatives, pratiques (routines et procédures). Les essentielles et les légales ne se négocient pas ; certaines règles se débattent, pas toutes. On situe aussi une règle à son niveau : établissement (charte, règlement) ou classe."
     },
     {
       "id": "CL51",
-      "label": "Rédiger les règles : sept pistes",
+      "label": "Les règles de vie : les rédiger (Guérin, 2023 ; Moner, 2010)",
       "operation": "juger la formulation d'une règle affichée et la réécrire",
       "weight": 1,
-      "savoir": "Utiliser « je » ; formuler positivement ; employer le présent ; consigne courte et facile à mémoriser ; comportement observable et mesurable, sans jugement ; éviter les adverbes imprécis ; limiter à 4–6 règles (une ou deux de plus au cycle 2). « Je marche » dit ce qu'il faut faire, « je ne cours pas » laisse l'enfant le chercher."
+      "savoir": "Sept pistes de rédaction : le « je », la forme positive, le présent, une consigne courte, pas d'adverbe imprécis, un comportement observable et mesurable, 4 à 6 règles. On passe de la valeur au comportement attendu : « je marche » plutôt que « je ne cours pas »."
     },
     {
       "id": "CL52",
-      "label": "Établir les règles : huit pistes",
+      "label": "Les règles de vie : les établir avec les élèves",
       "operation": "proposer une manière d'établir une règle avec les élèves, au-delà de l'affichage",
       "weight": 2,
-      "savoir": "Expérimenter (un jeu fait rencontrer des impasses qui montrent à quoi servent les règles) ; verbaliser et expliciter ; démontrer le comportement ; débattre quand le type de règle le permet ; hiérarchiser ; apprendre et laisser du temps ; afficher ; faire évoluer."
+      "savoir": "Huit pistes pour établir les règles : expérimenter, faire verbaliser, démontrer, débattre, hiérarchiser, laisser du temps, afficher, faire évoluer. On fait participer les élèves à leur construction ; le PER en fait un apprentissage aux cycles 1 et 2."
     },
     {
       "id": "CL53",
       "label": "Niveaux emboîtés des règles ; charte et règlement",
       "operation": "distinguer charte et règlement ; situer une règle dans son niveau",
-      "weight": 2,
+      "weight": null,
       "savoir": "Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant), canton (LEO, RLEO, PER), établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat). Charte : Petit écrit qui résume ce qui est important pour un groupe à un moment donné. Règlement : Ensemble de règles concrètes qui précisent les comportements attendus dans des situations précises et définissent des droits et des devoirs."
     },
     {
       "id": "CL54",
       "label": "Apprentissages ciblés par le PER sur les règles (cycles 1 et 2)",
       "operation": "reconnaître un apprentissage que le PER vise au cycle 1 ou 2",
-      "weight": 3,
+      "weight": null,
       "savoir": "Cycle 1 : élaborer, adapter et enrichir les règles avec la vie de classe, identifier les conséquences de leur observation ou transgression. Cycle 2 : démocratie active, droits et devoirs, prise de responsabilité de rôles, explicitation des règles de politesse, de classe et d'établissement et des sanctions, description des rôles, attentes de l'établissement."
     },
     {
       "id": "CL55",
-      "label": "Enseignement explicite des comportements attendus",
+      "label": "L'enseignement explicite des comportements attendus (Bissonnette et Gauthier, 2017 ; Gaudreau, 2024)",
       "operation": "dans un cas, distinguer enseigner un comportement et l'afficher ; reconnaître les trois temps de l'enseignement explicite",
-      "weight": 1,
+      "weight": 2,
       "savoir": "L’enseignement explicite des comportements attendus consiste à montrer la conduite demandée, puis à la faire pratiquer avec aide et enfin de manière autonome. Il porte sur les conduites précises attendues dans les situations quotidiennes (modelage, pratique guidée, pratique autonome). Établir des attentes claires part de quelques valeurs traduites en comportements précis (matrice valeurs, situations, conduites) ; les comportements sont enseignés, repérés et renforcés. Cet enseignement fait partie de cinq axes préventifs (Bissonnette et Gauthier, 2017). Afficher une règle ne suffit pas à la faire apprendre."
     },
     {
       "id": "CL56",
       "label": "Lien : besoin de sécurité, sécurité du local, objectif « sécuriser »",
       "operation": "relier, dans une argumentation, un besoin, une fonction du local et un objectif du cadre",
-      "weight": 2,
+      "weight": null,
       "savoir": "Les besoins de l'élève servent à argumenter la sécurité affective d'un local ; l'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre."
     },
     {
@@ -10650,11 +10664,81 @@
       "savoir": "Trois apports de la liste (Gaudreau, 2024 ; Prairat, 2003, 2020 et Galand, 2014 ; Fuchs et Fuchs, 2006 et Bissonnette, 2013), non traités par le bloc v05."
     },
     {
+      "id": "CL64",
+      "label": "Les stratégies réactives (Gaudreau, 2024)",
+      "operation": "choisir une stratégie réactive adaptée à un écart de conduite et dire son effet",
+      "weight": 1,
+      "savoir": "Les stratégies réactives, appelées aussi correctives, répondent à un écart de conduite. Le cours 05 en présente cinq : le renforcement des comportements attendus (à la fois préventif et réactif, avec un effet sur l'élève visé et sur les autres), l'ignorance intentionnelle (par exemple ignorer un élève qui prend la parole sans lever la main pour attirer l'attention), l'appel direct (la plupart des rappels à l'ordre), l'intervention non verbale (un regard) et l'application de conséquences (sanction). La lecture 18 en compte sept, avec le système de renforcement et le retrait. Un système de renforcement (points, privilèges) peut motiver et unir le groupe, mais créer injustices et jalousies ; il doit rester simple."
+    },
+    {
+      "id": "CL65",
+      "label": "La sanction éducative : la distinguer de la punition (Prairat, 2003 ; Galand, 2014)",
+      "operation": "juger si une mesure du cas est une punition ou une sanction éducative et argumenter",
+      "weight": 1,
+      "savoir": "La punition est une dimension répressive qui concrétise le pouvoir du fort (l'adulte) sur le faible (l'enfant) : l'adulte punit la personne, pas l'acte. La sanction signifie à l'élève qu'il est l'auteur de son acte et responsable de ses conséquences ; elle est justifiée par des règles connues de tous et acceptées par avance, et a une dimension réparatrice (cours 05, d. 12, d'après Blin et Gallais, 2001, et Galand, 2014). Le même fait peut donner une punition ou une sanction : la différence tient à la manière d'intervenir. Quatre questions aident à juger : vise-t-on le geste ou la personne ? l'élève a-t-il pu parler, lui a-t-on expliqué ? y a-t-il un lien avec l'acte et une fin annoncée ? qu'est-ce que la mesure apprend à long terme ? (séminaire 05, d'après Prairat, 2020)."
+    },
+    {
+      "id": "CL66",
+      "label": "La sanction éducative : trois fins (Prairat, 2003, 2020)",
+      "operation": "dire à quoi doit viser une sanction éducative et juger une sanction du cas avec ces fins",
+      "weight": 2,
+      "savoir": "Selon Prairat (2003), la sanction est une réaction prévisible d'une personne juridiquement responsable, ou d'une instance légitime, à un comportement qui porte atteinte aux normes, aux valeurs ou aux personnes d'un groupe constitué. Elle a trois fins : politique (rappeler la loi pour préserver l'identité et la cohésion du groupe), éthique (responsabiliser l'élève) et sociale (réorienter l'élève et reconstruire le lien social blessé, par un temps d'arrêt qui vise la réparation de l'acte). Pour être éducative, la sanction doit donc rappeler la loi, responsabiliser l'élève, viser sa socialisation et viser la réparation de l'acte."
+    },
+    {
+      "id": "CL67",
+      "label": "La sanction éducative : règles, principes et repères (Prairat, 2020 ; Galand, 2014)",
+      "operation": "juger si une sanction du cas respecte les règles et les principes de la sanction éducative et en proposer une",
+      "weight": 1,
+      "savoir": "Trois règles de la sanction, à toujours suivre : proportionnalité, gradation, sérénité (rester calme) (Prairat, 2020). Quatre principes : la sanction est individuelle et non collective (une sanction collective est injuste), porte sur des actes et non sur la personne, prive d'un exercice ou d'un droit, et s'accompagne d'une procédure réparatoire (Prairat, 2020). Repères (Galand, 2014 ; Prairat, 2020) : une sanction éducative est en lien avec la transgression, proportionnée, objective, juste, non violente ni humiliante, flexible pour les élèves à besoins particuliers, et permet de corriger le comportement et de remettre en état, retisser le lien. On sanctionne toujours l'insolence et la violence. La LEO (art. 120) demande des sanctions respectueuses de la dignité de l'élève et prononcées à titre individuel. Au cours 06, la formatrice rappelle que pour Prairat une sanction est éthique quand elle est proportionnée et en lien avec ce qui est réparé."
+    },
+    {
+      "id": "CL68",
+      "label": "La gradation des stratégies réactives : 5 niveaux (Papillon, 2003 ; Bissonnette et Gauthier, 2017)",
+      "operation": "qualifier un écart de conduite et choisir le niveau d'intervention adapté",
+      "weight": 1,
+      "savoir": "Cinq niveaux d'intervention : 1. ne pas intervenir (ignorer intentionnellement) ; 2. intervenir sans troubler l'activité de la classe ; 3. intervenir devant la classe (attentes, conséquences, choix) ; 4. intervenir après la classe ; 5. poser des conséquences. Le niveau suit le degré de l'écart, pas l'agacement du moment : un écart mineur se traite aux niveaux 1 et 2, un écart majeur aux niveaux 3 et 4 ; un acte dangereux ou illégal va directement au niveau 5. Un écart mineur qui dure devient un écart majeur. Ce n'est pas un escalier obligatoire : le niveau s'attache à la situation, pas à l'élève, et on repart du bas à la situation suivante. Les quatre premiers niveaux règlent la grande majorité des situations ; sanctionner d'emblée prive de tout ce qui précède."
+    },
+    {
+      "id": "CL69",
+      "label": "La gestion de crise / modèle RAI (Fuchs et Fuchs, 2006 ; Bissonnette, 2013)",
+      "operation": "situer l'aide à apporter à un élève dans les trois niveaux du modèle RAI et nommer les ressources à solliciter",
+      "weight": 2,
+      "savoir": "Le modèle RAI (réponse à l'intervention) organise l'aide en trois niveaux d'intensité croissante : une intervention efficace pour tous les élèves (environ 80 %) ; une intervention intensive en sous-groupe pour ceux qui ne progressent pas de façon satisfaisante malgré le niveau 1 (environ 15 %) ; une intervention spécialisée et individuelle pour ceux dont les difficultés persistent (environ 5 %). Après avoir agi préventivement, on ne reste pas seul·e : on demande de l'aide (collègues, PPLS, éducateur·trice, médiateur·trice, infirmier·ère, MATAS) et on note ce qu'on a fait pour montrer où on en est."
+    },
+    {
+      "id": "CL63",
+      "label": "Conclusion du module",
+      "operation": "s'appuyer sur les orientations du module pour argumenter une pratique ou une piste d'action",
+      "weight": 2,
+      "savoir": "Le cours 06 conclut le module sur quatre orientations : donner des repères organisationnels et relationnels aux élèves ; créer des rituels ; faire expérimenter et co-construire (exercice de la démocratie et coopération) ; prendre ses responsabilités d'adulte pour faire émerger un usage constructif de la liberté des élèves. Les notes insistent sur la participation des élèves et la démocratie : les élèves se donnent leurs propres règles, et l'adulte a pour rôle de faire émerger leur liberté et leur autonomie."
+    },
+    {
       "id": "CL58",
-      "label": "Démarche officielle d'analyse (séance 6)",
-      "operation": "—",
-      "weight": null,
-      "savoir": "La démarche d'analyse propre à l'examen est annoncée pour la séance 6 ; la préparation à l'examen a lieu au séminaire 6."
+      "label": "La démarche d'analyse de l'examen",
+      "operation": "appliquer à un cas les cinq étapes du modèle d'analyse de l'examen",
+      "weight": 1,
+      "savoir": "L'analyse d'une étude de cas suit cinq étapes : identifier puis expliquer une pratique efficace ; identifier puis expliquer une pratique problématique ; proposer une piste d'action, la justifier, en donner un avantage et un inconvénient. On part de faits du texte, distingués des opinions et des jugements de valeur. La réponse est jugée sur quatre critères : analyser, se référer aux apports, proposer des pistes et leurs effets, écrire correctement (ce dernier ne fait pas échouer seul)."
+    },
+    {
+      "id": "CL60",
+      "label": "Pratique efficace (Pulido et Allaire, 2023)",
+      "operation": "identifier dans un cas une pratique efficace, la formuler et montrer avec un apport du module pourquoi elle est efficace",
+      "weight": 1,
+      "savoir": "Une pratique efficace est une manière de faire, qui intègre objectifs, savoirs disciplinaires, stratégies et valeurs mobilisés pour décider d'agir, qui soutient la réussite éducative des élèves et qui est éprouvée par les résultats des recherches en sciences de l'éducation (Pulido et Allaire, 2023). Pour la montrer dans un cas, on dit son effet positif sur les élèves, à court et à long terme, et on l'appuie sur un apport du module (concept et auteur·e). Une humiliation ou une menace n'est pas une pratique efficace, même si elle fonctionne sur le moment."
+    },
+    {
+      "id": "CL61",
+      "label": "Pratique problématique (Joinel Alvarez et Siné, 2024)",
+      "operation": "identifier dans un cas une pratique problématique, la formuler et montrer avec un apport du module ce qu'elle entrave",
+      "weight": 1,
+      "savoir": "Dans une situation donnée, une pratique problématique se manifeste par des comportements observables (postures, gestes ou communications) ou des stratégies qui entravent les apprentissages, le bien-être et limitent l'expression du plein potentiel des élèves ; elle est mise en évidence par des preuves issues de la recherche (Joinel Alvarez et Siné, 2024). Un seul de ces trois effets peut suffire. Exemples donnés au cours 06 : une transition trop longue, l'absence de droit à l'erreur, une table d'aide devenue table de punition, ne jamais interroger un élève qui sait déjà, des attentes non explicitées, des limites peu claires, ne pas proposer d'outils pour s'améliorer."
+    },
+    {
+      "id": "CL62",
+      "label": "Efficace ou problématique selon le contexte (Prairat, 2020)",
+      "operation": "juger une pratique d'après le contexte du cas et reconnaître une tension entre principes",
+      "weight": 2,
+      "savoir": "Une même pratique peut être efficace dans un contexte et problématique dans un autre : tenir la main d'un élève peut convenir en 2P et poser problème en 7P (proxémie). On juge donc la pratique d'après la situation décrite. Tout travail en éducation a une dimension contradictoire (Prairat, 2020) : des principes peuvent tirer en sens contraire, comme la liberté des élèves et le respect des règles. Adapter une pratique pour un élève qui a un besoin particulier n'est pas problématique en soi ; la manière de le faire peut l'être."
     },
     {
       "id": "CL59",
@@ -10666,7 +10750,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
-    "version": "v04"
+    "version": "v06"
   },
-  "bankRevision": "ef4a56d70c1668fb"
+  "bankRevision": "a5fd7f90d869a522"
 }
