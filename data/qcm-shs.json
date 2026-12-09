@@ -14636,7 +14636,7 @@
       "label": "Cinq constats fondamentaux pour lire un discours géographique",
       "operation": "énumérer, appliquer au choix des documents",
       "weight": 1,
-      "savoir": "Le document n'est pas le réel ; tout document est une construction sociale qui porte un point de vue ; les bulles de filtre obligent à croiser des sources multiples ; l'IA générative est remplie de stéréotypes ; l'enseignant ne véhicule ni stéréotypes ni idées reçues."
+      "savoir": "Le manuel ou le document n'est pas le réel ; tout document est une construction sociale qui contient un point de vue ; les réseaux sociaux nous font vivre dans des bulles de filtre, d'où la nécessité de croiser des sources multiples ; l'IA générative est remplie de stéréotypes ; il n'appartient pas à l'enseignant·e de véhiculer et diffuser des stéréotypes ou des idées reçues."
     },
     {
       "id": "G19",
@@ -14663,7 +14663,7 @@
       "label": "Démarche des 4I (géographie expérientielle)",
       "operation": "nommer, expliquer, illustrer",
       "weight": 1,
-      "savoir": "Quatre phases en boucle : immersion (confrontation à une expérience spatiale), interaction (mise à distance et analyse avec des outils géographiques), institutionnalisation (définition des concepts et savoirs en jeu, à partir des questions des élèves), implémentation (« validation par l'expérience des savoirs acquis », d. 8 ; réinvestissement des apprentissages, selon l'article)."
+      "savoir": "Quatre phases en boucle : immersion (confrontation aux représentations des pratiques spatiales), interaction (mobilisation d'outils géographiques pour mener un raisonnement géographique), institutionnalisation (définition des concepts et des connaissances en jeu), implémentation (validation par l'expérience des savoirs acquis, d. 8 ; l'article parle de réinvestissement des apprentissages)."
     },
     {
       "id": "G24",
@@ -14684,7 +14684,7 @@
       "label": "Pensée complexe et ses relations (Hertig, 2015)",
       "operation": "définir, nommer, reconnaître dans un exemple",
       "weight": 1,
-      "savoir": "La pensée complexe analyse les acteurs, les facteurs, leurs relations et la dynamique d'une situation ; elle dépasse le raisonnement monocausal et le raisonnement binaire. Ses relations : progression causale (distinguer cause et conséquence, causalités et effets multiples, syllogisme, chaîne causale), puis action–rétroaction, récursivité, tension dialogique, principe hologrammique, mode de pensée disciplinaire."
+      "savoir": "La pensée complexe est un outil d'analyse et de compréhension des systèmes que constituent les acteurs, les facteurs et leurs interactions, et de leur dynamique ; elle dépasse le raisonnement monocausal et le raisonnement binaire. Ses relations : progression causale en quatre degrés (relation linéaire, causalités multiples, effets multiples, syllogisme ; au premier degré se rattachent distinguer cause et conséquence, et la chaîne causale), puis action–rétroaction, récursivité, tension dialogique, principe hologrammique, mode de pensée disciplinaire."
     },
     {
       "id": "G27",
@@ -14792,8 +14792,9 @@
     {
       "id": "G06",
       "label": "Ce que la géographie partage avec l'histoire et l'ECR, et ce qui lui est propre",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
+      "operation": "comparer, distinguer",
+      "weight": 2,
+      "savoir": "Le cours d'introduction présente la géographie, l'histoire et l'ECR comme des modes de pensée des sciences humaines et sociales, dans un module consacré à l'épistémologie de l'enquête. La géographie et l'histoire mènent toutes deux une enquête guidée par une problématique ; ce qui est propre à la géographie, c'est d'étudier des relations entre les êtres humains et l'espace, avec ses quatre concepts intégrateurs et leurs questions."
     },
     {
       "id": "G08",
@@ -14972,7 +14973,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18SHS_S1_GEOGRAPHIE",
-    "version": "v06"
+    "version": "v08"
   },
-  "bankRevision": "91830cb015148747"
+  "bankRevision": "69db4db36178127d"
 }

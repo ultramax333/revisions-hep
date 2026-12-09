@@ -10185,14 +10185,14 @@
       "label": "La piste d'action : alternative ou régulation",
       "operation": "choisir, pour un problème analysé, l'alternative qui est concrète, reliée à l'analyse et qui garde ce qui fonctionne",
       "weight": 1,
-      "savoir": "Piste d’action : Proposition d’action professionnelle en réponse à la pratique problématique : une alternative, à la place de la pratique, ou une régulation, à la suite de la pratique. Elle est concrète, précise et réaliste, répond à la pratique analysée et se justifie par un apport nommé avec son auteur·e."
+      "savoir": "Piste d’action : Proposition d’action professionnelle en réponse à la pratique problématique. Il pourrait s’agir d’une alternative (à la place de) ou d’une régulation (à la suite de). Elle est concrète, précise et réaliste, répond à la pratique analysée et se justifie par un apport nommé avec son auteur·e."
     },
     {
       "id": "CL05.1",
       "label": "Piste d'action : alternative ou régulation",
       "operation": "distinguer une alternative d'une régulation et proposer l'une ou l'autre selon le moment",
       "weight": null,
-      "savoir": "La piste d'action est une proposition d'action professionnelle en réponse à la pratique problématique : une alternative (à la place de la pratique) ou une régulation (à la suite de la pratique). Exemple du cours 06 : une enseignante se fâche et punit trois élèves qui parlent sans leur avoir fait de rappel ; l'alternative aurait été de prévenir, de faire un rappel et de graduer ; la régulation consiste, après coup, à afficher un panneau qui dit quand on parle, quand on chuchote et quand arrive la sanction."
+      "savoir": "Piste d’action : Proposition d’action professionnelle en réponse à la pratique problématique. Il pourrait s’agir d’une alternative (à la place de) ou d’une régulation (à la suite de). Exemple du cours 06 : une enseignante se fâche et punit trois élèves qui parlent sans leur avoir fait de rappel ; l'alternative aurait été de prévenir, de faire un rappel et de graduer ; la régulation consiste, après coup, à afficher un panneau qui dit quand on parle, quand on chuchote et quand arrive la sanction."
     },
     {
       "id": "CL06",
@@ -10262,14 +10262,14 @@
       "label": "Relations positives : la composante la plus importante",
       "operation": "dire quelle composante est la plus importante et ce qu'elle recouvre ; reconnaître ses quatre plans dans des pratiques",
       "weight": null,
-      "savoir": "Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. C'est la composante la plus importante."
+      "savoir": "Composante de la gestion de classe : communiquer de manière efficace (verbal et non verbal) ; prendre le temps de la relation avec les élèves ; favoriser, soutenir les relations positives entre élèves ; entretenir une relation harmonieuse avec les familles. C'est la composante la plus importante."
     },
     {
       "id": "CL13.2",
       "label": "La personne enseignante : efficacité personnelle et styles d'autorité",
       "operation": "reconnaître le sentiment d'efficacité personnelle ; reconnaître un style d'autorité",
       "weight": null,
-      "savoir": "Composante de la gestion de classe qui porte sur ce que l’enseignant apporte personnellement : profil de gestion de classe, style d’autorité, ouverture ou fermeture à la diversité, attitudes, sentiment d’efficacité personnelle et compétences socio-émotionnelles. Le sentiment d'efficacité personnelle est la croyance en sa capacité de gérer la classe ; le style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
+      "savoir": "Composante de la gestion de classe : profils de gestion de classe ; styles d’autorité ; fermeture ou ouverture à la diversité ; attitudes (posture) ; sentiment d’efficacité personnelle à gérer sa classe (croyance) ; compétences socio-émotionnelles de l’enseignant·e. Le sentiment d'efficacité personnelle est la croyance en sa capacité de gérer la classe ; le style d'autorité peut être autoritaire (contrôle), démocratique (lien avec les élèves) ou permissif (laisser-faire)."
     },
     {
       "id": "CL14",
@@ -10395,7 +10395,7 @@
       "label": "Disposer les tables selon l'activité (Gaudreau, 2024)",
       "operation": "choisir ou critiquer une disposition au regard d'une activité",
       "weight": 2,
-      "savoir": "Une classe fixe attribue une place à chaque élève, généralement conservée pendant la période ; le plan peut être modifié selon les activités et les besoins. On dispose les tables selon l'objectif de l'activité : les îlots favorisent le travail coopératif mais limitent les déplacements dans un petit local ; les rangées individuelles facilitent la concentration mais rendent le travail coopératif difficile. On anticipe aussi le matériel, les repères et les déplacements."
+      "savoir": "La classe fixe ou traditionnelle se caractérise par un aménagement fixe du mobilier où chaque élève a une place qui lui est assignée et où il reste habituellement toute la période ; ces plans de classe sont temporaires, appelés à être modifiés selon les besoins des élèves et les activités. On dispose les tables selon l'objectif de l'activité : les îlots favorisent le travail coopératif mais limitent les déplacements dans un petit local ; les rangées individuelles facilitent la concentration mais rendent le travail coopératif difficile. On anticipe aussi le matériel, les repères et les déplacements."
     },
     {
       "id": "CL27.1",
@@ -10465,14 +10465,14 @@
       "label": "Les composantes du temps scolaire (Elliott et al., 1996, cités par Gauthier et al., 2003)",
       "operation": "dans un cas, situer à quel passage le temps se perd et choisir le levier correspondant",
       "weight": 1,
-      "savoir": "Temps alloué (T.A.) ; réduit par : interruptions, transitions, départs lents, fins de leçons prématurées, etc. → temps d’enseignement (T.E.), 50 % à 90 % du T.A. ; réduit par : dérangements et inattention → temps d’engagement (T.En.), 45 % à 90 % du T.E. ; réduit par : caractère inapproprié de la tâche pour les élèves → temps d’apprentissage scolaire (T.A.S.), 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
+      "savoir": "Quatre temps, chacun plus court que le précédent : temps alloué (T.A.) ; temps d’enseignement (T.E.) : le T.A. réduit par les interruptions, transitions, départs lents, fins de leçons prématurées, etc., soit 50 % à 90 % du T.A. ; temps d’engagement (T.En.) : le T.E. réduit par les dérangements et l’inattention, soit 45 % à 90 % du T.E. ; temps d’apprentissage scolaire (T.A.S.) : le T.En. réduit par le caractère inapproprié de la tâche pour les élèves, soit 40 % à 90 % du T.En. Chaque temps est ce qui reste du précédent une fois ôtée la perte indiquée. On cherche à quel passage le temps se perd plutôt que d'ajouter des minutes."
     },
     {
       "id": "CL34",
       "label": "Chronopsychologie et chronobiologie (Revaz, 2003)",
       "operation": "définir la chronobiologie et la chronopsychologie séparément",
       "weight": 2,
-      "savoir": "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en fonction de leurs rythmes biologiques. Chronopsychologie : Examen des variations périodiques des comportements, comme l’attention, la vigilance et les performances. Repères : 9 h–11 h 30, meilleures performances ; après le repas, baisse de vigilance ; 15 h–17 h, nouvelle efficience ; le lundi, éviter évaluations et notions nouvelles complexes ; mardi et jeudi favorables."
+      "savoir": "Chronobiologie : Étude de l’organisation temporelle des êtres vivants en regard de leurs rythmes biologiques. Chronopsychologie : La chronopsychologie a pour objet l’examen des variations périodiques comportementales. Repères : 9 h–11 h 30, meilleures performances ; après le repas, baisse de vigilance ; 15 h–17 h, nouvelle efficience ; le lundi, éviter évaluations et notions nouvelles complexes ; mardi et jeudi favorables."
     },
     {
       "id": "CL35",
@@ -10507,7 +10507,7 @@
       "label": "La pause active (Dubé ; Chesnais et al., 2023 ; Ruhland et Lang, 2021)",
       "operation": "définir ; dire quand et comment la placer",
       "weight": 2,
-      "savoir": "Les pauses actives sont des pauses dynamiques. Elles font décrocher de l'activité, ce qui améliore ensuite l'attention ; leur effet dépend de leur durée et du contexte de la classe. On les place quand les élèves en ont besoin."
+      "savoir": "Pause active : Brève séance d’exercices physiques structurés ayant un contenu plus ludique qu’académique générant un effort physique, musculaire ou respiratoire, supérieur à celui d’une activité sédentaire pouvant avoir lieu dans un espace restreint et se réalisant pendant du temps de travail scolaire. Les pauses actives sont des pauses dynamiques. Elles font décrocher de l'activité, ce qui améliore ensuite l'attention ; leur effet dépend de leur durée et du contexte de la classe. On les place quand les élèves en ont besoin."
     },
     {
       "id": "CL40",
@@ -10535,14 +10535,14 @@
       "label": "Les fonctions de la loi (Maheu, 2018)",
       "operation": "nommer les trois fonctions ; reconnaître celle qu'une règle remplit",
       "weight": 2,
-      "savoir": "Rôle que joue la loi pour l’enfant et pour le groupe : fonction sociale (sécurité, répartition des responsabilités et des statuts), psychologique (aider l’enfant à se séparer de la fusion avec les adultes qui s’occupent de lui) et politique (instaurer le cadre et les valeurs d’une société, protéger de la loi du plus fort). L'enfant a des libertés et le droit d'être protégé ; l'adulte garantit les deux."
+      "savoir": "Trois fonctions de la loi : sociale : en groupe et en société, le cadre apporte de la sécurité, distribue les responsabilités et met en avant les statuts ; psychologique : le cadre aide l’enfant à se séparer de la fusion avec les adultes qui s’occupent de lui ; politique : les valeurs diffèrent selon les sociétés, et la loi instaure le cadre d’une société et protège de la loi du plus fort. L'enfant a des libertés et le droit d'être protégé ; l'adulte garantit les deux."
     },
     {
       "id": "CL43",
       "label": "Les 3 objectifs de l'établissement d'un cadre (Blin et Gallais, 2001)",
       "operation": "nommer les trois objectifs ; les distinguer des fonctions de la loi ; lire une règle avec eux",
       "weight": 2,
-      "savoir": "Mise en place d’un cadre visant trois objectifs : sécuriser pour apprendre, structurer par la maîtrise intellectuelle et sociale de règles, socialiser par l’intériorisation de règles et de valeurs pour la vie collective. Les fonctions de la loi disent ce que la loi apporte à une société et à ses membres ; les objectifs disent ce que l'école cherche à obtenir en établissant un cadre."
+      "savoir": "Établir un cadre à l’école poursuit trois objectifs : sécuriser (tout élève a besoin de se sentir en sécurité pour pouvoir apprendre) ; structurer (l’école est un lieu où l’élève va devoir acquérir la maîtrise intellectuelle et sociale d’un certain nombre de règles) ; socialiser (l’élève doit intérioriser des règles et des valeurs pour que le collectif de la classe puisse fonctionner et favoriser la sociabilité entre élèves). Les fonctions de la loi disent ce que la loi apporte à une société et à ses membres ; les objectifs disent ce que l'école cherche à obtenir en établissant un cadre."
     },
     {
       "id": "CL44",
@@ -10575,9 +10575,9 @@
     {
       "id": "CL46",
       "label": "Les types d'actions de l'enseignant·e (Moner, 2010)",
-      "operation": "dans un cas, reconnaître la manière dont une règle est présentée et prévoir son effet ; distinguer négociation et masquage",
+      "operation": "dans un cas, reconnaître la manière dont une règle est présentée et prévoir son effet ; distinguer une négociation réelle d'une règle masquée",
       "weight": 2,
-      "savoir": "Quatre manières de présenter une règle. Imposition : Présentation d’une règle sans en expliciter le motif ; elle peut s’accompagner d’une menace. Elle est associée à des résistances et des refus, et peut convenir transitoirement face à un rejet ouvert de la règle. Argumentation : Justification d’une règle par l’énoncé explicite de ses motifs, en rapportant l’action prescrite à des buts et à des raisons. Elle est souvent associée à l'engagement. Négociation : Négocier consiste à « ne pas tout dire aux élèves », à les laisser tâtonner pour qu’ils énoncent eux-mêmes la règle. Elle accueille réellement les propositions des élèves et est souvent liée à des initiatives autonomes. Masquage (simulacre de négociation) : Questionnement qui se resserre sur la réponse attendue par le professeur : la règle est d’abord masquée, puis prescrite, et les élèves doivent la découvrir. L'intériorisation dépend du sens que l'élève attribue à la règle ; faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
+      "savoir": "Type d’action de l’enseignant·e : Manières de présenter les règles aux élèves : imposition (motif absent, ou menace : « sinon ») ; argumentation (motif présent : « parce que ») ; négociation (questions partant du motif, qui laissent le choix aux élèves). L'imposition est associée à des résistances et des refus et peut convenir transitoirement face à un rejet ouvert de la règle. L'argumentation est souvent associée à l'engagement ; la négociation, à des initiatives des élèves. Quand le questionnement se resserre sur la réponse attendue, la négociation n'est qu'apparente : la règle est masquée, puis prescrite. L'intériorisation dépend du sens que l'élève attribue à la règle."
     },
     {
       "id": "CL47",
@@ -10605,7 +10605,7 @@
       "label": "Règle de vie : traduire une valeur en comportement attendu",
       "operation": "distinguer une valeur d'une règle de vie ; reformuler une valeur en comportement attendu",
       "weight": null,
-      "savoir": "Repère qui fixe des limites au comportement en société et concrétise les valeurs d'un groupe en comportements attendus : dire « respect » ne précise pas encore la conduite (règle de vie ≠ valeur). Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer."
+      "savoir": "Repère qui fixe des limites au comportement en société et concrétise les valeurs d’un groupe. Dire « respect » ne précise pas encore la conduite (règle de vie ≠ valeur). Une règle éducative tient compte des capacités cognitives et sociales de l'enfant ; on explique son motif plutôt que de l'imposer."
     },
     {
       "id": "CL50",
@@ -10682,7 +10682,7 @@
       "label": "La sanction éducative : trois fins (Prairat, 2003, 2020)",
       "operation": "dire à quoi doit viser une sanction éducative et juger une sanction du cas avec ces fins",
       "weight": 2,
-      "savoir": "Selon Prairat (2003), la sanction est une réaction prévisible d'une personne juridiquement responsable, ou d'une instance légitime, à un comportement qui porte atteinte aux normes, aux valeurs ou aux personnes d'un groupe constitué. Elle a trois fins : politique (rappeler la loi pour préserver l'identité et la cohésion du groupe), éthique (responsabiliser l'élève) et sociale (réorienter l'élève et reconstruire le lien social blessé, par un temps d'arrêt qui vise la réparation de l'acte). Pour être éducative, la sanction doit donc rappeler la loi, responsabiliser l'élève, viser sa socialisation et viser la réparation de l'acte."
+      "savoir": "Selon Prairat (2003), la sanction est une réaction prévisible d'une personne juridiquement responsable, ou d'une instance légitime, à un comportement qui porte atteinte aux normes, aux valeurs ou aux personnes d'un groupe constitué. Elle a trois fins : politique (rappeler la loi pour préserver l'identité et la cohésion du groupe), éthique (responsabiliser l'élève) et sociale (réinscrire le coupable dans le jeu social de la réciprocité et reconstruire le lien social blessé ; un temps d'arrêt permet de viser la réparation de l'acte). Pour être éducative, la sanction doit donc rappeler la loi, responsabiliser l'élève, viser sa socialisation et viser la réparation de l'acte."
     },
     {
       "id": "CL67",
@@ -10703,7 +10703,7 @@
       "label": "La gestion de crise / modèle RAI (Fuchs et Fuchs, 2006 ; Bissonnette, 2013)",
       "operation": "situer l'aide à apporter à un élève dans les trois niveaux du modèle RAI et nommer les ressources à solliciter",
       "weight": 2,
-      "savoir": "Le modèle RAI (réponse à l'intervention) organise l'aide en trois niveaux d'intensité croissante : une intervention efficace pour tous les élèves (environ 80 %) ; une intervention intensive en sous-groupe pour ceux qui ne progressent pas de façon satisfaisante malgré le niveau 1 (environ 15 %) ; une intervention spécialisée et individuelle pour ceux dont les difficultés persistent (environ 5 %). Après avoir agi préventivement, on ne reste pas seul·e : on demande de l'aide (collègues, PPLS, éducateur·trice, médiateur·trice, infirmier·ère, MATAS) et on note ce qu'on a fait pour montrer où on en est."
+      "savoir": "Le modèle RAI (réponse à l'intervention) organise l'aide en trois niveaux d'intensité croissante : une intervention efficace pour tous les élèves (80 %) ; une intervention intensive en sous-groupe pour ceux qui ne progressent pas de façon satisfaisante malgré le niveau 1 (15 %) ; une intervention spécialisée et individuelle pour ceux dont les difficultés persistent (5 %). Après avoir agi préventivement, on ne reste pas seul·e : on demande de l'aide (collègues, PPLS, éducateur·trice, médiateur·trice, infirmier·ère, MATAS) et on note ce qu'on a fait pour montrer où on en est."
     },
     {
       "id": "CL63",
@@ -10750,7 +10750,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
-    "version": "v06"
+    "version": "v07"
   },
-  "bankRevision": "a5fd7f90d869a522"
+  "bankRevision": "4164d7463e0c74cc"
 }

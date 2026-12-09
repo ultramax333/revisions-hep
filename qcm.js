@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const collection = window.QCM_COLLECTION || {};
-  const IS_ORAL = collection.id === 'fra-qcm-oral', GROUPED_COURSES = ['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1'].includes(collection.id), oralNavigation = window.HEPOralNavigation;
+  const IS_ORAL = collection.id === 'fra-qcm-oral', GROUPED_COURSES = ['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1', 'fra-lecture-pilote'].includes(collection.id), oralNavigation = window.HEPOralNavigation;
   const canWrite = q => q.hasWrittenExercise === true || (q.hasWrittenExercise === undefined && IS_ORAL);
   const writingHome = collection.hasWriting === true || IS_ORAL;
   const exportPrefix = collection.exportPrefix || 'FRA-QCM';

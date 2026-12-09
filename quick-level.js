@@ -6,7 +6,7 @@
   // intentions sont préparées (mises en file) mais aucune requête ne part.
   // Un avis ne change jamais le poids affiché : celui-ci vient seulement de la banque.
   const COLLECTION = window.QCM_COLLECTION?.id;
-  const scopes = ['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1'];
+  const scopes = ['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1', 'fra-lecture-pilote'];
   if (!scopes.includes(COLLECTION)) throw Error('Collection d’avis sur le niveau incompatible.');
   const DB = 'hep-revisions-quick-level-v1' + (COLLECTION === 'fra-qcm-oral' ? '' : '-' + COLLECTION);
   const TRANSPORT_DB = 'hep-revisions-quick-feedback-transport-v1'; // quotas partagés avec les pouces
