@@ -19328,15 +19328,8 @@
       "id": "T5",
       "label": "Médiation didactique pour différencier",
       "operation": "reconnaître une différenciation par les tâches",
-      "weight": 2,
+      "weight": null,
       "savoir": "Médiation didactique pour différencier : théâtralisation, répartition des tâches, marionnettes"
-    },
-    {
-      "id": "T5.1",
-      "label": "Marionnettes pour les élèves allophones ou timides",
-      "operation": "dire pourquoi faire parler une marionnette aide",
-      "weight": 1,
-      "savoir": "Les marionnettes sécurisent l'engagement dans la parole, notamment des élèves allophones ou timides"
     },
     {
       "id": "L1",
@@ -19654,6 +19647,13 @@
       "savoir": "En quoi les cartes à raconter aident les jeunes élèves à produire des récits (Frossard, Panchout-Dubois et Gagnon, 2017)"
     },
     {
+      "id": "T5.1",
+      "label": "Marionnettes pour les élèves allophones ou timides",
+      "operation": "dire pourquoi faire parler une marionnette aide",
+      "weight": 1,
+      "savoir": "Les marionnettes sécurisent l'engagement dans la parole, notamment des élèves allophones ou timides"
+    },
+    {
       "id": "P4",
       "label": "Analyser des interactions",
       "operation": "relier aide de l'adulte et productions ; voir T4, O6, L9",
@@ -19670,7 +19670,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
-    "version": "v17"
+    "version": "v18"
   },
-  "bankRevision": "cc1853834cfd"
+  "bankRevision": "f569e17b92e7"
 }

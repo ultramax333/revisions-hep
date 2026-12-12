@@ -132,7 +132,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.3 La conscience phonologique : définition, trois consciences, préalable au principe alphabétique"
         }
       ],
@@ -156,7 +156,7 @@
             {
               "id": "c",
               "text": "Se représenter la langue orale comme une séquence d’unités ou de segments",
-              "explanation": "Selon Giasson (2011, p. 83) : « La conscience phonologique est l’aptitude à se représenter la langue orale comme une séquence d’unités ou de segments, tels que la syllabe, la rime et le phonème. » Elle porte donc sur la langue orale et sur plusieurs tailles d’unités. Elle est un préalable au principe alphabétique, sans se confondre avec lui."
+              "explanation": "Selon Giasson (2011, p. 83) : « La conscience phonologique est l’aptitude à se représenter la langue orale comme une séquence d’unités ou de segments, tels que la syllabe, la rime et le phonème. » Elle porte donc sur la langue orale et sur plusieurs tailles d’unités. Elle est un préalable au principe alphabétique, sans se confondre avec lui. Le bloc précise aussi qu’elle comprend la manipulation consciente de ces unités : dans une réponse, après la définition, on ajoute que l’élève doit aussi savoir manipuler ces unités."
             },
             {
               "id": "d",
@@ -170,7 +170,7 @@
           "attenteId": "C6"
         }
       ],
-      "qcmRevision": "585155e02ad4a582"
+      "qcmRevision": "17ae42a218755a59"
     },
     {
       "id": "FRL-P02",
@@ -186,12 +186,12 @@
       "context": "",
       "prompt": "",
       "hints": [
-        "Distinguez un stock de mots, une action qui l’enrichit, une procédure qui l’utilise et un processus de lecture.",
+        "Distinguez un stock de mots, une façon de retenir un mot, une procédure qui l’utilise et un processus de lecture.",
         "Pour décider. Lexique orthographique : En lecture, ensemble des mots reconnus exactement et instantanément. En écriture, ensemble des mots que l’élève peut écrire correctement. Le répertoire en écriture se développe moins vite que celui de la lecture. Mémorisation orthographique : Mémorisation de la suite des lettres qui composent les mots. Voie directe : Lorsque le lecteur dispose déjà, dans sa mémoire, de l’image orthographique d’un mot, il peut l’identifier sans avoir besoin de passer par le déchiffrage. À force de le lire, il le reconnaît instantanément grâce à la perception très rapide des lettres qui le composent. Identification des mots : Processus par lequel un lecteur associe un mot écrit qu’il a sous les yeux (par exemple « loup ») à une signification."
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.6 Les concepts de l’apprentissage initial de la lecture, rubrique « Lexique orthographique » ; À ne pas confondre"
         }
       ],
@@ -205,7 +205,7 @@
             {
               "id": "a",
               "text": "La mémorisation orthographique",
-              "explanation": "C’est la mémorisation orthographique : retenir la suite des lettres qui composent un mot, dans l’ordre. C’est une action qui enrichit le lexique orthographique ; elle n’est pas le lexique lui-même, c’est-à-dire l’ensemble des mots que l’élève connait à l’écrit."
+              "explanation": "C’est la mémorisation orthographique : retenir la suite des lettres qui composent un mot, dans l’ordre. Le bloc la définit comme retenir un mot lettre après lettre, dans l’ordre, et non sa silhouette : elle porte sur la façon de retenir un mot, pas sur l’ensemble des mots que l’élève connait à l’écrit, c’est-à-dire le lexique orthographique."
             },
             {
               "id": "b",
@@ -229,7 +229,7 @@
           "attenteId": "C15"
         }
       ],
-      "qcmRevision": "2f8609666351da62"
+      "qcmRevision": "a377b941ae5d65af"
     },
     {
       "id": "FRL-P03",
@@ -250,7 +250,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.6 Les concepts de l’apprentissage initial de la lecture, rubrique « Correspondance phonème-graphème et principe alphabétique » ; À ne pas confondre"
         }
       ],
@@ -279,7 +279,7 @@
             {
               "id": "d",
               "text": "Comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite",
-              "explanation": "Selon le séminaire 07 (présentation du module Décodage-encodage, p. 1) : « Le principe alphabétique, c’est comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Découvrir ce principe, c’est prendre conscience des correspondances entre les graphèmes et les phonèmes. » C’est le lien général entre ce que l’enfant entend et ce qu’il voit : sa découverte est un « déclic », qui précède l’étude systématique du code."
+              "explanation": "Selon le séminaire 07 (présentation du module Décodage-encodage, p. 1) : « Le principe alphabétique, c’est comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Découvrir ce principe, c’est prendre conscience des correspondances entre les graphèmes et les phonèmes. » C’est le lien général entre ce que l’enfant entend et ce qu’il voit : il est le préalable de l’étude systématique des correspondances phonème-graphème (bloc, ouverture de la partie 1)."
             }
           ],
           "level": "essentiel",
@@ -288,7 +288,7 @@
           "attenteId": "C11"
         }
       ],
-      "qcmRevision": "a5ec7b018a381cf8"
+      "qcmRevision": "1d534405557b9bfb"
     },
     {
       "id": "FRL-P04",
@@ -309,7 +309,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.6 Les concepts de l’apprentissage initial de la lecture, rubrique « Décodage et encodage » ; À ne pas confondre"
         }
       ],
@@ -323,7 +323,7 @@
             {
               "id": "a",
               "text": "La fusion des sons",
-              "explanation": "Pour Giasson (2011, p. 131), le déchiffrage consiste à « appliquer systématiquement les correspondances grapho-phonétiques et les fusionner pour lire » : la fusion en fait déjà partie. Le tableau des quatre étapes du code montre la fusion à l’étape « Décoder », mais ce n’est pas ce que Giasson dit que le décodage ajoute au déchiffrage."
+              "explanation": "Pour Giasson (2011, p. 131), le déchiffrage consiste à « appliquer systématiquement les correspondances grapho-phonétiques et les fusionner pour lire » : la fusion en fait déjà partie. Les quatre étapes du code (1.7) placent la fusion à l’étape 4, « Décoder grâce à la fusion », et les définitions du déchiffrage et du décodage la contiennent toutes les deux : ce n’est pas ce que Giasson dit que le décodage ajoute au déchiffrage."
             },
             {
               "id": "b",
@@ -347,7 +347,7 @@
           "attenteId": "C12"
         }
       ],
-      "qcmRevision": "8685a23a4ae7ed86"
+      "qcmRevision": "15fe803676f4c73b"
     },
     {
       "id": "FRL-P05",
@@ -368,7 +368,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "phrase-pont (notes du cours, bloc 3.1) : « période sensible de la lecture, vers 5 ou 6 ans, là où la ZPD est la plus large pour la lecture. Moment idéal, là où c’est le plus facile. » ; rubrique : 3.1 Les concepts liés à l’enseignement de la compréhension de textes écrits, rubrique « Les définitions de la lecture » ; À ne pas confondre (ZPD / période sensible)"
         }
       ],
@@ -427,7 +427,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "3.1 Les concepts liés à l’enseignement de la compréhension de textes écrits, rubrique « Les quatre composantes et leur enseignement en parallèle » ; À ne pas confondre (quatre composantes / trois facteurs)"
         }
       ],
@@ -486,7 +486,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "3.1 Les concepts liés à l’enseignement de la compréhension de textes écrits, rubrique « Les définitions de la lecture »"
         }
       ],
@@ -545,7 +545,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "La transposition didactique en lecture (rubrique de la fin du bloc)"
         }
       ],
@@ -604,7 +604,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "phrase-pont (bloc 1.4) : « Le lien entre conscience phonémique et apprentissage de la lecture : comprendre que les mots se composent de phonèmes est l’une des conditions de la découverte du principe alphabétique ; inversement, c’est en apprenant à lire que l’enfant progresse le plus dans la manipulation des phonèmes. » ; rubrique : 1.4 Les étapes de l’enseignement de la conscience phonologique ; 1.3 (cause et effet de la lecture)"
         }
       ],
@@ -654,11 +654,11 @@
       "prompt": "",
       "hints": [
         "Faites l’activité comme l’élève : sur quoi agit-il, un livre, un mot, un texte ?",
-        "Pour décider. Quatre composantes de la lecture : Quatre domaines sur lesquels l’école doit travailler pour apprendre à lire et à écrire : acculturation à l’écrit ; identification et production de mots écrits ; compréhension de textes écrits ; production de textes écrits. Acculturation à l’écrit : C’est le travail d’appropriation et familiarisation de la culture écrite."
+        "Pour décider. Quatre composantes de la lecture : Quatre domaines sur lesquels l’école doit travailler pour apprendre à lire et à écrire : acculturation à l’écrit ; identification et production de mots écrits ; compréhension de textes écrits ; production de textes écrits. Acculturation à l’écrit : C’est le travail d’appropriation et de familiarisation de la culture écrite."
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "4.1 Associer une composante de la lecture à une activité"
         }
       ],
@@ -713,11 +713,11 @@
       "prompt": "",
       "hints": [
         "Refaites l’activité comme l’élève : sur quelle unité agit-il, et y a-t-il de l’écrit ?",
-        "Pour décider. Conscience phonémique : La conscience phonémique est le niveau d’abstraction de la conscience phonologique le plus élevé ; c’est la capacité à analyser des phonèmes et à les manipuler. Principe alphabétique : Le principe alphabétique, c’est comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Correspondance phonème-graphème : La correspondance graphème-phonème ou graphophonologique ou relation lettre-son renvoie à la façon dont un graphème se prononce dans un mot. Fusion phonémique : Principe qui vise pour un élève, à un degré plus fin, au niveau du phonème, à assembler 2 unités phonologiques de même rang pour en créer une seule et même suite sonore."
+        "Pour décider. Conscience phonémique : La conscience phonémique est le niveau d’abstraction de la conscience phonologique le plus élevé ; c’est la capacité à analyser des phonèmes et à les manipuler. Principe alphabétique : Le principe alphabétique, c’est comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Correspondance phonème-graphème : La correspondance graphème-phonème ou graphophonologique ou relation lettre-son renvoie à la façon dont un graphème se prononce dans un mot. Fusion phonémique : l’élève assemble deux unités phonologiques de même rang, ici deux phonèmes (un degré plus fin que la syllabe), en une seule suite sonore : p + a = pa."
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "2.3 Analyser les concepts de l’apprentissage initial de la lecture dans des activités et des supports d’enseignement (loto des paires minimales)"
         }
       ],
@@ -776,7 +776,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.6 Les concepts de l’apprentissage initial de la lecture, rubrique « Voie directe et voie indirecte » ; 2.3 (ce n’est pas le mot qui décide de la voie)"
         }
       ],
@@ -826,11 +826,11 @@
       "prompt": "",
       "hints": [
         "Distinguez le degré où l’on découvre le principe alphabétique du degré où l’on étudie systématiquement le code.",
-        "Pour décider. Le bloc place en 1P, à l’oral, les syllabes ; en 2P, à l’oral, les phonèmes, avec la découverte du principe alphabétique, un « déclic » qui précède l’étude systématique du code. Un module des MER, « Décodage-encodage », étudie ensuite systématiquement les correspondances ; en 4P viennent les correspondances complexes et les premiers éléments d’orthographe."
+        "Pour décider. Le bloc place en 1P, à l’oral, les syllabes ; en 2P, à l’oral, les phonèmes, avec la découverte du principe alphabétique, qui est le préalable de l’étude systématique des correspondances. Un module des MER, « Décodage-encodage », étudie ensuite systématiquement les correspondances ; en 4P viennent les correspondances complexes et les premiers éléments d’orthographe."
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "1.4 Les étapes de l’enseignement de la conscience phonologique ; 1.7 Les étapes de l’apprentissage initial de la lecture, de la 1P à la 4P ; 2.4"
         }
       ],
@@ -849,7 +849,7 @@
             {
               "id": "b",
               "text": "2P",
-              "explanation": "En 2P, on travaille à l’oral les phonèmes, et bon nombre d’enfants découvrent le principe alphabétique. Cette découverte est un déclic qui précède l’étude systématique du code : on confond les deux moments."
+              "explanation": "En 2P, on travaille à l’oral les phonèmes, et bon nombre d’enfants découvrent le principe alphabétique. Cette découverte est le préalable de l’étude systématique des correspondances, pas cette étude : on confond les deux moments."
             },
             {
               "id": "c",
@@ -868,7 +868,7 @@
           "attenteId": "C16"
         }
       ],
-      "qcmRevision": "631d094a5774d2f0"
+      "qcmRevision": "f658fd957b542a00"
     },
     {
       "id": "FRL-P15",
@@ -889,7 +889,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "3.1 Les concepts liés à l’enseignement de la compréhension de textes écrits, rubrique « Les quatre composantes et leur enseignement en parallèle »"
         }
       ],
@@ -948,7 +948,7 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v19)",
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v31)",
           "location": "2.4 Mobiliser, justifier et planifier les étapes de l’apprentissage initial de la lecture (1P–4P), rubrique « Démarche d’apprentissage » ; À ne pas confondre, « Quelle question, quelle liste ? »"
         }
       ],
@@ -1174,10 +1174,10 @@
     },
     {
       "id": "T3",
-      "label": "Modèles de la lecture : modèle de Goigoux, modèle simple",
-      "operation": "présenter le modèle de Goigoux, dire ce que contient chaque facteur et ce qu'il implique pour l'enseignement ; dire ce qu'est le modèle simple",
+      "label": "Modèles de la lecture : modèle de Goigoux",
+      "operation": "présenter le modèle de Goigoux, dire ce que contient chaque facteur et ce qu'il implique pour l'enseignement",
       "weight": 1,
-      "savoir": "Modèles de la lecture : modèle de Goigoux (trois facteurs) ; modèle simple"
+      "savoir": "Modèles de la lecture : modèle de Goigoux (trois facteurs)"
     },
     {
       "id": "T3.1",
@@ -1260,7 +1260,7 @@
       "id": "T13",
       "label": "Lecture interactive",
       "operation": "définir, décrire la conduite, dire ce qu'elle enseigne",
-      "weight": 2,
+      "weight": null,
       "savoir": "La lecture interactive comme dispositif de compréhension"
     },
     {
@@ -1273,7 +1273,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_LECTURE",
-    "version": "v04"
+    "version": "v05"
   },
-  "bankRevision": "f8decf99d92403e1"
+  "bankRevision": "67e4adbe575fde0c"
 }
