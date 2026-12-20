@@ -14545,9 +14545,16 @@
     {
       "id": "G01",
       "label": "Définition de la géographie",
-      "operation": "définir, expliquer",
+      "operation": "définir, désigner le mot clé",
       "weight": 1,
       "savoir": "La géographie étudie des relations : celles des êtres humains avec l'espace, et celles qu'ils ont entre eux à travers l'espace. « Relations » est le mot le plus important."
+    },
+    {
+      "id": "G12",
+      "label": "Finalité de la géographie selon le PER ; répondre à « apprendre par cœur les capitales »",
+      "operation": "expliquer, argumenter",
+      "weight": 2,
+      "savoir": "Selon le PER (2010, p. 65), l'enseignement de la géographie met en évidence les relations entre les êtres humains et l'espace et fait prendre conscience à l'élève de la manière dont les sociétés se représentent l'espace, l'organisent et résolvent les problèmes liés à son exploitation et à son aménagement. Réponse au parent qui réclame la « vraie » géographie (correction du devoir du cours 01) : les repères ne sont qu'un enjeu parmi d'autres ; liens avec des problématiques actuelles ; situations locales ; compétences plutôt que savoirs inertes ; trois types de visées des SHS."
     },
     {
       "id": "G02",
@@ -14564,31 +14571,25 @@
       "savoir": "Toute activité de géographie doit être en lien avec la définition de la géographie et avec les concepts centraux ; l'enseignant doit pouvoir justifier ce lien."
     },
     {
-      "id": "G07",
-      "label": "Épistémologie, vigilance épistémologique et enjeux du cours 01",
-      "operation": "définir, expliquer, énumérer, reconnaître dans une situation",
+      "id": "G06",
+      "label": "Ce que la géographie partage avec l'histoire et l'ECR, et ce qui lui est propre",
+      "operation": "comparer, distinguer",
       "weight": 2,
-      "savoir": "L'épistémologie est l'étude critique des principes, des hypothèses et des résultats des sciences ; le mot clé est « critique ». L'enseignant s'y intéresse parce que la discipline évolue avec les besoins de la société, pour traiter des thèmes d'actualité et pour proposer une géographie renouvelée. Bilan du cours 01 (d. 43), quatre enjeux : connaître les pratiques de référence des géographes ; faire preuve de vigilance épistémologique ; connaître les différents régimes (registres) de savoirs ; déconstruire les discours et faire preuve de distance critique."
-    },
-    {
-      "id": "G20",
-      "label": "Quatre enjeux prioritaires pour enseigner la géographie",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
+      "savoir": "Le cours d'introduction présente la géographie, l'histoire et l'ECR comme des modes de pensée des sciences humaines et sociales, dans un module consacré à l'épistémologie de l'enquête. La géographie et l'histoire mènent toutes deux une enquête guidée par une problématique ; ce qui est propre à la géographie, c'est d'étudier des relations entre les êtres humains et l'espace, avec ses quatre concepts intégrateurs et leurs questions."
     },
     {
       "id": "G09",
       "label": "Les cinq paradigmes de la géographie (Mérenne-Schoumaker, 2012)",
       "operation": "nommer, caractériser, distinguer",
       "weight": 1,
-      "savoir": "Cinq paradigmes, qui se reconnaissent d'abord à leur point de départ : vidalien (description d'un paysage, d'un territoire, relations hommes / milieux comprises), structuraliste (structure d'un espace, lois de son organisation), sociopolitique (conflits spatiaux), culturel (représentations des groupes sociaux), environnementaliste (analyse des interrelations et des rétroactions entre composantes sociales et naturelles)."
+      "savoir": "Cinq paradigmes (tableau de Mérenne-Schoumaker, 2012, d. 7), décrits par trois lignes : départ de la démarche, méthode dominante, thèmes et facteurs mis en avant. Départ : vidalien, description d'un paysage, d'un territoire ; structuraliste, analyse des points forts et structure d'un espace ; sociopolitique, analyse des conflits spatiaux dans des territoires ; culturel, analyse des représentations de groupes sociaux sur l'espace ; environnementaliste, analyse des relations entre composantes sociales et naturelles d'un espace. Les mots-clés (d. 8) aident à reconnaître chacun ; « ressource » est commun au vidalien et à l'environnementaliste (forum, 13.10)."
     },
     {
       "id": "G59",
       "label": "Rattacher un document ou un travail d'élèves à un paradigme",
       "operation": "appliquer, justifier",
       "weight": 1,
-      "savoir": "On rattache un document ou un travail d'élèves au paradigme dont il partage le point de départ ; au cours : carte des revenus par quartier (sociopolitique), carte mentale (culturel), régions naturelles suisses (vidalien), filière de l'eau potable (environnementaliste), réseau d'échanges (structuraliste)."
+      "savoir": "On rattache un document ou un travail d'élèves à un paradigme par le départ de sa démarche (d. 7) et par ses mots-clés (d. 8) ; au cours : carte des revenus par quartier (sociopolitique), carte mentale (culturel), régions naturelles suisses (vidalien : « région », « milieu naturel », « répartition », forum 13.10), filière de l'eau potable (environnementaliste), réseau d'échanges (structuraliste)."
     },
     {
       "id": "G10",
@@ -14598,15 +14599,8 @@
       "savoir": "Manière descriptive (idiographique : un territoire particulier) et manière analytique (nomothétique : comparer pour dégager des régularités) forment la géographie des produits ; la manière actorielle (herméneutique : les acteurs et leurs pratiques, par l'enquête et l'interprétation) fait passer à la géographie des processus."
     },
     {
-      "id": "G12",
-      "label": "Finalité de la géographie selon le PER ; répondre à « apprendre par cœur les capitales »",
-      "operation": "expliquer, argumenter",
-      "weight": 2,
-      "savoir": "Selon le PER (2010, p. 65), l'enseignement de la géographie met en évidence les relations entre les êtres humains et l'espace et fait prendre conscience à l'élève de la manière dont les sociétés se représentent l'espace, l'organisent et résolvent les problèmes liés à son exploitation et à son aménagement. Réponse au parent qui réclame la « vraie » géographie (correction du devoir du cours 01) : les repères ne sont qu'un enjeu parmi d'autres ; liens avec des problématiques actuelles ; situations locales ; compétences plutôt que savoirs inertes ; trois types de visées des SHS."
-    },
-    {
       "id": "G14",
-      "label": "La géographie dans le PER aux cycles 1 et 2 (Hertig, 2013)",
+      "label": "Espaces travaillés aux cycles 1 et 2 (Hertig, 2013)",
       "operation": "énumérer, situer",
       "weight": 2,
       "savoir": "Cycle 1 : percevoir ; décrire et classer, catégoriser ; (se) repérer ; (se) questionner et analyser ; espaces familier et vécu, puis fréquentés occasionnellement. Cycle 2 : (se) questionner et analyser ; (s')informer ; (se) repérer ; région proche en 5–6, régions suisses et voisines en 7–8 ; thématiques habitat, loisirs, approvisionnement, échanges."
@@ -14619,12 +14613,6 @@
       "savoir": "Les notions sont réintroduites régulièrement au fil de la scolarité, chaque fois avec plus de complexité ; selon Bruner, toute matière peut être enseignée à tout enfant pourvu qu'on la présente de façon appropriée."
     },
     {
-      "id": "G16",
-      "label": "Savoir émancipateur (Charpentier et al., 2023)",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
-    },
-    {
       "id": "G17",
       "label": "Savoir émancipateur et registres de savoirs (Charpentier et al., 2023)",
       "operation": "définir, nommer, classer, expliquer",
@@ -14633,7 +14621,7 @@
     },
     {
       "id": "G18",
-      "label": "Cinq constats fondamentaux pour lire un discours géographique",
+      "label": "Le document, une construction sociale ; déconstruire les stéréotypes (cinq constats fondamentaux)",
       "operation": "énumérer, appliquer au choix des documents",
       "weight": 1,
       "savoir": "Le manuel ou le document n'est pas le réel ; tout document est une construction sociale qui contient un point de vue ; les réseaux sociaux nous font vivre dans des bulles de filtre, d'où la nécessité de croiser des sources multiples ; l'IA générative est remplie de stéréotypes ; il n'appartient pas à l'enseignant·e de véhiculer et diffuser des stéréotypes ou des idées reçues."
@@ -14646,6 +14634,13 @@
       "savoir": "L'ethnocentrisme consiste à considérer sa propre représentation du monde comme la norme, la référence universelle ou la seule manière « correcte » de représenter l'espace ; exemple : le Nord toujours en haut de la carte."
     },
     {
+      "id": "G07",
+      "label": "Épistémologie, vigilance épistémologique et enjeux du cours 01",
+      "operation": "définir, expliquer, énumérer, reconnaître dans une situation",
+      "weight": 2,
+      "savoir": "L'épistémologie est l'étude critique des principes, des hypothèses et des résultats des sciences ; le mot clé est « critique ». L'enseignant s'y intéresse parce que la discipline évolue avec les besoins de la société, pour traiter des thèmes d'actualité et pour proposer une géographie renouvelée. Bilan du cours 01 (d. 43), quatre enjeux : connaître les pratiques de référence des géographes ; faire preuve de vigilance épistémologique ; connaître les différents régimes (registres) de savoirs ; déconstruire les discours et faire preuve de distance critique."
+    },
+    {
       "id": "G21",
       "label": "Géographie spontanée, raisonnée, expérientielle (Leininger-Frézal et al., 2020) et expérience spatiale",
       "operation": "définir, distinguer, expliquer",
@@ -14653,24 +14648,11 @@
       "savoir": "La géographie spontanée vient de la pratique quotidienne de l'espace et sert l'intérêt individuel ; la géographie raisonnée s'appuie sur les notions, concepts et méthodes de la discipline et fait primer l'intérêt collectif ; la géographie expérientielle part de l'expérience des élèves pour relier les deux. Une expérience spatiale porte sur une pratique spatiale, les relations concrètes et mentales d'une personne à l'espace ; elle est directe (vécu des élèves, terrain) ou indirecte (discours d'autres acteurs, simulation, jeu de rôle)."
     },
     {
-      "id": "G22",
-      "label": "Expérience spatiale, directe ou indirecte",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
-    },
-    {
       "id": "G23",
       "label": "Démarche des 4I (géographie expérientielle)",
       "operation": "nommer, expliquer, illustrer",
       "weight": 1,
       "savoir": "Quatre phases en boucle : immersion (confrontation aux représentations des pratiques spatiales), interaction (mobilisation d'outils géographiques pour mener un raisonnement géographique), institutionnalisation (définition des concepts et des connaissances en jeu), implémentation (validation par l'expérience des savoirs acquis, d. 8 ; l'article parle de réinvestissement des apprentissages)."
-    },
-    {
-      "id": "G24",
-      "label": "Carte sensible",
-      "operation": "définir, distinguer",
-      "weight": 2,
-      "savoir": "La cartographie sensible représente ce que les cartes traditionnelles ne montrent pas : ressentis, ambiances, zones d'attachement ou d'évitement, mémoires et pratiques de l'espace."
     },
     {
       "id": "G25",
@@ -14681,22 +14663,22 @@
     },
     {
       "id": "G26",
-      "label": "Pensée complexe et ses relations (Hertig, 2015)",
+      "label": "Éducation à la pensée complexe (Hertig, 2015) : ses relations",
       "operation": "définir, nommer, reconnaître dans un exemple",
       "weight": 1,
       "savoir": "La pensée complexe est un outil d'analyse et de compréhension des systèmes que constituent les acteurs, les facteurs et leurs interactions, et de leur dynamique ; elle dépasse le raisonnement monocausal et le raisonnement binaire. Ses relations : progression causale en quatre degrés (relation linéaire, causalités multiples, effets multiples, syllogisme ; au premier degré se rattachent distinguer cause et conséquence, et la chaîne causale), puis action–rétroaction, récursivité, tension dialogique, principe hologrammique, mode de pensée disciplinaire."
     },
     {
-      "id": "G27",
-      "label": "Construire un concept : trois idées reçues",
-      "operation": "expliquer, réfuter",
+      "id": "G29",
+      "label": "Des catégories situées (Audigier, 2010)",
+      "operation": "dire ce que le cours en dit",
       "weight": 2,
-      "savoir": "Les concepts des sciences sociales sont relationnels : on les comprend par leur réseau de relations, construit avec les élèves. Trois idées reçues sont fausses : les jeunes élèves ne pourraient pas travailler des concepts ; une définition suffirait ; un seul cas suffirait."
+      "savoir": "Selon la citation d'Audigier (2010) projetée au cours, tout discours sur le monde social est situé d'un point de vue, à commencer par les catégories propres à chaque langue ; une tâche principale de l'enseignement des sciences sociales est de travailler et de construire ces catégories, concepts et outils intellectuels. Exemple des notes : un même groupe de personnes peut être désigné par un terme neutre (migrants), connoté (réfugiés) ou négatif (sans-papiers), et un terme peut en invisibiliser d'autres (les migrantes) ; l'enseignant adopte une posture critique envers ces catégories."
     },
     {
       "id": "G31",
       "label": "Modèle d'enquête CIIP 1–4H (six étapes)",
-      "operation": "énumérer dans l'ordre, expliquer",
+      "operation": "énumérer dans l'ordre",
       "weight": 1,
       "savoir": "Six étapes : amorce, organisation du questionnement, démarche de vérification, mise en commun, bilan ou synthèse, relance sur une nouvelle question."
     },
@@ -14708,15 +14690,43 @@
       "savoir": "Cinq éléments : élément déclencheur (éveil de l'intérêt, représentations initiales, questionnement), problématique (question ouverte), unités d'apprentissage (une sous-question chacune), synthèse générale (liens, conceptualisation, institutionnalisation), action ou prise de position (réinvestit les savoirs, utilité sociale et formation citoyenne)."
     },
     {
+      "id": "G33",
+      "label": "Modèle d'enquête CIIP 5–8H",
+      "operation": "dire ce que le cours en dit ; nommer les étapes",
+      "weight": 2,
+      "savoir": "Démarche des guides romands pour les degrés 5 à 8, en trois temps : A la problématisation (que le schéma appelle aussi « élément déclencheur »), qui comprend l'amorce et le questionnement ; B la recherche d'informations dans des documents ou sur le terrain ; C la synthèse, qui met les informations en perspective pour répondre au questionnement (institutionnalisation)."
+    },
+    {
+      "id": "G34",
+      "label": "Modèle d'enquête de Fabre (2011, formalisé par Honoré, 2020)",
+      "operation": "dire ce que le cours en dit",
+      "weight": 2,
+      "savoir": "Enquête en deux temps : préparation (l'écart, la tension entre un modèle explicatif de cause à effet et des données empiriques mène à une énigme), puis réalisation (questions générales, hypothèses, questions spécifiques, informations transformées en indices, jusqu'à un savoir de niveau supérieur qui revient sur le modèle explicatif). Le schéma ajoute trois niveaux : enquête sur l'objet d'étude, sur l'enquête, sur notre manière de comprendre le monde ; selon A. Pache, trois niveaux d'institutionnalisation propres à ce modèle."
+    },
+    {
       "id": "G57",
       "label": "Choisir et citer un modèle d'enquête",
-      "operation": "distinguer, choisir, référencer",
+      "operation": "dire ce que le formateur en dit ; référencer",
       "weight": 2,
-      "savoir": "Chaque modèle d'enquête se cite avec sa référence et se reconnaît à son trait propre : relance sur une nouvelle question (CIIP 1–4H), trois phases problématisation, recherche d'informations, synthèse (CIIP 5–8H), action ou prise de position finale (Hertig), énigme née d'un écart entre un modèle explicatif et des données (Fabre)."
+      "savoir": "Il n'existe pas un seul modèle d'enquête en SHS : certains sont propres à la géographie scolaire, d'autres plus transversaux ; chaque modèle a ses limites et ses avantages (exemples du formateur : Fabre, tension entre un modèle explicatif et un fait, trois niveaux d'institutionnalisation ; Hertig, réinvestissement des savoirs). On choisit le modèle selon les objectifs fixés avec sa classe, et on le cite avec sa référence."
+    },
+    {
+      "id": "G24",
+      "label": "Carte sensible",
+      "operation": "définir, distinguer",
+      "weight": 2,
+      "savoir": "La cartographie sensible représente ce que les cartes traditionnelles ne montrent pas : ressentis, ambiances, zones d'attachement ou d'évitement, mémoires et pratiques de l'espace."
+    },
+    {
+      "id": "G27",
+      "label": "Construire un concept : trois idées reçues",
+      "operation": "expliquer, réfuter",
+      "weight": 2,
+      "savoir": "Les concepts des sciences sociales sont relationnels : on les comprend par leur réseau de relations, construit avec les élèves. Trois idées reçues sont fausses : les jeunes élèves ne pourraient pas travailler des concepts ; une définition suffirait ; un seul cas suffirait."
     },
     {
       "id": "G35",
-      "label": "Problématisation : trois étapes et savoir des questions",
+      "label": "Problématiser : le savoir des questions (Sgard et al., 2017) ; trois étapes de la problématisation",
       "operation": "énumérer dans l'ordre, expliquer, reconnaître l'étape d'une situation",
       "weight": 1,
       "savoir": "La problématisation construit avec la classe le problème à enquêter, en trois étapes dans l'ordre : donner une tâche (élément déclencheur), exploiter les productions (mise en commun, débat), élaborer un questionnement qui fasse sens pour les élèves. Elle vise à long terme le savoir des questions."
@@ -14730,7 +14740,7 @@
     },
     {
       "id": "G38",
-      "label": "Canevas pour formuler une consigne (Hertig, 2005)",
+      "label": "Définir et dévoluer une tâche ; questions pour formuler une bonne consigne (Hertig, 2005)",
       "operation": "énumérer, appliquer à une consigne",
       "weight": 1,
       "savoir": "Sept questions pour qu'une consigne soit complète : qui ? (forme du travail), quoi ? (opérations mentales), quand ? (durée), où ? (lieu), pour quand ? (échéance), comment ? (moyens), pourquoi ? (sens de la tâche)."
@@ -14759,7 +14769,7 @@
     {
       "id": "G44",
       "label": "Modèle du détour / retour (Fierz, 2008 ; Audigier et al., 2011)",
-      "operation": "expliquer, appliquer",
+      "operation": "dire ce que le cours en dit",
       "weight": 1,
       "savoir": "Pour se positionner en (futur) citoyen sur un problème lié au développement durable, l'élève fait un détour par l'analyse du problème avec les savoirs et les raisonnements des disciplines, puis revient à la prise de position ; ce qui importe est le processus."
     },
@@ -14778,6 +14788,24 @@
       "savoir": "Une démarche d'enquête se construit en citant son modèle : un élément déclencheur, une problématique ouverte, des étapes de recherche reliées aux concepts intégrateurs, une synthèse avec conceptualisation et institutionnalisation, puis un réinvestissement."
     },
     {
+      "id": "G20",
+      "label": "Quatre enjeux prioritaires pour enseigner la géographie",
+      "operation": "aucune (entrée retirée)",
+      "weight": null
+    },
+    {
+      "id": "G16",
+      "label": "Savoir émancipateur (Charpentier et al., 2023)",
+      "operation": "aucune (entrée retirée)",
+      "weight": null
+    },
+    {
+      "id": "G22",
+      "label": "Expérience spatiale, directe ou indirecte",
+      "operation": "aucune (entrée retirée)",
+      "weight": null
+    },
+    {
       "id": "G04",
       "label": "Enquête géographique en quatre étapes",
       "operation": "aucune (entrée retirée)",
@@ -14788,13 +14816,6 @@
       "label": "Problématique",
       "operation": "aucune (entrée retirée)",
       "weight": null
-    },
-    {
-      "id": "G06",
-      "label": "Ce que la géographie partage avec l'histoire et l'ECR, et ce qui lui est propre",
-      "operation": "comparer, distinguer",
-      "weight": 2,
-      "savoir": "Le cours d'introduction présente la géographie, l'histoire et l'ECR comme des modes de pensée des sciences humaines et sociales, dans un module consacré à l'épistémologie de l'enquête. La géographie et l'histoire mènent toutes deux une enquête guidée par une problématique ; ce qui est propre à la géographie, c'est d'étudier des relations entre les êtres humains et l'espace, avec ses quatre concepts intégrateurs et leurs questions."
     },
     {
       "id": "G08",
@@ -14851,26 +14872,8 @@
       "weight": null
     },
     {
-      "id": "G29",
-      "label": "Catégories et discours situé (Audigier)",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
-    },
-    {
       "id": "G30",
       "label": "Trois familles de mots",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
-    },
-    {
-      "id": "G33",
-      "label": "Modèle d'enquête CIIP 5–8H",
-      "operation": "aucune (entrée retirée)",
-      "weight": null
-    },
-    {
-      "id": "G34",
-      "label": "Modèle d'enquête de Fabre",
       "operation": "aucune (entrée retirée)",
       "weight": null
     },
@@ -14973,7 +14976,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18SHS_S1_GEOGRAPHIE",
-    "version": "v08"
+    "version": "v09b"
   },
-  "bankRevision": "69db4db36178127d"
+  "bankRevision": "9a06644c72dc75bc"
 }

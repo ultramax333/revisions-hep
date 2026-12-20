@@ -19,6 +19,26 @@
     {
       "key": "06",
       "label": "Cours 6"
+    },
+    {
+      "key": "07",
+      "label": "Cours 7"
+    },
+    {
+      "key": "08",
+      "label": "Cours 8"
+    },
+    {
+      "key": "09",
+      "label": "Cours 9"
+    },
+    {
+      "key": "10",
+      "label": "Cours 10"
+    },
+    {
+      "key": "11",
+      "label": "Cours 11"
     }
   ],
   "courseReferences": {
@@ -36,6 +56,26 @@
     },
     "UF1_06": {
       "label": "Cours 6",
+      "date": ""
+    },
+    "UF1_07": {
+      "label": "Cours 7",
+      "date": ""
+    },
+    "UF1_08": {
+      "label": "Cours 8",
+      "date": ""
+    },
+    "UF1_09": {
+      "label": "Cours 9",
+      "date": ""
+    },
+    "UF1_10": {
+      "label": "Cours 10",
+      "date": ""
+    },
+    "UF1_11": {
+      "label": "Cours 11",
       "date": ""
     }
   },
@@ -319,6 +359,216 @@
       "id": "DEV-B-F26",
       "title": "Théorie de l'esprit et situations scolaires",
       "course": "UF1_06"
+    },
+    {
+      "id": "DEV-C-P01",
+      "title": "Inférence",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P02",
+      "title": "Opération mentale",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P03",
+      "title": "Du stade préopératoire au stade des opérations concrètes",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P04",
+      "title": "Centration et irréversibilité",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P05",
+      "title": "Conservation (cas des jetons)",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P06",
+      "title": "Inclusion de classe",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P07",
+      "title": "Décalage horizontal",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P08",
+      "title": "Une performance ne reflète pas toujours la compétence",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P09",
+      "title": "Heuristique",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P10",
+      "title": "Résistance cognitive et conception dynamique du développement",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P11",
+      "title": "Soutenir le raisonnement : accompagner, pas seulement corriger",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P12",
+      "title": "Mémoire de travail",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P13",
+      "title": "Les sous-systèmes de la mémoire de travail",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P14",
+      "title": "Mémoire sémantique (et systèmes de la mémoire à long terme)",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P15",
+      "title": "Encodage",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P16",
+      "title": "Consolidation",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P17",
+      "title": "Modes de récupération",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P18",
+      "title": "Développement des capacités mnésiques",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P19",
+      "title": "Perte d'informations en MT et oubli en MLT",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P20",
+      "title": "Mémorisation non intentionnelle",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P21",
+      "title": "Spécificité d'encodage",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P22",
+      "title": "Effets de longueur, de primauté et de récence",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P23",
+      "title": "Apprentissage distribué",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P24",
+      "title": "Récupération active",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P25",
+      "title": "Organisation, élaboration, répétition mentale",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P26",
+      "title": "Soutenir la mémoire en classe : lire une difficulté",
+      "course": "UF1_09"
+    },
+    {
+      "id": "DEV-C-P27",
+      "title": "Contrôle exécutif",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P28",
+      "title": "Attention sélective",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P29",
+      "title": "Réseaux attentionnels",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P30",
+      "title": "Gestion exécutive et fonctions exécutives",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P31",
+      "title": "Double tâche (situation)",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P32",
+      "title": "Traitement contrôlé et automatisation",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P33",
+      "title": "Soutenir l'attention : analyser ce que demande la tâche",
+      "course": "UF1_10"
+    },
+    {
+      "id": "DEV-C-P34",
+      "title": "Fonctions exécutives",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P35",
+      "title": "Inhibition",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P36",
+      "title": "Mise à jour de la mémoire de travail",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P37",
+      "title": "Planification",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P38",
+      "title": "Reconnaitre la fonction exécutive mobilisée (cas de flexibilité)",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P39",
+      "title": "Tâche de Stroop",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P40",
+      "title": "Tâches n-back et DCCS",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P41",
+      "title": "Développement des fonctions exécutives et apprentissages",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P42",
+      "title": "Trois idées transversales de l'UF1",
+      "course": "UF1_11"
     }
   ],
   "assessmentConditions": {
@@ -9906,7 +10156,2941 @@
         }
       ],
       "qcmRevision": "d5c7db572c5622b9"
+    },
+    {
+      "id": "DEV-C-P01",
+      "familyId": "DEV-C-P01",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à l'opération de la pensée qui part d'informations de départ.",
+        "Pour décider. Opération mentale : « Les opérations mentales sont des réflexions qui permettent de comparer, mesurer, transformer, combiner des ensembles d'objets : ce sont des actions faites dans la tête. » Fonction symbolique : « La fonction symbolique est la capacité à se représenter mentalement un objet en son absence. » Heuristique : « Une heuristique est une stratégie automatique, intuitive et économique, un raccourci de pensée comme « plus long = plus nombreux » : elle est souvent efficace, mais pas toujours adaptée. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D1. Inférence, raisonnement opératoire, opération mentale ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositive 6"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce qu'une inférence ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une réflexion qui porte sur des ensembles d'objets",
+              "explanation": "C'est l'opération mentale : « Les opérations mentales sont des réflexions qui permettent de comparer, mesurer, transformer, combiner des ensembles d'objets : ce sont des actions faites dans la tête. » Elle agit sur des ensembles d'objets. L'inférence, elle, relie des informations pour en tirer une conclusion."
+            },
+            {
+              "id": "b",
+              "text": "Une mise en relation d'informations pour arriver à une conclusion",
+              "explanation": "Une inférence est une mise en relation d'informations permettant d'aboutir à une conclusion : on part d'informations et on les relie pour conclure. C'est ce qui la distingue des notions voisines, qui parlent d'agir sur des objets, de se représenter un objet absent ou de prendre un raccourci."
+            },
+            {
+              "id": "c",
+              "text": "La capacité à se représenter mentalement un objet en son absence",
+              "explanation": "C'est la fonction symbolique : « La fonction symbolique est la capacité à se représenter mentalement un objet en son absence. » Elle porte sur un objet absent, pas sur des informations qu'on relie pour arriver à une conclusion."
+            },
+            {
+              "id": "d",
+              "text": "Une façon de penser rapide, qui marche souvent mais pas toujours",
+              "explanation": "C'est l'heuristique : « une stratégie automatique, intuitive et économique, un raccourci de pensée comme « plus long = plus nombreux » : elle est souvent efficace, mais pas toujours adaptée ». Elle est un raccourci automatique, alors que l'inférence est une mise en relation d'informations qui aboutit à une conclusion."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N01",
+          "attenteId": "D28"
+        }
+      ],
+      "qcmRevision": "2eed3ccec0629e26"
+    },
+    {
+      "id": "DEV-C-P02",
+      "familyId": "DEV-C-P02",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que Piaget appelle une action quand elle se fait « dans la tête ».",
+        "Pour décider. Inférence : « Une inférence est une mise en relation d'informations permettant d'aboutir à une conclusion. » Fonction symbolique : « La fonction symbolique est la capacité à se représenter mentalement un objet en son absence. » Décentration : « La décentration est la capacité à considérer simultanément les différents aspects d'une même situation ou d'un problème. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D1. Inférence, raisonnement opératoire, opération mentale ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositive 7"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce qu'une opération mentale ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Relier ce qu'on sait pour en tirer une conclusion",
+              "explanation": "C'est l'inférence : « Une inférence est une mise en relation d'informations permettant d'aboutir à une conclusion. » Elle relie des informations pour conclure ; l'opération mentale, elle, agit dans la tête sur des ensembles d'objets (les comparer, les mesurer, les transformer, les combiner)."
+            },
+            {
+              "id": "b",
+              "text": "Se représenter mentalement un objet en son absence",
+              "explanation": "C'est la fonction symbolique : « La fonction symbolique est la capacité à se représenter mentalement un objet en son absence. » Elle consiste à évoquer un objet absent, alors que l'opération mentale est une action faite dans la tête sur des ensembles d'objets."
+            },
+            {
+              "id": "c",
+              "text": "Considérer en même temps plusieurs aspects d'une situation",
+              "explanation": "C'est la décentration : « La décentration est la capacité à considérer simultanément les différents aspects d'une même situation ou d'un problème. » Elle permet de raisonner, mais ce n'est pas l'action de comparer, transformer ou combiner des ensembles d'objets qui définit l'opération mentale."
+            },
+            {
+              "id": "d",
+              "text": "Comparer ou combiner dans sa tête des ensembles d'objets",
+              "explanation": "Les opérations mentales (Papalia et al., 2010) sont « des réflexions qui permettent de comparer, mesurer, transformer, combiner des ensembles d'objets : ce sont des actions faites dans la tête. » Ce critère (une action faite dans la tête sur des ensembles d'objets) la distingue de l'inférence (relier des informations), de la fonction symbolique (évoquer un objet absent) et de la décentration (tenir compte de plusieurs aspects)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N02",
+          "attenteId": "D28"
+        }
+      ],
+      "qcmRevision": "273678f8d04046d2"
+    },
+    {
+      "id": "DEV-C-P03",
+      "familyId": "DEV-C-P03",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que l'enfant de 7 à 12 ans sait faire en pensée et que celui de 2 à 7 ans ne sait pas encore faire.",
+        "Pour décider. Stade préopératoire : « Au stade préopératoire (2–7 ans), le raisonnement de l'enfant est fortement dépendant de la perception (de ce qu'il voit) ; cela s'observe notamment dans les tâches de conservation. » Fonction symbolique : « La fonction symbolique est la capacité à se représenter mentalement un objet en son absence. » Conception dynamique du développement : « chez l'enfant, plusieurs stratégies (façons de faire) sont disponibles simultanément ; leur fréquence d'utilisation évolue avec le temps ; leur sélection est progressivement plus adaptée à la situation. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D3. Le stade des opérations concrètes (7–12 ans) ; D2. Le stade préopératoire (2–7 ans) ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositive 28 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce qui distingue le raisonnement de l'enfant au stade des opérations concrètes (7–12 ans) de celui du stade préopératoire (2–7 ans) ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il tient compte de plusieurs aspects et revient en arrière",
+              "explanation": "Le cours oppose les deux stades par deux capacités nouvelles. La décentration est « la capacité à considérer simultanément les différents aspects d'une même situation ou d'un problème » ; la réversibilité est « la capacité à faire mentalement l'opération en sens inverse ». Au stade préopératoire, l'enfant reste centré sur un seul aspect et n'arrive pas à revenir en arrière : c'est ce qui change à 7 ans."
+            },
+            {
+              "id": "b",
+              "text": "Il se représente mentalement un objet en son absence",
+              "explanation": "C'est la fonction symbolique : « la capacité à se représenter mentalement un objet en son absence ». Elle apparait dès la pensée symbolique (2 à 4 ans), donc au stade préopératoire déjà : elle ne distingue pas les deux stades."
+            },
+            {
+              "id": "c",
+              "text": "Il dispose de plusieurs stratégies pour une même tâche",
+              "explanation": "C'est la conception dynamique du développement : « plusieurs stratégies (façons de faire) sont disponibles simultanément », à un même âge. Ce n'est pas un trait propre à un stade : le cours l'oppose justement à la conception en stades, où les stratégies se succèdent."
+            },
+            {
+              "id": "d",
+              "text": "Son raisonnement dépend fortement de ce qu'il perçoit",
+              "explanation": "C'est le trait du stade préopératoire : « le raisonnement de l'enfant est fortement dépendant de la perception (de ce qu'il voit) ». Il décrit le stade précédent, pas celui des opérations concrètes, où l'enfant fait des opérations dans sa tête à propos de situations concrètes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N03",
+          "attenteId": "D30"
+        }
+      ],
+      "qcmRevision": "62d4be930a33af50"
+    },
+    {
+      "id": "DEV-C-P04",
+      "familyId": "DEV-C-P04",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que l'enfant de 2 à 7 ans regarde dans une situation, et à ce qu'il n'arrive pas à faire en pensée.",
+        "Pour décider. Décentration : « La décentration est la capacité à considérer simultanément les différents aspects d'une même situation ou d'un problème. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D2. Le stade préopératoire (2–7 ans) ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositive 11"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Au stade préopératoire (2–7 ans), on décrit deux caractéristiques de la pensée de l'enfant.\nAffirmation 1 : L'irréversibilité, c'est ne pas arriver à inverser mentalement une transformation.\nAffirmation 2 : La centration, c'est considérer en même temps plusieurs aspects de la situation.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 est fausse. Considérer en même temps plusieurs aspects d'une situation, c'est la décentration, qui apparait au stade des opérations concrètes. La centration est le contraire : « la focalisation sur un seul aspect de la situation, avec la négligence des autres dimensions pertinentes »."
+            },
+            {
+              "id": "b",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte. L'irréversibilité est « l'incapacité à inverser mentalement une transformation, à « revenir en arrière » en pensée : le raisonnement reste limité à l'état perçu, sans retour à l'état initial ». L'affirmation 2 est fausse, mais cela ne rend pas la première fausse."
+            },
+            {
+              "id": "c",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 1 est exacte : l'irréversibilité, c'est ne pas arriver à « revenir en arrière » en pensée, à l'état initial avant la transformation. L'affirmation 2 est fausse : considérer plusieurs aspects à la fois, c'est la décentration. La centration, elle, est la focalisation sur un seul aspect de la situation, en négligeant les autres. Ces deux caractéristiques (centration, irréversibilité) sont celles de la pensée préopératoire."
+            },
+            {
+              "id": "d",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 2 décrit la décentration (plusieurs aspects à la fois), alors que la centration est la focalisation sur un seul aspect. Et l'affirmation 1 est exacte : l'irréversibilité, c'est ne pas arriver à inverser mentalement une transformation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N04",
+          "attenteId": "D29"
+        }
+      ],
+      "qcmRevision": "142c26e43c8732d1"
+    },
+    {
+      "id": "DEV-C-P05",
+      "familyId": "DEV-C-P05",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui change et à ce qui reste pareil quand on écarte les jetons d'une rangée.",
+        "Pour décider. Sériation : « La sériation est la capacité à ordonner des éléments selon une dimension, en coordonnant les relations entre eux. » Inclusion de classe : « L'inclusion de classe, c'est comprendre qu'une sous-classe appartient à une classe plus générale. » Transitivité : « La transitivité est la relation suivante : si A < B et B < C, alors A < C. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D2. Le stade préopératoire (2–7 ans), « Conservation du nombre : deux rangées de jetons » ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 9, 10 et 21"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Deux rangées de six jetons sont face à face. Un adulte écarte les jetons d'une rangée. L'enfant dit : « Là, il y en a plus, c'est plus long. » Quelle capacité lui manque encore ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La sériation",
+              "explanation": "« La sériation est la capacité à ordonner des éléments selon une dimension, en coordonnant les relations entre eux. » Ici, l'enfant ne range aucun élément : il compare le nombre de jetons de deux rangées."
+            },
+            {
+              "id": "b",
+              "text": "La conservation",
+              "explanation": "« La conservation est la capacité à comprendre que certaines propriétés (nombre, matière, poids, volume) restent identiques malgré une transformation de l'apparence. » Écarter les jetons change l'apparence de la rangée, pas le nombre. L'enfant qui juge d'après la longueur n'a pas encore cette capacité (conservation du nombre). On peut le lire aussi comme une centration sur la longueur ou comme l'heuristique « plus long = plus nombreux » ; la question demande la capacité absente."
+            },
+            {
+              "id": "c",
+              "text": "L'inclusion de classe",
+              "explanation": "« L'inclusion de classe, c'est comprendre qu'une sous-classe appartient à une classe plus générale » (par exemple, plus de fleurs que de marguerites). Ici, il n'y a aucune classe ni sous-classe : on compare deux rangées de même nombre."
+            },
+            {
+              "id": "d",
+              "text": "La transitivité",
+              "explanation": "« La transitivité est la relation suivante : si A < B et B < C, alors A < C. » Il faudrait comparer trois éléments ; ici l'enfant compare seulement deux rangées après une transformation de leur aspect."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N05",
+          "attenteId": "D30"
+        }
+      ],
+      "qcmRevision": "5681fef58532353c"
+    },
+    {
+      "id": "DEV-C-P06",
+      "familyId": "DEV-C-P06",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à l'épreuve piagétienne « plus de marguerites ou plus de fleurs ? ».",
+        "Pour décider. Classification : « La classification est la capacité à se représenter les objets en les regroupant en catégories. » Sériation : « La sériation est la capacité à ordonner des éléments selon une dimension, en coordonnant les relations entre eux. » Transitivité : « La transitivité est la relation suivante : si A < B et B < C, alors A < C. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D3. Le stade des opérations concrètes (7–12 ans) ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 13 et 28"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que l'inclusion de classe ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Se représenter les objets en les regroupant en catégories",
+              "explanation": "C'est la classification : « la capacité à se représenter les objets en les regroupant en catégories », en coordonnant la catégorisation et l'énumération. Elle range les objets par groupes ; l'inclusion de classe, elle, comprend qu'un petit groupe fait partie d'un plus grand."
+            },
+            {
+              "id": "b",
+              "text": "Ordonner des éléments selon une dimension, en coordonnant leurs relations",
+              "explanation": "C'est la sériation : « la capacité à ordonner des éléments selon une dimension, en coordonnant les relations entre eux ». Elle met en ordre (du plus petit au plus grand, par exemple) ; elle ne porte pas sur l'appartenance d'un groupe à un groupe plus général."
+            },
+            {
+              "id": "c",
+              "text": "Comprendre que si A < B et B < C, alors A < C",
+              "explanation": "C'est la transitivité : « si A < B et B < C, alors A < C ». Elle porte sur une relation entre trois éléments ordonnés, pas sur l'appartenance d'une sous-classe à une classe."
+            },
+            {
+              "id": "d",
+              "text": "Comprendre qu'un petit groupe fait partie d'un plus grand",
+              "explanation": "« L'inclusion de classe, c'est comprendre qu'une sous-classe appartient à une classe plus générale, qu'un petit groupe fait partie d'un plus grand : les roses et les marguerites sont toutes des fleurs, donc il y a plus de fleurs que de marguerites. » Le critère est l'emboitement d'un groupe dans un groupe plus large, ce que ne font ni la classification (regrouper en catégories), ni la sériation (ordonner), ni la transitivité."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N06",
+          "attenteId": "D30"
+        }
+      ],
+      "qcmRevision": "11bcf55cfc6df3c7"
+    },
+    {
+      "id": "DEV-C-P07",
+      "familyId": "DEV-C-P07",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que montre l'ordre dans lequel un enfant réussit les différentes tâches de conservation.",
+        "Pour décider. Irréversibilité : « L'irréversibilité est l'incapacité à inverser mentalement une transformation, à « revenir en arrière » en pensée : le raisonnement reste limité à l'état perçu, sans retour à l'état initial. » Centration : « La centration est la focalisation sur un seul aspect de la situation, avec la négligence des autres dimensions pertinentes. » Conception dynamique du développement : « chez l'enfant, plusieurs stratégies (façons de faire) sont disponibles simultanément ; leur fréquence d'utilisation évolue avec le temps ; leur sélection est progressivement plus adaptée à la situation. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D3. Le stade des opérations concrètes (7–12 ans), conservations et décalage horizontal ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 15 et 28"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que le décalage horizontal ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ne pas arriver à généraliser un raisonnement à des contenus différents",
+              "explanation": "« Le décalage horizontal est l'incapacité à généraliser un raisonnement pour l'appliquer à des contenus différents : un enfant qui a compris un raisonnement pour un contenu ne sait pas l'appliquer à un autre. » C'est pourquoi les différentes conservations ne sont pas acquises en même temps : l'enfant réussit celle du nombre avant celle du poids."
+            },
+            {
+              "id": "b",
+              "text": "Raisonner sans pouvoir revenir à l'état initial avant la transformation",
+              "explanation": "C'est l'irréversibilité : « l'incapacité à inverser mentalement une transformation », sans retour à l'état initial. Elle concerne le retour en arrière dans une même situation ; le décalage horizontal concerne le passage d'un contenu à un autre."
+            },
+            {
+              "id": "c",
+              "text": "Ne regarder qu'un seul aspect et négliger les autres dimensions",
+              "explanation": "C'est la centration : « la focalisation sur un seul aspect de la situation, avec la négligence des autres dimensions pertinentes ». Elle porte sur le nombre d'aspects considérés dans une situation, pas sur le transfert d'un raisonnement d'un contenu à un autre."
+            },
+            {
+              "id": "d",
+              "text": "Avoir plusieurs façons de faire disponibles en même temps",
+              "explanation": "C'est un point de la conception dynamique du développement : « plusieurs stratégies (façons de faire) sont disponibles simultanément ». Il parle des stratégies utilisables pour une même tâche, pas d'un raisonnement qu'on n'arrive pas à appliquer à un autre contenu."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N07",
+          "attenteId": "D30"
+        }
+      ],
+      "qcmRevision": "f7d953af7906fc4d"
+    },
+    {
+      "id": "DEV-C-P08",
+      "familyId": "DEV-C-P08",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qu'un échec, puis une réussite, permettent de conclure, ou non, sur ce que l'élève sait faire.",
+        "Pour décider. Une erreur ne permet pas à elle seule d'identifier ce qui l'a produite."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D4. Performance et compétence ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 18 et 29 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un enfant regarde des oiseaux et des vers. On lui demande : « Combien y a-t-il d'oiseaux de plus que de vers ? » Il se trompe.\nPuis : « Imagine que chaque oiseau cherche à attraper un ver : combien d'oiseaux n'auront pas de ver ? » Il répond juste.\nLes deux questions demandent les mêmes connaissances. Quelle conclusion est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a acquis la compétence manquante entre les deux questions",
+              "explanation": "C'est prendre la performance pour la compétence. Le cours rappelle qu'une performance ne reflète pas toujours la compétence : la réussite à la deuxième question ne prouve pas qu'il vient d'acquérir quelque chose : les deux questions demandent les mêmes connaissances, seule la formulation a changé."
+            },
+            {
+              "id": "b",
+              "text": "Son premier échec montre qu'il ne possède pas la compétence",
+              "explanation": "C'est la même confusion vue sous l'angle de l'erreur. Le cours dit : « Une erreur ne permet pas à elle seule d'identifier ce qui l'a produite ». L'enfant réussit la deuxième question : l'échec de la première ne prouve donc pas l'absence de compétence."
+            },
+            {
+              "id": "c",
+              "text": "Sa performance dépend de la formulation de la question",
+              "explanation": "Le cours distingue la performance et la compétence : la performance peut dépendre de la formulation ou de la compréhension de la tâche. Dans l'exemple du cours (tâches « More » et « Won't Get » de Hudson, 1983), une modification de la formulation ou de la structure de la tâche peut modifier fortement la performance. Ici, les connaissances demandées sont les mêmes ; seule la formulation change : c'est elle qui explique l'écart entre l'échec et la réussite."
+            },
+            {
+              "id": "d",
+              "text": "Il lui manquait des connaissances pour comprendre la première question",
+              "explanation": "Les connaissances antérieures sont bien un facteur de performance listé par le cours, mais elles ne départagent pas ce cas : les deux questions demandent les mêmes connaissances et l'enfant réussit la deuxième. Ce qui change entre les deux est la formulation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N08",
+          "attenteId": "D31"
+        }
+      ],
+      "qcmRevision": "64a82f11ec367112"
+    },
+    {
+      "id": "DEV-C-P09",
+      "familyId": "DEV-C-P09",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la façon de faire que l'enfant utilise quand il répond vite, sans réfléchir longtemps.",
+        "Pour décider. Stratégie logique : « Une stratégie logique est une stratégie contrôlée et plus coûteuse cognitivement : une façon de faire contrôlée, qui demande plus d'effort de réflexion. » Résistance cognitive : « La résistance cognitive, c'est inhiber une stratégie automatique non pertinente : se retenir d'utiliser une façon de faire automatique quand elle ne convient pas. » Raisonnement inductif : « Le raisonnement inductif part de cas particuliers pour en tirer une conclusion générale ; cette conclusion n'est pas nécessairement certaine. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D5. Stratégies, heuristiques et conception dynamique ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 21 et 30 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce qu'une heuristique ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une stratégie contrôlée et plus coûteuse",
+              "explanation": "C'est la stratégie logique : « une stratégie contrôlée et plus coûteuse cognitivement », qui demande plus d'effort de réflexion. L'heuristique est son contraire : automatique, intuitive, économique."
+            },
+            {
+              "id": "b",
+              "text": "Une stratégie automatique, intuitive et économique",
+              "explanation": "« Une heuristique est une stratégie automatique, intuitive et économique, un raccourci de pensée comme « plus long = plus nombreux » : elle est souvent efficace, mais pas toujours adaptée. » Elle entre en concurrence avec la stratégie logique, qui est contrôlée et plus coûteuse."
+            },
+            {
+              "id": "c",
+              "text": "Se retenir d'utiliser un automatisme non pertinent",
+              "explanation": "C'est la résistance cognitive : « inhiber une stratégie automatique non pertinente ». L'heuristique est l'automatisme lui-même ; la résistance cognitive est la capacité de s'en retenir quand il ne convient pas."
+            },
+            {
+              "id": "d",
+              "text": "Tirer une conclusion générale de cas particuliers",
+              "explanation": "C'est le raisonnement inductif : « part de cas particuliers pour en tirer une conclusion générale ; cette conclusion n'est pas nécessairement certaine ». Il décrit une façon de raisonner, pas une stratégie automatique et économique qui entre en concurrence avec le raisonnement pertinent."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N09",
+          "attenteId": "D32"
+        }
+      ],
+      "qcmRevision": "716ad44f8a526480"
+    },
+    {
+      "id": "DEV-C-P10",
+      "familyId": "DEV-C-P10",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que le cours dit des stratégies de l'enfant : lesquelles, combien, et ce qu'on doit en faire.",
+        "Pour décider. Heuristique : « Une heuristique est une stratégie automatique, intuitive et économique, un raccourci de pensée comme « plus long = plus nombreux » : elle est souvent efficace, mais pas toujours adaptée. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D5. Stratégies, heuristiques et conception dynamique ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 22, 23 et 30 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos des stratégies de raisonnement de l'enfant :\nAffirmation 1 : La résistance cognitive consiste à inhiber une stratégie automatique qui ne convient pas.\nAffirmation 2 : Selon la conception dynamique du développement, plusieurs stratégies sont disponibles en même temps et leur fréquence d'utilisation évolue.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais l'affirmation 1 l'est aussi. La résistance cognitive, c'est « inhiber une stratégie automatique non pertinente : se retenir d'utiliser une façon de faire automatique quand elle ne convient pas ». Il ne faut pas la confondre avec l'heuristique, qui est l'automatisme lui-même."
+            },
+            {
+              "id": "b",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes. La résistance cognitive est la capacité d'inhiber une stratégie automatique non pertinente, et la conception dynamique du développement tient en trois points (plusieurs stratégies disponibles ; fréquence d'utilisation qui évolue ; sélection progressivement plus adaptée)."
+            },
+            {
+              "id": "c",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 l'est aussi. La conception dynamique du développement s'oppose à la conception en stades (le modèle en escalier de Piaget), où les stratégies se succèdent : ici, plusieurs stratégies coexistent à un même âge, et c'est leur fréquence d'utilisation qui évolue."
+            },
+            {
+              "id": "d",
+              "text": "Les deux affirmations",
+              "explanation": "Les deux affirmations reprennent les Essentiels du cours. La résistance cognitive, c'est « inhiber une stratégie automatique non pertinente : se retenir d'utiliser une façon de faire automatique quand elle ne convient pas ». La conception dynamique du développement « tient en trois points : chez l'enfant, plusieurs stratégies (façons de faire) sont disponibles simultanément ; leur fréquence d'utilisation évolue avec le temps ; leur sélection est progressivement plus adaptée à la situation ». L'enfant n'abandonne donc pas une stratégie pour une autre d'un seul coup : plusieurs coexistent, et il doit parfois résister à la plus automatique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N10",
+          "attenteId": "D32"
+        }
+      ],
+      "qcmRevision": "0cdd4b30612357a8"
+    },
+    {
+      "id": "DEV-C-P11",
+      "familyId": "DEV-C-P11",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que le cours attend de l'enseignante devant une erreur de raisonnement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D6. Soutenir le raisonnement ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 25 et 31 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève se trompe dans une tâche de raisonnement.\nAffirmation 1 : L'enseignante se contente de dire si la réponse est juste ou fausse : l'élève sait alors ce qu'il doit ajuster.\nAffirmation 2 : Un feedback explicite lui dit ce qui fonctionne et ce qui doit être ajusté, et lui donne des pistes d'amélioration.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : seule l'affirmation 2 est correcte. Un feedback explicite est « un retour qui identifie ce qui fonctionne et ce qui doit être ajusté, et qui donne des pistes d'amélioration ». Dire seulement si la réponse est juste ou fausse n'indique ni l'un ni l'autre : le cours demande d'accompagner et de faire évoluer le raisonnement, pas uniquement de corriger la réponse."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : c'est l'affirmation 1 qui est fausse. Savoir seulement si la réponse est juste ou fausse ne dit pas à l'élève ce qui fonctionnait ni comment s'améliorer : le cours demande d'accompagner le raisonnement, pas uniquement de corriger la réponse. Et l'affirmation 2, sur le feedback explicite, est exacte."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte (c'est la définition du feedback explicite), mais l'affirmation 1 ne l'est pas. Savoir seulement si la réponse est juste ou fausse ne dit pas ce qui doit être ajusté : le cours demande d'accompagner le raisonnement, pas uniquement de corriger la réponse."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte. Un feedback explicite est « un retour qui identifie ce qui fonctionne et ce qui doit être ajusté, et qui donne des pistes d'amélioration ». Seule l'affirmation 1 est fausse."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N11",
+          "attenteId": "D33"
+        }
+      ],
+      "qcmRevision": "9419f4d9ab9387fe"
+    },
+    {
+      "id": "DEV-C-P12",
+      "familyId": "DEV-C-P12",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à l'image de l'« espace de travail mental ».",
+        "Pour décider. Mémoire à court terme : « La mémoire à court terme (MCT) est le maintien passif et temporaire d'informations : on garde une information un petit moment en tête, sans rien en faire d'autre, par exemple pour retenir un numéro de téléphone. » Mémoire à long terme : « La mémoire à long terme (MLT) assure la conservation durable des informations, avec une capacité très importante. » Mémoire sensorielle : « La mémoire sensorielle (MS) est la mémoire des informations sensorielles, de ce que nos sens captent, à maintien très bref. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E1. Les systèmes de mémoire et la mémoire de travail ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 11 et 27 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que la mémoire de travail ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle garde passivement une information un court moment",
+              "explanation": "C'est la mémoire à court terme : « le maintien passif et temporaire d'informations », sans rien en faire d'autre (retenir un numéro de téléphone). La mémoire de travail garde elle aussi des informations, mais elle s'en sert et les transforme."
+            },
+            {
+              "id": "b",
+              "text": "Elle garde un très bref instant ce que captent les sens",
+              "explanation": "C'est la mémoire sensorielle : la mémoire des informations sensorielles, de ce que nos sens captent, à maintien très bref. La mémoire de travail travaille sur des informations pendant une tâche, bien au-delà de cet instant."
+            },
+            {
+              "id": "c",
+              "text": "Elle maintient et manipule des informations pendant une tâche",
+              "explanation": "« La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe : pendant une tâche difficile, elle garde des informations en tête et, en même temps, s'en sert et les transforme. » C'est la manipulation qui la distingue de la mémoire à court terme, qui ne fait que maintenir."
+            },
+            {
+              "id": "d",
+              "text": "Elle conserve durablement une très grande quantité d'informations",
+              "explanation": "C'est la mémoire à long terme : « la conservation durable des informations, avec une capacité très importante ». La mémoire de travail, elle, est un espace de travail mental à capacité limitée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N12",
+          "attenteId": "D35"
+        }
+      ],
+      "qcmRevision": "b6824d85d819d65a"
+    },
+    {
+      "id": "DEV-C-P13",
+      "familyId": "DEV-C-P13",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez au type d'informations que chaque sous-système prend en charge, et à celui qui dirige les autres.",
+        "Pour décider. Calepin visuo-spatial : « Le calepin visuo-spatial est le sous-système de la mémoire de travail qui maintient temporairement les informations visuelles et spatiales (formes, couleurs, emplacements, lieux) et permet de les manipuler mentalement, par exemple pour se représenter un trajet. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E1. Les systèmes de mémoire et la mémoire de travail ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 13 à 15 et 27 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos des sous-systèmes de la mémoire de travail :\nAffirmation 1 : La boucle phonologique maintient les informations visuelles et spatiales.\nAffirmation 2 : L'administrateur central contrôle l'attention et coordonne la boucle phonologique et le calepin visuo-spatial.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse. Maintenir des informations visuelles et spatiales, c'est le rôle du calepin visuo-spatial. La boucle phonologique porte sur « les informations verbales et auditives, ce qui est fait de mots et de sons » (chiffres, mots, consignes orales…). L'affirmation 2, elle, est exacte."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : seule l'affirmation 2 est correcte. « L'administrateur central est le sous-système de la mémoire de travail qui contrôle l'attention, coordonne les deux autres sous-systèmes, la boucle phonologique et le calepin visuo-spatial (il les fait travailler ensemble), et gère les informations pertinentes pour la tâche. » Quant à la boucle phonologique, elle maintient les informations verbales et auditives, pas les informations visuelles et spatiales."
+            },
+            {
+              "id": "c",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte. L'administrateur central contrôle l'attention et coordonne les deux autres sous-systèmes de la mémoire de travail. Seule l'affirmation 1 est fausse."
+            },
+            {
+              "id": "d",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte (rôle de l'administrateur central), mais l'affirmation 1 ne l'est pas. La boucle phonologique maintient temporairement les informations verbales et auditives, par la répétition mentale ; les informations visuelles et spatiales relèvent du calepin visuo-spatial."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N13",
+          "attenteId": "D35"
+        }
+      ],
+      "qcmRevision": "2a0ca8a6429efbf9"
+    },
+    {
+      "id": "DEV-C-P14",
+      "familyId": "DEV-C-P14",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qu'il faut (ou non) se rappeler de l'endroit et du moment où on a appris ce fait.",
+        "Pour décider. Mémoire épisodique : « La mémoire épisodique est la mémoire des souvenirs d'événements personnellement vécus, associés à un contexte de lieu et de temps ; elle permet de revivre mentalement un événement passé. » Mémoire procédurale : « La mémoire procédurale est la mémoire des habiletés et des savoir-faire, acquis progressivement par la pratique, dont l'exécution peut devenir automatisée. » Mémoire de travail : « La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E2. La mémoire à long terme et ses systèmes ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 19 et 27 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Savoir que la baleine respire avec des poumons relève de quelle mémoire ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La mémoire épisodique",
+              "explanation": "« La mémoire épisodique est la mémoire des souvenirs d'événements personnellement vécus, associés à un contexte de lieu et de temps. » Se souvenir d'avoir appris ce fait, un certain jour, serait épisodique ; savoir ce fait n'exige pas de se rappeler où ni quand on l'a appris."
+            },
+            {
+              "id": "b",
+              "text": "La mémoire procédurale",
+              "explanation": "« La mémoire procédurale est la mémoire des habiletés et des savoir-faire, acquis progressivement par la pratique » (nouer ses lacets, nager). Savoir ce fait est une connaissance, pas un geste appris par la pratique."
+            },
+            {
+              "id": "c",
+              "text": "La mémoire de travail",
+              "explanation": "« La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe. » C'est un espace de travail à capacité limitée, pas un système qui conserve des connaissances : ce fait, connu depuis longtemps, est rangé dans la mémoire à long terme."
+            },
+            {
+              "id": "d",
+              "text": "La mémoire sémantique",
+              "explanation": "« La mémoire sémantique est la mémoire des connaissances générales sur le monde, indépendantes du contexte où on les a apprises (on n'a pas besoin de se rappeler où ni quand) et organisées en concepts et en connaissances. » Savoir que la baleine respire avec des poumons est une connaissance générale, sans contexte d'acquisition : c'est du sémantique (comme savoir qu'une araignée a huit pattes)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N14",
+          "attenteId": "D36"
+        }
+      ],
+      "qcmRevision": "291eabde1337dc70"
+    },
+    {
+      "id": "DEV-C-P15",
+      "familyId": "DEV-C-P15",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la toute première étape par laquelle une information entre en mémoire.",
+        "Pour décider. Stockage : « Le stockage est le processus qui permet de conserver une information dans le temps ; ce maintien durable repose sur la consolidation. » Récupération : « La récupération est le processus qui permet d'accéder à une information mémorisée et de la mobiliser, pour s'en servir. » Réactivation : « La réactivation est l'exposition répétée à l'information cible : se retrouver plusieurs fois face à l'information qu'on doit retenir. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E3. Encoder, stocker, récupérer ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 22 et 28 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que l'encodage ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Transformer une information en trace mnésique",
+              "explanation": "« L'encodage est le processus qui transforme un événement ou un fait en une trace mnésique, une trace en mémoire : c'est la première étape pour retenir. L'information qui entre est transformée (codée), et une représentation mentale est construite. » C'est la première des trois étapes (encodage, stockage, récupération)."
+            },
+            {
+              "id": "b",
+              "text": "Conserver une information dans le temps",
+              "explanation": "C'est le stockage : « le processus qui permet de conserver une information dans le temps ; ce maintien durable repose sur la consolidation ». Il vient après l'encodage : on ne peut conserver que ce qui a d'abord été transformé en trace."
+            },
+            {
+              "id": "c",
+              "text": "Accéder à une information mémorisée et la mobiliser",
+              "explanation": "C'est la récupération : « le processus qui permet d'accéder à une information mémorisée et de la mobiliser, pour s'en servir ». Elle vient en dernier, quand on va rechercher en mémoire ce qui a été appris."
+            },
+            {
+              "id": "d",
+              "text": "Se retrouver plusieurs fois face à l'information",
+              "explanation": "C'est la réactivation : « l'exposition répétée à l'information cible ». Elle ne forme pas la trace : elle favorise la consolidation, c'est-à-dire la stabilisation de la trace une fois formée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N15",
+          "attenteId": "D37"
+        }
+      ],
+      "qcmRevision": "23fddb7095f36668"
+    },
+    {
+      "id": "DEV-C-P16",
+      "familyId": "DEV-C-P16",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui arrive à la trace laissée par une information, une fois qu'elle est en mémoire.",
+        "Pour décider. Encodage : « L'encodage est le processus qui transforme un événement ou un fait en une trace mnésique, une trace en mémoire : c'est la première étape pour retenir. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E3. Encoder, stocker, récupérer ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 23 et 28 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la consolidation :\nAffirmation 1 : La consolidation est la stabilisation progressive de la trace mnésique.\nAffirmation 2 : La consolidation est la première étape pour retenir une information.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte. « La consolidation est la stabilisation progressive de la trace mnésique, c'est-à-dire de la trace qu'une information laisse en mémoire : elle prend du temps et est favorisée par la réactivation de l'information, quand on revient sur elle. » Seule l'affirmation 2 est fausse."
+            },
+            {
+              "id": "b",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 est fausse. La première étape pour retenir, c'est l'encodage : « le processus qui transforme un événement ou un fait en une trace mnésique ». La consolidation vient ensuite et stabilise cette trace."
+            },
+            {
+              "id": "c",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 1 est exacte : la consolidation est la stabilisation progressive de la trace mnésique, un processus qui prend du temps et que la réactivation favorise. L'affirmation 2 est fausse : la première étape pour retenir est l'encodage, qui forme la trace ; la consolidation la stabilise ensuite et permet le maintien durable (stockage)."
+            },
+            {
+              "id": "d",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 2 décrit l'encodage (première étape pour retenir), pas la consolidation. Et l'affirmation 1 est exacte : la consolidation est la stabilisation progressive de la trace mnésique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N16",
+          "attenteId": "D37"
+        }
+      ],
+      "qcmRevision": "cbf6aa99f297f291"
+    },
+    {
+      "id": "DEV-C-P17",
+      "familyId": "DEV-C-P17",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que la consigne donne à Noah pour l'aider à retrouver le mot.",
+        "Pour décider. Reconnaissance : « La reconnaissance est un mode de récupération : identifier l'information parmi plusieurs possibilités. » Rappel libre : « Le rappel libre est un mode de récupération : retrouver l'information sans indice. »"
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E3. Encoder, stocker, récupérer, rubrique des modes de récupération ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 24 et 28 (Essentiels)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pendant un contrôle, Noah doit compléter : « La boucle pho… ». Quel mode de récupération est sollicité ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La reconnaissance",
+              "explanation": "« La reconnaissance est un mode de récupération : identifier l'information parmi plusieurs possibilités. » Ici, aucune liste de réponses n'est proposée à Noah : il doit retrouver le mot, pas le repérer parmi d'autres."
+            },
+            {
+              "id": "b",
+              "text": "Le rappel indicé",
+              "explanation": "« Le rappel indicé est un mode de récupération : retrouver l'information à partir d'un ou de plusieurs indices. » Ici, le début de la phrase et du mot (« La boucle pho… ») sert d'indice pour retrouver le mot entier. Ce cas est un exemple d'entrainement composé pour la révision, pas un exemple du cours. Il n'y a pas d'autre mode possible : les trois modes de récupération sont la reconnaissance, le rappel indicé et le rappel libre."
+            },
+            {
+              "id": "c",
+              "text": "Le rappel libre",
+              "explanation": "« Le rappel libre est un mode de récupération : retrouver l'information sans indice. » Ici, Noah dispose d'un indice (le début du mot) : ce n'est pas un rappel sans aucune aide."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N17",
+          "attenteId": "D37"
+        }
+      ],
+      "qcmRevision": "0019e5071c527d4b"
+    },
+    {
+      "id": "DEV-C-P18",
+      "familyId": "DEV-C-P18",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui change avec l'âge dans la mémoire de travail, et à ce que fait un traitement plus efficace.",
+        "Pour décider. Mémoire de travail : La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe : pendant une tâche difficile, elle garde des informations en tête et, en même temps, s'en sert et les transforme. Selon le cours, les capacités mnésiques évoluent avec le développement cérébral, langagier et cognitif."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E4. Le développement des capacités de mémoire"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 8, 9 et 28 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la mémoire de travail de l'enfant.\nAffirmation 1 : Avec l'âge, les capacités de la mémoire de travail augmentent, mais elles restent limitées.\nAffirmation 2 : Avec l'âge, un traitement plus efficace libère des ressources pour maintenir des informations en mémoire de travail.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 2 est juste aussi : avec l'âge, l'amélioration de l'efficacité du traitement libère davantage de ressources pour maintenir les informations en mémoire de travail. Ne retenir que la première affirmation laisse de côté une des deux idées du cours."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "L'affirmation 1 est juste aussi : les capacités de la mémoire de travail augmentent avec l'âge, mais elles restent limitées. Ne retenir que la deuxième affirmation laisse de côté une des deux idées du cours."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Les capacités de la mémoire de travail augmentent avec l'âge, mais restent limitées (affirmation 1). Et l'amélioration de l'efficacité du traitement libère des ressources pour maintenir les informations en mémoire de travail (affirmation 2). Ce sont les deux facettes du développement de la mémoire de travail."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Les deux affirmations reprennent les Essentiels du cours. Dire que les capacités restent limitées ne signifie pas qu'elles ne progressent pas : elles progressent avec l'âge, tout en restant limitées."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N18",
+          "attenteId": "D38"
+        }
+      ],
+      "qcmRevision": "d044aae9de512e87"
+    },
+    {
+      "id": "DEV-C-P19",
+      "familyId": "DEV-C-P19",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à l'endroit de la mémoire où se trouve l'information : a-t-elle été gardée assez longtemps en mémoire de travail, ou est-elle stockée en mémoire à long terme ?",
+        "Pour décider. Perte d'informations en MT : La perte d'informations en MT est la disparition d'une information qui n'a pas été maintenue assez longtemps en mémoire de travail, par capacité limitée ou surcharge, attention perturbée, ou parce que l'information est longue, complexe ou peu familière. L'information peut alors être perdue, à la différence de l'oubli en mémoire à long terme, où elle est encore présente mais difficile à récupérer. Oubli : L’oubli est l’impossibilité d’accéder à une information dans des conditions habituelles : ne pas réussir à retrouver une information dans une situation ordinaire."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E5. Mémoriser, oublier, perdre une information"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 12, 13 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la perte d'informations et de l'oubli.\nAffirmation 1 : Dans une perte d'informations en mémoire de travail, l'information n'a pas été maintenue assez longtemps.\nAffirmation 2 : Dans un oubli en mémoire à long terme, l'information n'a jamais été stockée.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Une perte d'informations en mémoire de travail est la disparition d'une information qui n'a pas été maintenue assez longtemps (capacité limitée ou surcharge, attention perturbée, information longue, complexe ou peu familière). L'affirmation 2 est fausse : dans l'oubli en mémoire à long terme, l'information est stockée mais devenue moins accessible. Elle est encore présente, mais difficile à récupérer."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "C'est l'inverse : l'affirmation 1 est juste, et la 2 est fausse. Dans l'oubli en mémoire à long terme, l'information est stockée mais devenue moins accessible. Ne pas réussir à la retrouver ne prouve pas qu'elle n'a jamais été stockée."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 1 est juste, mais pas la 2. Dans l'oubli en mémoire à long terme, l'information est stockée mais devenue moins accessible. Ne pas la rappeler ne signifie pas nécessairement qu'elle n'a pas été mémorisée."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 1 est juste : l'information d'une perte en mémoire de travail n'a pas été maintenue assez longtemps, et elle peut être perdue. Seule l'affirmation 2 est fausse, car l'information d'un oubli en mémoire à long terme est encore présente."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N19",
+          "attenteId": "D39"
+        }
+      ],
+      "qcmRevision": "a265d9c84af08ce4"
+    },
+    {
+      "id": "DEV-C-P20",
+      "familyId": "DEV-C-P20",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui distingue une mémorisation voulue d'une mémorisation qui se fait sans qu'on cherche à retenir.",
+        "Pour décider. Mémorisation non intentionnelle : La mémorisation non intentionnelle est le stockage d’informations en mémoire à long terme (MLT) sans volonté explicite de retenir une information : c’est retenir quelque chose sans avoir explicitement voulu le retenir, par exemple une odeur associée à un événement. Mémorisation intentionnelle : La mémorisation intentionnelle est le stockage d'une information en mémoire à long terme avec la volonté de la retenir, comme à l'école ; elle demande un effort cognitif et peut mobiliser différentes stratégies. Récupération active : La récupération active consiste à chercher à rappeler l'information en mémoire, c'est-à-dire à faire l'effort de la retrouver ; elle renforce son accessibilité à long terme : on la retrouve plus facilement longtemps après. Répétition mentale : La répétition mentale (ou autorépétition), c’est se redire mentalement les informations, se les répéter dans sa tête. Elle peut être utile pour maintenir une information accessible à court terme, disponible un moment, sans garantir sa consolidation à long terme : elle ne suffit pas à coup sûr pour s’en souvenir longtemps."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E5. Mémoriser, oublier, perdre une information"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 11 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "La mémorisation non intentionnelle est un stockage d'informations en mémoire à long terme. Qu'est-ce qui la caractérise ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle se fait avec un effort pour retenir",
+              "explanation": "C'est la mémorisation intentionnelle : le stockage d'une information en mémoire à long terme avec la volonté de la retenir, comme à l'école. Elle demande un effort cognitif et peut mobiliser différentes stratégies. La mémorisation non intentionnelle se fait sans cet effort."
+            },
+            {
+              "id": "b",
+              "text": "Elle se fait en cherchant à rappeler l'information",
+              "explanation": "C'est la récupération active : chercher à rappeler l'information en mémoire, faire l'effort de la retrouver. Elle porte sur le rappel d'une information, pas sur la manière dont elle a été stockée au départ."
+            },
+            {
+              "id": "c",
+              "text": "Elle se fait sans volonté explicite de retenir",
+              "explanation": "La mémorisation non intentionnelle est le stockage d'informations en mémoire à long terme sans volonté explicite de retenir : on retient quelque chose sans avoir explicitement voulu le retenir, par exemple une odeur associée à un événement. Le critère est l'absence de volonté de retenir. Par opposition, la mémorisation intentionnelle demande un effort."
+            },
+            {
+              "id": "d",
+              "text": "Elle se fait en se redisant l'information dans sa tête",
+              "explanation": "C'est la répétition mentale : se redire mentalement les informations pour les garder disponibles un moment. C'est une action qu'on fait exprès, alors que la mémorisation non intentionnelle se fait sans volonté de retenir."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N20",
+          "attenteId": "D39"
+        }
+      ],
+      "qcmRevision": "1256d0e990c17f1f"
+    },
+    {
+      "id": "DEV-C-P21",
+      "familyId": "DEV-C-P21",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui est gardé en mémoire en même temps que l'information : la situation où l'on apprend.",
+        "Pour décider. Spécificité d'encodage : La spécificité d'encodage est le fait que des aspects du contexte (la situation où l'on apprend) sont encodés et stockés avec l'information cible : le contexte d'encodage peut ensuite servir d'indice de récupération, car se souvenir de cette situation aide à retrouver l'information. Rappel indicé : Le rappel indicé est un mode de récupération : retrouver l’information à partir d’un ou de plusieurs indices. Reconnaissance : La reconnaissance est un mode de récupération : identifier l'information parmi plusieurs possibilités. Encodage : L’encodage est le processus qui transforme un événement ou un fait en une trace mnésique, une trace en mémoire : c’est la première étape pour retenir. L’information qui entre est transformée (codée), et une représentation mentale est construite."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E6. Ce qui aide à récupérer"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 14 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que la spécificité d'encodage ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le contexte, stocké avec l'information, peut servir d'indice",
+              "explanation": "La spécificité d'encodage est le fait que des aspects du contexte (la situation où l'on apprend) sont encodés et stockés avec l'information cible. Le contexte d'encodage peut ensuite servir d'indice de récupération, car se souvenir de cette situation aide à retrouver l'information. Le trait qui la distingue : le contexte est stocké avec l'information."
+            },
+            {
+              "id": "b",
+              "text": "Retrouver l'information à partir d'un ou de plusieurs indices",
+              "explanation": "C'est le rappel indicé, un mode de récupération : retrouver l'information à partir d'un ou de plusieurs indices. La spécificité d'encodage est un autre fait : le contexte où l'on a appris est stocké avec l'information, et il peut devenir l'un de ces indices."
+            },
+            {
+              "id": "c",
+              "text": "Identifier l'information parmi plusieurs possibilités",
+              "explanation": "C'est la reconnaissance, un mode de récupération : identifier l'information parmi plusieurs possibilités. La spécificité d'encodage est un autre fait : le contexte où l'on a appris est stocké avec l'information et peut servir d'indice pour la retrouver."
+            },
+            {
+              "id": "d",
+              "text": "Une représentation mentale de l'information est construite",
+              "explanation": "C'est l'encodage : le processus qui transforme un événement ou un fait en une trace en mémoire, avec une représentation mentale. La spécificité d'encodage ajoute que des aspects du contexte sont encodés et stockés avec l'information."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N21",
+          "attenteId": "D40"
+        }
+      ],
+      "qcmRevision": "2735351c705ced87"
+    },
+    {
+      "id": "DEV-C-P22",
+      "familyId": "DEV-C-P22",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que chaque effet compare : la longueur des éléments, ou leur place dans la suite.",
+        "Pour décider. Effet de longueur : L’effet de longueur est le fait que les éléments courts sont mieux rappelés que les éléments longs. Effet de primauté : L’effet de primauté est le fait que les premiers éléments présentés sont mieux rappelés. Effet de récence : L’effet de récence est le fait que les derniers éléments présentés sont mieux rappelés."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E6. Ce qui aide à récupérer"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 16 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du rappel d'éléments présentés l'un après l'autre.\nAffirmation 1 : Les premiers éléments d'une liste sont mieux rappelés : c'est l'effet de récence.\nAffirmation 2 : Les éléments courts sont mieux rappelés que les éléments longs : c'est l'effet de longueur.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 1 est fausse : quand les premiers éléments sont mieux rappelés, c'est l'effet de primauté. L'effet de récence porte sur les derniers éléments présentés. L'affirmation 2 est juste."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "L'effet de longueur est le fait que les éléments courts sont mieux rappelés que les éléments longs. L'affirmation 1 est fausse : mieux rappeler les premiers éléments, c'est l'effet de primauté ; l'effet de récence concerne les derniers."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 2 est juste (effet de longueur), mais pas la 1 : les premiers éléments mieux rappelés relèvent de l'effet de primauté, et les derniers de l'effet de récence."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 2 est juste : les éléments courts sont mieux rappelés que les éléments longs, c'est l'effet de longueur. Seule l'affirmation 1 est fausse, car elle donne le nom de la récence à l'effet des premiers éléments."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N22",
+          "attenteId": "D40"
+        }
+      ],
+      "qcmRevision": "1c2dadacdd123824"
+    },
+    {
+      "id": "DEV-C-P23",
+      "familyId": "DEV-C-P23",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez au temps qui sépare les moments où l'on revoit l'information : très proches, ou espacés ?",
+        "Pour décider. Apprentissage distribué : L’apprentissage distribué est un apprentissage où les réactivations d’une information (les fois où on la revoit) sont espacées dans le temps, avec des intervalles qui peuvent augmenter progressivement. Apprentissage massé : L’apprentissage massé est un apprentissage où les réactivations d’une information (les fois où on la revoit) sont rapprochées dans un intervalle de temps court. Répétition mentale : La répétition mentale (ou autorépétition), c’est se redire mentalement les informations, se les répéter dans sa tête. Elle peut être utile pour maintenir une information accessible à court terme, disponible un moment, sans garantir sa consolidation à long terme : elle ne suffit pas à coup sûr pour s’en souvenir longtemps. Élaboration : L’élaboration est une stratégie qui consiste à enrichir une information en l’associant à d’autres connaissances ou représentations, à ce qu’on sait déjà : associations verbales ou visuelles, reformulation (le dire avec ses mots), exemples, synthèse, schéma ou dessin, questions sur l’information."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E7. Consolider durablement"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 18 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que l'apprentissage distribué ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Revoir l'information plusieurs fois, sur un temps très court",
+              "explanation": "C'est l'apprentissage massé : les réactivations de l'information sont rapprochées dans un intervalle de temps court. L'apprentissage distribué est l'inverse : les réactivations sont espacées dans le temps, avec des intervalles qui peuvent augmenter progressivement."
+            },
+            {
+              "id": "b",
+              "text": "Se redire l'information dans sa tête",
+              "explanation": "C'est la répétition mentale : se redire mentalement les informations. Elle peut maintenir une information accessible à court terme, sans garantir sa consolidation. Elle ne dit rien de l'espacement des moments où l'on revoit l'information."
+            },
+            {
+              "id": "c",
+              "text": "Relier l'information à ce que l'on sait déjà",
+              "explanation": "C'est l'élaboration : enrichir une information en l'associant à d'autres connaissances ou représentations. Elle porte sur la manière de traiter l'information, pas sur le moment où on la revoit."
+            },
+            {
+              "id": "d",
+              "text": "Revoir l'information plusieurs fois, à des moments espacés",
+              "explanation": "L'apprentissage distribué est un apprentissage où les réactivations d'une information (les fois où on la revoit) sont espacées dans le temps, avec des intervalles qui peuvent augmenter progressivement. Espacer les réactivations favorise la consolidation : pour un apprentissage durable, elles devraient être distribuées dans le temps."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N23",
+          "attenteId": "D41"
+        }
+      ],
+      "qcmRevision": "1aa6c61c56d53fb8"
+    },
+    {
+      "id": "DEV-C-P24",
+      "familyId": "DEV-C-P24",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à qui fait l'effort : celui qui retrouve l'information de mémoire, ou celui qui la reçoit ?",
+        "Pour décider. Récupération active : La récupération active consiste à chercher à rappeler l'information en mémoire, c'est-à-dire à faire l'effort de la retrouver ; elle renforce son accessibilité à long terme : on la retrouve plus facilement longtemps après. Réactivation : La réactivation est l’exposition répétée à l’information cible : se retrouver plusieurs fois face à l’information qu’on doit retenir. Répétition mentale : La répétition mentale (ou autorépétition), c’est se redire mentalement les informations, se les répéter dans sa tête. Elle peut être utile pour maintenir une information accessible à court terme, disponible un moment, sans garantir sa consolidation à long terme : elle ne suffit pas à coup sûr pour s’en souvenir longtemps. Organisation : L'organisation est une stratégie qui consiste à regrouper les informations à retenir selon leurs relations ou leur appartenance à des catégories ; elle facilite leur mise en relation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E7. Consolider durablement"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 17 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que la récupération active ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Être exposé plusieurs fois à l'information",
+              "explanation": "C'est la réactivation : l'exposition répétée à l'information cible, se retrouver plusieurs fois face à elle. Dans la récupération active, on ne reçoit pas l'information : on fait l'effort de la retrouver de mémoire."
+            },
+            {
+              "id": "b",
+              "text": "Chercher soi-même à rappeler l'information de mémoire",
+              "explanation": "La récupération active consiste à chercher à rappeler l'information en mémoire, c'est-à-dire à faire l'effort de la retrouver. Ce critère de l'effort de rappel la distingue de la réactivation, où l'on est seulement face à l'information. Cet effort renforce son accessibilité à long terme : on la retrouve plus facilement longtemps après."
+            },
+            {
+              "id": "c",
+              "text": "Répéter l'information dans sa tête pour la garder un moment",
+              "explanation": "C'est la répétition mentale : se redire mentalement les informations. Elle peut les garder disponibles à court terme, sans garantir leur consolidation. Ce n'est pas un effort pour retrouver l'information en mémoire."
+            },
+            {
+              "id": "d",
+              "text": "Regrouper les informations selon leurs catégories",
+              "explanation": "C'est l'organisation : une stratégie qui consiste à regrouper les informations à retenir selon leurs relations ou leur appartenance à des catégories. Elle structure l'information au moment de l'apprendre, alors que la récupération active consiste à la rappeler."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N24",
+          "attenteId": "D41"
+        }
+      ],
+      "qcmRevision": "73c26526c3fddf23"
+    },
+    {
+      "id": "DEV-C-P25",
+      "familyId": "DEV-C-P25",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que chaque stratégie fait de l'information, et à ce que la répétition mentale permet vraiment à long terme.",
+        "Pour décider. Organisation : L'organisation est une stratégie qui consiste à regrouper les informations à retenir selon leurs relations ou leur appartenance à des catégories ; elle facilite leur mise en relation. Répétition mentale : La répétition mentale (ou autorépétition), c’est se redire mentalement les informations, se les répéter dans sa tête. Elle peut être utile pour maintenir une information accessible à court terme, disponible un moment, sans garantir sa consolidation à long terme : elle ne suffit pas à coup sûr pour s’en souvenir longtemps. Élaboration : L’élaboration est une stratégie qui consiste à enrichir une information en l’associant à d’autres connaissances ou représentations, à ce qu’on sait déjà : associations verbales ou visuelles, reformulation (le dire avec ses mots), exemples, synthèse, schéma ou dessin, questions sur l’information."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E7. Consolider durablement"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 19, 20, 21 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de stratégies pour retenir une information.\nAffirmation 1 : L'organisation consiste à regrouper les informations selon leurs relations ou leurs catégories.\nAffirmation 2 : La répétition mentale garantit que l'information sera consolidée à long terme.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'organisation est une stratégie qui consiste à regrouper les informations à retenir selon leurs relations ou leur appartenance à des catégories ; elle facilite leur mise en relation. L'affirmation 2 est fausse : la répétition mentale peut maintenir une information accessible à court terme, mais elle ne garantit pas sa consolidation à long terme."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "C'est l'inverse : l'affirmation 1 est juste (c'est la définition de l'organisation), et la 2 est fausse. La répétition mentale permet surtout un maintien temporaire et ne garantit pas un apprentissage durable."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 1 est juste, mais pas la 2. La répétition mentale permet surtout un maintien temporaire : elle ne suffit pas à coup sûr pour s'en souvenir longtemps."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 1 est juste : c'est la définition de l'organisation. Seule l'affirmation 2 est fausse, car la répétition mentale ne garantit pas la consolidation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N25",
+          "attenteId": "D41"
+        }
+      ],
+      "qcmRevision": "0d0e38b9df5a521e"
+    },
+    {
+      "id": "DEV-C-P26",
+      "familyId": "DEV-C-P26",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_09",
+      "referenceId": "UF1_09",
+      "courseGroupKey": "09",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que peuvent expliquer les limites de la mémoire de travail quand un élève oublie des consignes ou des étapes.",
+        "Pour décider. Perte d'informations en MT : La perte d'informations en MT est la disparition d'une information qui n'a pas été maintenue assez longtemps en mémoire de travail, par capacité limitée ou surcharge, attention perturbée, ou parce que l'information est longue, complexe ou peu familière. L'information peut alors être perdue, à la différence de l'oubli en mémoire à long terme, où elle est encore présente mais difficile à récupérer. Oubli : L’oubli est l’impossibilité d’accéder à une information dans des conditions habituelles : ne pas réussir à retrouver une information dans une situation ordinaire. Selon le cours, des consignes oubliées ou des étapes omises ne traduisent pas nécessairement un manque d'attention, de motivation ou de compréhension."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "E8. Soutenir la mémoire en classe"
+        },
+        {
+          "file": "2026-11-25_BP1-18DEV_SUPPORT_COURS_UF1_09_Memoires_et_apprentissages.pdf",
+          "location": "diapositives 13, 22 et 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante donne une consigne orale en quatre étapes. Juste après, Lina commence le travail, saute une étape et oublie la dernière. Quelle conclusion est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sa mémoire de travail a pu être surchargée",
+              "explanation": "Des consignes suivies partiellement et des étapes omises peuvent venir des limites de la mémoire de travail : une consigne en plusieurs étapes peut dépasser sa capacité, et l'information est alors perdue. Le cours précise que ces manifestations ne traduisent pas nécessairement un manque d'attention, de motivation ou de compréhension."
+            },
+            {
+              "id": "b",
+              "text": "La consigne a été oubliée en mémoire à long terme",
+              "explanation": "C'est la confusion entre perte d'informations en mémoire de travail et oubli en mémoire à long terme. L'oubli en mémoire à long terme concerne une information stockée mais devenue moins accessible. Ici, la consigne vient d'être donnée et doit être gardée en mémoire de travail pendant la tâche : si cette mémoire est surchargée, l'information peut être perdue."
+            },
+            {
+              "id": "c",
+              "text": "Elle n'a pas fait attention à la consigne",
+              "explanation": "Rien dans la situation ne le montre. Le cours dit que des consignes oubliées ou des étapes omises ne traduisent pas nécessairement un manque d'attention : les limites de la mémoire de travail peuvent les expliquer."
+            },
+            {
+              "id": "d",
+              "text": "Elle n'a pas compris la consigne",
+              "explanation": "Rien dans la situation ne le montre. Le cours dit que des consignes oubliées ou des étapes omises ne traduisent pas nécessairement un manque de compréhension : les limites de la mémoire de travail peuvent les expliquer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N26",
+          "attenteId": "D42"
+        }
+      ],
+      "qcmRevision": "60aaa1514187479e"
+    },
+    {
+      "id": "DEV-C-P27",
+      "familyId": "DEV-C-P27",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que permet le contrôle exécutif, et aux processus qu'il mobilise.",
+        "Pour décider. Contrôle exécutif : Le contrôle exécutif est l’ensemble des processus permettant de réguler et d’adapter l’activité cognitive et comportementale (ce qu’on pense et ce qu’on fait) en fonction des objectifs poursuivis : il permet de les diriger et de les ajuster en cours de route pour atteindre son but. Capacités attentionnelles : Les capacités attentionnelles sont l’ensemble des processus qui permettent à l’élève de traiter les informations pertinentes dans son environnement visuel ou auditif : parmi tout ce qu’il voit et entend autour de lui, celles qui comptent. Réseaux attentionnels : Les réseaux attentionnels sont trois réseaux complémentaires de l'attention : le réseau d'alerte (« Quand faut-il faire attention ? »), le réseau d'orientation (« À quoi faut-il faire attention ? ») et la gestion exécutive (qui gère les conflits entre informations ou réponses concurrentes)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F1. ▲ Le contrôle exécutif"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 6 et 27 (Essentiels de fin de cours)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du contrôle exécutif.\nAffirmation 1 : Il permet de réguler et d'adapter l'activité en fonction des objectifs poursuivis.\nAffirmation 2 : Il est l'un des trois réseaux attentionnels.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Le contrôle exécutif est l'ensemble des processus permettant de réguler et d'adapter l'activité cognitive et comportementale en fonction des objectifs poursuivis (affirmation 1). L'affirmation 2 est fausse : les trois réseaux attentionnels sont l'alerte, l'orientation et la gestion exécutive ; le contrôle exécutif est plus large, il mobilise notamment les capacités attentionnelles et les fonctions exécutives."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte : le contrôle exécutif est l'ensemble des processus permettant de réguler et d'adapter l'activité en fonction des objectifs. L'affirmation 2 est fausse : les trois réseaux attentionnels sont l'alerte, l'orientation et la gestion exécutive."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais pas la 2. Le contrôle exécutif n'est pas l'un des trois réseaux attentionnels (alerte, orientation, gestion exécutive) : il mobilise notamment les capacités attentionnelles et les fonctions exécutives."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, c'est la définition du contrôle exécutif. Seule l'affirmation 2 est fausse."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N27",
+          "attenteId": "D43"
+        }
+      ],
+      "qcmRevision": "4495855e57d351b9"
+    },
+    {
+      "id": "DEV-C-P28",
+      "familyId": "DEV-C-P28",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la façon dont on traite les informations utiles à l'activité et celles qui distraient.",
+        "Pour décider. Attention sélective : L’attention sélective est la capacité à sélectionner les informations pertinentes pour une activité, c’est-à-dire utiles à cette activité, tout en limitant le traitement des informations distractrices : on traite moins celles qui distraient. Attention soutenue : L’attention soutenue est la capacité à maintenir son attention sur une activité ou une source d’information pendant une période prolongée, malgré la durée ou le caractère répétitif de la tâche ; elle mobilise des ressources attentionnelles et des capacités de régulation. Attention divisée : L’attention divisée (ou attention partagée) est la capacité à répartir son attention entre plusieurs sources d’information ou activités réalisées simultanément, c’est-à-dire plusieurs choses à suivre ou à faire en même temps. Réseau d'alerte : Le réseau d’alerte est un réseau attentionnel qui prépare l’organisme à détecter les informations et à y réagir (« Quand faut-il faire attention ? »)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F2. Les capacités attentionnelles"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 13 et 28"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que l'attention sélective ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Maintenir son attention sur une longue période",
+              "explanation": "C'est l'attention soutenue : maintenir son attention sur une activité ou une source d'information pendant une période prolongée, malgré la durée ou le caractère répétitif de la tâche. L'attention sélective porte sur le choix des informations, pas sur la durée."
+            },
+            {
+              "id": "b",
+              "text": "Répartir son attention entre plusieurs activités simultanées",
+              "explanation": "C'est l'attention divisée (ou partagée) : répartir son attention entre plusieurs sources d'information ou activités réalisées en même temps. L'attention sélective, elle, choisit parmi les informations disponibles."
+            },
+            {
+              "id": "c",
+              "text": "Se préparer à détecter les informations et à y réagir",
+              "explanation": "C'est le rôle du réseau d'alerte, l'un des trois réseaux attentionnels : il prépare l'organisme à détecter les informations et à y réagir (« Quand faut-il faire attention ? »). L'attention sélective est une forme d'attention, qui choisit les informations utiles."
+            },
+            {
+              "id": "d",
+              "text": "Choisir les informations utiles en limitant les distractions",
+              "explanation": "L'attention sélective est la capacité à sélectionner les informations pertinentes pour une activité, c'est-à-dire utiles à cette activité, tout en limitant le traitement des informations distractrices : on traite moins celles qui distraient. Elle permet de focaliser l'attention sur certains éléments parmi plusieurs informations disponibles."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N28",
+          "attenteId": "D44"
+        }
+      ],
+      "qcmRevision": "289152a26b468681"
+    },
+    {
+      "id": "DEV-C-P29",
+      "familyId": "DEV-C-P29",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la question que pose chacun des trois réseaux : quand faire attention, à quoi, et comment trancher entre des informations concurrentes.",
+        "Pour décider. Réseau d'alerte : Le réseau d’alerte est un réseau attentionnel qui prépare l’organisme à détecter les informations et à y réagir (« Quand faut-il faire attention ? »). Réseau d'orientation : Le réseau d’orientation est un réseau attentionnel qui dirige l’attention vers certaines informations (« À quoi faut-il faire attention ? »). Gestion exécutive : La gestion exécutive (ou réseau de gestion exécutive) est l’un des trois réseaux attentionnels : celui qui gère les interférences et les conflits entre informations ou réponses concurrentes. Il fait l’arbitre quand plusieurs informations ou plusieurs réponses se font concurrence."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F2. Les capacités attentionnelles"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 11 et 28"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Parmi les trois réseaux attentionnels, lequel répond à la question « À quoi faut-il faire attention ? »",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La gestion exécutive",
+              "explanation": "La gestion exécutive est l'un des trois réseaux attentionnels : celui qui gère les interférences et les conflits entre informations ou réponses concurrentes. Elle fait l'arbitre quand plusieurs informations se font concurrence ; elle ne choisit pas la cible de l'attention."
+            },
+            {
+              "id": "b",
+              "text": "Le réseau d'orientation",
+              "explanation": "Le réseau d'orientation est un réseau attentionnel qui dirige l'attention vers certaines informations : il répond à la question « À quoi faut-il faire attention ? ». Les trois réseaux interagissent, sans ordre fixé d'avance."
+            },
+            {
+              "id": "c",
+              "text": "Le réseau d'alerte",
+              "explanation": "Le réseau d'alerte prépare l'organisme à détecter les informations et à y réagir : il répond à la question « Quand faut-il faire attention ? », pas à « À quoi ? »."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N29",
+          "attenteId": "D44"
+        }
+      ],
+      "qcmRevision": "13be878a978b691f"
+    },
+    {
+      "id": "DEV-C-P30",
+      "familyId": "DEV-C-P30",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la place de la gestion exécutive : parmi les réseaux de l'attention, ou parmi les composantes des fonctions exécutives ?",
+        "Pour décider. Gestion exécutive : La gestion exécutive (ou réseau de gestion exécutive) est l’un des trois réseaux attentionnels : celui qui gère les interférences et les conflits entre informations ou réponses concurrentes. Il fait l’arbitre quand plusieurs informations ou plusieurs réponses se font concurrence. Réseaux attentionnels : Les réseaux attentionnels sont trois réseaux complémentaires de l'attention : le réseau d'alerte (« Quand faut-il faire attention ? »), le réseau d'orientation (« À quoi faut-il faire attention ? ») et la gestion exécutive (qui gère les conflits entre informations ou réponses concurrentes). Ils interagissent sans séquence prédéterminée, c'est-à-dire sans ordre fixé d'avance. Les fonctions exécutives comprennent l'inhibition, la flexibilité cognitive, la mise à jour de la mémoire de travail et la planification."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F2. Les capacités attentionnelles ; À ne pas confondre"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 11 et 28"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 8 et 30 (fonctions exécutives)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la gestion exécutive.\nAffirmation 1 : C'est l'une des fonctions exécutives, comme l'inhibition ou la planification.\nAffirmation 2 : C'est un réseau attentionnel qui gère les conflits entre informations ou réponses concurrentes.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 1 est fausse : les fonctions exécutives sont l'inhibition, la flexibilité cognitive, la mise à jour de la mémoire de travail et la planification. La gestion exécutive appartient aux capacités attentionnelles. L'affirmation 2 est juste."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "La gestion exécutive est l'un des trois réseaux attentionnels, avec l'alerte et l'orientation : celui qui gère les interférences et les conflits entre informations ou réponses concurrentes. Ce n'est pas une fonction exécutive : l'affirmation 1 est fausse."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 2 est juste, mais pas la 1. La gestion exécutive est un réseau de l'attention : elle ne fait pas partie des quatre fonctions exécutives du cours."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 2 est juste : la gestion exécutive est l'un des trois réseaux attentionnels, celui qui gère les conflits entre informations ou réponses concurrentes. Seule l'affirmation 1 est fausse."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N30",
+          "attenteId": "D44"
+        }
+      ],
+      "qcmRevision": "7b6e836e9e699876"
+    },
+    {
+      "id": "DEV-C-P31",
+      "familyId": "DEV-C-P31",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que les élèves font en même temps, et à ce que cela demande à leur attention.",
+        "Pour décider. Double tâche : La double tâche, c’est réaliser simultanément deux tâches, faire deux choses à la fois : cela implique de répartir les ressources attentionnelles entre leurs différentes exigences, de partager son attention entre elles. Lorsque les tâches mobilisent fortement les ressources attentionnelles, leur réalisation simultanée peut entraîner des interférences : elles peuvent se gêner. Interférences en double tâche : Les interférences en double tâche sont la gêne entre des tâches réalisées en même temps, qui peut se traduire par des ralentissements, des erreurs ou une diminution des performances, selon leurs exigences (ce que chaque tâche demande) et leur degré d’automatisation. Cécité d'inattention : La cécité d’inattention est le phénomène par lequel une personne ne remarque pas un événement pourtant visible, parce que son attention est mobilisée par une autre tâche. C’est la contrepartie de l’attention sélective : l’attention qui choisit ce qui compte laisse le reste de côté. Attention soutenue : L’attention soutenue est la capacité à maintenir son attention sur une activité ou une source d’information pendant une période prolongée, malgré la durée ou le caractère répétitif de la tâche ; elle mobilise des ressources attentionnelles et des capacités de régulation. Attention sélective : L’attention sélective est la capacité à sélectionner les informations pertinentes pour une activité, c’est-à-dire utiles à cette activité, tout en limitant le traitement des informations distractrices : on traite moins celles qui distraient."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F3. Des ressources limitées"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 20, 21 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pendant que les élèves lisent un texte, l'enseignant leur donne oralement des informations à retenir. Plusieurs élèves lisent plus lentement et font plus d'erreurs. Quelle notion explique le mieux cette situation ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La cécité d'inattention",
+              "explanation": "La cécité d'inattention est le fait de ne pas remarquer un événement pourtant visible, parce que son attention est mobilisée par une autre tâche. Ici, aucun événement n'échappe aux élèves : ils sont ralentis dans leurs deux tâches."
+            },
+            {
+              "id": "b",
+              "text": "L'attention soutenue",
+              "explanation": "L'attention soutenue consiste à maintenir son attention sur une activité pendant une période prolongée. Rien dans la situation ne parle de durée : le ralentissement et les erreurs apparaissent quand deux tâches se font en même temps."
+            },
+            {
+              "id": "c",
+              "text": "Les interférences en double tâche",
+              "explanation": "Lire et écouter pour retenir des informations sont deux tâches réalisées simultanément (double tâche). Elles obligent à répartir les ressources attentionnelles, et quand elles les mobilisent fortement, elles peuvent se gêner : ce sont des interférences en double tâche. Elles se traduisent par des ralentissements, des erreurs ou une baisse des performances, comme ici."
+            },
+            {
+              "id": "d",
+              "text": "L'attention sélective",
+              "explanation": "Un trouble de l'attention sélective, c'est mal sélectionner les informations pertinentes en limitant les distractrices. Ici, les informations orales ne sont pas des distractrices, mais une seconde tâche à réaliser en même temps que la lecture."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N31",
+          "attenteId": "D45"
+        }
+      ],
+      "qcmRevision": "be02380160e83c42"
+    },
+    {
+      "id": "DEV-C-P32",
+      "familyId": "DEV-C-P32",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce qui reste d'attention quand une tâche est bien maitrisée, par rapport à une tâche nouvelle.",
+        "Pour décider. Automatisation : Une tâche automatisée a un traitement plus rapide et moins coûteux en ressources attentionnelles : elle se fait plus vite et demande moins d’attention. L’automatisation permet de libérer des ressources attentionnelles pour d’autres opérations cognitives : il reste alors de l’attention pour autre chose. Traitement contrôlé : Le traitement contrôlé est le traitement d’une tâche nouvelle ou peu maîtrisée, qui mobilise davantage de ressources attentionnelles : quand une tâche est nouvelle ou qu’on la maîtrise mal, on doit lui consacrer plus d’attention. Attention soutenue : L’attention soutenue est la capacité à maintenir son attention sur une activité ou une source d’information pendant une période prolongée, malgré la durée ou le caractère répétitif de la tâche ; elle mobilise des ressources attentionnelles et des capacités de régulation. Inhibition : L’inhibition est la capacité à résister à une réponse dominante ou automatique lorsqu’elle n’est pas adaptée à la situation : savoir freiner une réaction qui vient toute seule quand elle ne convient pas."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F3. Des ressources limitées"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 19 et 29"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'apporte l'automatisation d'une tâche ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle libère des ressources attentionnelles pour autre chose",
+              "explanation": "Une tâche automatisée a un traitement plus rapide et moins couteux en ressources attentionnelles : elle se fait plus vite et demande moins d'attention. L'automatisation permet donc de libérer des ressources attentionnelles pour d'autres opérations cognitives : il reste de l'attention pour autre chose."
+            },
+            {
+              "id": "b",
+              "text": "Elle oblige à consacrer plus d'attention à la tâche",
+              "explanation": "C'est le traitement contrôlé : celui d'une tâche nouvelle ou peu maitrisée, qui mobilise davantage de ressources attentionnelles. L'automatisation produit l'effet inverse : la tâche demande moins d'attention."
+            },
+            {
+              "id": "c",
+              "text": "Elle permet de rester engagé malgré la durée de la tâche",
+              "explanation": "C'est l'attention soutenue : maintenir son attention pendant une période prolongée, malgré la durée ou le caractère répétitif de la tâche. L'automatisation porte sur le cout en attention d'une tâche, pas sur la durée de l'engagement."
+            },
+            {
+              "id": "d",
+              "text": "Elle permet de résister à une réponse automatique",
+              "explanation": "C'est l'inhibition : résister à une réponse dominante ou automatique lorsqu'elle n'est pas adaptée à la situation. Le mot « automatique » prête à confusion : l'automatisation rend une tâche moins couteuse en attention, elle ne sert pas à freiner une réaction."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N32",
+          "attenteId": "D45"
+        }
+      ],
+      "qcmRevision": "eb9f8584fa37e6b8"
+    },
+    {
+      "id": "DEV-C-P33",
+      "familyId": "DEV-C-P33",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que l'on peut conclure d'un comportement visible (calme, écoute), et à ce que demande vraiment une tâche.",
+        "Pour décider. Le cours montre que des comportements comme le calme, l'écoute, l'engagement dans la tâche ne suffisent pas à savoir si un élève est attentif. Il demande de s'interroger sur la nature des exigences attentionnelles de chaque demande faite à l'enfant, en fonction de ses compétences."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F4. Soutenir l'attention en classe ; F2. Les capacités attentionnelles"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf",
+          "location": "diapositives 8 et 25"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'attention d'un élève en classe.\nAffirmation 1 : Avant d'attribuer les erreurs d'un élève à un manque d'attention, il faut s'interroger sur ce que la tâche lui demande réellement.\nAffirmation 2 : Un élève calme, qui écoute sans bavarder, est forcément attentif.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Pour un enfant, « faire attention » à ne pas faire de fautes, à ne pas dépasser en coloriant ou à appliquer une règle suppose des composantes attentionnelles et mnésiques très différentes. Il faut donc s'interroger sur ce que la tâche demande réellement. L'affirmation 2 est fausse : le calme et l'absence de bavardage ne suffisent pas à savoir si un élève est attentif."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "C'est l'inverse : l'affirmation 1 est juste, et la 2 est fausse. Un comportement observable (calme, écoute) ne suffit pas à savoir si un élève est attentif : il faut distinguer les comportements des processus attentionnels."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 1 est juste, mais pas la 2. Un élève calme n'est pas forcément attentif : les comportements observables ne suffisent pas à savoir s'il l'est."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 1 est juste : les exigences attentionnelles varient d'une demande à l'autre, et il faut les examiner avant de conclure à un manque d'attention. Seule l'affirmation 2 est fausse."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N33",
+          "attenteId": "D46"
+        }
+      ],
+      "qcmRevision": "e94ff61cbe8d4907"
+    },
+    {
+      "id": "DEV-C-P34",
+      "familyId": "DEV-C-P34",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que font les fonctions exécutives de nos pensées et de nos actions, surtout quand la situation est nouvelle ou complexe.",
+        "Pour décider. Fonctions exécutives : Les fonctions exécutives sont un ensemble de processus cognitifs permettant de contrôler et réguler nos pensées et nos actions pour atteindre un objectif, notamment lorsque les situations sont nouvelles ou complexes : elles permettent de garder la main sur ce qu’on pense et ce qu’on fait. Capacités attentionnelles : Les capacités attentionnelles sont l’ensemble des processus qui permettent à l’élève de traiter les informations pertinentes dans son environnement visuel ou auditif : parmi tout ce qu’il voit et entend autour de lui, celles qui comptent. Mémoire de travail : La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe : pendant une tâche difficile, elle garde des informations en tête et, en même temps, s'en sert et les transforme. Réseau d'alerte : Le réseau d’alerte est un réseau attentionnel qui prépare l’organisme à détecter les informations et à y réagir (« Quand faut-il faire attention ? »)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F5. Les fonctions exécutives et leurs composantes"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 7 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que sont les fonctions exécutives ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Traiter les informations pertinentes de son environnement",
+              "explanation": "Ce sont les capacités attentionnelles : l'ensemble des processus qui permettent à l'élève de traiter les informations pertinentes dans son environnement visuel ou auditif. Les fonctions exécutives contrôlent et régulent la pensée et l'action ; elles ne se limitent pas à traiter ce qui vient de l'environnement."
+            },
+            {
+              "id": "b",
+              "text": "Contrôler et réguler ses pensées et ses actions",
+              "explanation": "Les fonctions exécutives sont un ensemble de processus cognitifs permettant de contrôler et réguler nos pensées et nos actions pour atteindre un objectif, notamment lorsque les situations sont nouvelles ou complexes : elles permettent de garder la main sur ce qu'on pense et ce qu'on fait."
+            },
+            {
+              "id": "c",
+              "text": "Garder des informations en tête et s'en servir",
+              "explanation": "C'est la mémoire de travail : le maintien et la manipulation d'informations au cours d'une activité cognitive complexe. La mise à jour de la mémoire de travail est l'une des fonctions exécutives, mais la mémoire de travail elle-même n'est pas une fonction exécutive."
+            },
+            {
+              "id": "d",
+              "text": "Préparer l'organisme à détecter les informations et à y réagir",
+              "explanation": "C'est le rôle du réseau d'alerte, l'un des trois réseaux attentionnels : il prépare l'organisme à détecter les informations et à y réagir (« Quand faut-il faire attention ? »). Il relève des capacités attentionnelles, pas des fonctions exécutives."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N34",
+          "attenteId": "D47"
+        }
+      ],
+      "qcmRevision": "831863cd9454379b"
+    },
+    {
+      "id": "DEV-C-P35",
+      "familyId": "DEV-C-P35",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que l'on fait d'une réaction qui vient toute seule quand elle ne convient pas à la situation.",
+        "Pour décider. Inhibition : L’inhibition est la capacité à résister à une réponse dominante ou automatique lorsqu’elle n’est pas adaptée à la situation : savoir freiner une réaction qui vient toute seule quand elle ne convient pas. Flexibilité cognitive : La flexibilité cognitive est la capacité à adapter sa manière de penser ou d’agir lorsque les exigences de la situation changent : modifier une stratégie lorsqu’elle n’est plus pertinente, quand elle ne convient plus ; passer d’une règle, d’une tâche ou d’une perspective (d’un point de vue) à une autre ; envisager différentes approches ou solutions. Mise à jour de la mémoire de travail : La mise à jour de la mémoire de travail est une fonction exécutive : la capacité à actualiser les informations maintenues en mémoire de travail selon ce que demande la tâche, en intégrant les nouvelles informations pertinentes, en remplaçant ou écartant celles devenues inutiles et en gardant disponibles celles qui servent encore. Planification : La planification est la capacité à organiser et ordonner des actions (hiérarchisation et régulation temporelle) pour atteindre un but précis : définir les étapes nécessaires à la réalisation d'une tâche, anticiper leur enchaînement et les moyens nécessaires, et adapter le plan d'action en fonction des contraintes et des résultats obtenus."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F5. Les fonctions exécutives et leurs composantes"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 9 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que l'inhibition ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Adapter sa manière de penser quand la situation change",
+              "explanation": "C'est la flexibilité cognitive : adapter sa manière de penser ou d'agir lorsque les exigences de la situation changent (changer de stratégie, de règle, de point de vue). L'inhibition ne change pas de stratégie : elle freine une réponse automatique inadaptée."
+            },
+            {
+              "id": "b",
+              "text": "Intégrer de nouvelles données à celles qu'on garde en tête",
+              "explanation": "C'est la mise à jour de la mémoire de travail : actualiser les informations maintenues en intégrant les nouvelles informations pertinentes (et en remplaçant ou écartant celles devenues inutiles). L'inhibition porte sur la réponse à donner, pas sur le contenu de la mémoire de travail."
+            },
+            {
+              "id": "c",
+              "text": "Organiser et ordonner des actions vers un but",
+              "explanation": "C'est la planification : organiser et ordonner des actions pour atteindre un but précis, en définissant les étapes et leur enchainement. L'inhibition n'organise pas une suite d'actions : elle freine une réaction inadaptée."
+            },
+            {
+              "id": "d",
+              "text": "Résister à une réponse automatique qui n'est pas adaptée",
+              "explanation": "L'inhibition est la capacité à résister à une réponse dominante ou automatique lorsqu'elle n'est pas adaptée à la situation : savoir freiner une réaction qui vient toute seule quand elle ne convient pas. Elle peut porter sur les pensées (résister aux informations non pertinentes et aux interférences) comme sur les comportements (retenir, interrompre ou différer une action)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N35",
+          "attenteId": "D47"
+        }
+      ],
+      "qcmRevision": "d8fd02b94bd324cb"
+    },
+    {
+      "id": "DEV-C-P36",
+      "familyId": "DEV-C-P36",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que fait cette fonction du contenu de la mémoire de travail pendant une tâche qui évolue.",
+        "Pour décider. Mise à jour de la mémoire de travail : La mise à jour de la mémoire de travail est une fonction exécutive : la capacité à actualiser les informations maintenues en mémoire de travail selon ce que demande la tâche, en intégrant les nouvelles informations pertinentes, en remplaçant ou écartant celles devenues inutiles et en gardant disponibles celles qui servent encore. Mémoire de travail : La mémoire de travail (MT) assure le maintien et la manipulation d'informations au cours d'une activité cognitive complexe : pendant une tâche difficile, elle garde des informations en tête et, en même temps, s'en sert et les transforme. Flexibilité cognitive : La flexibilité cognitive est la capacité à adapter sa manière de penser ou d’agir lorsque les exigences de la situation changent : modifier une stratégie lorsqu’elle n’est plus pertinente, quand elle ne convient plus ; passer d’une règle, d’une tâche ou d’une perspective (d’un point de vue) à une autre ; envisager différentes approches ou solutions. Inhibition : L’inhibition est la capacité à résister à une réponse dominante ou automatique lorsqu’elle n’est pas adaptée à la situation : savoir freiner une réaction qui vient toute seule quand elle ne convient pas."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F5. Les fonctions exécutives et leurs composantes"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 13 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce que la mise à jour de la mémoire de travail ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un espace de travail mental à capacité limitée",
+              "explanation": "C'est la mémoire de travail elle-même, un espace de travail mental à capacité limitée qui maintient et manipule des informations pendant une activité complexe. La mise à jour de la mémoire de travail est une fonction exécutive distincte : elle actualise ce que la mémoire de travail contient."
+            },
+            {
+              "id": "b",
+              "text": "Passer d'une règle ou d'une tâche à une autre",
+              "explanation": "C'est la flexibilité cognitive : adapter sa manière de penser ou d'agir quand les exigences de la situation changent, en passant d'une règle, d'une tâche ou d'une perspective à une autre. La mise à jour ne change pas de règle : elle change le contenu gardé en mémoire de travail."
+            },
+            {
+              "id": "c",
+              "text": "Actualiser les informations maintenues en mémoire selon la tâche",
+              "explanation": "La mise à jour de la mémoire de travail est une fonction exécutive : la capacité à actualiser les informations maintenues en mémoire de travail selon ce que demande la tâche. On intègre les nouvelles informations pertinentes, on remplace ou on écarte celles devenues inutiles, et on garde disponibles celles qui servent encore."
+            },
+            {
+              "id": "d",
+              "text": "Retenir, interrompre ou différer une action",
+              "explanation": "C'est l'inhibition comportementale : retenir, interrompre ou différer une réponse ou une action. La mise à jour concerne le contenu de la mémoire de travail pendant la tâche, pas le contrôle des réponses."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N36",
+          "attenteId": "D47"
+        }
+      ],
+      "qcmRevision": "f8eeb2b344eec99c"
+    },
+    {
+      "id": "DEV-C-P37",
+      "familyId": "DEV-C-P37",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que fait la planification d'une suite d'actions, et à la place qu'elle occupe parmi les autres fonctions exécutives.",
+        "Pour décider. Planification : La planification est la capacité à organiser et ordonner des actions (hiérarchisation et régulation temporelle) pour atteindre un but précis : définir les étapes nécessaires à la réalisation d'une tâche, anticiper leur enchaînement et les moyens nécessaires, et adapter le plan d'action en fonction des contraintes et des résultats obtenus. Flexibilité cognitive : La flexibilité cognitive est la capacité à adapter sa manière de penser ou d’agir lorsque les exigences de la situation changent : modifier une stratégie lorsqu’elle n’est plus pertinente, quand elle ne convient plus ; passer d’une règle, d’une tâche ou d’une perspective (d’un point de vue) à une autre ; envisager différentes approches ou solutions."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F5. Les fonctions exécutives et leurs composantes"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 8, 15 et 30"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la planification.\nAffirmation 1 : Elle consiste à adapter sa manière de penser quand la situation change.\nAffirmation 2 : C'est une fonction simple, qui ne dépend d'aucune autre fonction exécutive.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse, adapter sa manière de penser quand la situation change est la flexibilité cognitive, pas la planification. L'affirmation 2 l'est aussi : la planification est une fonction complexe, qui mobilise plusieurs processus exécutifs."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse, la planification est une fonction complexe, qui mobilise plusieurs processus exécutifs. L'affirmation 1 l'est aussi : adapter sa manière de penser quand la situation change est la flexibilité cognitive."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : aucune des deux n'est juste. La planification organise et ordonne des actions pour atteindre un but précis ; adapter sa manière de penser est la flexibilité cognitive, et la planification mobilise plusieurs autres fonctions exécutives."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Aucune des deux n'est juste. La planification est la capacité à organiser et ordonner des actions pour atteindre un but précis : définir les étapes, anticiper leur enchaînement et adapter le plan (adapter sa manière de penser quand la situation change est la flexibilité cognitive). C'est une fonction complexe, qui mobilise plusieurs processus exécutifs. Par exemple, planifier ses révisions demande de définir des étapes et d'anticiper leur enchaînement."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N37",
+          "attenteId": "D47"
+        }
+      ],
+      "qcmRevision": "ebbd3f977e7e0ef9"
+    },
+    {
+      "id": "DEV-C-P38",
+      "familyId": "DEV-C-P38",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que Léo doit faire quand sa première stratégie ne marche plus.",
+        "Pour décider. Flexibilité cognitive : La flexibilité cognitive est la capacité à adapter sa manière de penser ou d’agir lorsque les exigences de la situation changent : modifier une stratégie lorsqu’elle n’est plus pertinente, quand elle ne convient plus ; passer d’une règle, d’une tâche ou d’une perspective (d’un point de vue) à une autre ; envisager différentes approches ou solutions. Inhibition : L’inhibition est la capacité à résister à une réponse dominante ou automatique lorsqu’elle n’est pas adaptée à la situation : savoir freiner une réaction qui vient toute seule quand elle ne convient pas. Mise à jour de la mémoire de travail : La mise à jour de la mémoire de travail est une fonction exécutive : la capacité à actualiser les informations maintenues en mémoire de travail selon ce que demande la tâche, en intégrant les nouvelles informations pertinentes, en remplaçant ou écartant celles devenues inutiles et en gardant disponibles celles qui servent encore. Planification : La planification est la capacité à organiser et ordonner des actions (hiérarchisation et régulation temporelle) pour atteindre un but précis : définir les étapes nécessaires à la réalisation d'une tâche, anticiper leur enchaînement et les moyens nécessaires, et adapter le plan d'action en fonction des contraintes et des résultats obtenus."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F6. Reconnaitre la fonction exécutive mobilisée"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 11, 12 et 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En calcul, Léo constate que sa stratégie ne fonctionne pas. Il l'abandonne et en essaie une autre. Quelle fonction exécutive mobilise-t-il principalement ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'inhibition",
+              "explanation": "L'inhibition consiste à résister à une réponse dominante ou automatique inadaptée. Léo ne freine pas une réaction automatique : il change de stratégie parce que la sienne ne fonctionne plus. Le cours range ce cas, abandonner une stratégie pour en essayer une autre, dans la flexibilité cognitive."
+            },
+            {
+              "id": "b",
+              "text": "La planification",
+              "explanation": "La planification consiste à organiser et ordonner des actions pour atteindre un but, en définissant les étapes à l'avance. Léo ne prépare pas une suite d'étapes : il constate qu'une stratégie échoue et en change."
+            },
+            {
+              "id": "c",
+              "text": "La mise à jour de la mémoire de travail",
+              "explanation": "La mise à jour de la mémoire de travail consiste à actualiser les informations maintenues en mémoire de travail (intégrer les nouvelles, écarter les inutiles). Léo ne met pas à jour ce qu'il garde en tête : il change sa manière de faire."
+            },
+            {
+              "id": "d",
+              "text": "La flexibilité cognitive",
+              "explanation": "La flexibilité cognitive est la capacité à adapter sa manière de penser ou d'agir lorsque les exigences de la situation changent : modifier une stratégie lorsqu'elle n'est plus pertinente, passer d'une règle à une autre, envisager d'autres approches. Léo abandonne une stratégie qui ne fonctionne pas pour en essayer une autre : c'est l'exemple de flexibilité donné au cours en mathématiques."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N38",
+          "attenteId": "D48"
+        }
+      ],
+      "qcmRevision": "ee3321c06d726391"
+    },
+    {
+      "id": "DEV-C-P39",
+      "familyId": "DEV-C-P39",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à ce que l'élève doit se retenir de faire pour réussir cette tâche.",
+        "Pour décider. Tâche de Stroop : La tâche de Stroop (ou Stroop) est une tâche conflictuelle qui permet d’évaluer la capacité à résister à une information interférente pour produire la réponse attendue : on montre des noms de couleurs écrits dans une autre couleur, et il faut dire la couleur de l’encre sans lire le mot, donc se retenir de lire, ce qui vient tout seul. Dimensional Change Card Sort : Le Dimensional Change Card Sort (DCCS) est une tâche de catégorisation qui évalue la flexibilité cognitive : classer des cartes selon une règle (la couleur), puis selon une autre (la forme) quand la consigne change. Tâche n-back : La tâche n-back évalue la mise à jour de la mémoire de travail : pour chaque élément d'une suite, il faut indiquer s'il est identique à celui présenté n positions plus tôt (deux positions en 2-back, à partir du troisième élément) ; on doit donc sans cesse actualiser ce qu'on garde en tête. Tour de Hanoï : La tour de Hanoï est une tâche de résolution de problème qui évalue la planification : déplacer une pile de disques d’une base A à une base C, un seul disque à la fois, sans jamais poser un disque plus grand sur un plus petit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F7. Évaluer les fonctions exécutives"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 18, 19, 20 et 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans la tâche de Stroop, on montre à un élève le mot « ROUGE » écrit à l'encre bleue. Il doit nommer la couleur de l'encre, sans lire le mot. Quelle fonction exécutive cette tâche évalue-t-elle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La flexibilité cognitive",
+              "explanation": "La flexibilité cognitive est évaluée par le Dimensional Change Card Sort : classer des cartes selon une règle (la couleur), puis selon une autre (la forme) quand la consigne change. Dans la tâche de Stroop, la règle ne change pas."
+            },
+            {
+              "id": "b",
+              "text": "L'inhibition",
+              "explanation": "La tâche de Stroop est une tâche conflictuelle : elle permet d'évaluer la capacité à résister à une information interférente pour produire la réponse attendue. Ici, il faut se retenir de lire le mot, ce qui vient tout seul, pour nommer la couleur de l'encre : c'est l'inhibition."
+            },
+            {
+              "id": "c",
+              "text": "La planification",
+              "explanation": "La planification est évaluée par la tour de Hanoï : anticiper et organiser une succession d'actions pour déplacer des disques. Dans la tâche de Stroop, il n'y a pas de suite d'actions à organiser."
+            },
+            {
+              "id": "d",
+              "text": "La mise à jour de la mémoire de travail",
+              "explanation": "La mise à jour de la mémoire de travail est évaluée par la tâche n-back : indiquer si chaque élément est identique à celui présenté n positions plus tôt. Dans la tâche de Stroop, il n'y a pas d'informations à actualiser en mémoire."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N39",
+          "attenteId": "D49"
+        }
+      ],
+      "qcmRevision": "9c0436869641dd8f"
+    },
+    {
+      "id": "DEV-C-P40",
+      "familyId": "DEV-C-P40",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la fonction que chaque tâche évalue : ce qu'il faut faire dans la tâche indique la fonction exécutive en jeu.",
+        "Pour décider. Les tâches du cours : Stroop (résister à une réponse dominante : inhibition) ; Dimensional Change Card Sort (changer de règle : flexibilité cognitive) ; n-back (actualiser les informations maintenues en mémoire : mise à jour de la mémoire de travail) ; tour de Hanoï (organiser une succession d'actions : planification)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F7. Évaluer les fonctions exécutives"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 18, 21, 22, 23 et 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de deux tâches qui évaluent des fonctions exécutives.\nAffirmation 1 : La tâche n-back (dire si chaque élément est identique à celui vu deux positions plus tôt) évalue l'inhibition.\nAffirmation 2 : La tâche DCCS (classer des cartes selon la couleur, puis selon la forme) évalue la planification.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 2 est fausse aussi : le DCCS évalue la flexibilité cognitive, pas la planification, qu'évalue la tour de Hanoï. L'affirmation 1 est fausse : la tâche n-back évalue la mise à jour de la mémoire de travail, pas l'inhibition."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "L'affirmation 1 est fausse aussi : la tâche n-back évalue la mise à jour de la mémoire de travail (actualiser sans cesse ce qu'on garde en tête), pas l'inhibition, qu'évalue le Stroop. L'affirmation 2 est fausse : le DCCS évalue la flexibilité cognitive."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Aucune des deux n'est juste. La tâche n-back évalue la mise à jour de la mémoire de travail, et le DCCS évalue la flexibilité cognitive."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Chaque tâche est reliée à une mauvaise fonction. La tâche n-back évalue la mise à jour de la mémoire de travail : pour chaque élément, on indique s'il est identique à celui présenté n positions plus tôt, donc on actualise sans cesse ce qu'on garde en tête. Le Dimensional Change Card Sort évalue la flexibilité cognitive : on classe des cartes selon une règle (la couleur), puis selon une autre (la forme) quand la consigne change. L'inhibition est évaluée par le Stroop, la planification par la tour de Hanoï."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N40",
+          "attenteId": "D49"
+        }
+      ],
+      "qcmRevision": "6a5218ee41b1bee1"
+    },
+    {
+      "id": "DEV-C-P41",
+      "familyId": "DEV-C-P41",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la façon dont les fonctions exécutives se développent, et à ce qu'elles suffisent ou non à expliquer chez un élève.",
+        "Pour décider. Selon le cours, les fonctions exécutives se développent de la petite enfance à l'adolescence : elles deviennent progressivement plus efficaces et plus différenciées, selon des trajectoires variables, tout en restant interdépendantes. Elles interviennent en interaction avec les connaissances et les autres capacités cognitives."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "F8. Le développement des fonctions exécutives, et la classe"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositives 17, 24 et 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos des fonctions exécutives d'un élève.\nAffirmation 1 : Elles suffisent à expliquer les réussites et les échecs scolaires d'un élève.\nAffirmation 2 : Elles se développent progressivement, selon des trajectoires variables, et deviennent plus différenciées.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 1 est fausse : les fonctions exécutives interviennent en interaction avec les connaissances et les autres capacités cognitives, et elles ne suffisent pas à expliquer toutes les réussites et tous les échecs. L'affirmation 2 est juste."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Les fonctions exécutives se développent progressivement, selon des trajectoires variables selon les composantes et les exigences des tâches, et deviennent davantage différenciées. Elles ne suffisent pas à expliquer à elles seules les réussites ou les échecs scolaires : l'affirmation 1 est fausse."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "L'affirmation 2 est juste, mais pas la 1 : les fonctions exécutives agissent avec les connaissances et les autres capacités cognitives, elles ne suffisent pas à tout expliquer."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "L'affirmation 2 est juste : le développement est progressif, variable et de plus en plus différencié. Seule l'affirmation 1 est fausse."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N41",
+          "attenteId": "D50"
+        }
+      ],
+      "qcmRevision": "8656d97bd5e1cba3"
+    },
+    {
+      "id": "DEV-C-P42",
+      "familyId": "DEV-C-P42",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la façon dont les capacités évoluent, et à ce dont dépendent les performances d'un élève.",
+        "Pour décider. La conclusion générale du cours retient trois idées : un développement progressif et variable (des trajectoires ni uniformes ni linéaires) ; des processus interdépendants (raisonnement, mémoire, attention, fonctions exécutives) ; un rôle essentiel du contexte (expériences, interactions, exigences des situations)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx",
+          "location": "G. Trois idées qui traversent tout le bloc"
+        },
+        {
+          "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
+          "location": "diapositive 29 (conclusion générale)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du développement de l'enfant et de la compréhension de ses conduites.\nAffirmation 1 : Les capacités des élèves évoluent selon des trajectoires qui ne sont ni uniformes ni linéaires.\nAffirmation 2 : Les performances d'un élève dépendent aussi de ses expériences, des interactions et des exigences de la situation.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "L'affirmation 2 est juste aussi : les performances et les apprentissages dépendent aussi des expériences, des interactions et des exigences des situations. Ne retenir que la première affirmation laisse de côté le rôle du contexte."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "L'affirmation 1 est juste aussi : les capacités cognitives et socio-affectives évoluent selon des trajectoires qui ne sont ni uniformes ni linéaires. Ne retenir que la deuxième affirmation laisse de côté le développement progressif et variable."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Ce sont deux des trois idées transversales de la conclusion générale : un développement progressif et variable, dont les trajectoires ne sont ni uniformes ni linéaires (affirmation 1), et un rôle essentiel du contexte (affirmation 2). La troisième idée est celle de processus interdépendants."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Les deux affirmations reprennent la conclusion générale du cours : un développement progressif et variable, et un rôle essentiel du contexte dans les performances."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N42",
+          "attenteId": "D51"
+        }
+      ],
+      "qcmRevision": "53dbc5a54ec45a7e"
     }
   ],
-  "bankRevision": "e575a4a55f4a8cc6"
+  "attentes": [
+    {
+      "id": "D01",
+      "label": "Développement, apprentissage, maturation",
+      "operation": "définir et distinguer les trois notions ; reconnaître un exemple de maturation",
+      "weight": 1,
+      "savoir": "Trois notions de base du cours 01 et ce qui les distingue"
+    },
+    {
+      "id": "D02",
+      "label": "Ontogenèse, phylogenèse et loi de Haeckel",
+      "operation": "distinguer les deux notions ; dire ce qu'on pense aujourd'hui de la loi de récapitulation",
+      "weight": 2,
+      "savoir": "Développement de l'individu et évolution de l'espèce ; loi biogénétique fondamentale (Haeckel, 1866), abandonnée"
+    },
+    {
+      "id": "D03",
+      "label": "Facteurs génétiques et diversité",
+      "operation": "expliquer d'où vient la diversité et ce qu'elle implique pour l'éducation",
+      "weight": 2,
+      "savoir": "La reproduction génère de la diversité génétique ; un risque génétique n'exclut pas l'action sur l'environnement"
+    },
+    {
+      "id": "D04",
+      "label": "La myélinisation, exemple de maturation",
+      "operation": "décrire le processus et en tirer une conséquence développementale",
+      "weight": 1,
+      "savoir": "Définition, fonction, dynamique, plasticité et effets de l'environnement ; décalage de maturation à l'adolescence"
+    },
+    {
+      "id": "D05",
+      "label": "Habituation et sensibilisation",
+      "operation": "distinguer et classer un exemple (habituation ou sensibilisation)",
+      "weight": 1,
+      "savoir": "Deux apprentissages élémentaires opposés, comparés sur cinq critères"
+    },
+    {
+      "id": "D06",
+      "label": "Homéostasie, allostasie, charge allostatique",
+      "operation": "définir et distinguer ; reconnaître un exemple ; dire ce que fait l'adulte",
+      "weight": 1,
+      "savoir": "Réactions de l'organisme au stress et rôle de l'adulte"
+    },
+    {
+      "id": "D07",
+      "label": "Expériences adverses précoces : effets « épigénétiques » et tampon relationnel",
+      "operation": "expliquer les effets et en tirer les conséquences pour l'école",
+      "weight": 1,
+      "savoir": "Ce que le stress lié aux EAP affecte, et ce qui protège"
+    },
+    {
+      "id": "D08",
+      "label": "Approche comportementaliste",
+      "operation": "reconnaître les principes et la limite de la punition",
+      "weight": 3,
+      "savoir": "Troisième exemple du rôle de l'environnement : analyse fonctionnelle, punition, renforcement concurrent"
+    },
+    {
+      "id": "D09",
+      "label": "Approche écosystémique de Bronfenbrenner",
+      "operation": "nommer les systèmes et classer un élément de l'environnement de l'enfant",
+      "weight": 1,
+      "savoir": "Les systèmes emboîtés autour de l'enfant et ce qu'ils impliquent pour l'enseignant·e"
+    },
+    {
+      "id": "D10",
+      "label": "Histoire de la mesure de l'intelligence",
+      "operation": "associer chaque auteur à son apport et situer le QI classique",
+      "weight": 3,
+      "savoir": "De Gall à Wechsler et au modèle CHC : ce qu'apporte chaque auteur"
+    },
+    {
+      "id": "D11",
+      "label": "Limites du QI et théorie triarchique de Sternberg",
+      "operation": "expliquer les limites du QI et décrire la théorie de Sternberg",
+      "weight": 3,
+      "savoir": "Ce que le QI ne mesure pas ; les trois sous-théories de Sternberg"
+    },
+    {
+      "id": "D12",
+      "label": "Éducabilité de l'intelligence (Binet) et implication méthodologique",
+      "operation": "expliquer le principe d'éducabilité et la boucle croyance-action ; ordonner les étapes de la démarche",
+      "weight": 3,
+      "savoir": "Binet et l'orthopédie mentale ; effet d'une croyance de fixité ; démarche collective de résolution de problème"
+    },
+    {
+      "id": "D13",
+      "label": "Diversité des élèves : égalité et équité",
+      "operation": "distinguer égalité et équité ; reconnaître les deux formes d'équité",
+      "weight": 1,
+      "savoir": "Sources de la diversité scolaire, deux perspectives de réponse, égalité simple, équité par compensation, équité par accessibilité"
+    },
+    {
+      "id": "D14",
+      "label": "Neurodiversité, impératif moral et modèle biopsychosocial",
+      "operation": "expliquer la notion et sa conséquence pour l'école",
+      "weight": 3,
+      "savoir": "Neurodiversité (références montrées au cours : Silberman, Judith Singer, Baron-Cohen, 2017 ; pas de définition), impératif moral de l'école, définition biopsychosociale de l'OMS (2001)"
+    },
+    {
+      "id": "D15",
+      "label": "Spitz et Harlow : le besoin de relation",
+      "operation": "décrire chaque recherche et sa conclusion",
+      "weight": 3,
+      "savoir": "Hospitalisme (Spitz) ; la recherche de sécurité prime la nourriture (Harlow)"
+    },
+    {
+      "id": "D16",
+      "label": "Bowlby : attachement, conduites d'attachement, base de sécurité",
+      "operation": "définir et distinguer attachement et conduites d'attachement ; expliquer le lien sécurité-exploration",
+      "weight": 1,
+      "savoir": "Théorie de l'attachement de Bowlby"
+    },
+    {
+      "id": "D17",
+      "label": "Ainsworth : situation étrange et types d'attachement",
+      "operation": "décrire le dispositif ; reconnaître un type d'après une conduite",
+      "weight": 1,
+      "savoir": "Dispositif de la situation étrange et les quatre types d'attachement"
+    },
+    {
+      "id": "D18",
+      "label": "Modèle opérationnel interne",
+      "operation": "définir et expliquer comment le MOI oriente les conduites",
+      "weight": 1,
+      "savoir": "Modèles mentaux construits à partir des expériences relationnelles répétées"
+    },
+    {
+      "id": "D19",
+      "label": "Émotions primaires ; état et expérience émotionnels",
+      "operation": "définir et distinguer ; situer les étapes",
+      "weight": 2,
+      "savoir": "Premières émotions, étapes de la discrimination émotionnelle, distinction état / expérience"
+    },
+    {
+      "id": "D20",
+      "label": "Conscience de soi et émotions secondaires",
+      "operation": "expliquer ce que permet la conscience de soi et ordonner les émotions",
+      "weight": 1,
+      "savoir": "Conscience de soi (Lewis), émotions auto-conscientes puis auto-évaluatives"
+    },
+    {
+      "id": "D21",
+      "label": "Émotions auto-évaluatives : le modèle de Lewis",
+      "operation": "prédire l'émotion que favorise une remarque d'adulte et choisir la remarque qui soutient l'apprentissage",
+      "weight": 1,
+      "savoir": "Normes, règles et objectifs intériorisés ; attribution globale ou spécifique ; honte, culpabilité, orgueil, fierté"
+    },
+    {
+      "id": "D22",
+      "label": "Implications : sécurité relationnelle, co-régulation, mentaliser",
+      "operation": "proposer une conduite d'enseignant·e devant une situation d'élève",
+      "weight": 2,
+      "savoir": "L'enseignant·e figure de sécurité secondaire ; émotions co-régulées avant d'être autorégulées ; mentaliser"
+    },
+    {
+      "id": "D23",
+      "label": "Synthèse du cours 05 : quatre questions et leurs auteurs",
+      "operation": "associer chaque auteur à son apport et répondre aux quatre questions",
+      "weight": null,
+      "savoir": "Relations (Spitz, Harlow), sécurité (Bowlby, Ainsworth), expériences (modèle opérationnel interne), vie émotionnelle (Lewis)"
+    },
+    {
+      "id": "D24",
+      "label": "Théorie de l'esprit : définition, cognition sociale, décentration",
+      "operation": "définir et situer la théorie de l'esprit",
+      "weight": 1,
+      "savoir": "Inférer des états mentaux non observables ; place dans la cognition sociale ; premières manifestations"
+    },
+    {
+      "id": "D25",
+      "label": "Représentation, méta-représentation, ordres et états mentaux",
+      "operation": "classer un énoncé (ordre, type d'état mental)",
+      "weight": 1,
+      "savoir": "Mécanisme central de la théorie de l'esprit ; premier et deuxième ordre ; états cognitifs et affectifs"
+    },
+    {
+      "id": "D26",
+      "label": "Évaluer la théorie de l'esprit : poupée, fausse croyance, tâches mixtes",
+      "operation": "prédire et interpréter la réponse d'un enfant selon son âge",
+      "weight": 1,
+      "savoir": "Trois types de tâches, réponses selon l'âge, réponse réaliste"
+    },
+    {
+      "id": "D27",
+      "label": "Théorie de l'esprit : compétences associées et école",
+      "operation": "nommer les compétences associées et dire à quoi la théorie de l'esprit contribue à l'école",
+      "weight": 3,
+      "savoir": "Avec quelles compétences la théorie de l'esprit se développe ; à quoi elle contribue à l'école"
+    },
+    {
+      "id": "D28",
+      "label": "Inférence, raisonnement opératoire, opération mentale",
+      "operation": "définir ; reconnaître une opération mentale",
+      "weight": 1,
+      "savoir": "Notions de base du cours 07"
+    },
+    {
+      "id": "D29",
+      "label": "Stade préopératoire (2–7 ans)",
+      "operation": "expliquer une erreur typique d'un enfant de 5 ans par la centration ou l'irréversibilité",
+      "weight": 1,
+      "savoir": "Fonction symbolique ; raisonnement dépendant des apparences ; centration, irréversibilité ; échecs typiques"
+    },
+    {
+      "id": "D30",
+      "label": "Stade des opérations concrètes (7–12 ans)",
+      "operation": "reconnaître l'opération en jeu dans une tâche ; ordonner les conservations",
+      "weight": 1,
+      "savoir": "Décentration et réversibilité ; conservation, classification, inclusion de classe, sériation, transitivité ; décalage horizontal ; raisonnement inductif"
+    },
+    {
+      "id": "D31",
+      "label": "Performance et compétence",
+      "operation": "expliquer qu'une erreur ne suffit pas à conclure à une incapacité",
+      "weight": 1,
+      "savoir": "Une performance ne reflète pas toujours la compétence ; quatre facteurs"
+    },
+    {
+      "id": "D32",
+      "label": "Stratégie logique, heuristique, résistance cognitive ; conception dynamique",
+      "operation": "reconnaître une heuristique dans une erreur d'élève et dire ce qu'il faut inhiber",
+      "weight": 1,
+      "savoir": "Coexistence de stratégies ; heuristiques typiques ; inhiber l'heuristique ; modèle de Siegler"
+    },
+    {
+      "id": "D33",
+      "label": "Implications pédagogiques : raisonnement",
+      "operation": "proposer une conduite d'enseignant·e",
+      "weight": 1,
+      "savoir": "Rendre les stratégies visibles, feedbacks explicites, faire expliquer, manipuler"
+    },
+    {
+      "id": "D34",
+      "label": "Traitement de l'information et modèles de la mémoire",
+      "operation": "décrire le modèle classique et dire pourquoi on l'a dépassé",
+      "weight": null,
+      "savoir": "Entrées, traitement, sorties ; modèle classique d'Atkinson et Shiffrin et ses limites ; modèle modulaire"
+    },
+    {
+      "id": "D35",
+      "label": "Systèmes de mémoire : mémoire sensorielle et mémoire de travail",
+      "operation": "distinguer MCT et MT ; attribuer une tâche à une composante",
+      "weight": 1,
+      "savoir": "Trois grands systèmes ; mémoire sensorielle ; mémoire à court terme et mémoire de travail ; boucle phonologique, calepin visuo-spatial, administrateur central ; capacité limitée ; échanges avec la mémoire à long terme"
+    },
+    {
+      "id": "D36",
+      "label": "Mémoire à long terme et ses systèmes",
+      "operation": "classer un souvenir ou un savoir-faire dans le bon système",
+      "weight": 1,
+      "savoir": "Déclarative et non déclarative ; épisodique, sémantique, procédurale"
+    },
+    {
+      "id": "D37",
+      "label": "Encodage, stockage, consolidation, récupération",
+      "operation": "nommer le processus en jeu ; classer une tâche selon le mode de récupération",
+      "weight": 1,
+      "savoir": "Les processus mnésiques et les trois modes de récupération"
+    },
+    {
+      "id": "D38",
+      "label": "Développement des capacités mnésiques",
+      "operation": "expliquer pourquoi un enfant plus âgé retient mieux, sans réduire à des normes d'âge",
+      "weight": 1,
+      "savoir": "Les capacités évoluent avec l'âge ; vitesse de traitement ; MT plus grande mais limitée ; variabilité"
+    },
+    {
+      "id": "D39",
+      "label": "Mémorisation intentionnelle, oubli et perte en mémoire de travail",
+      "operation": "distinguer perte et oubli ; interpréter une absence de rappel",
+      "weight": 1,
+      "savoir": "Mémoriser avec ou sans intention ; l'oubli est normal ; perte en MT et difficulté de récupération en MLT"
+    },
+    {
+      "id": "D40",
+      "label": "Conditions de la récupération : spécificité d'encodage, émotions, longueur, position",
+      "operation": "expliquer un résultat de rappel par ces effets",
+      "weight": 1,
+      "savoir": "Rôle du contexte d'encodage et des émotions ; effets de longueur, de primauté, de récence"
+    },
+    {
+      "id": "D41",
+      "label": "Consolider : réactivation, récupération active, apprentissage distribué, stratégies",
+      "operation": "choisir la stratégie adaptée à un objectif de mémorisation",
+      "weight": 1,
+      "savoir": "Réactivations distribuées et récupération active ; répétition mentale, organisation, élaboration"
+    },
+    {
+      "id": "D42",
+      "label": "Soutenir la mémoire en classe",
+      "operation": "proposer une adaptation devant une surcharge de mémoire de travail",
+      "weight": 1,
+      "savoir": "Limites de la MT en classe ; adapter tâches et consignes ; automatisation, supports externes, stratégies"
+    },
+    {
+      "id": "D43",
+      "label": "Contrôle exécutif",
+      "operation": "définir et situer les deux volets",
+      "weight": 1,
+      "savoir": "Orienter, réguler, adapter son activité ; capacités attentionnelles et fonctions exécutives"
+    },
+    {
+      "id": "D44",
+      "label": "Capacités attentionnelles",
+      "operation": "reconnaître la forme d'attention ou le réseau sollicité dans une situation",
+      "weight": 1,
+      "savoir": "Sélection et focalisation ; trois réseaux ; attention soutenue, sélective, divisée ; cécité d'inattention ; développement progressif et variable"
+    },
+    {
+      "id": "D45",
+      "label": "Ressources limitées : traitement contrôlé, automatisation, double tâche",
+      "operation": "prédire une difficulté en double tâche et dire ce qui la réduit",
+      "weight": 1,
+      "savoir": "Une tâche nouvelle coûte plus ; l'automatisation libère des ressources ; interférences en double tâche"
+    },
+    {
+      "id": "D46",
+      "label": "Soutenir l'attention en classe",
+      "operation": "analyser une tâche et proposer un soutien",
+      "weight": 2,
+      "savoir": "Analyser ce qu'une tâche demande avant d'invoquer un manque d'attention ; adapter les conditions et guider l'attention"
+    },
+    {
+      "id": "D47",
+      "label": "Fonctions exécutives : définition et composantes",
+      "operation": "définir chaque fonction ; distinguer mise à jour de la MT et MT",
+      "weight": 1,
+      "savoir": "Inhibition, flexibilité cognitive, mise à jour de la MT ; planification, qui en mobilise plusieurs"
+    },
+    {
+      "id": "D48",
+      "label": "Reconnaître la fonction exécutive mobilisée",
+      "operation": "identifier la fonction principalement mobilisée dans une situation scolaire",
+      "weight": 1,
+      "savoir": "Exemples scolaires d'inhibition, de flexibilité, de mise à jour et de planification"
+    },
+    {
+      "id": "D49",
+      "label": "Évaluer les fonctions exécutives : principe des tâches",
+      "operation": "associer chaque tâche à la fonction évaluée et en dire le principe",
+      "weight": 1,
+      "savoir": "Stroop, DCCS, n-back, Tour de Hanoï"
+    },
+    {
+      "id": "D50",
+      "label": "Développement des fonctions exécutives et apprentissages",
+      "operation": "expliquer le rôle des FE et proposer un soutien",
+      "weight": 1,
+      "savoir": "Développement précoce et prolongé ; rôle dans la régulation des apprentissages ; soutien en classe"
+    },
+    {
+      "id": "D51",
+      "label": "Conclusion de l'UF1 : trois idées transversales",
+      "operation": "expliquer chaque idée avec un exemple tiré des cours",
+      "weight": 2,
+      "savoir": "Développement progressif et variable ; processus interdépendants ; rôle du contexte"
+    }
+  ],
+  "attentesSource": {
+    "id": "GRILLE_BP1-18DEV_S1_UF1",
+    "version": "v06"
+  },
+  "bankRevision": "8a7add7818d2aeec"
 }
