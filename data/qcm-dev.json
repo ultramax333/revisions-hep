@@ -116,11 +116,6 @@
       "course": "UF1_01-02"
     },
     {
-      "id": "DEV-A-F08",
-      "title": "Expériences adverses précoces (EAP)",
-      "course": "UF1_01-02"
-    },
-    {
       "id": "DEV-A-F09",
       "title": "Homéostasie, allostasie et charge allostatique",
       "course": "UF1_01-02"
@@ -148,6 +143,91 @@
     {
       "id": "DEV-A-F15",
       "title": "Approche écosystémique de Bronfenbrenner",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P260",
+      "title": "Le développement : un phénomène continu ; maturation et apprentissage selon l'origine du changement",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P261",
+      "title": "Un changement de réaction dû à un stimulus répété du milieu : un apprentissage, pas une maturation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P262",
+      "title": "Ontogenèse (individu) et phylogenèse (espèce) ne se confondent pas",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P263",
+      "title": "Les erreurs génétiques apportent la diversité ; un risque génétique laisse une place à l'environnement",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P265",
+      "title": "Les conditions de vie peuvent favoriser ou perturber la myélinisation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P266",
+      "title": "L'habituation diminue la réponse à un stimulus précis ; un stimulus un peu différent la fait revenir",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P267",
+      "title": "Après un stimulus intense, une réaction plus forte qui s'étend à d'autres bruits",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P268",
+      "title": "S'adapter au stress est utile ; trop intense ou trop long, cela use",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P269",
+      "title": "Aider l'élève à redescendre après le stress pour éviter l'usure",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P270",
+      "title": "Les marques du stress précoce et le « tampon » de la relation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P271",
+      "title": "Comprendre une difficulté en regardant la relation entre les milieux de l'élève",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P272",
+      "title": "Des milieux lointains et des relations entre milieux qui agissent sur l'enfant",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P275",
+      "title": "Ontogenèse et phylogenèse : deux échelles du changement",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P276",
+      "title": "Face à un risque génétique, ni fatalité ni négligence",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P277",
+      "title": "Ce que recouvre le développement ; ce qui fait d'un changement une maturation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P278",
+      "title": "Ce que sont les expériences adverses précoces, et jusqu'où elles portent",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P279",
+      "title": "La myélinisation se poursuit jusqu'au début de l'âge adulte ; à l'adolescence, le préfrontal mûrit après le limbique",
       "course": "UF1_01-02"
     },
     {
@@ -183,6 +263,16 @@
     {
       "id": "DEV-A-F30",
       "title": "Neurodiversité et responsabilité de l'école",
+      "course": "UF1_03-04"
+    },
+    {
+      "id": "DEV-C-P273",
+      "title": "Reconnaître une équité par accessibilité dans une préparation de classe",
+      "course": "UF1_03-04"
+    },
+    {
+      "id": "DEV-C-P274",
+      "title": "L'équité complète l'égalité ; l'accessibilité agit dès la préparation",
       "course": "UF1_03-04"
     },
     {
@@ -288,6 +378,11 @@
     {
       "id": "DEV-C-P155",
       "title": "Ce que la situation étrange permet d'observer : la façon dont chaque enfant se lie à sa figure d'attachement",
+      "course": "UF1_05"
+    },
+    {
+      "id": "DEV-C-P176",
+      "title": "Reconnaître un type d'attachement d'après la conduite aux retrouvailles : le calme au départ ne suffit pas à dire le lien sûr",
       "course": "UF1_05"
     },
     {
@@ -498,6 +593,11 @@
     {
       "id": "DEV-C-P190",
       "title": "Mémoire déclarative et mémoire non-déclarative",
+      "course": "UF1_08"
+    },
+    {
+      "id": "DEV-C-P195",
+      "title": "Classer dans les systèmes de la mémoire à long terme : souvenir vécu, connaissance générale, savoir-faire exécuté",
       "course": "UF1_08"
     },
     {
@@ -916,38 +1016,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que l'ontogenèse ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La filiation des espèces vivantes, sur une durée plus longue qu'une vie.",
-              "explanation": "C'est la phylogenèse : elle suit des espèces et une histoire évolutive plus longue que la vie d'un individu."
-            },
-            {
-              "id": "b",
-              "text": "Le développement d'un individu, de la conception à la maturité.",
-              "explanation": "L'ontogenèse suit un même individu, de la conception à la maturité : c'est l'échelle de l'individu, par différence avec celle de l'espèce (phylogenèse)."
-            },
-            {
-              "id": "c",
-              "text": "La modification des capacités qui résulte d'une interaction avec le milieu.",
-              "explanation": "C'est l'apprentissage : un changement qui vient de l'interaction avec le milieu, pas du seul parcours d'un organisme."
-            },
-            {
-              "id": "d",
-              "text": "Une évolution interne qui mène une fonction à la maturité.",
-              "explanation": "C'est la maturation : une évolution interne qui suit un programme propre à l'espèce, comme la puberté."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N01",
-          "attenteId": "D02"
-        },
-        {
           "id": "Q3",
           "prompt": "Une chercheuse décrit les transformations d'une même personne, de l'embryon à l'enfant, puis à l'adulte. Quelle notion cette description met-elle en jeu ?",
           "requiresContext": false,
@@ -979,7 +1047,8 @@
           "notionId": "N01",
           "attenteId": "D02",
           "compatibleRevisions": [
-            "770cc65dcd4f3547"
+            "770cc65dcd4f3547",
+            "db55ac625cbfb4ac"
           ]
         },
         {
@@ -1012,42 +1081,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N02",
-          "attenteId": "D02"
-        },
-        {
-          "id": "Q5",
-          "prompt": "Qu'est-ce que la phylogenèse ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les transformations d'un même individu, de l'embryon à l'adulte.",
-              "explanation": "C'est l'ontogenèse : elle suit un seul individu, de la conception à la maturité, et non l'histoire d'une espèce."
-            },
-            {
-              "id": "b",
-              "text": "Un programme interne, propre à l'espèce, qui fait apparaître une fonction.",
-              "explanation": "C'est la maturation : une évolution interne qui suit un programme propre à l'espèce, comme la puberté. Elle porte sur un organisme, pas sur la suite des espèces."
-            },
-            {
-              "id": "c",
-              "text": "L'évolution continue et progressive des espèces vivantes.",
-              "explanation": "La phylogenèse est l'évolution des espèces vivantes selon un mode continu et progressif : les espèces changent peu à peu, sans rupture. Son déterminisme est encore mal connu. C'est l'échelle de l'espèce, par différence avec celle de l'individu (ontogenèse)."
-            },
-            {
-              "id": "d",
-              "text": "Un changement de capacités dû au contact avec le milieu.",
-              "explanation": "C'est l'apprentissage : un changement qui vient de l'interaction avec le milieu, à l'échelle d'une personne."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N01",
-          "attenteId": "D02"
+          "attenteId": "D02",
+          "compatibleRevisions": [
+            "db55ac625cbfb4ac"
+          ]
         }
       ],
-      "qcmRevision": "db55ac625cbfb4ac"
+      "qcmRevision": "98c734ca33e17643"
     },
     {
       "id": "DEV-A-F02",
@@ -1073,70 +1113,6 @@
         }
       ],
       "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que le développement ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les transformations des organismes vivants, des institutions humaines ou de leurs propriétés.",
-              "explanation": "Le développement regroupe les transformations elles-mêmes. Ce n'est pas une série d'étapes par lesquelles l'être vivant passerait pour atteindre son plein épanouissement (cette définition est rejetée) : c'est un phénomène continu. Dans le module, on l'aborde sous l'angle de la pensée, de la vie affective et de la socialisation."
-            },
-            {
-              "id": "b",
-              "text": "Un gain de nouvelles possibilités pour l'organisme, grâce à son contact avec le milieu.",
-              "explanation": "C'est l'apprentissage : un mécanisme parmi d'autres qui contribue au développement, pas le développement lui-même."
-            },
-            {
-              "id": "c",
-              "text": "La mise en place d'une fonction du corps ou de l'esprit, selon un programme de l'espèce.",
-              "explanation": "C'est la maturation : une évolution interne, qui n'est qu'un des mécanismes contribuant au développement."
-            },
-            {
-              "id": "d",
-              "text": "L'évolution des espèces vivantes, sur une durée qui dépasse une vie.",
-              "explanation": "C'est la phylogenèse : l'histoire évolutive des espèces, à une autre échelle que celle de l'enfant."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N03",
-          "attenteId": "D01"
-        },
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce que la maturation ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Un gain de nouvelles possibilités pour l'organisme, grâce à son contact avec le milieu.",
-              "explanation": "C'est l'apprentissage : le changement y dépend de l'interaction avec le milieu."
-            },
-            {
-              "id": "b",
-              "text": "La régulation continue de l'expression des gènes.",
-              "explanation": "C'est l'épigénétique, évoquée à propos des effets du stress : elle régule l'usage des gènes, elle ne définit pas la maturation."
-            },
-            {
-              "id": "c",
-              "text": "Une évolution interne qui suit un programme de développement propre à l'espèce.",
-              "explanation": "La maturation suit une évolution interne qui correspond à un programme de développement caractéristique de l'espèce, comme la puberté. Elle implique toujours, sinon exclusivement, cette évolution interne : le changement vient du programme de l'organisme, non de l'interaction avec le milieu."
-            },
-            {
-              "id": "d",
-              "text": "L'évolution des espèces vivantes, selon un mode continu et progressif.",
-              "explanation": "C'est la phylogenèse : l'histoire des espèces, pas le programme interne d'un organisme."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N03",
-          "attenteId": "D01"
-        },
         {
           "id": "Q3",
           "prompt": "Un enfant devient capable d'écrire son prénom après de nombreux essais guidés par un adulte. De quel mécanisme ce changement relève-t-il surtout ?",
@@ -1170,7 +1146,8 @@
           "attenteId": "D01",
           "compatibleRevisions": [
             "fbd39816c83e0551",
-            "9d5c420f9196a56e"
+            "9d5c420f9196a56e",
+            "42bb6bf5c56f5283"
           ]
         },
         {
@@ -1206,43 +1183,12 @@
           "attenteId": "D01",
           "compatibleRevisions": [
             "fbd39816c83e0551",
-            "9d5c420f9196a56e"
+            "9d5c420f9196a56e",
+            "42bb6bf5c56f5283"
           ]
-        },
-        {
-          "id": "Q6",
-          "prompt": "Qu'est-ce que l'apprentissage ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'ensemble des processus de transformation d'un organisme vivant ou de ses propriétés.",
-              "explanation": "C'est le développement : un ensemble de transformations auquel l'apprentissage contribue sans se confondre avec lui."
-            },
-            {
-              "id": "b",
-              "text": "Un changement du comportement qui résulte d'une interaction avec le milieu.",
-              "explanation": "Ce changement enrichit ce que l'organisme peut faire. Il peut concerner une activité motrice ou mentale et ne se limite pas aux apprentissages scolaires."
-            },
-            {
-              "id": "c",
-              "text": "Le passage d'un organisme à la maturité, sur plusieurs années.",
-              "explanation": "C'est l'ontogenèse : le parcours complet d'un individu, dont l'apprentissage n'est qu'une part."
-            },
-            {
-              "id": "d",
-              "text": "La mise en place d'une fonction du corps ou de l'esprit, selon un programme de l'espèce.",
-              "explanation": "C'est la maturation : le changement provient du programme de l'organisme, par exemple à la puberté."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N03",
-          "attenteId": "D01"
         }
       ],
-      "qcmRevision": "42bb6bf5c56f5283"
+      "qcmRevision": "8f2fc79c525d3e90"
     },
     {
       "id": "DEV-A-F03",
@@ -1268,41 +1214,6 @@
         }
       ],
       "steps": [
-        {
-          "id": "Q1",
-          "prompt": "À quoi peut servir la diversité génétique ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "À créer des variantes, probablement utiles à l'évolution.",
-              "explanation": "La reproduction s'accompagne de beaucoup d'erreurs génétiques, qui produisent de la variation. Cette diversité crée des variantes : c'est probablement une « stratégie » utile dans l'évolution."
-            },
-            {
-              "id": "b",
-              "text": "À maintenir les constantes internes malgré les variations du milieu.",
-              "explanation": "C'est le rôle de l'homéostasie : garder la température ou la glycémie à un niveau stable."
-            },
-            {
-              "id": "c",
-              "text": "À écarter les distractions inutiles et à économiser l'énergie.",
-              "explanation": "C'est le rôle adaptatif de l'habituation face à un signal régulier et inoffensif."
-            },
-            {
-              "id": "d",
-              "text": "À isoler le signal nerveux et à accélérer sa propagation.",
-              "explanation": "C'est le rôle de la gaine de myéline autour des axones : elle isole le signal nerveux et accélère sa propagation. Ce n'est pas le rôle que le cours donne à la diversité génétique."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N05",
-          "attenteId": "D03",
-          "compatibleRevisions": [
-            "3085deab507227bd"
-          ]
-        },
         {
           "id": "Q3",
           "prompt": "Un enfant présente un risque génétique. Que peut-on dire de son environnement ?",
@@ -1335,11 +1246,12 @@
           "notionId": "N53",
           "attenteId": "D03",
           "compatibleRevisions": [
-            "3085deab507227bd"
+            "3085deab507227bd",
+            "905e786acc24aa67"
           ]
         }
       ],
-      "qcmRevision": "905e786acc24aa67"
+      "qcmRevision": "ea447df1bb47cf05"
     },
     {
       "id": "DEV-A-F04",
@@ -1365,41 +1277,6 @@
         }
       ],
       "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que la myélinisation ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La réorganisation des connexions et des réseaux de neurones sous l'effet d'expériences.",
-              "explanation": "C'est la plasticité cérébrale, un mécanisme plus large que la formation de la gaine de myéline."
-            },
-            {
-              "id": "b",
-              "text": "La diminution de la libération de neurotransmetteurs face à un stimulus répété.",
-              "explanation": "C'est le mécanisme synaptique de l'habituation, qui ne concerne pas la gaine des axones."
-            },
-            {
-              "id": "c",
-              "text": "La différence de rythme de maturation entre deux régions du cerveau.",
-              "explanation": "C'est le décalage développemental, qui compare le système limbique et le cortex préfrontal."
-            },
-            {
-              "id": "d",
-              "text": "La formation d'une gaine de myéline autour des axones, qui isole et accélère le signal nerveux.",
-              "explanation": "La myélinisation forme une gaine de myéline, riche en lipides, autour des axones. Elle isole le signal nerveux, accélère sa propagation et réduit le coût énergétique de la transmission."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N07",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "125ab4f42d822ee9"
-          ]
-        },
         {
           "id": "Q3",
           "prompt": "Quelles cellules produisent la myéline dans le cerveau et la moelle épinière ?",
@@ -1430,7 +1307,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N08",
-          "attenteId": "D04"
+          "attenteId": "D04",
+          "compatibleRevisions": [
+            "24d4d3d25c0a682c"
+          ]
         },
         {
           "id": "Q4",
@@ -1465,7 +1345,8 @@
           "attenteId": "D04",
           "compatibleRevisions": [
             "3ab54ec6315e3c6d",
-            "125ab4f42d822ee9"
+            "125ab4f42d822ee9",
+            "24d4d3d25c0a682c"
           ]
         },
         {
@@ -1501,11 +1382,12 @@
           "attenteId": "D04",
           "compatibleRevisions": [
             "3ab54ec6315e3c6d",
-            "125ab4f42d822ee9"
+            "125ab4f42d822ee9",
+            "24d4d3d25c0a682c"
           ]
         }
       ],
-      "qcmRevision": "24d4d3d25c0a682c"
+      "qcmRevision": "ccdf84420a655819"
     },
     {
       "id": "DEV-A-F05",
@@ -1626,42 +1508,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que le décalage développemental ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La progression de la myélinisation dans l'organisme, de la tête vers le bas du corps.",
-              "explanation": "C'est la direction céphalo-caudale, qui ordonne le contrôle moteur dans le corps."
-            },
-            {
-              "id": "b",
-              "text": "La différence de rythme de maturation entre régions du cerveau, limbique et préfrontale.",
-              "explanation": "À l'adolescence, le système limbique est mûr dès la puberté, alors que le cortex préfrontal poursuit sa maturation. Le décalage développemental désigne cette différence de rythme : les régions ne deviennent pas matures au même âge."
-            },
-            {
-              "id": "c",
-              "text": "Le coût cumulé pour l'organisme d'adaptations trop intenses ou prolongées.",
-              "explanation": "C'est la charge allostatique, liée au stress, qui n'a rien à voir avec le rythme de maturation des régions."
-            },
-            {
-              "id": "d",
-              "text": "L'écart entre ce qu'un apprenant réussit sans aide et ce qu'il atteint avec une aide.",
-              "explanation": "C'est la zone proximale de développement de Vygotski (cours 03-04), qui compare deux niveaux de réussite, pas deux régions du cerveau."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N12",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "547c9e26adf55370",
-            "228d0bf032ff5e6e"
-          ]
-        },
-        {
           "id": "Q2",
           "prompt": "Que soutient le cortex préfrontal ?",
           "requiresContext": false,
@@ -1691,7 +1537,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N13",
-          "attenteId": "D04"
+          "attenteId": "D04",
+          "compatibleRevisions": [
+            "666c35d1ca209222"
+          ]
         },
         {
           "id": "Q3",
@@ -1720,11 +1569,12 @@
           "notionId": "N12",
           "attenteId": "D04",
           "compatibleRevisions": [
-            "228d0bf032ff5e6e"
+            "228d0bf032ff5e6e",
+            "666c35d1ca209222"
           ]
         }
       ],
-      "qcmRevision": "666c35d1ca209222"
+      "qcmRevision": "d2cfe029fc3f1e90"
     },
     {
       "id": "DEV-A-F07",
@@ -1750,41 +1600,6 @@
         }
       ],
       "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que l'habituation ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Une diminution progressive de la réponse de l'organisme face à un stimulus répété ou constant.",
-              "explanation": "L'habituation est un apprentissage élémentaire : l'organisme cesse peu à peu de réagir à un signal inoffensif et régulier, comme le tic-tac d'une horloge."
-            },
-            {
-              "id": "b",
-              "text": "Une amplification de la réponse à un stimulus souvent intense ou menaçant.",
-              "explanation": "C'est la sensibilisation, qui va dans le sens inverse : la réponse augmente."
-            },
-            {
-              "id": "c",
-              "text": "Une modification du fonctionnement de l'organisme pour s'adapter à une situation de stress.",
-              "explanation": "C'est l'allostasie : l'organisme atteint la stabilité par le changement, face au stress, parfois par anticipation."
-            },
-            {
-              "id": "d",
-              "text": "Un changement du comportement dû aux conséquences qui le suivent.",
-              "explanation": "C'est le conditionnement opérant : les conséquences modifient la probabilité de répétition d'un comportement."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "f3eafdef17e715d0"
-          ]
-        },
         {
           "id": "Q2",
           "prompt": "Qu'est-ce que la sensibilisation ?",
@@ -1817,7 +1632,8 @@
           "notionId": "N14",
           "attenteId": "D05",
           "compatibleRevisions": [
-            "f3eafdef17e715d0"
+            "f3eafdef17e715d0",
+            "fd79a5cc66205eb8"
           ]
         },
         {
@@ -1852,7 +1668,8 @@
           "notionId": "N14",
           "attenteId": "D05",
           "compatibleRevisions": [
-            "f3eafdef17e715d0"
+            "f3eafdef17e715d0",
+            "fd79a5cc66205eb8"
           ]
         },
         {
@@ -1885,7 +1702,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N14",
-          "attenteId": "D05"
+          "attenteId": "D05",
+          "compatibleRevisions": [
+            "fd79a5cc66205eb8"
+          ]
         },
         {
           "id": "Q6",
@@ -1919,7 +1739,8 @@
           "notionId": "N14",
           "attenteId": "D05",
           "compatibleRevisions": [
-            "f3eafdef17e715d0"
+            "f3eafdef17e715d0",
+            "fd79a5cc66205eb8"
           ]
         },
         {
@@ -1954,70 +1775,12 @@
           "notionId": "N14",
           "attenteId": "D05",
           "compatibleRevisions": [
-            "f3eafdef17e715d0"
+            "f3eafdef17e715d0",
+            "fd79a5cc66205eb8"
           ]
         }
       ],
-      "qcmRevision": "fd79a5cc66205eb8"
-    },
-    {
-      "id": "DEV-A-F08",
-      "familyId": "DEV-A-F08",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Certaines expériences de l'enfance fragilisent la sécurité, la stabilité et les liens de l'enfant.",
-        "Pour décider. Expérience adverse précoce (EAP) : Ensemble d'expériences négatives vécues pendant l'enfance, associées à des effets nuisibles sur la santé physique et mentale à l'âge adulte. Elles comprennent la maltraitance, la négligence, les difficultés du foyer et d'autres adversités. La charge allostatique est un coût cumulé pour l'organisme ; la co-régulation est un soutien de l'adulte ; l'épigénétique règle l'usage des gènes."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "3 Comprendre les effets du stress et le rôle protecteur des relations ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Que sont les expériences adverses précoces (EAP) ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le soutien apporté à l'enfant pour l'aider à redescendre après le stress.",
-              "explanation": "C'est la co-régulation, qui répond à une situation de stress au lieu de la définir."
-            },
-            {
-              "id": "b",
-              "text": "La régulation continue de l'expression des gènes par des processus moléculaires.",
-              "explanation": "C'est l'épigénétique, dont le cours étudie ici les effets liés au stress des EAP."
-            },
-            {
-              "id": "c",
-              "text": "Le coût cumulé pour l'organisme d'adaptations trop intenses ou trop prolongées.",
-              "explanation": "C'est la charge allostatique, une conséquence possible du stress, qui n'est pas elle-même l'événement vécu."
-            },
-            {
-              "id": "d",
-              "text": "Des événements négatifs de l'enfance, associés à des effets nuisibles à l'âge adulte.",
-              "explanation": "Les EAP englobent notamment maltraitances, négligences et difficultés importantes du foyer, ainsi que des adversités du contexte de vie. Le cours les relie au stress."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N15",
-          "attenteId": "D07"
-        }
-      ],
-      "qcmRevision": "2ce3ad8d083bfac0"
+      "qcmRevision": "b0a3383ad57d7aa3"
     },
     {
       "id": "DEV-A-F09",
@@ -2043,38 +1806,6 @@
         }
       ],
       "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que la charge allostatique ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le coût cumulé pour l'organisme d'adaptations trop intenses ou trop prolongées.",
-              "explanation": "La charge allostatique est l'usure qui s'accumule quand les mécanismes d'adaptation sont sollicités trop intensément ou trop longtemps. L'allostasie aide à faire face ; sa sollicitation répétée peut user les systèmes concernés."
-            },
-            {
-              "id": "b",
-              "text": "La régulation continue de l'expression des gènes par des processus moléculaires.",
-              "explanation": "C'est l'épigénétique, évoquée à propos des effets durables du stress."
-            },
-            {
-              "id": "c",
-              "text": "Le processus par lequel l'organisme s'adapte en modifiant son fonctionnement ou ses comportements.",
-              "explanation": "C'est l'allostasie : une adaptation qui peut être utile, alors que la charge en est le coût cumulé."
-            },
-            {
-              "id": "d",
-              "text": "La capacité de garder ses constantes internes stables malgré les variations du milieu.",
-              "explanation": "C'est l'homéostasie : température, pH sanguin ou glycémie restent à un niveau stable."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N16",
-          "attenteId": "D06"
-        },
         {
           "id": "Q2",
           "prompt": "Qu'est-ce que l'allostasie ?",
@@ -2107,7 +1838,8 @@
           "notionId": "N16",
           "attenteId": "D06",
           "compatibleRevisions": [
-            "9b9804e4ee6fa7c3"
+            "9b9804e4ee6fa7c3",
+            "2e22f6d5c833e52c"
           ]
         },
         {
@@ -2140,7 +1872,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N16",
-          "attenteId": "D06"
+          "attenteId": "D06",
+          "compatibleRevisions": [
+            "2e22f6d5c833e52c"
+          ]
         },
         {
           "id": "Q9",
@@ -2172,10 +1907,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N16",
-          "attenteId": "D06"
+          "attenteId": "D06",
+          "compatibleRevisions": [
+            "2e22f6d5c833e52c"
+          ]
         }
       ],
-      "qcmRevision": "2e22f6d5c833e52c"
+      "qcmRevision": "a1275a703b728acc"
     },
     {
       "id": "DEV-A-F10",
@@ -2481,41 +2219,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Que cherche à comprendre l'approche écosystémique de Bronfenbrenner ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le développement de l'enfant dans ses milieux, leurs relations et leur évolution dans le temps.",
-              "explanation": "L'enfant se trouve au centre : ses caractéristiques et son activité font partie de la situation. Il est en relation avec des milieux proches, eux-mêmes reliés à d'autres contextes, au fil du temps."
-            },
-            {
-              "id": "b",
-              "text": "Le développement de l'enfant par la maturation de son système nerveux.",
-              "explanation": "C'est la logique de la maturation, une évolution interne, et non la mise en relation de l'enfant avec ses milieux."
-            },
-            {
-              "id": "c",
-              "text": "Le comportement de l'enfant par les conséquences qui suivent ses actes.",
-              "explanation": "C'est l'approche comportementaliste et le conditionnement opérant."
-            },
-            {
-              "id": "d",
-              "text": "Les capacités de l'enfant par des tests comparés à une population de référence.",
-              "explanation": "C'est la logique du QI standard (cours 03-04), centrée sur la mesure de performances."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "acfc33f31fe7b9b1"
-          ]
-        },
-        {
           "id": "Q7",
           "prompt": "Un enfant joue chaque soir au ballon avec deux voisins sur l'aire de jeux du quartier. De quel niveau du modèle écosystémique de Bronfenbrenner relève cette situation ?",
           "requiresContext": false,
@@ -2549,7 +2252,8 @@
           "compatibleRevisions": [
             "efdc26b32e79ea1d",
             "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1"
+            "acfc33f31fe7b9b1",
+            "2b8f83037a46d894"
           ]
         },
         {
@@ -2586,7 +2290,8 @@
           "compatibleRevisions": [
             "efdc26b32e79ea1d",
             "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1"
+            "acfc33f31fe7b9b1",
+            "2b8f83037a46d894"
           ]
         },
         {
@@ -2623,7 +2328,8 @@
           "compatibleRevisions": [
             "efdc26b32e79ea1d",
             "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1"
+            "acfc33f31fe7b9b1",
+            "2b8f83037a46d894"
           ]
         },
         {
@@ -2656,7 +2362,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N24",
-          "attenteId": "D09"
+          "attenteId": "D09",
+          "compatibleRevisions": [
+            "2b8f83037a46d894"
+          ]
         },
         {
           "id": "Q14",
@@ -2688,10 +2397,1011 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N24",
+          "attenteId": "D09",
+          "compatibleRevisions": [
+            "2b8f83037a46d894"
+          ]
+        }
+      ],
+      "qcmRevision": "d7829d2b783673b7"
+    },
+    {
+      "id": "DEV-C-P260",
+      "familyId": "DEV-C-P260",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si le cours garde ou rejette la définition du développement comme une série d'étapes, puis d'où vient le changement dans la maturation et dans l'apprentissage.",
+        "Pour décider. Développement : Le développement est l'ensemble des processus de transformation qui affectent soit les organismes vivants, soit les institutions humaines (société, culture, économie, etc.), soit encore leurs différentes propriétés. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce. Apprentissage : L'apprentissage est un changement du comportement (activités motrices ou mentales) qui résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme ; il se distingue des changements dus à la maturation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A1. Développement, apprentissage, maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 8 et 12 ; notes du cours (p. 8, Sillamy rejeté)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du développement de l'enfant, selon ce que le cours d'introduction en retient :\nAffirmation 1 : Le développement est la série d'étapes par lesquelles passe l'enfant pour atteindre son plein épanouissement.\nAffirmation 2 : La maturation suit un programme interne propre à l'espèce, alors que l'apprentissage résulte d'une interaction de l'enfant avec son milieu.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse et l'affirmation 2 est exacte. L'affirmation 1 reprend la définition de dictionnaire de Sillamy, que le cours montre (diapositive 8) puis rejette : selon les notes, le développement n'est pas une série d'étapes mais un phénomène continu, et l'idée d'un épanouissement à atteindre est fausse."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : seule l'affirmation 2 est exacte. La maturation implique une évolution interne qui suit un programme de développement propre à l'espèce (la puberté, la myélinisation) ; l'apprentissage résulte d'une interaction avec le milieu (diapositive 12). L'affirmation 1 reprend la définition de Sillamy (diapositive 8), que le cours rejette : le développement est un phénomène continu, pas une série d'étapes vers un plein épanouissement. Les stades de Piaget (cours 07) ne la rétablissent pas : ils décrivent des façons de penser successives, pas un chemin vers un épanouissement, et le cours 07 nuance lui-même la vision linéaire (conception dynamique)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais pas l'affirmation 1. Elle reprend la définition de Sillamy (diapositive 8), que le cours rejette : le développement est un phénomène continu, et l'idée d'un plein épanouissement à atteindre est fausse (notes du cours)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est bien fausse, mais l'affirmation 2 est exacte. Le cours distingue la maturation, évolution interne qui suit un programme propre à l'espèce, et l'apprentissage, qui résulte d'une interaction avec le milieu (diapositive 12)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N260",
+          "attenteId": "D01"
+        }
+      ],
+      "qcmRevision": "9eeba374911e5d16"
+    },
+    {
+      "id": "DEV-C-P261",
+      "familyId": "DEV-C-P261",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous d'où vient le changement : d'un programme interne de l'organisme ou de ce que les élèves ont vécu dans leur milieu.",
+        "Pour décider. Apprentissage : L'apprentissage est un changement du comportement (activités motrices ou mentales) qui résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme ; il se distingue des changements dus à la maturation. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce. Habituation : L'habituation est une forme d'apprentissage élémentaire qui se traduit par la diminution progressive d'une réponse face à un stimulus répété ou constant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A1. Développement, apprentissage, maturation ; A5. Habituation et sensibilisation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 11, 12, 18 et 19"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Au début de l'année, les élèves levaient la tête chaque fois que le nouveau radiateur de la classe se mettait à bourdonner. Après quelques semaines, plus personne n'y réagit. Comment comprendre ce changement ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une maturation, car leur système nerveux a mûri pendant ces semaines et filtre désormais mieux les bruits de la classe.",
+              "explanation": "Faux : la maturation est une évolution interne qui suit un programme propre à l'espèce (diapositive 12). Ici, le changement vient de l'exposition répétée à un bruit précis du milieu : c'est le propre de l'apprentissage, qui « se distingue des changements comportementaux survenant suite à la maturation ». Une maturation ne viserait d'ailleurs pas ce seul bruit : l'habituation est très spécifique au stimulus (diapositive 19)."
+            },
+            {
+              "id": "b",
+              "text": "C'est un apprentissage, car leur réponse a changé sous l'effet d'un stimulus répété qui vient de leur milieu.",
+              "explanation": "Juste : la réponse des élèves diminue face à un stimulus répété ou constant : c'est une habituation, une forme d'apprentissage élémentaire (diapositive 18). L'apprentissage résulte d'une interaction avec le milieu, alors que la maturation suit un programme interne propre à l'espèce (diapositive 12)."
+            },
+            {
+              "id": "c",
+              "text": "C'est une perte d'attention plutôt qu'un apprentissage, car apprendre consiste à acquérir une réponse nouvelle, pas à en perdre une.",
+              "explanation": "Faux : l'habituation est une « forme d'apprentissage élémentaire » qui se traduit justement par la diminution progressive d'une réponse face à un stimulus répété (diapositive 18). Le cours distingue d'ailleurs les apprentissages élémentaires, « relatifs au contrôle par les stimulus de l'environnement », des apprentissages complexes, qui passent par des représentations symboliques (Houdé, diapositive 11)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N261",
+          "attenteId": "D01"
+        }
+      ],
+      "qcmRevision": "10ad35d6ccb63e98"
+    },
+    {
+      "id": "DEV-C-P262",
+      "familyId": "DEV-C-P262",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que chaque terme décrit (un individu ou une espèce) et ce que le cours dit aujourd'hui de la loi de Haeckel.",
+        "Pour décider. Ontogenèse : L'ontogenèse est le développement d'un individu de la conception à la maturité. Phylogenèse : La phylogenèse est l'évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A2. Ontogenèse et phylogenèse ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 4, 5 et 7 ; notes du cours (p. 3, loi « fausse aujourd'hui ») ; formulation de la loi : synthèse SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx (légende de la figure de la diapositive 7)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'ontogenèse et de la phylogenèse, selon ce que le cours en retient :\nAffirmation 1 : L'ontogenèse porte sur le développement d'un individu, de la conception à la maturité, et la phylogenèse sur l'évolution des espèces.\nAffirmation 2 : La loi de Haeckel, selon laquelle l'individu repasse en raccourci par les étapes de l'évolution de son espèce, reste admise aujourd'hui.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Juste : seule l'affirmation 1 est exacte. L'ontogenèse concerne l'individu, la phylogenèse l'espèce (notes du cours : « individu vs espèce »). L'affirmation 2 est fausse : le cours nomme la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4), et la dessine (ligne violette de la diapositive 7), mais les notes précisent qu'elle est fausse aujourd'hui. Sa formulation (« repasser en raccourci par les étapes de son espèce ») est celle de la synthèse ; le support ne l'écrit pas en toutes lettres."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte (ontogenèse = l'individu, phylogenèse = l'espèce). L'affirmation 2 est fausse : la loi de récapitulation de Haeckel est présentée en cours comme fausse aujourd'hui (notes du cours)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais pas l'affirmation 2. Le cours nomme et dessine la loi de Haeckel (diapositives 4 et 7), mais les notes précisent qu'elle est fausse aujourd'hui."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est bien fausse (loi de Haeckel, abandonnée), mais l'affirmation 1 est exacte : l'ontogenèse est le développement d'un individu de la conception à la maturité, la phylogenèse l'évolution des espèces."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N262",
+          "attenteId": "D02"
+        }
+      ],
+      "qcmRevision": "a508c2c1ac52d4f7"
+    },
+    {
+      "id": "DEV-C-P263",
+      "familyId": "DEV-C-P263",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que le cours dit du rôle des erreurs génétiques, puis de ce qui reste possible quand un risque génétique existe.",
+        "Pour décider. Diversité génétique : La diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A3. Les facteurs génétiques et la diversité ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 13 ; notes du cours (p. 13)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos des facteurs génétiques présentés dans le cours :\nAffirmation 1 : La reproduction comporte de nombreuses erreurs génétiques, et la variation qu'elles apportent serait utile à l'évolution, en créant des variantes.\nAffirmation 2 : Un élève qui présente un risque génétique reste sensible aux effets de son environnement, sur lesquels l'école peut agir.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 l'est aussi. Les notes du cours le disent : « C'est pas par ce qu'il y a des risques génétiques qu'il n'y a pas d'effets environnementaux sur lesquels on peut travailler. »"
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais l'affirmation 1 l'est aussi. Selon les notes du cours, la reproduction comporte beaucoup d'erreurs génétiques, qui apportent de la variation, et « la diversité est probablement une “stratégie” utile dans l'évolution en créant des variantes »."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Juste : les deux affirmations reprennent le cours. Les erreurs de la reproduction apportent de la variation, et la diversité serait (« probablement », disent les notes) une « stratégie » utile à l'évolution (diapositive 13, notes du cours). Et un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes. Les erreurs génétiques apportent une diversité utile à l'évolution, et un risque génétique laisse des effets de l'environnement sur lesquels on peut agir (notes du cours, diapositive 13)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N263",
+          "attenteId": "D03"
+        }
+      ],
+      "qcmRevision": "1450bb6473449984"
+    },
+    {
+      "id": "DEV-C-P265",
+      "familyId": "DEV-C-P265",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si la myélinisation suit seulement un programme biologique ou si ce que vit l'enfant peut aussi l'influencer, dans quel sens et jusqu'à quand.",
+        "Pour décider. Myélinisation : La myélinisation est le processus biologique de formation d'une gaine lipidique (la myéline) autour des axones des neurones, qui isole le signal électrique. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A4. La myélinisation, un exemple de maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 15 et 30 (figure de Forbes et Gallo) ; notes du cours (p. 29-30)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que dit le cours de l'effet des conditions de vie de l'enfant sur la myélinisation ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles peuvent la perturber, comme l'isolement social ou une mauvaise alimentation, alors qu'un environnement enrichi la laisse à peu près inchangée.",
+              "explanation": "Faux : la figure de Forbes et Gallo (diapositive 30) montre aussi des influences positives : la méditation, la pratique musicale et l'enrichissement de l'environnement favorisent la myélinisation."
+            },
+            {
+              "id": "b",
+              "text": "Elles agissent sur ce que l'enfant apprend, alors que la myélinisation elle-même suit le programme biologique propre à l'espèce.",
+              "explanation": "Faux : la myélinisation est un processus de maturation, mais elle « reste sensible à l'expérience et à l'apprentissage tout au long du développement » (diapositive 15), et la diapositive 30 montre des influences de l'environnement sur elle."
+            },
+            {
+              "id": "c",
+              "text": "Elles peuvent la favoriser ou la perturber, mais surtout pendant les premiers mois de vie ; ensuite, elle suit son programme.",
+              "explanation": "Faux : les influences de la diapositive 30 existent bien dans les deux sens, mais pas seulement au début de la vie : la myélinisation se poursuit jusqu'au début de l'âge adulte et reste sensible à l'expérience et à l'apprentissage « tout au long du développement » (diapositive 15)."
+            },
+            {
+              "id": "d",
+              "text": "Elles peuvent la favoriser, comme la musique, ou la perturber, comme l'isolement social, même si elle suit un programme biologique.",
+              "explanation": "Juste : selon la figure de Forbes et Gallo (diapositive 30), la méditation, la musique et l'enrichissement de l'environnement favorisent la myélinisation ; une mauvaise alimentation, une naissance prématurée et l'isolement social peuvent entraîner des anomalies. La myélinisation est un processus de maturation, mais « contrairement à une vision statique », elle reste sensible à l'expérience et à l'apprentissage tout au long du développement (diapositive 15). Les notes ajoutent l'effet de l'exposition aux écrans sur la matière blanche."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N265",
+          "attenteId": "D04"
+        }
+      ],
+      "qcmRevision": "224ab8aec07ff4a4"
+    },
+    {
+      "id": "DEV-C-P266",
+      "familyId": "DEV-C-P266",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que fait l'habituation à la réponse, puis ce qui se passe quand le stimulus change un peu.",
+        "Pour décider. Habituation : L'habituation est une forme d'apprentissage élémentaire qui se traduit par la diminution progressive d'une réponse face à un stimulus répété ou constant. Sensibilisation : La sensibilisation est une forme d'apprentissage élémentaire qui augmente ou amplifie la réponse face à un stimulus (souvent intense ou menaçant)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A5. Habituation et sensibilisation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 18 et 19 (tableau comparatif)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'habituation, telle que le cours la présente :\nAffirmation 1 : L'habituation est un apprentissage élémentaire : la réponse à un stimulus neutre diminue peu à peu quand ce stimulus se répète ou dure.\nAffirmation 2 : Un élève habitué au tic-tac de l'horloge de sa classe réagit aussi moins au tic-tac, un peu différent, d'une nouvelle horloge.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Juste : seule l'affirmation 1 est exacte. L'habituation est une forme d'apprentissage élémentaire : la réponse diminue progressivement face à un stimulus répété ou constant (diapositive 18), en général neutre ou régulier (diapositive 19). L'affirmation 2 est fausse : l'habituation est « très spécifique au stimulus exact. Si le stimulus change légèrement, la réponse revient » (diapositive 19). C'est la sensibilisation qui se généralise à d'autres stimulus."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte (diapositive 18). L'affirmation 2 est fausse : l'habituation est très spécifique au stimulus exact ; si le stimulus change légèrement, la réponse revient (diapositive 19)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais pas l'affirmation 2. L'habituation ne s'étend pas à un stimulus un peu différent : elle est très spécifique au stimulus exact, et la réponse revient si le stimulus change légèrement (diapositive 19)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est bien fausse (l'habituation est spécifique au stimulus), mais l'affirmation 1 est exacte : l'habituation est un apprentissage élémentaire qui diminue la réponse face à un stimulus répété ou constant (diapositive 18)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N266",
+          "attenteId": "D05"
+        }
+      ],
+      "qcmRevision": "79b3c428b443c42c"
+    },
+    {
+      "id": "DEV-C-P267",
+      "familyId": "DEV-C-P267",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce qu'un stimulus intense ou menaçant peut faire à la réponse, si cet effet reste limité au stimulus de départ, et à quoi il sert.",
+        "Pour décider. Sensibilisation : La sensibilisation est une forme d'apprentissage élémentaire qui augmente ou amplifie la réponse face à un stimulus (souvent intense ou menaçant). Habituation : L'habituation est une forme d'apprentissage élémentaire qui se traduit par la diminution progressive d'une réponse face à un stimulus répété ou constant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A5. Habituation et sensibilisation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 18 et 19 (tableau comparatif)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un pétard a éclaté devant la fenêtre de la classe. Depuis, Léo sursaute au moindre claquement de porte, ce qu'il ne faisait pas avant. Comment comprendre sa réaction ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une réaction de stress passagère plutôt qu'un apprentissage, car apprendre suppose de vivre plusieurs fois la même situation.",
+              "explanation": "Faux : la sensibilisation est une « forme d'apprentissage élémentaire » qui amplifie la réponse face à un stimulus « souvent intense ou menaçant » (diapositive 18) : un seul événement fort peut suffire, sans répétition. Et la réaction de Léo dure depuis l'événement."
+            },
+            {
+              "id": "b",
+              "text": "C'est une réaction à un autre motif que le pétard, car l'effet d'un bruit fort reste lié à ce bruit précis.",
+              "explanation": "Faux : c'est l'habituation qui est spécifique au stimulus exact. La sensibilisation est « généralisée à d'autres stimuli neutres. Un individu sensibilisé surréagira à d'autres bruits mineurs » (diapositive 19). Le pétard explique donc sa réaction aux portes."
+            },
+            {
+              "id": "c",
+              "text": "C'est un dérèglement de sa réponse au danger, car une réaction plus forte que la menace réelle n'a plus d'utilité pour l'organisme.",
+              "explanation": "Faux : selon le tableau du cours, la sensibilisation sert la « survie et protection en plaçant l'organisme en état d'alerte maximale face au danger » (diapositive 19). C'est une réponse qui a une fonction, pas un dysfonctionnement."
+            },
+            {
+              "id": "d",
+              "text": "C'est un apprentissage élémentaire, même après un seul événement, car un bruit intense amplifie la réponse et l'étend à d'autres bruits.",
+              "explanation": "Juste : c'est une sensibilisation, une forme d'apprentissage élémentaire qui amplifie la réponse après un stimulus intense ou menaçant (diapositive 18). Elle se généralise : un individu sensibilisé surréagit à d'autres bruits mineurs (diapositive 19)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N267",
+          "attenteId": "D05"
+        }
+      ],
+      "qcmRevision": "229afe89ecd8746d"
+    },
+    {
+      "id": "DEV-C-P268",
+      "familyId": "DEV-C-P268",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si la réaction au stress est utile, puis à quelle condition elle finit par coûter à l'organisme.",
+        "Pour décider. Allostasie : L'allostasie est le processus par lequel l'organisme atteint la stabilité (ou homéostasie) par le changement, en modifiant ses paramètres physiologiques ou comportementaux pour répondre de manière adaptative à des situations de stress. Charge allostatique : La charge allostatique est l'usure, le coût métabolique cumulé pour l'organisme, lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A6. Le stress : homéostasie, allostasie, charge allostatique ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 23 et 25"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'adaptation de l'organisme au stress :\nAffirmation 1 : Quand un enfant entend une sirène et que son cœur s'accélère, son organisme modifie ses réglages pour répondre de façon adaptative.\nAffirmation 2 : Quand ces adaptations au stress sont sollicitées trop fort ou trop longtemps, elles finissent par user l'organisme, et cette usure s'accumule.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 l'est aussi. La charge allostatique est l'usure, le coût métabolique cumulé, lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée (diapositive 23)."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais l'affirmation 1 l'est aussi. L'allostasie est le processus par lequel l'organisme modifie ses paramètres pour répondre de manière adaptative au stress ; le cours prend l'exemple de la sirène (diapositive 25)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Juste : l'affirmation 1 décrit l'allostasie : l'organisme atteint la stabilité par le changement, en modifiant ses paramètres pour répondre de manière adaptative au stress (diapositives 23 et 25, exemple de la sirène). L'affirmation 2 décrit la charge allostatique : l'usure cumulée quand ces adaptations sont sollicitées de manière trop intense ou trop prolongée (diapositive 23)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes. La première décrit l'allostasie, une réponse adaptative au stress ; la seconde la charge allostatique, l'usure quand l'adaptation est trop intense ou trop prolongée (diapositive 23)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N268",
+          "attenteId": "D06"
+        }
+      ],
+      "qcmRevision": "17a521be0f12eaf3"
+    },
+    {
+      "id": "DEV-C-P269",
+      "familyId": "DEV-C-P269",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce qui aide un enfant stressé à revenir au calme, et ce que le cours dit du rôle de l'adulte à ce moment.",
+        "Pour décider. Allostasie : L'allostasie est le processus par lequel l'organisme atteint la stabilité (ou homéostasie) par le changement, en modifiant ses paramètres physiologiques ou comportementaux pour répondre de manière adaptative à des situations de stress. Charge allostatique : La charge allostatique est l'usure, le coût métabolique cumulé pour l'organisme, lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée. Co-régulation : La co-régulation, c'est aider l'enfant à redescendre après le stress, pour éviter que l'adaptation ne devienne une usure (charge allostatique)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A6. Le stress : homéostasie, allostasie, charge allostatique ; A7 (tampon de la relation) ; A8 (punition) ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 23, 25, 27 et 28 ; notes du cours (p. 31)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Après une dispute violente dans la cour, Samir revient en classe agité, le souffle court, incapable de travailler. Quelle réaction de l'enseignante est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "S'asseoir près de lui et lui parler calmement, car l'aider à redescendre évite que son stress devienne une usure.",
+              "explanation": "Juste : c'est la co-régulation. Le rôle de l'adulte est d'« aider l'enfant à redescendre après le stress (co-régulation) pour éviter que l'adaptation ne devienne une usure (charge allostatique) » (diapositive 25). La diapositive 28 cite des gestes de co-régulation : s'asseoir avec l'enfant, une voix calme. Le soutien à la régulation du stress réduit la charge allostatique (diapositive 27)."
+            },
+            {
+              "id": "b",
+              "text": "Le laisser se calmer à sa place, car c'est en traversant ce stress par lui-même qu'il apprendra à se réguler.",
+              "explanation": "Faux : le cours donne à l'adulte un rôle actif : aider l'enfant à redescendre après le stress (diapositive 25). Une relation stable, prévisible, et le soutien à la régulation du stress font « tampon » et réduisent la charge allostatique (diapositive 27). L'autonomie n'est pas en cause : c'est la raison donnée (« seul ») que le cours contredit."
+            },
+            {
+              "id": "c",
+              "text": "Lui retirer un moment de récréation, car la sanction l'aidera ensuite à adopter un comportement plus calme et approprié.",
+              "explanation": "Faux : selon les notes du cours (diapositive 31), la punition peut réduire un comportement inapproprié, mais elle n'augmente pas le comportement approprié. Elle n'aide pas non plus l'élève à redescendre après le stress, ce que le cours attend de l'adulte (diapositive 25)."
+            },
+            {
+              "id": "d",
+              "text": "Le dispenser des activités exigeantes de la journée, car chaque épisode de stress use un peu plus son organisme.",
+              "explanation": "Faux : une réaction de stress est d'abord une réponse adaptative (allostasie, diapositive 23). Elle n'use l'organisme que si elle est sollicitée de manière trop intense ou trop prolongée (charge allostatique). Le cours demande d'aider l'enfant à redescendre, pas d'écarter toute exigence."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N269",
+          "attenteId": "D06"
+        }
+      ],
+      "qcmRevision": "06618a5801dea6ff"
+    },
+    {
+      "id": "DEV-C-P270",
+      "familyId": "DEV-C-P270",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que le stress précoce modifie chez l'enfant, puis ce que le cours dit de la possibilité d'atténuer ces effets, et par qui.",
+        "Pour décider. Expérience adverse précoce : Les expériences adverses précoces sont un ensemble d'expériences négatives vécues pendant l'enfance et associées à des conséquences délétères sur la santé physique et mentale à l'âge adulte. Épigénétique : L'épigénétique est la régulation continue de l'expression des gènes par des processus moléculaires, comme les modifications post-traductionnelles des histones et la méthylation de l'ADN. Co-régulation : La co-régulation, c'est aider l'enfant à redescendre après le stress, pour éviter que l'adaptation ne devienne une usure (charge allostatique)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A7. Les expériences adverses précoces et le « tampon » de la relation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 22 et 27 ; notes du cours (p. 22 et 27)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que retenir des effets, pour un élève, du stress vécu lors d'expériences adverses précoces ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il laisse surtout des marques psychologiques, plus que sur l'activité des gènes ou sur la structure du cerveau de l'enfant.",
+              "explanation": "Faux : selon la diapositive 27, le stress et la surcharge allostatique affectent le gène du récepteur au cortisol (NR3C1), le système immunitaire et l'architecture du cerveau (hippocampe, amygdale) : ce sont des effets épigénétiques. Les notes ajoutent que ces expériences modifient structurellement le cerveau."
+            },
+            {
+              "id": "b",
+              "text": "Il laisse des marques sur les gènes et le cerveau, qui restent fixées, faute de plasticité du cerveau pour les modifier.",
+              "explanation": "Faux : le cours insiste sur la plasticité et la relation comme « tampon » (diapositive 27) ; la plasticité du cerveau est aussi soulignée pour la myélinisation (diapositive 15). Les notes parlent du « bénéfice de la plasticité et de la relation », qui recoupe le métier de l'enseignant."
+            },
+            {
+              "id": "c",
+              "text": "Il laisse des marques sur les gènes et le cerveau, que la famille peut atténuer, mais sur lesquelles l'école a peu de prise.",
+              "explanation": "Faux : selon les notes du cours, les environnements scolaires sont fondamentaux, pour des raisons biologiques, et il y a une obligation éthique d'agir, par exemple contre le harcèlement (diapositive 22). Le tampon décrit à la diapositive 27 (relation stable, bienveillante, prévisible ; soutien à la régulation du stress) « recoupe avec le métier de l'enseignant »."
+            },
+            {
+              "id": "d",
+              "text": "Il laisse des marques sur les gènes et le cerveau, que la plasticité et une relation stable peuvent atténuer, surtout chez le jeune enfant.",
+              "explanation": "Juste : le stress lié aux expériences adverses précoces affecte le gène du récepteur au cortisol, le système immunitaire et le cerveau (diapositive 27), mais la plasticité et la relation font « tampon », surtout chez le jeune enfant : une relation stable, bienveillante, prévisible, un soutien à la régulation du stress et un environnement sécurisant. Les notes relient ce tampon au métier de l'enseignant : l'école en fait partie."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N270",
+          "attenteId": "D07"
+        }
+      ],
+      "qcmRevision": "8b7223eedfc4b71a"
+    },
+    {
+      "id": "DEV-C-P271",
+      "familyId": "DEV-C-P271",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que l'approche écosystémique regarde en plus de chaque milieu pris à part.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels la personne vit ; ce processus est influencé par les relations entre ces milieux et les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure de « Garabino ») ; notes du cours (p. 32)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante s'inquiète des difficultés d'un élève et veut les comprendre dans l'esprit de l'approche écosystémique de Bronfenbrenner. Quelle démarche est la plus cohérente avec cette approche ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chercher la cause dans la famille, car c'est le premier milieu de vie de l'enfant et celui qui pèse le plus sur son développement.",
+              "explanation": "Faux : l'approche écosystémique ne ramène pas une difficulté à un seul milieu. Elle regarde les relations entre les milieux et les contextes qui les englobent (diapositive 32) ; les notes du cours insistent sur la relation famille/école."
+            },
+            {
+              "id": "b",
+              "text": "Se concentrer sur les milieux que l'élève fréquente, car ce sont eux qui agissent sur son développement.",
+              "explanation": "Faux : les milieux que l'élève fréquente agissent bien sur lui, mais pas eux seuls : la figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, médias, services sociaux), qui agissent sur lui par ses milieux proches, et les relations entre ses milieux comptent aussi (notes du cours)."
+            },
+            {
+              "id": "c",
+              "text": "S'intéresser à la relation entre sa famille et l'école, car ce lien, au-delà de chaque milieu pris seul, influence son développement.",
+              "explanation": "Juste : selon les notes du cours, « on doit regarder la relation famille/école comme une variable qui influence le développement de l'enfant » : il y a une relation entre les microsystèmes (diapositive 32)."
+            },
+            {
+              "id": "d",
+              "text": "S'en tenir à la situation actuelle de l'élève, car c'est elle qui explique la difficulté qu'il rencontre maintenant.",
+              "explanation": "Faux : selon les notes du cours, on a besoin de resituer une problématique dans une anamnèse, c'est-à-dire dans l'histoire de l'enfant ; la figure ajoute la dimension du temps (chronosystème, diapositive 32)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N271",
           "attenteId": "D09"
         }
       ],
-      "qcmRevision": "2b8f83037a46d894"
+      "qcmRevision": "e64963c987399171"
+    },
+    {
+      "id": "DEV-C-P272",
+      "familyId": "DEV-C-P272",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous quels milieux la figure de Bronfenbrenner place autour de l'enfant, et ce que les notes disent du lien entre la famille et l'école.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels la personne vit ; ce processus est influencé par les relations entre ces milieux et les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure de « Garabino ») ; notes du cours (p. 32)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'approche écosystémique de Bronfenbrenner :\nAffirmation 1 : Les milieux que l'enfant ne fréquente pas lui-même, comme le cercle d'amis de ses parents, comptent peu dans cette approche, centrée sur ses milieux proches.\nAffirmation 2 : Les liens entre la famille et l'école comptent pour l'organisation de la scolarité, mais peu pour le développement de l'enfant lui-même.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, famille élargie, médias, services sociaux), qui font partie de son écosystème. L'affirmation 2 est fausse elle aussi."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse. Selon les notes du cours, « on doit regarder la relation famille/école comme une variable qui influence le développement de l'enfant » : il y a une relation entre les microsystèmes. L'affirmation 1 est fausse elle aussi."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : aucune des deux n'est exacte. Les milieux que l'enfant ne fréquente pas font partie de son écosystème (exosystème, diapositive 32), et la relation entre la famille et l'école influence son développement (notes du cours)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Juste : les deux affirmations sont fausses. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même, comme les amis de la famille ou les services sociaux. Et la relation entre la famille et l'école est elle-même une variable qui influence son développement (notes du cours : « il y a une relation entre les microsystèmes »)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N272",
+          "attenteId": "D09"
+        }
+      ],
+      "qcmRevision": "aa8d1a5377530ea2"
+    },
+    {
+      "id": "DEV-C-P275",
+      "familyId": "DEV-C-P275",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous à quelle échelle se place chaque terme : celle d'un enfant qui grandit ou celle d'une espèce qui change au fil des générations.",
+        "Pour décider. Ontogenèse : L'ontogenèse est le développement d'un individu de la conception à la maturité. Phylogenèse : La phylogenèse est l'évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A2. Ontogenèse et phylogenèse ; A1 (moteurs du développement) ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 4, 5 et 7 ; notes du cours (p. 3)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu'est-ce qui distingue l'ontogenèse de la phylogenèse ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elles se distinguent par l'échelle : le développement d'un individu d'un côté, l'évolution de son espèce au fil des générations de l'autre.",
+              "explanation": "Juste : l'ontogenèse est le développement d'un individu de la conception à la maturité ; la phylogenèse est l'évolution des espèces vivantes. Les notes du cours résument : « individu vs espèce »."
+            },
+            {
+              "id": "b",
+              "text": "Elles se distinguent par la cause du changement : la part des gènes d'un côté, la part du milieu de vie de l'autre.",
+              "explanation": "Faux : l'opposition entre ontogenèse et phylogenèse porte sur l'échelle (un individu, une espèce), pas sur les facteurs. Sur les facteurs, le cours écarte d'ailleurs les théories « tout génétique » et « tout social » : les deux s'entrelacent (notes du cours, p. 3)."
+            },
+            {
+              "id": "c",
+              "text": "Elles se distinguent par la période : le développement de l'embryon avant la naissance d'un côté, celui de l'enfant après de l'autre.",
+              "explanation": "Faux : l'ontogenèse couvre tout le développement d'un individu, de la conception à la maturité, avant comme après la naissance (sur la diapositive 7, sa ligne va de l'embryon à l'adulte). La phylogenèse ne porte pas sur l'enfant, mais sur l'évolution de l'espèce."
+            },
+            {
+              "id": "d",
+              "text": "Elles se distinguent à peine : en se développant, l'individu repasse en raccourci par les étapes de l'évolution de son espèce.",
+              "explanation": "Faux : c'est la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4, dessinée à la diapositive 7), que les notes du cours présentent comme fausse aujourd'hui. Ontogenèse et phylogenèse ne se confondent pas."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N275",
+          "attenteId": "D02"
+        }
+      ],
+      "qcmRevision": "3b806322c838f165"
+    },
+    {
+      "id": "DEV-C-P276",
+      "familyId": "DEV-C-P276",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si un risque génétique fixe d'avance le résultat, ou s'il laisse une place à ce que l'école peut faire, et ce que le cours dit des théories « tout génétique » et « tout social ».",
+        "Pour décider. Diversité génétique : La diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A3. Les facteurs génétiques et la diversité ; A1 (moteurs du développement) ; A4 (plasticité) ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 13 et 15 ; notes du cours (p. 3 et 13)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Des parents confient à l'enseignante que leur fils présente un risque génétique connu pour une difficulté d'apprentissage. Quelle attitude est la plus cohérente avec le cours ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ajuster ses attentes à ce que ce risque laisse prévoir, car les gènes fixent en grande partie ce que l'élève pourra apprendre.",
+              "explanation": "Faux : le cours rejette ce déterminisme. Selon les notes, « c'est pas parce qu'il y a des risques génétiques qu'il n'y a pas d'effets environnementaux sur lesquels on peut travailler », et les théories « tout génétique » sont écartées (p. 3)."
+            },
+            {
+              "id": "b",
+              "text": "Attendre qu'il soit plus mûr avant d'insister, car ce qui vient des gènes se met en place sans que le milieu y change rien.",
+              "explanation": "Faux : qu'une partie du développement suive un programme interne est exact pour la maturation (diapositive 12) ; mais le cours ne dit pas que le milieu n'y change rien. Les gènes et le milieu s'entrelacent ; les théories « tout génétique » sont écartées (notes du cours, p. 3), et un risque génétique laisse des effets de l'environnement sur lesquels on peut travailler (p. 13). Même un processus de maturation comme la myélinisation reste sensible à l'expérience et à l'apprentissage (diapositive 15)."
+            },
+            {
+              "id": "c",
+              "text": "Tenir compte de ce risque sans renoncer à des situations riches, car un risque génétique n'empêche pas le milieu d'agir sur ses progrès.",
+              "explanation": "Juste : un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler (notes du cours, p. 13). Le cours écarte à la fois le « tout génétique » et le « tout social » : les deux s'entrelacent (p. 3). L'école garde donc un rôle, sans ignorer le risque."
+            },
+            {
+              "id": "d",
+              "text": "Ne rien changer à sa pédagogie pour lui, car c'est surtout l'environnement qui façonne le développement d'un enfant.",
+              "explanation": "Faux : le cours écarte aussi les théories « tout social » : gènes et milieu s'entrelacent (notes du cours, p. 3). Ignorer le risque génétique revient à cette autre erreur."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N276",
+          "attenteId": "D03"
+        }
+      ],
+      "qcmRevision": "ff8a5c2a7611abc0"
+    },
+    {
+      "id": "DEV-C-P277",
+      "familyId": "DEV-C-P277",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous jusqu'où s'étend la définition du développement que le cours retient, et ce qui fait d'un changement une maturation.",
+        "Pour décider. Développement : Le développement est l'ensemble des processus de transformation qui affectent soit les organismes vivants, soit les institutions humaines (société, culture, économie, etc.), soit encore leurs différentes propriétés. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A1. Développement, apprentissage, maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 12 (Bronckart ; Prévost et Richelle) ; notes du cours (p. 10 : « maturation, par exemple la puberté »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du développement et de la maturation, tels que le cours les définit :\nAffirmation 1 : Le développement désigne l'ensemble des processus de transformation d'un être vivant, et ce terme s'applique aussi à des institutions humaines, comme l'économie.\nAffirmation 2 : La puberté est un exemple de maturation : une évolution interne de l'organisme, qui suit un programme de développement propre à l'espèce.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 l'est aussi. La maturation implique une évolution interne qui suit un programme de développement propre à l'espèce (Prévost et Richelle, diapositive 12), et les notes du cours donnent la puberté comme exemple."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais l'affirmation 1 l'est aussi. La définition retenue par le cours (Bronckart, diapositive 12) parle des processus de transformation qui affectent « soit les organismes vivants, soit les institutions humaines (société, culture, économie, etc.) »."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Juste : les deux affirmations reprennent les définitions du cours (diapositive 12). Le développement est l'ensemble des processus de transformation qui affectent les organismes vivants, les institutions humaines (société, culture, économie) ou leurs propriétés : c'est le terme le plus large. La maturation est une évolution interne qui suit un programme propre à l'espèce ; la puberté en est l'exemple donné en cours."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes. Le développement, au sens de Bronckart, touche aussi les institutions humaines ; la puberté est une maturation, une évolution interne programmée pour l'espèce (diapositive 12, notes du cours)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N277",
+          "attenteId": "D01"
+        }
+      ],
+      "qcmRevision": "0d87d4bf31008803"
+    },
+    {
+      "id": "DEV-C-P278",
+      "familyId": "DEV-C-P278",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous jusqu'à quand le cours situe les effets de ces expériences, et dans quels milieux elles peuvent se produire.",
+        "Pour décider. Expérience adverse précoce : Les expériences adverses précoces sont un ensemble d'expériences négatives vécues pendant l'enfance et associées à des conséquences délétères sur la santé physique et mentale à l'âge adulte."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A7. Les expériences adverses précoces et le « tampon » de la relation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 22 (infographie : types d'expériences adverses, dont « Bullying » ; lien CN2R) ; notes du cours (p. 22)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos des expériences adverses précoces :\nAffirmation 1 : Ce sont des expériences négatives vécues pendant l'enfance, associées à des effets nuisibles sur la santé physique et mentale à l'âge adulte.\nAffirmation 2 : Le harcèlement compte parmi ces expériences, au même titre que des difficultés vécues dans la famille.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 l'est aussi. L'infographie de la diapositive 22 range le harcèlement (« Bullying ») parmi les expériences adverses, à côté des maltraitances et des difficultés familiales ; les notes en tirent une obligation éthique pour l'école : « il faut s'engager pour empêcher par exemple le harcèlement »."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais l'affirmation 1 l'est aussi. Les expériences adverses précoces sont des expériences négatives vécues pendant l'enfance et associées à des conséquences délétères sur la santé physique et mentale à l'âge adulte (définition du CN2R, site cité à la diapositive 22)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Juste : les deux affirmations sont exactes. Les expériences adverses précoces sont des expériences négatives de l'enfance, associées à des effets nuisibles sur la santé physique et mentale à l'âge adulte (CN2R, cité à la diapositive 22). L'infographie de la diapositive 22 y range aussi le harcèlement (« Bullying »), et les notes en tirent une obligation éthique pour l'école."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes. Les effets des expériences adverses précoces se prolongent jusqu'à l'âge adulte, et le harcèlement en fait partie (diapositive 22, notes du cours)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N278",
+          "attenteId": "D07"
+        }
+      ],
+      "qcmRevision": "ddc2aa197e6d5672"
+    },
+    {
+      "id": "DEV-C-P279",
+      "familyId": "DEV-C-P279",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous jusqu'à quel âge la myélinisation se poursuit, puis quelle région du cerveau termine sa maturation en dernier.",
+        "Pour décider. Myélinisation : La myélinisation est le processus biologique de formation d'une gaine lipidique (la myéline) autour des axones des neurones, qui isole le signal électrique. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; elle implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A4. La myélinisation, un exemple de maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 15 et 16 ; notes du cours (p. 15-16)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la myélinisation et de la maturation du cerveau :\nAffirmation 1 : La myélinisation commence avant la naissance, s'intensifie dans la petite enfance et se termine pour l'essentiel vers la fin de l'école primaire.\nAffirmation 2 : À l'adolescence, le cortex préfrontal a déjà terminé sa maturation, alors que le système limbique poursuit la sienne jusque vers 25 ans.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse. La myélinisation « débute in utero, s'intensifie fortement après la naissance et se poursuit […] jusqu'au début de l'âge adulte » (diapositive 15), bien au-delà de l'école primaire. L'affirmation 2 est fausse elle aussi : l'ordre de maturation est inversé (diapositive 16)."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse : elle inverse l'ordre de maturation. Selon les notes, le système limbique est mûr dès la puberté, alors que le cortex préfrontal (fonctions exécutives) mûrit jusque vers 25 à 30 ans : c'est le décalage de l'adolescence (diapositive 16). L'affirmation 1 est fausse elle aussi : la myélinisation se poursuit jusqu'au début de l'âge adulte (diapositive 15)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : aucune des deux n'est exacte. La myélinisation se poursuit jusqu'au début de l'âge adulte (diapositive 15), et c'est le cortex préfrontal qui mûrit en dernier, après le système limbique (diapositive 16, notes du cours)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Juste : les deux affirmations sont fausses. La myélinisation débute in utero, s'intensifie fortement après la naissance et se poursuit jusqu'au début de l'âge adulte (diapositive 15). À l'adolescence, il existe un décalage entre la maturation du système limbique et celle du cortex préfrontal (fonctions exécutives) (diapositive 16) : selon les notes, le limbique est mûr dès la puberté, le préfrontal mûrit jusque vers 25 à 30 ans. L'affirmation 2 inverse donc l'ordre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N279",
+          "attenteId": "D04"
+        }
+      ],
+      "qcmRevision": "c81e3a4639c14ad3"
     },
     {
       "id": "DEV-A-F16",
@@ -2969,87 +3679,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que l'équité par accessibilité ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Compenser les désavantages de certains élèves.",
-              "explanation": "C'est l'équité par compensation : on donne plus à ceux qui en ont le plus besoin. L'accessibilité agit sur la barrière, pas sur l'aide apportée à certains."
-            },
-            {
-              "id": "b",
-              "text": "Éliminer les barrières dès le départ, pour tous les élèves.",
-              "explanation": "L'équité par accessibilité (accès universel) : l'élimination a priori des barrières, dès le départ, permet un accès universel. Sur l'image du cours, la palissade est remplacée par un grillage : personne n'a plus besoin de caisse."
-            },
-            {
-              "id": "c",
-              "text": "Donner à chacun la même caisse, quelle que soit sa taille.",
-              "explanation": "C'est l'égalité simple : la même chose pour tout le monde, comme la même caisse pour chacun sur l'image du cours."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13"
-        },
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce que l'égalité simple ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Donner plus à ceux qui en ont le plus besoin.",
-              "explanation": "C'est l'équité par compensation : donner plus à ceux qui ont le plus besoin, pour compenser les désavantages."
-            },
-            {
-              "id": "b",
-              "text": "Adapter l'enseignement à chaque élève, un par un.",
-              "explanation": "C'est la différenciation pédagogique, vue dans les réponses de l'école à la diversité : elle adapte l'enseignement à chaque élève. L'égalité simple donne la même chose à tous."
-            },
-            {
-              "id": "c",
-              "text": "Faire la même chose avec tout le monde.",
-              "explanation": "L'égalité simple, c'est faire la même chose avec tout le monde. Sur l'image du cours : chacun reçoit la même caisse, même si la plus petite personne voit à peine."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13"
-        },
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce que l'équité par compensation ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Apporter une aide différente selon les besoins.",
-              "explanation": "L'équité par compensation consiste à donner plus à ceux qui ont le plus besoin et à compenser les désavantages. Sur l'image du cours : la plus petite personne reçoit plus de caisses."
-            },
-            {
-              "id": "b",
-              "text": "Donner à tous la même ressource.",
-              "explanation": "C'est l'égalité simple : faire la même chose avec tout le monde. Elle ne tient pas compte des besoins."
-            },
-            {
-              "id": "c",
-              "text": "Planifier l'enseignement en visant l'inclusion de tous.",
-              "explanation": "C'est l'équité par accessibilité : on agit dès le départ sur les barrières, plutôt que d'aider certains après coup."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13"
-        },
-        {
           "id": "Q5",
           "prompt": "Dans une classe, tous les élèves reçoivent la même fiche d'exercices, même si certains ne lisent pas encore couramment. Quelle conception cela illustre-t-il ?",
           "requiresContext": false,
@@ -3082,7 +3711,8 @@
           "attenteId": "D13",
           "compatibleRevisions": [
             "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0"
+            "5b84e0dfdc6e14e0",
+            "0cafced416f081f5"
           ]
         },
         {
@@ -3118,7 +3748,8 @@
           "attenteId": "D13",
           "compatibleRevisions": [
             "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0"
+            "5b84e0dfdc6e14e0",
+            "0cafced416f081f5"
           ]
         },
         {
@@ -3154,11 +3785,12 @@
           "attenteId": "D13",
           "compatibleRevisions": [
             "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0"
+            "5b84e0dfdc6e14e0",
+            "0cafced416f081f5"
           ]
         }
       ],
-      "qcmRevision": "0cafced416f081f5"
+      "qcmRevision": "f113b3d54a6ac017"
     },
     {
       "id": "DEV-A-F29",
@@ -3280,6 +3912,119 @@
         }
       ],
       "qcmRevision": "b21c2ebd962acb50"
+    },
+    {
+      "id": "DEV-C-P273",
+      "familyId": "DEV-C-P273",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_03-04",
+      "referenceId": "UF1_03-04",
+      "courseGroupKey": "03-04",
+      "hasWrittenExercise": false,
+      "title": "Cours 3–4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si ce choix donne plus à certains élèves ou s'il change dès le départ ce que reçoit toute la classe.",
+        "Pour décider. Égalité simple : L'égalité simple, c'est faire la même chose avec tout le monde. Équité par compensation : L'équité par compensation consiste à donner plus à ceux qui ont le plus besoin et à compenser les désavantages. Équité par accessibilité : L'équité par accessibilité (ou accès universel) : l'élimination a priori des barrières permet un accès universel ; en éducation, cela implique de planifier l'enseignement en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "B4. La diversité des élèves : égalité et équité ; support : 2026-09-30_BP1-18DEV-1_COURS_Seances_3_et_4_Intelligence_neurodiversite_scolarisation.pdf, diapositive 49 (p. 47 du PDF ; image du Conseil supérieur de l'éducation, 2017) ; notes du cours UF1 03-04"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En préparant une activité, une enseignante prévoit dès le départ, pour toute la classe, une consigne écrite, lue à voix haute et accompagnée d'un dessin. Comment situer ce choix au regard de l'égalité et de l'équité ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une équité par compensation, car la lecture à voix haute et le dessin profitent surtout aux élèves qui lisent difficilement.",
+              "explanation": "Faux : l'équité par compensation consiste à donner plus à ceux qui en ont le plus besoin (notes du cours) ; sur l'image de la diapositive 49, ce sont les caisses en plus pour les plus petits. Ici, rien n'est donné en plus à certains : toute la classe reçoit dès le départ la même consigne, rendue accessible."
+            },
+            {
+              "id": "b",
+              "text": "C'est une équité par accessibilité, car elle retire dès le départ, pour toute la classe, un obstacle à la compréhension de la consigne.",
+              "explanation": "Juste : l'équité par accessibilité élimine a priori les barrières, ce qui permet un accès universel ; en éducation, on planifie en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (diapositive 49, Conseil supérieur de l'éducation, 2017). Sur l'image, la palissade est remplacée par un grillage : tous voient, sans caisse."
+            },
+            {
+              "id": "c",
+              "text": "C'est une bonne pratique générale plus qu'une mesure d'équité, car être équitable consiste à donner plus à ceux qui en ont besoin.",
+              "explanation": "Faux : la diapositive 49 présente deux formes d'équité, par compensation et par accessibilité. Donner plus à ceux qui en ont besoin n'est que la première ; retirer dès le départ un obstacle pour tous est la seconde."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N273",
+          "attenteId": "D13"
+        }
+      ],
+      "qcmRevision": "dc7b3c13c7bf64ea"
+    },
+    {
+      "id": "DEV-C-P274",
+      "familyId": "DEV-C-P274",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_03-04",
+      "referenceId": "UF1_03-04",
+      "courseGroupKey": "03-04",
+      "hasWrittenExercise": false,
+      "title": "Cours 3–4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que montre l'image de la diapositive 49 pour l'élève le plus petit quand chacun reçoit la même caisse, puis ce que change l'accès universel.",
+        "Pour décider. Égalité simple : L'égalité simple, c'est faire la même chose avec tout le monde. Équité par compensation : L'équité par compensation consiste à donner plus à ceux qui ont le plus besoin et à compenser les désavantages. Équité par accessibilité : L'équité par accessibilité (ou accès universel) : l'élimination a priori des barrières permet un accès universel ; en éducation, cela implique de planifier l'enseignement en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "B4. La diversité des élèves : égalité et équité ; support : 2026-09-30_BP1-18DEV-1_COURS_Seances_3_et_4_Intelligence_neurodiversite_scolarisation.pdf, diapositive 49 (p. 47 du PDF ; image du Conseil supérieur de l'éducation, 2017) ; notes du cours UF1 03-04"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'égalité et de l'équité, telles que le cours les distingue :\nAffirmation 1 : L'égalité simple permet à chaque élève de participer pleinement, parce qu'elle lui donne les mêmes moyens qu'aux autres.\nAffirmation 2 : L'équité par accessibilité retire dès la préparation les obstacles qui gênent certains élèves, parce qu'elle mise sur l'inclusion de tous.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est fausse : sur l'image de la diapositive 49 (« Égalité »), chacun reçoit la même caisse, et le plus petit ne voit toujours pas ; les mêmes moyens pour tous ne suffisent pas à ce que chacun participe. L'affirmation 2 est exacte."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : seule l'affirmation 2 est exacte. L'équité par accessibilité élimine a priori les barrières : on planifie en misant sur l'inclusion de tous plutôt que sur l'accommodement en fonction de besoins particuliers (diapositive 49, Conseil supérieur de l'éducation, 2017). L'affirmation 1 est fausse : l'égalité simple, c'est faire la même chose avec tout le monde (notes du cours) ; sur l'image (« Égalité »), la même caisse pour tous laisse le plus petit sans voir : les mêmes moyens ne suffisent pas à ce que chacun participe."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais pas l'affirmation 1. Sur l'image de la diapositive 49 (« Égalité »), la même caisse pour tous laisse le plus petit sans voir : donner les mêmes moyens à chacun ne permet pas à tous de participer."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est bien fausse, mais l'affirmation 2 est exacte : l'équité par accessibilité élimine a priori les barrières, en misant sur l'inclusion de tous plutôt que sur l'accommodement en fonction de besoins particuliers (diapositive 49)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N274",
+          "attenteId": "D13"
+        }
+      ],
+      "qcmRevision": "baeac2ee550c11c1"
     },
     {
       "id": "DEV-B-F01",
@@ -5990,6 +6735,65 @@
       "qcmRevision": "8c15885c02fd70af"
     },
     {
+      "id": "DEV-C-P176",
+      "familyId": "DEV-C-P176",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_B",
+      "course": "UF1_05",
+      "referenceId": "UF1_05",
+      "courseGroupKey": "05",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regardez surtout ce que fait l'enfant quand sa mère revient : la cherche-t-il, l'évite-t-il, lui résiste-t-il après l'avoir cherchée ?",
+        "Pour décider. Type d'attachement : Le type d'attachement (ou profil d'attachement) est la façon dont l'enfant se lie à sa figure principale d'attachement, la personne à laquelle il est principalement attaché : par exemple sécurisé, évitant, ambivalent ou désorganisé. Conduite d'attachement : Une conduite d'attachement est un comportement observable par lequel l'enfant cherche ou maintient la proximité avec sa figure principale d'attachement (pleurer, appeler, chercher le contact…). Elle est activée surtout par le stress ou l'inconfort, et elle varie selon l'enfant, les interactions et le contexte. Attachement : L'attachement est un lien émotionnel durable et permanent avec la figure principale d'attachement (FPA)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "C3. Ainsworth : la situation étrange et les types d'attachement ; support : 2026-10-14_BP1-18DEV_SUPPORT_COURS_UF1_05.pdf, diapositives 13, 15 et 16 (tableau des types, note 6) ; notes du cours, p. 15 et 16"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Lors d'une observation, un jeune enfant explore seul la pièce, sans se tourner vers sa mère. Quand elle sort, il continue de jouer sans pleurer. À son retour, il détourne le regard et ne s'approche pas d'elle. Que révèle sa conduite sur le lien qui l'unit à sa mère ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un attachement évitant, car à son retour il évite le contact avec sa mère au lieu d'y chercher du réconfort.",
+              "explanation": "C'est l'idée du cours : la conduite aux retrouvailles révèle la qualité du lien, car « les retrouvailles sont le moment le plus informatif ». Dans le tableau des types d'attachement d'Ainsworth, l'enfant évitant « explore seul », « évite le contact » et montre « peu de détresse visible » ; l'enfant sécurisé, lui, recherche le réconfort puis reprend l'exploration. Ici, l'enfant joue seul, ne pleure pas au départ et évite sa mère à son retour."
+            },
+            {
+              "id": "b",
+              "text": "Un attachement sécurisé, car il reste calme au départ de sa mère, et c'est ce moment qui révèle le mieux le lien.",
+              "explanation": "Faux : cette réponse prend le calme pour un signe de sécurité et le départ pour le moment décisif. Pour le cours, ce sont les retrouvailles qui informent le plus ; et peu de détresse visible caractérise l'enfant évitant, alors que l'enfant sécurisé recherche le réconfort au retour de sa mère."
+            },
+            {
+              "id": "c",
+              "text": "Un attachement ambivalent, car en ne s'approchant pas de sa mère à son retour, il montre qu'il résiste au contact.",
+              "explanation": "Faux : cette réponse confond éviter et résister. L'enfant ambivalent explore peu, montre une forte détresse, puis recherche sa mère et lui résiste. Ici l'enfant explore seul, ne pleure pas et ne cherche pas sa mère : il évite le contact, il ne le recherche pas pour le refuser ensuite."
+            },
+            {
+              "id": "d",
+              "text": "Une absence d'attachement, car un enfant qui évite sa mère à son retour ne s'est pas vraiment lié à elle.",
+              "explanation": "Faux : cette réponse confond une façon de se lier avec l'absence de lien. Le type d'attachement est « la façon dont l'enfant se lie à sa figure principale d'attachement » : l'évitant est l'un de ces types, et l'attachement reste un lien émotionnel durable. Les conduites d'attachement diffèrent d'un enfant à l'autre, même dans un développement ordinaire."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N176",
+          "attenteId": "D17"
+        }
+      ],
+      "qcmRevision": "d899130a93107935"
+    },
+    {
       "id": "DEV-C-P156",
       "familyId": "DEV-C-P156",
       "module": "BP1-18DEV",
@@ -6316,23 +7120,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "Les deux se valent, car l'émotion que ressent l'élève dépend de son acte lui-même, quels que soient les mots de l'adulte.",
-              "explanation": "Faux : cette réponse fait dépendre l'émotion du seul événement. Dans ce modèle, l'émotion ne dépend pas seulement de ce qui arrive, mais de l'interprétation de l'enfant, et « les mots de l'adulte vont participer à ce développement ». Les deux remarques n'orientent pas vers la même attribution."
+              "text": "Les deux se valent, car c'est son acte, et non la remarque de l'adulte, qui décide de l'attribution que fait l'élève.",
+              "explanation": "Faux : cette réponse fait dépendre l'attribution du seul acte. Dans ce modèle, l'émotion ne dépend pas seulement de ce qui arrive, mais de l'interprétation de l'enfant, et « les mots de l'adulte vont participer à ce développement ». Une remarque sur la personne et une remarque sur le geste n'orientent pas vers la même attribution."
             },
             {
               "id": "b",
-              "text": "La seconde, car en portant sur l'action de l'élève, elle le conduit à la fierté plutôt qu'à la culpabilité.",
-              "explanation": "Faux : le choix est le bon, mais la raison est fausse. Une attribution spécifique mène à la culpabilité après un échec, à la fierté après une réussite ; ici l'élève a mal agi, la remarque favorise donc la culpabilité. Son intérêt est qu'elle porte sur le geste, ce qui « favorise l'apprentissage et la motivation »."
+              "text": "La seconde, car elle oriente l'élève vers une attribution sur son geste, qui le rend fier plutôt que coupable.",
+              "explanation": "Faux : le choix est le bon, mais la raison est fausse. Une attribution spécifique, sur le geste, mène à la culpabilité après un échec et à la fierté après une réussite ; ici l'élève a mal agi, la remarque favorise donc la culpabilité. Son intérêt est ailleurs : les attributions spécifiques « favorisent l'apprentissage et la motivation »."
             },
             {
               "id": "c",
-              "text": "La seconde, car en portant sur l'action de l'élève, elle favorise une attribution spécifique, qui soutient l'apprentissage.",
+              "text": "La seconde, car elle oriente l'élève vers une attribution spécifique, sur son geste, qui favorise l'apprentissage et la motivation.",
               "explanation": "C'est l'idée du cours : l'émotion dépend de la façon dont l'enfant explique ce qui s'est passé, et les mots de l'adulte y participent. Une remarque sur le geste favorise une attribution spécifique (« j'ai fait »), qui mène à la culpabilité ; une remarque sur la personne (« tu es ») favorise une attribution globale, qui mène à la honte. Or « les attributions spécifiques favorisent l'apprentissage et la motivation »."
             },
             {
               "id": "d",
-              "text": "La première, car en portant sur la personne de l'élève, elle le marque davantage, si bien qu'il évitera de recommencer.",
-              "explanation": "Faux : cette réponse croit qu'un jugement sur la personne corrige mieux. Une remarque sur la personne favorise une attribution globale (« je suis »), qui mène à la honte après un échec ; ce sont au contraire « les attributions spécifiques » qui « favorisent l'apprentissage et la motivation »."
+              "text": "La première, car elle oriente l'élève vers une attribution globale, qui le marque assez pour qu'il évite de recommencer.",
+              "explanation": "Faux : cette réponse croit qu'un jugement sur la personne corrige mieux. Une remarque sur la personne favorise une attribution globale (« je suis »), qui mène à la honte après un échec ; ce sont au contraire les attributions spécifiques qui « favorisent l'apprentissage et la motivation »."
             }
           ],
           "level": "essentiel",
@@ -6341,7 +7145,7 @@
           "attenteId": "D21"
         }
       ],
-      "qcmRevision": "a2236259fb384609"
+      "qcmRevision": "fca552f1056799f6"
     },
     {
       "id": "DEV-C-P162",
@@ -8021,35 +8825,35 @@
       "sources": [
         {
           "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
-          "location": "C9. Évaluer la théorie de l'esprit ; support : 2026-10-14_BP1-18DEV_SUPPORT_COURS_UF1_06.pdf, diapositives 13, 14, 15 et 26 (Essentiels de fin de cours)"
+          "location": "C9. Évaluer la théorie de l'esprit ; support : 2026-10-14_BP1-18DEV_SUPPORT_COURS_UF1_06.pdf, diapositives 13, 14, 15 et 26 (Essentiels de fin de cours) ; notes du cours, p. 14"
         }
       ],
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Dans une tâche où une poupée n'a pas pu voir le contenu d'une boîte, alors que l'enfant l'a vu :\nAffirmation 1 : L'enfant qui répond que la poupée croit ce que lui-même sait de la boîte donne une réponse réaliste.\nAffirmation 2 : L'enfant qui répond que plusieurs croyances sont possibles pour la poupée ne tient pas compte de ce qu'elle a pu voir.\nQuelle réponse est correcte ?",
+          "prompt": "Une poupée n'a pas vu ce que contiennent deux boîtes ; l'enfant, lui, sait que la boîte n° 1 contient un stylo et la boîte n° 2 une balle. On demande à l'enfant ce que la poupée croit trouver dans la boîte n° 1 :\nAffirmation 1 : L'enfant qui répond « un stylo » prête à la poupée ce que lui-même sait, ce qui en fait une réponse réaliste.\nAffirmation 2 : L'enfant qui répond « un stylo ou une balle » comprend moins bien la situation de la poupée que celui qui répond « une balle ».\nQuelle réponse est correcte ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
             {
               "id": "a",
               "text": "L'affirmation 1 seulement",
-              "explanation": "L'affirmation 1 est exacte : la réponse réaliste consiste à « attribuer à autrui une représentation conforme à mon propre savoir de la réalité » ; l'enfant prête à la poupée ce que lui-même sait. L'affirmation 2 est fausse : répondre que plusieurs croyances sont possibles, « puisqu'elle n'a pas accès à l'information », c'est justement tenir compte de ce que la poupée a pu voir : c'est la réponse d'incertitude."
+              "explanation": "L'affirmation 1 est exacte : la réponse réaliste consiste à « attribuer à autrui une représentation conforme à mon propre savoir de la réalité » ; l'enfant prête à la poupée ce que lui-même sait (le stylo). L'affirmation 2 est fausse : dans la progression décrite par le cours, répondre « la balle » vient avant « le stylo ou la balle ». L'enfant qui répond « la balle » a compris que la poupée ignore le contenu, mais il lui prête quand même une seule croyance fausse ; celui qui répond « le stylo ou la balle » comprend que, puisqu'elle n'a pas accès à l'information, plusieurs croyances sont possibles. Attribuer une incertitude, c'est prendre en compte les informations dont l'autre dispose."
             },
             {
               "id": "b",
               "text": "L'affirmation 2 seulement",
-              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte : prêter à la poupée son propre savoir, c'est la réponse réaliste. L'affirmation 2 est fausse : la réponse d'incertitude part de ce que la poupée a pu voir (elle n'a pas eu accès à l'information)."
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte : prêter à la poupée son propre savoir, c'est la réponse réaliste. L'affirmation 2 est fausse : « le stylo ou la balle » est la réponse la plus avancée, celle où l'enfant comprend que la poupée, sans accès à l'information, peut croire plusieurs choses."
             },
             {
               "id": "c",
               "text": "Les deux affirmations",
-              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 est fausse. Répondre que plusieurs croyances sont possibles, c'est comprendre que la poupée, privée d'information, peut croire différentes choses : l'enfant tient compte de ce qu'elle a pu voir."
+              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 est fausse. Prêter une croyance fausse n'est pas toujours la meilleure réponse : tout dépend de ce à quoi l'autre a eu accès. La poupée n'a rien vu de la boîte n° 1 ; lui prêter une seule croyance précise, « la balle », ne tient pas compte de ce manque d'information. La réponse « le stylo ou la balle » vient plus tard et témoigne d'une meilleure compréhension."
             },
             {
               "id": "d",
               "text": "Aucune des deux affirmations",
-              "explanation": "Faux : l'affirmation 1 est exacte. La réponse réaliste consiste à attribuer à autrui une représentation conforme à son propre savoir de la réalité. Seule l'affirmation 2 est fausse."
+              "explanation": "Faux : l'affirmation 1 est exacte. La réponse réaliste consiste à attribuer à autrui une représentation conforme à son propre savoir de la réalité : l'enfant dit « un stylo » parce que lui le sait. Seule l'affirmation 2 est fausse."
             }
           ],
           "level": "essentiel",
@@ -8058,7 +8862,7 @@
           "attenteId": "D26"
         }
       ],
-      "qcmRevision": "6edb95ba2dc175e9"
+      "qcmRevision": "2b97278ef937be9d"
     },
     {
       "id": "DEV-C-P173",
@@ -8204,19 +9008,19 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Comment la théorie de l'esprit se développe-t-elle progressivement chez l'enfant ?",
+          "prompt": "Comment la théorie de l'esprit se développe-t-elle chez l'enfant ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
             {
               "id": "a",
-              "text": "Elle se développe à part des autres compétences de l'enfant, comme une capacité propre qui mûrit à son rythme.",
-              "explanation": "Faux : cette réponse isole la théorie de l'esprit. Le cours dit qu'elle se développe « en interaction avec d'autres compétences cognitives, langagières et socio-affectives », par exemple l'inhibition, la flexibilité et la mémoire de travail."
+              "text": "Elle se développe peu à peu, mais comme une capacité à part, qui mûrit à son rythme, à l'écart des autres compétences.",
+              "explanation": "Faux : le rythme progressif est juste, mais cette réponse isole la théorie de l'esprit. Le cours dit qu'elle « se développe progressivement, en interaction avec d'autres compétences cognitives, langagières et socio-affectives »."
             },
             {
               "id": "b",
-              "text": "Elle se développe surtout grâce à l'étendue du vocabulaire, qui compte davantage que la qualité des échanges.",
-              "explanation": "Faux : cette réponse fait du vocabulaire la cause principale. Le cours dit que « la qualité des échanges importe autant que l'acquisition du langage elle-même » : mettre les états mentaux en mots, être confronté à d'autres points de vue, relier les indices aux états mentaux."
+              "text": "Elle se développe au fil des progrès du vocabulaire, les échanges avec l'entourage n'y jouant qu'un rôle secondaire.",
+              "explanation": "Faux : cette réponse réduit le rôle des échanges. Pour le cours, les échanges avec autrui nourrissent la compréhension des états mentaux (mettre les états mentaux en mots, être confronté à d'autres points de vue, relier les indices aux états mentaux), et « la qualité des échanges importe autant que l'acquisition du langage elle-même »."
             },
             {
               "id": "c",
@@ -8235,7 +9039,7 @@
           "attenteId": "D24"
         }
       ],
-      "qcmRevision": "e09610423f220921"
+      "qcmRevision": "c08029412696cce6"
     },
     {
       "id": "DEV-C-P11",
@@ -8681,18 +9485,18 @@
           "choices": [
             {
               "id": "a",
-              "text": "Ce raccourci automatique mène souvent à une réponse fausse, et il faut donc l'éliminer peu à peu du raisonnement de l'enfant.",
-              "explanation": "L'heuristique est souvent efficace ; elle n'est simplement pas adaptée à toutes les situations. Le but n'est pas de l'éliminer, mais de savoir la bloquer quand elle ne convient pas : c'est la résistance cognitive, qui consiste à inhiber une stratégie automatique non pertinente."
+              "text": "Ce raccourci fait gagner du temps, mais il mène le plus souvent à l'erreur, et il faut l'éliminer du raisonnement de l'enfant.",
+              "explanation": "L'heuristique est rapide, mais elle n'est pas le plus souvent fausse : elle est « souvent efficace », seulement pas toujours adaptée. Le but n'est donc pas de l'éliminer, mais de savoir la bloquer quand elle ne convient pas : c'est la résistance cognitive, qui consiste à inhiber une stratégie automatique non pertinente."
             },
             {
               "id": "b",
-              "text": "Ce raccourci automatique et économique est souvent efficace, mais il concurrence le raisonnement pertinent quand il ne convient pas.",
+              "text": "Ce raccourci automatique et économique est souvent efficace, mais il concurrence le raisonnement pertinent de l'enfant quand il ne convient pas.",
               "explanation": "Une heuristique est une stratégie automatique, intuitive et économique : souvent efficace, mais pas toujours adaptée. Une stratégie rapide et automatique peut entrer en concurrence avec le raisonnement pertinent, ici la correspondance terme à terme, une stratégie logique, contrôlée et plus coûteuse cognitivement. Réussir demande alors de bloquer l'automatisme : c'est la résistance cognitive."
             },
             {
               "id": "c",
-              "text": "Ce raccourci est surtout utilisé par l'enfant qui ignore encore la stratégie logique, et la lui apprendre l'en détourne en général.",
-              "explanation": "Plusieurs stratégies peuvent coexister pour une même tâche : l'enfant peut connaître la stratégie logique et se laisser quand même prendre par l'heuristique. Réussir nécessite de résister à la stratégie automatique pour mobiliser le raisonnement pertinent ; connaître la bonne stratégie ne suffit pas."
+              "text": "Ce raccourci trompe l'enfant qui ne connaît pas encore la stratégie logique, mais il cesse d'intervenir dès que l'enfant la connaît.",
+              "explanation": "Plusieurs stratégies peuvent coexister pour une même tâche : l'enfant peut connaître la stratégie logique et se laisser quand même prendre par l'heuristique. C'est pourquoi réussir nécessite de résister à la stratégie automatique pour mobiliser le raisonnement pertinent : connaître la bonne stratégie ne fait pas disparaître l'automatisme."
             },
             {
               "id": "d",
@@ -8706,7 +9510,7 @@
           "attenteId": "D32"
         }
       ],
-      "qcmRevision": "5240aa9eea1135ed"
+      "qcmRevision": "cd5dd1b7616cc4c5"
     },
     {
       "id": "DEV-C-P187",
@@ -9061,6 +9865,65 @@
         }
       ],
       "qcmRevision": "7e032cfbe8d6be21"
+    },
+    {
+      "id": "DEV-C-P195",
+      "familyId": "DEV-C-P195",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_08",
+      "referenceId": "UF1_08",
+      "courseGroupKey": "08",
+      "hasWrittenExercise": false,
+      "title": "Cours 8 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque contenu, demandez-vous s'il s'agit d'un événement vécu, d'une connaissance générale ou d'un geste qu'on exécute.",
+        "Pour décider. Mémoire épisodique : mémoire des souvenirs d'événements personnellement vécus, associés à un contexte de lieu et de temps ; elle permet de revivre mentalement un événement passé. Mémoire sémantique : mémoire des connaissances générales sur le monde, indépendantes du contexte où on les a apprises et organisées en concepts et en connaissances. Mémoire procédurale : mémoire des habiletés et des savoir-faire, acquis progressivement par la pratique, dont l'exécution peut devenir automatisée."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "E2. La mémoire à long terme et ses systèmes ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_08.pdf, diapositives 17 à 20 et 27 (Essentiels) ; notes 2026-11-11_BP1-18DEV-1_NOTES_COURS_UF1_08.docx, p. 17 et 20"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de ce qu'un élève garde en mémoire de l'addition en colonnes, apprise en classe :\nAffirmation 1 : … savoir réciter dans l'ordre les étapes de cette technique relève de la mémoire procédurale, car ces étapes décrivent un savoir-faire.\nAffirmation 2 : … se souvenir de la leçon où il l'a découverte, un matin au tableau, relève de la mémoire sémantique, car c'est une connaissance apprise à l'école.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse. Réciter les étapes, c'est savoir expliquer comment faire, et le cours distingue savoir expliquer comment faire et savoir le faire. La mémoire procédurale, c'est le savoir-faire lui-même : l'addition exécutée, acquise par la pratique, qui peut devenir automatique. L'affirmation 2 est fausse elle aussi."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse. Le souvenir de cette leçon est un événement personnellement vécu, lié à un lieu et à un moment : il relève de la mémoire épisodique. La mémoire sémantique contient des connaissances générales, indépendantes du contexte où on les a apprises. L'affirmation 1 est fausse elle aussi."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : aucune n'est exacte. Réciter les étapes n'est pas exécuter l'addition, donc ce n'est pas de la mémoire procédurale ; et le souvenir daté et situé de la leçon est épisodique, pas sémantique."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Les deux affirmations sont fausses. Affirmation 1 : réciter les étapes, c'est savoir expliquer comment faire, ce que le cours distingue de savoir faire. La mémoire procédurale contient les habiletés et savoir-faire acquis par la pratique, dont l'exécution peut devenir automatique et qui s'expriment sans rappel conscient nécessaire ; réciter des étapes demande au contraire de se les rappeler. Affirmation 2 : se souvenir d'une leçon vécue, un matin, au tableau, c'est un souvenir d'événement personnellement vécu, associé à un contexte de lieu et de temps : il relève de la mémoire épisodique. Avoir appris quelque chose à l'école n'en fait pas une connaissance sémantique ; la sémantique contient des connaissances générales, indépendantes du contexte d'acquisition."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV-N195",
+          "attenteId": "D36"
+        }
+      ],
+      "qcmRevision": "ae361498664710c7"
     },
     {
       "id": "DEV-C-P191",
@@ -10713,7 +11576,7 @@
         },
         {
           "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
-          "location": "diapositives 17 et 26"
+          "location": "diapositives 17, 26 et 28"
         }
       ],
       "steps": [
@@ -10725,23 +11588,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "Lui donner une liste des étapes et guider sa stratégie, puis réduire peu à peu l'aide apportée.",
+              "text": "Lui fournir une liste des étapes et guider sa stratégie, puis réduire l'aide, car l'autonomie s'acquiert pas à pas.",
               "explanation": "Le cours propose de soutenir le contrôle exécutif en structurant l'activité (expliciter les étapes), en réduisant les exigences simultanées, en fournissant des supports externes comme des listes d'étapes, et en accompagnant progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée."
             },
             {
               "id": "b",
-              "text": "Le laisser chercher par lui-même comment s'organiser, pour qu'il apprenne à le faire.",
-              "explanation": "Le cours recommande d'accompagner progressivement l'autonomie : guider d'abord les stratégies, puis réduire l'aide, et non laisser l'élève seul dès le départ."
+              "text": "Lui laisser en permanence un repère visuel des étapes, car un appui qui fonctionne bien mérite d'être conservé tel quel.",
+              "explanation": "Faux : le support externe est une bonne idée, mais pas en permanence. Le cours recommande d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée. Un appui jamais retiré ne laisse pas l'élève apprendre à s'organiser seul."
             },
             {
               "id": "c",
-              "text": "Lui confier plusieurs petites consignes à gérer en même temps, pour entraîner sa capacité à se coordonner.",
-              "explanation": "C'est l'inverse de ce que propose le cours : réduire les exigences simultanées, c'est-à-dire limiter les informations et les actions à gérer en même temps."
+              "text": "Lui demander de mieux se concentrer sur sa tâche, car cette dispersion vient d'un manque d'effort de sa part.",
+              "explanation": "Faux : cette réponse fait de la dispersion une affaire de volonté. Pour le cours, la mobilisation des fonctions exécutives dépend des exigences des tâches, des capacités de l'enfant et du contexte, et ces capacités sont encore en développement. L'enseignant est actif : il s'agit de donner à l'élève les moyens de s'organiser, en adaptant les exigences et en accompagnant ses stratégies."
             },
             {
               "id": "d",
-              "text": "Lui laisser le temps de mûrir, ses capacités d'organisation devant encore se développer avec l'âge.",
-              "explanation": "Le développement des fonctions exécutives dépend de l'influence conjointe de la maturation cérébrale, des expériences et de l'environnement : l'enseignement peut donc le soutenir dès maintenant."
+              "text": "Attendre qu'il gagne en maturité, car ses capacités d'organisation dépendent avant tout du développement de son cerveau.",
+              "explanation": "Faux : le développement des fonctions exécutives dépend de l'influence conjointe de la maturation cérébrale, des expériences et de l'environnement, pas de la seule maturation. L'enseignement peut donc le soutenir dès maintenant, au lieu d'attendre."
             }
           ],
           "level": "essentiel",
@@ -10750,7 +11613,7 @@
           "attenteId": "D50"
         }
       ],
-      "qcmRevision": "61257db9d3028e31"
+      "qcmRevision": "2524ebc20969c5b1"
     },
     {
       "id": "DEV-C-P232",
@@ -10780,35 +11643,35 @@
         },
         {
           "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
-          "location": "diapositives 17, 18, 26, 28 et 31"
+          "location": "diapositives 15, 17, 18, 26, 28 et 31 ; notes 2026-12-02_BP1-18DEV-1_NOTES_COURS_UF1_11.docx, p. 15 et 28"
         }
       ],
       "steps": [
         {
           "id": "Q1",
-          "prompt": "À propos des fonctions exécutives dans les activités scolaires.\nAffirmation 1 : Dans une activité scolaire, les fonctions exécutives interviennent en général l'une après l'autre, chacune à son tour.\nAffirmation 2 : Pour soutenir ces fonctions, l'enseignant garde de préférence le même niveau d'aide tout au long de l'année.\nQuelle réponse est correcte ?",
+          "prompt": "À propos des fonctions exécutives dans les activités scolaires :\nAffirmation 1 : Quand un élève planifie ses révisions, c'est sa planification qui travaille, car chaque tâche scolaire ne fait appel qu'à une seule fonction exécutive.\nAffirmation 2 : Pour rendre un élève autonome dans son organisation, mieux vaut ne pas lui fournir de liste d'étapes, car c'est en les trouvant seul qu'il apprend.\nQuelle réponse est correcte ?",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
             {
               "id": "a",
               "text": "L'affirmation 1 seulement",
-              "explanation": "L'affirmation 1 est fausse : les fonctions exécutives sont souvent mobilisées conjointement, et une même tâche peut en mobiliser plusieurs à la fois. L'affirmation 2 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 1 est fausse. Le début est exact (c'est bien la planification qui est principalement mobilisée), mais la raison est fausse : planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour : c'est l'exemple même de fonctions exécutives qui interviennent conjointement. Une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives. L'affirmation 2 est fausse elle aussi."
             },
             {
               "id": "b",
               "text": "L'affirmation 2 seulement",
-              "explanation": "L'affirmation 2 est fausse : pour accompagner l'autonomie, le cours conseille de guider les stratégies, puis de réduire l'aide apportée. L'affirmation 1 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 2 est fausse. Le cours recommande de proposer des supports externes, comme des listes d'étapes, et d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée. L'affirmation 1 est fausse elle aussi."
             },
             {
               "id": "c",
               "text": "Les deux affirmations",
-              "explanation": "Aucune des deux n'est exacte : les fonctions exécutives sont souvent mobilisées ensemble, et l'aide se réduit progressivement à mesure que l'élève gagne en autonomie."
+              "explanation": "Faux : aucune des deux n'est exacte. Une même tâche, comme planifier ses révisions, mobilise plusieurs fonctions exécutives ; et l'autonomie s'accompagne avec des supports, puis une aide qui se réduit peu à peu, plutôt qu'en laissant l'élève seul d'emblée."
             },
             {
               "id": "d",
               "text": "Aucune des deux affirmations",
-              "explanation": "Les deux affirmations sont fausses. Affirmation 1 : les fonctions exécutives sont souvent mobilisées conjointement dans les activités scolaires, et une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives ; elles restent interdépendantes. On reconnaît la fonction principalement mobilisée, pas la seule. Affirmation 2 : le cours recommande d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée."
+              "explanation": "Les deux affirmations sont fausses. Affirmation 1 : le début est exact (la planification est la fonction principalement mobilisée), mais la raison est fausse, car les fonctions exécutives sont souvent mobilisées conjointement dans les activités scolaires ; planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour, et une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives. On reconnaît la fonction principalement mobilisée, pas la seule. Affirmation 2 : le cours recommande de proposer des supports externes, comme des listes d'étapes, et d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée."
             }
           ],
           "level": "essentiel",
@@ -10817,7 +11680,7 @@
           "attenteId": "D48"
         }
       ],
-      "qcmRevision": "aea191410c760e78"
+      "qcmRevision": "ffacd30ea4ef2be5"
     },
     {
       "id": "DEV-C-P233",
@@ -14131,5 +14994,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v06"
   },
-  "bankRevision": "c94da14f9c12fcc1"
+  "bankRevision": "aa48411f51e50fa8"
 }
