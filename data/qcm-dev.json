@@ -231,6 +231,11 @@
       "course": "UF1_01-02"
     },
     {
+      "id": "DEV-C-P280",
+      "title": "Approche comportementaliste : ce que la punition ne fait pas, et le renforcement concurrent",
+      "course": "UF1_01-02"
+    },
+    {
       "id": "DEV-A-F16",
       "title": "Gall, Galton et Binet",
       "course": "UF1_03-04"
@@ -441,6 +446,11 @@
       "course": "UF1_05"
     },
     {
+      "id": "DEV-C-P281",
+      "title": "Le besoin de relation : la carence affective et la recherche de sécurité",
+      "course": "UF1_05"
+    },
+    {
       "id": "DEV-B-F17",
       "title": "Théorie de l'esprit, cognition sociale et décentration",
       "course": "UF1_06"
@@ -526,6 +536,11 @@
       "course": "UF1_06"
     },
     {
+      "id": "DEV-C-P282",
+      "title": "Théorie de l'esprit : ce qui la fait progresser et ce qu'elle apporte à l'école",
+      "course": "UF1_06"
+    },
+    {
       "id": "DEV-C-P11",
       "title": "Soutenir le raisonnement : accompagner, pas seulement corriger",
       "course": "UF1_07"
@@ -578,6 +593,11 @@
     {
       "id": "DEV-C-P194",
       "title": "Résistance cognitive et conception dynamique du développement",
+      "course": "UF1_07"
+    },
+    {
+      "id": "DEV-C-P283",
+      "title": "L'opération mentale : une action faite en pensée et réversible, appliquée à des situations concrètes",
       "course": "UF1_07"
     },
     {
@@ -701,6 +721,11 @@
       "course": "UF1_10"
     },
     {
+      "id": "DEV-C-P284",
+      "title": "Le contrôle exécutif : régler son activité sur son but (orienter, réguler, adapter)",
+      "course": "UF1_10"
+    },
+    {
       "id": "DEV-C-P42",
       "title": "Trois idées transversales de l'UF1",
       "course": "UF1_11"
@@ -738,6 +763,11 @@
     {
       "id": "DEV-C-P233",
       "title": "Des processus interdépendants",
+      "course": "UF1_11"
+    },
+    {
+      "id": "DEV-C-P285",
+      "title": "Évaluer les fonctions exécutives : le principe des tâches et la lecture de leur résultat",
       "course": "UF1_11"
     },
     {
@@ -3402,6 +3432,64 @@
         }
       ],
       "qcmRevision": "c81e3a4639c14ad3"
+    },
+    {
+      "id": "DEV-C-P280",
+      "familyId": "DEV-C-P280",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce qu'une punition peut faire sur un comportement gênant, et ce qu'elle ne fait pas sur le comportement attendu ; puis ce qu'un renforcement fait au comportement qu'il suit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A8. L'approche comportementaliste ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 31 (image, PDF p. 27) ; notes du cours (repère « Page 31 »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de ce que l'approche comportementaliste dit de la punition et du renforcement :\nAffirmation 1 : Punir un comportement gênant aide aussi à faire progresser le comportement attendu, car l'élève apprend par la punition ce qu'il aurait dû faire à la place.\nAffirmation 2 : Renforcer une activité qui fait concurrence à un geste gênant aide à faire reculer ce geste, car un renforcement rend plus fréquent le comportement qu'il suit.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est fausse : selon les notes du cours (diapositive 31), la punition « peut réduire un comportement inapproprié mais n'augmente pas le comportement approprié » ; le tableau des conséquences le montre aussi (case +P : « decreased behavior », diapositive 31). L'affirmation 2 est exacte : c'est le renforcement concurrent."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : seule l'affirmation 2 est exacte. Le renforcement concurrent consiste à proposer une activité qui fait concurrence au geste à réduire (notes du cours, diapositive 31, exemple de l'atelier d'occupation) ; et un renforcement augmente le comportement qu'il suit (tableau des conséquences, diapositive 31). L'affirmation 1 est fausse : la punition peut réduire un comportement inapproprié, mais elle n'augmente pas le comportement approprié."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte, mais pas l'affirmation 1. Selon les notes du cours (diapositive 31), la punition peut réduire un comportement inapproprié, mais elle n'augmente pas le comportement approprié : elle fait reculer le comportement visé (case +P : « decreased behavior », diapositive 31), mais n'installe pas le comportement attendu."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est bien fausse, mais l'affirmation 2 est exacte. Renforcer une activité qui fait concurrence au geste à réduire est ce que le cours appelle le renforcement concurrent (notes du cours, diapositive 31)."
+            }
+          ],
+          "level": "approfondissement",
+          "sansChoix": false,
+          "notionId": "DEV-N280",
+          "attenteId": "D08"
+        }
+      ],
+      "qcmRevision": "efb9768bf49af549"
     },
     {
       "id": "DEV-A-F16",
@@ -7443,6 +7531,64 @@
       "qcmRevision": "e7983258b2136a11"
     },
     {
+      "id": "DEV-C-P281",
+      "familyId": "DEV-C-P281",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_B",
+      "course": "UF1_05",
+      "referenceId": "UF1_05",
+      "courseGroupKey": "05",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce qui manquait aux enfants dont le développement s'est dégradé, et vers quel substitut le petit singe se précipite quand il a peur."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "C1. Le besoin de relation : Spitz et Harlow ; support : 2026-10-14_BP1-18DEV_SUPPORT_COURS_UF1_05.pdf, diapositives 6 à 11 ; notes du cours (p. 10 à 12)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du besoin de relation, tel que le cours l'introduit à partir de recherches sur de jeunes enfants et sur de petits singes :\nAffirmation 1 : Des jeunes enfants bien soignés mais privés d'échanges émotionnels voient leur développement se dégrader, car une carence affective entraîne des troubles physiques et psychiques.\nAffirmation 2 : Un petit singe séparé de sa mère cherche refuge auprès du substitut qui le nourrit, car son attachement se forme autour de la satisfaction de la faim.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Juste : seule l'affirmation 1 est exacte. Dans la comparaison du cours, les conditions de soins, d'hygiène et d'alimentation sont identiques ; seuls manquent les échanges émotionnels, et le développement des enfants qui en sont privés se dégrade (diapositives 7 à 9). L'hospitalisme est l'ensemble des troubles physiques et psychiques dus à une carence affective (diapositive 10). L'affirmation 2 est fausse : le petit singe va rarement et brièvement vers la « mère » au biberon et se précipite vers celle en fourrure pour se sécuriser ; la recherche de sécurité prime la satisfaction du besoin de nourriture (diapositive 11)."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'inverse. L'affirmation 2 est fausse : selon la diapositive 11, le petit singe se précipite vers la « mère » en fourrure pour se sécuriser, et ses déplacements vers celle qui le nourrit sont rares et rapides ; la recherche de sécurité prime la nourriture. L'affirmation 1 est exacte (diapositives 7 à 10)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte, mais pas l'affirmation 2. Elle inverse la conclusion de l'expérience : ce qui attache le petit singe à un substitut, c'est la sécurité qu'il y trouve, non la nourriture (diapositive 11)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est bien fausse, mais l'affirmation 1 est exacte. À soins, hygiène et alimentation identiques, l'absence d'échanges émotionnels dégrade le développement (diapositives 7 à 9) ; l'hospitalisme réunit des troubles physiques et psychiques dus à une carence affective (diapositive 10)."
+            }
+          ],
+          "level": "approfondissement",
+          "sansChoix": false,
+          "notionId": "DEV-N281",
+          "attenteId": "D15"
+        }
+      ],
+      "qcmRevision": "1f232e9b6ab6bc90"
+    },
+    {
       "id": "DEV-B-F17",
       "familyId": "DEV-B-F17",
       "module": "BP1-18DEV",
@@ -9042,6 +9188,64 @@
       "qcmRevision": "c08029412696cce6"
     },
     {
+      "id": "DEV-C-P282",
+      "familyId": "DEV-C-P282",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_B",
+      "course": "UF1_06",
+      "referenceId": "UF1_06",
+      "courseGroupKey": "06",
+      "hasWrittenExercise": false,
+      "title": "Cours 6 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que le cours dit du poids du langage par rapport aux échanges avec autrui, et dans quelles situations de la classe il dit que la théorie de l'esprit intervient."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "C10. Les compétences associées et l'école ; support : 2026-10-14_BP1-18DEV_SUPPORT_COURS_UF1_06.pdf, diapositives 21 à 26 ; notes du cours (p. 8)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la théorie de l'esprit, de ce qui la fait progresser et de son rôle à l'école :\nAffirmation 1 : Elle progresse avec le langage de l'enfant, car le vocabulaire des états mentaux y compte davantage que la qualité de ses échanges avec autrui.\nAffirmation 2 : À l'école, elle aide l'élève à interagir avec ses pairs, car comprendre ce que l'enseignante attend de lui ne demande pas de se représenter ce qu'elle pense ni ce qu'elle veut.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse par sa raison. Le langage compte bien, mais « la qualité des échanges importe autant que l'acquisition du langage elle-même » (diapositive 22) ; la théorie de l'esprit se développe en interaction avec des compétences cognitives, langagières et socio-affectives, reliées entre elles (diapositives 21 et 25). L'affirmation 2 est fausse elle aussi."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse par sa raison. Elle aide bien à interagir avec les pairs, mais comprendre ce qu'une enseignante attend, c'est se représenter ce qu'elle pense ou veut : le cours range la compréhension des situations scolaires, attentes d'autrui et implicites sociaux compris, dans le rôle de la théorie de l'esprit à l'école (diapositive 23), qui consiste à inférer des états mentaux, intentions comprises (diapositives 25 et 26). L'affirmation 1 est fausse elle aussi."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : aucune des deux n'est exacte. La qualité des échanges compte autant que le langage (diapositive 22), et comprendre les attentes d'autrui dans les situations scolaires, c'est se représenter ce qu'il pense ou veut : cela fait partie du rôle de la théorie de l'esprit à l'école (diapositives 23 et 25)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Juste : les deux affirmations sont fausses par leur raison. Affirmation 1 : le langage compte, mais la qualité des échanges importe autant (diapositive 22), et la théorie de l'esprit se développe en interaction avec des compétences cognitives, langagières et socio-affectives (diapositives 21 et 25). Affirmation 2 : elle aide à interagir avec les pairs, et aussi à comprendre les situations scolaires, attentes d'autrui et implicites compris, car cela suppose de se représenter ce que pense l'autre (diapositives 23 et 25)."
+            }
+          ],
+          "level": "approfondissement",
+          "sansChoix": false,
+          "notionId": "DEV-N282",
+          "attenteId": "D27"
+        }
+      ],
+      "qcmRevision": "763db3b58f9aa242"
+    },
+    {
       "id": "DEV-C-P11",
       "familyId": "DEV-C-P11",
       "module": "BP1-18DEV",
@@ -9688,6 +9892,64 @@
         }
       ],
       "qcmRevision": "16530b3893b09de5"
+    },
+    {
+      "id": "DEV-C-P283",
+      "familyId": "DEV-C-P283",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_07",
+      "referenceId": "UF1_07",
+      "courseGroupKey": "07",
+      "hasWrittenExercise": false,
+      "title": "Cours 7 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous où se fait l'opération (sur les objets ou en pensée), à quoi elle s'applique entre 7 et 12 ans, et si les conservations sont acquises en même temps."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "D1. Inférence, raisonnement opératoire, opération mentale ; D3. Le stade des opérations concrètes ; support : 2026-11-11_BP1-18DEV_SUPPORT_COURS_UF1_07.pdf, diapositives 8, 9, 11 et 28 ; notes du cours (p. 7, 14, 15 et 16)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Entre le stade préopératoire et celui des opérations concrètes, l'enfant devient capable d'opérations mentales. Qu'est-ce qui caractérise une opération mentale ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une action faite en pensée et réversible, qui permet à l'enfant de raisonner sur des idées abstraites, comme des hypothèses formulées en mots.",
+              "explanation": "Faux : « en pensée et réversible » est juste, mais pas ce à quoi elle s'applique. Au stade des opérations concrètes, les opérations mentales sont « appliquées à des situations concrètes » (diapositive 28), et le raisonnement reste fortement lié à des situations concrètes (notes du cours, p. 16)."
+            },
+            {
+              "id": "b",
+              "text": "C'est une action faite sur les objets et réversible, qui permet à l'enfant de défaire avec ses mains une transformation pour la comprendre.",
+              "explanation": "Faux : c'est au stade préopératoire que « l'action reste nécessaire pour raisonner » (diapositive 8). L'opération mentale est au contraire une action intériorisée, qui se réalise mentalement (notes du cours, p. 7)."
+            },
+            {
+              "id": "c",
+              "text": "C'est une action faite en pensée et réversible, qui permet à l'enfant de comprendre qu'une quantité reste la même quand on modifie son aspect.",
+              "explanation": "Juste : selon les notes du cours (p. 7), l'opération mentale est une action intériorisée, réalisée mentalement, organisée et réversible : elle permet un retour en arrière. Avec la décentration et la réversibilité, l'enfant comprend que la boule et la boule aplatie de pâte à modeler sont la même quantité (notes, p. 14) : c'est la conservation, comprendre que certaines propriétés restent identiques malgré une transformation de l'apparence (diapositive 9 ; opérations concrètes, diapositive 28)."
+            },
+            {
+              "id": "d",
+              "text": "C'est une action faite en pensée et réversible, qui permet à l'enfant d'acquérir ensemble la conservation du nombre et celle de la matière.",
+              "explanation": "Faux : « en pensée et réversible » est juste, mais les différentes conservations ne sont pas acquises en même temps : c'est le décalage horizontal (diapositive 28) ; l'enfant n'arrive pas encore à généraliser un raisonnement acquis à d'autres contenus (notes du cours, p. 15)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N283",
+          "attenteId": "D28"
+        }
+      ],
+      "qcmRevision": "da48ff047f9b24aa"
     },
     {
       "id": "DEV-C-P188",
@@ -11230,6 +11492,64 @@
       "qcmRevision": "b41c7327a7283efe"
     },
     {
+      "id": "DEV-C-P284",
+      "familyId": "DEV-C-P284",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_10",
+      "referenceId": "UF1_10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que l'élève fait de son attention face aux données, ce qu'il fait quand sa méthode habituelle ne convient plus, et ce que le cours dit du développement et des limites de ces capacités."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "F1. Le contrôle exécutif ; support : 2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_10.pdf, diapositives 6, 7, 9, 27, 28 et 29 ; notes du cours (p. 6 et 7) ; support du cours 11, diapositives 6 et 17"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pendant un problème, un élève repère les données utiles sans se laisser distraire par les autres. Quand la méthode qu'il applique d'habitude ne marche pas, il en essaie une autre. Comment comprendre cette réussite ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle montre qu'il a automatisé sa méthode habituelle, et que cet automatisme l'aide à passer à une autre méthode quand la première échoue.",
+              "explanation": "Faux : renoncer à une méthode habituelle qui ne convient pas est justement ce que fait le contrôle, pas l'automatisme. Selon les notes du cours (p. 6 et 7), il faut pouvoir stopper une stratégie inadaptée et utiliser une autre manière de procéder ; les fonctions exécutives servent à résister à une réponse automatique lorsqu'elle n'est pas adaptée et à modifier sa manière de faire (cours 11, diapositive 6)."
+            },
+            {
+              "id": "b",
+              "text": "Elle montre que ses capacités de contrôle ont terminé leur développement, ce qui lui permet de trier les données et de changer de méthode.",
+              "explanation": "Faux : trier les données et changer de méthode relèvent bien du contrôle, mais ces capacités ne sont pas achevées chez un élève. Les capacités attentionnelles « se développent progressivement durant l'enfance » (diapositive 28), et le développement des fonctions exécutives est « précoce et prolongé : de la petite enfance à l'adolescence » (cours 11, diapositive 17)."
+            },
+            {
+              "id": "c",
+              "text": "Elle montre qu'il a une grande réserve d'attention, qui lui permet de traiter ensemble les données utiles et les autres, puis de garder ses méthodes en tête.",
+              "explanation": "Faux : l'attention sert d'abord à sélectionner les informations pertinentes parmi celles disponibles (diapositive 9), et les ressources attentionnelles sont limitées : toutes les informations ne peuvent pas être traitées simultanément avec la même efficacité (diapositive 29). L'élève de la scène, justement, laisse de côté les données inutiles."
+            },
+            {
+              "id": "d",
+              "text": "Elle montre qu'il règle son activité sur son but, ce qui lui permet d'orienter son traitement vers l'utile et d'ajuster sa méthode quand elle ne marche pas.",
+              "explanation": "Juste : c'est le contrôle exécutif, qui permet d'orienter le traitement vers les informations pertinentes, de réguler les réponses en cours et d'adapter l'activité lorsque les exigences changent (diapositives 7 et 27). Les notes du cours (p. 7) décrivent cet élève : ne pas se laisser distraire, et, si sa réponse habituelle ne convient pas, utiliser une autre manière de procéder ; il faut pouvoir mobiliser et ajuster ses ressources cognitives."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N284",
+          "attenteId": "D43"
+        }
+      ],
+      "qcmRevision": "0f7a34a4f4249b4b"
+    },
+    {
       "id": "DEV-C-P42",
       "familyId": "DEV-C-P42",
       "module": "BP1-18DEV",
@@ -11748,6 +12068,64 @@
         }
       ],
       "qcmRevision": "3c50d2b5beac9d12"
+    },
+    {
+      "id": "DEV-C-P285",
+      "familyId": "DEV-C-P285",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_C",
+      "course": "UF1_11",
+      "referenceId": "UF1_11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que chaque tâche demande à l'enfant de contrôler, puis ce dont son résultat peut dépendre en plus de la fonction visée."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "F7. Évaluer les fonctions exécutives ; support : 2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf, diapositives 17, 18, 20, 21, 24 et 31 ; notes du cours (p. 24 et 28)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que faut-il retenir du principe des tâches qui servent à évaluer les fonctions exécutives ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chaque tâche crée une difficulté de contrôle précise, et son résultat peut tenir à plusieurs fonctions, car une même tâche peut mobiliser d'autres fonctions et capacités.",
+              "explanation": "Juste : les fonctions exécutives sont évaluées à travers des tâches sollicitant le contrôle cognitif, par exemple résister à la tendance automatique à lire le mot ou changer de règle de classement (diapositives 18, 20 et 21) ; et « une même tâche peut mobiliser plusieurs FE et d'autres capacités cognitives » (diapositives 18 et 31)."
+            },
+            {
+              "id": "b",
+              "text": "Chaque tâche crée une difficulté de contrôle précise, et son résultat peut donner le niveau de la fonction visée, car chaque fonction exécutive se développe à part des autres.",
+              "explanation": "Faux : la première partie est juste, la raison contredit le cours. Les fonctions exécutives deviennent plus différenciées « tout en restant interdépendantes » (diapositive 17), et une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives (diapositives 18 et 31)."
+            },
+            {
+              "id": "c",
+              "text": "Chaque tâche crée une difficulté de contrôle précise, et son résultat peut faire le bilan des connaissances scolaires, car ces tâches reprennent des exercices de lecture.",
+              "explanation": "Faux : ces tâches sollicitent le contrôle cognitif, pas un savoir appris (diapositive 18). Dans la tâche des couleurs, savoir lire est justement ce qui gêne : il faut résister à la tendance automatique à lire le mot (diapositive 20)."
+            },
+            {
+              "id": "d",
+              "text": "Chaque tâche crée une difficulté de contrôle précise, et son résultat peut expliquer la réussite scolaire, car les fonctions exécutives remplacent les connaissances de l'élève.",
+              "explanation": "Faux : la première partie est juste, la raison contredit le cours. Selon les notes (p. 24), les fonctions exécutives contribuent à l'apprentissage, mais « elles ne se substituent pas aux compétences et connaissances des élèves » ; elles « ne suffisent pas à expliquer toutes les réussites/échecs » (p. 28) ; elles interviennent en interaction avec les connaissances et les autres capacités cognitives (diapositive 24)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV-N285",
+          "attenteId": "D49"
+        }
+      ],
+      "qcmRevision": "0720a5619a5aac4a"
     },
     {
       "id": "DEV-C-P101",
@@ -14994,5 +15372,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v06"
   },
-  "bankRevision": "2cb540db05f3eefd"
+  "bankRevision": "304bf5b4ceb67107"
 }
