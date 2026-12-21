@@ -81,56 +81,6 @@
   },
   "families": [
     {
-      "id": "DEV-A-F01",
-      "title": "Ontogenèse et phylogenèse",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F02",
-      "title": "Développement, apprentissage et maturation",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F03",
-      "title": "Diversité génétique et variation",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F04",
-      "title": "Myélinisation",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F05",
-      "title": "Plasticité et environnement de la myélinisation",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F06",
-      "title": "Décalage développemental",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F07",
-      "title": "Habituation et sensibilisation",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F09",
-      "title": "Homéostasie, allostasie et charge allostatique",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F10",
-      "title": "Épigénétique",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F11",
-      "title": "Co-régulation",
-      "course": "UF1_01-02"
-    },
-    {
       "id": "DEV-A-F12",
       "title": "Béhaviorisme et conditionnement opérant",
       "course": "UF1_01-02"
@@ -138,11 +88,6 @@
     {
       "id": "DEV-A-F14",
       "title": "Limite de la punition et renforcement concurrent",
-      "course": "UF1_01-02"
-    },
-    {
-      "id": "DEV-A-F15",
-      "title": "Approche écosystémique de Bronfenbrenner",
       "course": "UF1_01-02"
     },
     {
@@ -236,6 +181,76 @@
       "course": "UF1_01-02"
     },
     {
+      "id": "DEV-C-P236",
+      "title": "Maturation et apprentissage dans deux changements d'une même élève",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P237",
+      "title": "Ce que fait la myéline et quelles cellules la produisent",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P238",
+      "title": "L'ordre des progrès moteurs du jeune enfant et la myélinisation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P239",
+      "title": "Le décalage de maturation entre système limbique et cortex préfrontal",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P240",
+      "title": "Ce qui se passe dans l'habituation et dans la sensibilisation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P241",
+      "title": "Le rôle adaptatif de l'habituation et de la sensibilisation en classe",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P242",
+      "title": "Homéostasie et allostasie dans deux réactions d'une élève",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P243",
+      "title": "Le rôle de l'adulte : conditions de base et co-régulation",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P244",
+      "title": "L'épigénétique et les traces du stress des expériences adverses",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P245",
+      "title": "Reconnaître un élément de l'exosystème",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P246",
+      "title": "Le macrosystème et le chronosystème dans le modèle de Bronfenbrenner",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P250",
+      "title": "Situer des éléments de la vie d'un élève dans les systèmes de Bronfenbrenner",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P251",
+      "title": "La loi de récapitulation de Haeckel et ce que le cours en retient",
+      "course": "UF1_01-02"
+    },
+    {
+      "id": "DEV-C-P252",
+      "title": "Reconnaître le mésosystème",
+      "course": "UF1_01-02"
+    },
+    {
       "id": "DEV-A-F16",
       "title": "Gall, Galton et Binet",
       "course": "UF1_03-04"
@@ -256,11 +271,6 @@
       "course": "UF1_03-04"
     },
     {
-      "id": "DEV-A-F28",
-      "title": "Égalité simple, équité par compensation et équité par accessibilité",
-      "course": "UF1_03-04"
-    },
-    {
       "id": "DEV-A-F29",
       "title": "DSM-5 et modèle biopsychosocial",
       "course": "UF1_03-04"
@@ -278,6 +288,21 @@
     {
       "id": "DEV-C-P274",
       "title": "L'équité complète l'égalité ; l'accessibilité agit dès la préparation",
+      "course": "UF1_03-04"
+    },
+    {
+      "id": "DEV-C-P247",
+      "title": "Reconnaître une équité par compensation dans une activité de classe",
+      "course": "UF1_03-04"
+    },
+    {
+      "id": "DEV-C-P248",
+      "title": "Ce qui distingue l'équité par accessibilité de l'équité par compensation",
+      "course": "UF1_03-04"
+    },
+    {
+      "id": "DEV-C-P249",
+      "title": "Reconnaître une égalité simple qui laisse un élève désavantagé",
       "course": "UF1_03-04"
     },
     {
@@ -1022,1051 +1047,6 @@
   },
   "exercises": [
     {
-      "id": "DEV-A-F01",
-      "familyId": "DEV-A-F01",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Pensez à l'échelle de la transformation : la vie d'un individu ou l'histoire d'une espèce.",
-        "Pour décider. Ontogenèse : Développement d'un individu de la conception à la maturité. Phylogenèse : Évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu. En 1866, Haeckel a proposé la loi biogénétique fondamentale, ou loi de récapitulation (le développement de l'individu reproduirait l'histoire évolutive de son espèce), une idée rejetée. Le développement, la maturation et l'apprentissage sont d'autres notions."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "1 Distinguer les transformations de l'individu et leurs mécanismes ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q3",
-          "prompt": "Une chercheuse décrit les transformations d'une même personne, de l'embryon à l'enfant, puis à l'adulte. Quelle notion cette description met-elle en jeu ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'ontogenèse",
-              "explanation": "L'ontogenèse est le développement d'un individu, de l'œuf fécondé à l'état adulte. La description suit une seule personne tout au long de sa vie."
-            },
-            {
-              "id": "b",
-              "text": "La loi de récapitulation",
-              "explanation": "Cette loi de Haeckel, rejetée aujourd'hui, prétendait que l'individu reproduit l'histoire de son espèce. La description ne dit rien de tel."
-            },
-            {
-              "id": "c",
-              "text": "L'apprentissage",
-              "explanation": "L'apprentissage ne décrit qu'une part des changements, ceux qui viennent de l'interaction avec le milieu. La description porte sur tout le parcours."
-            },
-            {
-              "id": "d",
-              "text": "La phylogenèse",
-              "explanation": "La phylogenèse porte sur la filiation des espèces. La description ne quitte pas une seule personne."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N01",
-          "attenteId": "D02",
-          "compatibleRevisions": [
-            "770cc65dcd4f3547",
-            "db55ac625cbfb4ac"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "À propos de l'ontogenèse, de la phylogenèse et de la loi de Haeckel :\nAffirmation 1 : La loi de récapitulation de Haeckel est considérée comme fausse aujourd'hui.\nAffirmation 2 : L'ontogenèse est l'évolution des espèces vivantes sur plusieurs générations.\nQuelle réponse est correcte ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'affirmation 2 seulement",
-              "explanation": "Faux : c'est l'inverse. L'affirmation 2 confond ontogenèse et phylogenèse : l'évolution des espèces vivantes est la phylogenèse. Et l'affirmation 1 est exacte : la loi de Haeckel est fausse aujourd'hui."
-            },
-            {
-              "id": "b",
-              "text": "Les deux affirmations",
-              "explanation": "Faux : l'affirmation 1 est exacte, mais l'affirmation 2 est fausse. L'évolution des espèces vivantes, c'est la phylogenèse, et non l'ontogenèse (développement d'un individu)."
-            },
-            {
-              "id": "c",
-              "text": "L'affirmation 1 seulement",
-              "explanation": "L'affirmation 1 est exacte : la loi biogénétique fondamentale de Haeckel (1866), ou loi de récapitulation, est fausse aujourd'hui, selon les notes du cours. L'affirmation 2 est fausse : l'évolution des espèces vivantes, c'est la phylogenèse. L'ontogenèse est le développement d'un individu, de la conception à la maturité."
-            },
-            {
-              "id": "d",
-              "text": "Aucune des deux affirmations",
-              "explanation": "Faux : l'affirmation 1 est exacte. Les notes du cours demandent de savoir que la loi de récapitulation de Haeckel est fausse aujourd'hui. L'affirmation 2 est fausse, mais cela ne rend pas la première fausse."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": false,
-          "notionId": "N02",
-          "attenteId": "D02",
-          "compatibleRevisions": [
-            "db55ac625cbfb4ac"
-          ]
-        }
-      ],
-      "qcmRevision": "98c734ca33e17643"
-    },
-    {
-      "id": "DEV-A-F02",
-      "familyId": "DEV-A-F02",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Chaque notion répond à une question : ce qui se transforme (développement), ce qui s'acquiert par l'interaction avec le milieu (apprentissage), ce qui évolue de l'intérieur (maturation).",
-        "Pour décider. Développement : Ensemble des processus de transformation qui touchent les organismes vivants, les institutions humaines (société, culture, économie) ou leurs propriétés ; c'est un processus continu, pas une suite d'étapes vers un plein épanouissement. Apprentissage : Changement du comportement (activités motrices ou mentales) qui résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme ; il se distingue des changements dus à la maturation. Maturation : Processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique se met en place ; il implique toujours, voire uniquement, une évolution interne qui suit un programme de développement propre à l'espèce. La puberté en est un exemple. Un apprentissage élémentaire dépend directement d'un stimulus ; un apprentissage complexe fait intervenir des représentations symboliques."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "1 Distinguer les transformations de l'individu et leurs mécanismes ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q3",
-          "prompt": "Un enfant devient capable d'écrire son prénom après de nombreux essais guidés par un adulte. De quel mécanisme ce changement relève-t-il surtout ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "D'un décalage développemental",
-              "explanation": "Le décalage développemental compare le rythme de maturation de deux régions du cerveau. Il ne décrit pas l'acquisition d'une capacité par essais."
-            },
-            {
-              "id": "b",
-              "text": "D'un apprentissage",
-              "explanation": "L'apprentissage est une modification des capacités qui résulte d'une interaction avec le milieu : ici, des essais guidés par un adulte."
-            },
-            {
-              "id": "c",
-              "text": "D'une myélinisation",
-              "explanation": "La myélinisation est un processus de maturation du système nerveux. Elle soutient les possibilités de l'enfant sans expliquer ce qu'il apprend à faire."
-            },
-            {
-              "id": "d",
-              "text": "D'une maturation",
-              "explanation": "Selon le cours, la maturation est une évolution interne. Écrire son prénom suppose des essais et un guidage, pas seulement l'avancée de l'organisme."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N03",
-          "attenteId": "D01",
-          "compatibleRevisions": [
-            "fbd39816c83e0551",
-            "9d5c420f9196a56e",
-            "42bb6bf5c56f5283"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "À la puberté, le corps d'un adolescent se transforme sans entraînement particulier. De quel mécanisme ce changement relève-t-il surtout ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "D'une habituation",
-              "explanation": "L'habituation désigne une diminution de réponse à un stimulus répété. La transformation pubertaire décrite ici illustre une maturation, pas cette modification de réponse."
-            },
-            {
-              "id": "b",
-              "text": "D'une charge allostatique",
-              "explanation": "La charge allostatique est le coût cumulé d'adaptations trop intenses. Elle n'est pas en jeu dans cette transformation attendue."
-            },
-            {
-              "id": "c",
-              "text": "D'un apprentissage",
-              "explanation": "L'apprentissage dépend d'une interaction avec le milieu. Ici, aucun entraînement ne produit le changement."
-            },
-            {
-              "id": "d",
-              "text": "D'une maturation",
-              "explanation": "La puberté est l'exemple donné par le cours d'une maturation, une étape programmée : le changement provient du programme de l'organisme, selon une évolution interne caractéristique de l'espèce."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N03",
-          "attenteId": "D01",
-          "compatibleRevisions": [
-            "fbd39816c83e0551",
-            "9d5c420f9196a56e",
-            "42bb6bf5c56f5283"
-          ]
-        }
-      ],
-      "qcmRevision": "8f2fc79c525d3e90"
-    },
-    {
-      "id": "DEV-A-F03",
-      "familyId": "DEV-A-F03",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "La reproduction ne copie pas à l'identique : elle s'accompagne de beaucoup d'erreurs génétiques, qui produisent de la variation. L'environnement compte aussi.",
-        "Pour décider : la diversité génétique est la variabilité des gènes au sein d'un même groupe d'organismes vivants ; elle crée des variantes, probablement une « stratégie » utile dans l'évolution ; un caryotype présente les chromosomes d'un individu, regroupés par paires, et on peut examiner leur nombre. L'existence d'un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "2 Comprendre les bases biologiques du développement ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q3",
-          "prompt": "Un enfant présente un risque génétique. Que peut-on dire de son environnement ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Lui seul compte : les gènes ne comptent plus.",
-              "explanation": "Les notes ne retirent pas le rôle des facteurs génétiques : elles les articulent aux conditions de vie."
-            },
-            {
-              "id": "b",
-              "text": "Il n'y change rien : seule la maturation compte.",
-              "explanation": "Ici, la maturation est une évolution interne, mais le cours souligne que le développement relie aussi l'organisme à ses milieux de vie."
-            },
-            {
-              "id": "c",
-              "text": "Ses effets restent possibles et peuvent se travailler.",
-              "explanation": "L'existence d'un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler. Le développement articule facteurs biologiques et conditions de vie."
-            },
-            {
-              "id": "d",
-              "text": "Il n'y change rien : les gènes fixent tout.",
-              "explanation": "C'est un déterminisme proche de celui de Galton (cours 03-04). Le cours dit au contraire que l'environnement compte."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N53",
-          "attenteId": "D03",
-          "compatibleRevisions": [
-            "3085deab507227bd",
-            "905e786acc24aa67"
-          ]
-        }
-      ],
-      "qcmRevision": "ea447df1bb47cf05"
-    },
-    {
-      "id": "DEV-A-F04",
-      "familyId": "DEV-A-F04",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "La myélinisation concerne la communication nerveuse : une gaine autour des axones, des cellules qui la produisent, et deux directions de progression dans le corps.",
-        "Pour décider. Myélinisation : Formation d'une gaine de graisse, la myéline, autour des axones des neurones ; elle isole le signal et accélère fortement sa conduction ; elle commence avant la naissance, se poursuit jusqu'au début de l'âge adulte et progresse de la tête vers le bas, puis du centre vers les extrémités. La première direction est dite céphalo-caudale, la seconde proximo-distale. La gaine réduit aussi le coût énergétique de la transmission. Dans le système nerveux central (cerveau et moelle épinière), les oligodendrocytes produisent la myéline ; dans les nerfs périphériques, les cellules de Schwann. La plasticité réorganise connexions et réseaux ; l'habituation diminue la libération de neurotransmetteurs."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "2 Comprendre les bases biologiques du développement ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q3",
-          "prompt": "Quelles cellules produisent la myéline dans le cerveau et la moelle épinière ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les oligodendrocytes",
-              "explanation": "Dans le système nerveux central, constitué du cerveau et de la moelle épinière, ce sont des cellules appelées oligodendrocytes qui produisent la myéline."
-            },
-            {
-              "id": "b",
-              "text": "Les neurones",
-              "explanation": "Le neurone porte l'axone, que la myéline enveloppe, mais il ne produit pas la gaine."
-            },
-            {
-              "id": "c",
-              "text": "Les cellules de Schwann",
-              "explanation": "Elles produisent la myéline dans les nerfs périphériques, pas dans le système nerveux central."
-            },
-            {
-              "id": "d",
-              "text": "Les axones",
-              "explanation": "Les axones sont entourés par la myéline, ils ne la fabriquent pas."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N08",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "24d4d3d25c0a682c"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "Un nourrisson contrôle sa tête avant son tronc et ses jambes. Quelle progression de la myélinisation cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La progression céphalo-caudale",
-              "explanation": "Céphalo-caudale veut dire de la tête vers le bas du corps. Le contrôle de la tête précède ainsi celui des parties plus basses du corps."
-            },
-            {
-              "id": "b",
-              "text": "Le décalage développemental",
-              "explanation": "Il compare le rythme de maturation de deux régions du cerveau ; ce n'est pas une direction de progression dans le corps."
-            },
-            {
-              "id": "c",
-              "text": "La progression proximo-distale",
-              "explanation": "Proximo-distale veut dire du centre du corps vers les extrémités : le contrôle des régions proches du tronc précède la maîtrise des doigts. Le cas décrit un ordre tête-bas du corps."
-            },
-            {
-              "id": "d",
-              "text": "La plasticité cérébrale",
-              "explanation": "Elle désigne la réorganisation des connexions du cerveau, pas l'ordre dans lequel le contrôle du corps s'installe."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N09",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "3ab54ec6315e3c6d",
-            "125ab4f42d822ee9",
-            "24d4d3d25c0a682c"
-          ]
-        },
-        {
-          "id": "Q5",
-          "prompt": "Un enfant maîtrise les mouvements du bras et du tronc avant la dextérité de ses doigts. Quelle progression de la myélinisation cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La plasticité cérébrale",
-              "explanation": "Elle désigne la réorganisation des connexions du cerveau, pas la direction dans laquelle le contrôle moteur progresse."
-            },
-            {
-              "id": "b",
-              "text": "Le décalage développemental",
-              "explanation": "Il concerne deux régions du cerveau qui mûrissent à des rythmes différents, pas la progression dans le corps."
-            },
-            {
-              "id": "c",
-              "text": "La progression céphalo-caudale",
-              "explanation": "Céphalo-caudale veut dire de la tête vers le bas du corps. Le cas compare le tronc et les doigts, pas la tête et les jambes."
-            },
-            {
-              "id": "d",
-              "text": "La progression proximo-distale",
-              "explanation": "Proximo-distale veut dire du centre du corps vers les extrémités. Le contrôle des régions proches du tronc précède la maîtrise fine des extrémités."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N09",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "3ab54ec6315e3c6d",
-            "125ab4f42d822ee9",
-            "24d4d3d25c0a682c"
-          ]
-        }
-      ],
-      "qcmRevision": "ccdf84420a655819"
-    },
-    {
-      "id": "DEV-A-F05",
-      "familyId": "DEV-A-F05",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Pensez à la plasticité du cerveau : la myélinisation reste sensible à l'expérience.",
-        "Pour décider : selon le cours, la myélinisation semble rester sensible à l'expérience et à l'apprentissage tout au long du développement ; c'est un exemple de plasticité. Plasticité (hors cours : OQLF, 2018) : Capacité du cerveau de créer, de défaire ou de réorganiser des réseaux de neurones afin de compenser une blessure ou une maladie, ou de s'adapter à une situation. Des influences positives favorisent la myélinisation ; des influences négatives peuvent entraîner des anomalies de la myélinisation."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "2 Comprendre les bases biologiques du développement ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que la plasticité cérébrale ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La régulation continue de l'expression des gènes par des processus moléculaires.",
-              "explanation": "C'est l'épigénétique (McEwen), qui agit sur l'usage des gènes, pas sur l'organisation des connexions."
-            },
-            {
-              "id": "b",
-              "text": "Le maintien des constantes internes à un niveau stable malgré le milieu.",
-              "explanation": "C'est l'homéostasie : température, pH sanguin ou glycémie restent à un niveau stable."
-            },
-            {
-              "id": "c",
-              "text": "La capacité de réorganiser des réseaux de neurones pour compenser une blessure ou s'adapter.",
-              "explanation": "Plasticité (hors cours : OQLF, 2018) : Capacité du cerveau de créer, de défaire ou de réorganiser des réseaux de neurones afin de compenser une blessure ou une maladie, ou de s'adapter à une situation. La myélinisation semble rester sensible à l'expérience : c'en est un exemple."
-            },
-            {
-              "id": "d",
-              "text": "La diminution d'une réponse face à un stimulus répété et inoffensif.",
-              "explanation": "C'est l'habituation, un apprentissage élémentaire qui concerne une réponse à un stimulus."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N10",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "8ba3d86306951906"
-          ]
-        },
-        {
-          "id": "Q2",
-          "prompt": "Quel facteur de l'environnement favorise la myélinisation ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La musique.",
-              "explanation": "Selon la figure de Forbes et Gallo, la méditation, la musique et l'enrichissement de l'environnement favorisent la myélinisation."
-            },
-            {
-              "id": "b",
-              "text": "L'isolement social.",
-              "explanation": "C'est une influence négative : il peut entraîner des anomalies de la myélinisation."
-            },
-            {
-              "id": "c",
-              "text": "Une mauvaise alimentation.",
-              "explanation": "C'est une influence négative : elle peut entraîner des anomalies de la myélinisation."
-            },
-            {
-              "id": "d",
-              "text": "Une naissance prématurée.",
-              "explanation": "C'est une influence négative : elle peut entraîner des anomalies de la myélinisation."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N11",
-          "attenteId": "D04"
-        }
-      ],
-      "qcmRevision": "2ae666e4af179d4e"
-    },
-    {
-      "id": "DEV-A-F06",
-      "familyId": "DEV-A-F06",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "À l'adolescence, deux régions du cerveau ne mûrissent pas au même rythme.",
-        "Pour décider : le décalage développemental, ou mismatch développemental, désigne la différence de rythme de maturation entre régions cérébrales : à l'adolescence, le système limbique est mûr dès la puberté, alors que la maturation du cortex préfrontal se poursuit jusque vers 25-30 ans. Le cortex préfrontal soutient les fonctions exécutives : la régulation, la planification et le contrôle du comportement."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "2 Comprendre les bases biologiques du développement ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q2",
-          "prompt": "Que soutient le cortex préfrontal ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La régulation, la planification et le contrôle du comportement.",
-              "explanation": "Le cortex préfrontal soutient la régulation, la planification et le contrôle du comportement. Il mûrit jusque vers 25-30 ans, bien après le système limbique : c'est le décalage de maturation de l'adolescence."
-            },
-            {
-              "id": "b",
-              "text": "Les émotions, déjà mûres dès la puberté.",
-              "explanation": "C'est le système limbique : il gère les émotions et il est mûr dès la puberté. Le cortex préfrontal, lui, mûrit bien plus tard."
-            },
-            {
-              "id": "c",
-              "text": "La formation d'une gaine de myéline autour des axones.",
-              "explanation": "C'est la myélinisation, un processus biologique qui isole le signal nerveux. Elle explique la vitesse de conduction, pas ce que soutient une région du cerveau."
-            },
-            {
-              "id": "d",
-              "text": "La réorganisation des connexions sous l'effet des expériences.",
-              "explanation": "C'est la plasticité cérébrale : la capacité de réorganiser des réseaux de neurones. Ce n'est pas une fonction propre au cortex préfrontal."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N13",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "666c35d1ca209222"
-          ]
-        },
-        {
-          "id": "Q3",
-          "prompt": "À l'adolescence, quelle région du cerveau est mûre la première ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le système limbique",
-              "explanation": "À l'adolescence, le système limbique est mûr dès la puberté, alors que le cortex préfrontal, qui soutient la régulation, la planification et le contrôle du comportement, mûrit jusque vers 25-30 ans : c'est le décalage développemental. D'où un adolescent qui réagit vite à ses émotions mais planifie encore mal."
-            },
-            {
-              "id": "b",
-              "text": "Le cortex préfrontal",
-              "explanation": "C'est l'ordre inverse : le cortex préfrontal est la région qui mûrit le plus tard, jusque vers 25-30 ans."
-            },
-            {
-              "id": "c",
-              "text": "Les deux en même temps",
-              "explanation": "Le décalage développemental désigne justement une différence de rythme de maturation entre ces deux régions."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N12",
-          "attenteId": "D04",
-          "compatibleRevisions": [
-            "228d0bf032ff5e6e",
-            "666c35d1ca209222"
-          ]
-        }
-      ],
-      "qcmRevision": "d2cfe029fc3f1e90"
-    },
-    {
-      "id": "DEV-A-F07",
-      "familyId": "DEV-A-F07",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Dans les deux cas, la réponse à un stimulus change avec l'expérience : elle diminue ou elle augmente.",
-        "Pour décider. Habituation : Apprentissage élémentaire : diminution progressive, voire disparition, d'une réponse face à un stimulus répété ou constant, neutre et inoffensif ; elle est très spécifique à ce stimulus. Sensibilisation : Apprentissage élémentaire : augmentation ou amplification de la réponse face à un stimulus, souvent intense ou menaçant ; elle se généralise à d'autres stimuli neutres. Dans l'habituation, la libération de neurotransmetteurs diminue (dépression synaptique à court ou à long terme) ; dans la sensibilisation, elle augmente (facilitation synaptique)."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "2 Comprendre les bases biologiques du développement ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce que la sensibilisation ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Une diminution progressive de la réponse face à un stimulus répété ou constant.",
-              "explanation": "C'est l'habituation : la réponse diminue au lieu d'augmenter. La sensibilisation, elle, amplifie la réponse à un stimulus intense ou menaçant."
-            },
-            {
-              "id": "b",
-              "text": "Le coût cumulé pour l'organisme d'adaptations trop intenses ou prolongées.",
-              "explanation": "Cela décrit la charge allostatique, qui désigne l'usure liée à des adaptations répétées, pas une réponse amplifiée à un stimulus."
-            },
-            {
-              "id": "c",
-              "text": "Une amplification de la réponse à un stimulus intense ou menaçant.",
-              "explanation": "Après un bruit violent, l'organisme peut rester en alerte et réagir fortement à d'autres bruits plus faibles : c'est un apprentissage élémentaire où la réponse augmente."
-            },
-            {
-              "id": "d",
-              "text": "Le soutien apporté à l'enfant pour l'aider à redescendre après le stress.",
-              "explanation": "C'est la co-régulation, une aide de l'adulte, et non un apprentissage élémentaire de l'enfant."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "f3eafdef17e715d0",
-            "fd79a5cc66205eb8"
-          ]
-        },
-        {
-          "id": "Q3",
-          "prompt": "Un enfant cesse peu à peu de réagir au tic-tac régulier d'une horloge. De quel mécanisme s'agit-il ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le conditionnement opérant",
-              "explanation": "Il suppose des conséquences qui suivent un comportement. Aucune conséquence n'est décrite ici."
-            },
-            {
-              "id": "b",
-              "text": "La maturation",
-              "explanation": "La maturation est une évolution interne de l'organisme. Le changement observé vient de la répétition d'un stimulus."
-            },
-            {
-              "id": "c",
-              "text": "La sensibilisation",
-              "explanation": "La sensibilisation amplifie la réponse. Ici, l'enfant réagit de moins en moins."
-            },
-            {
-              "id": "d",
-              "text": "L'habituation",
-              "explanation": "L'habituation est la diminution progressive d'une réponse face à un stimulus répété ou constant. Le tic-tac d'une horloge est l'exemple du cours. Rappel : l'habituation fait diminuer la réponse à un stimulus répété ; la sensibilisation l'amplifie."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "f3eafdef17e715d0",
-            "fd79a5cc66205eb8"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "Entre l'habituation et la sensibilisation, laquelle s'étend à d'autres stimuli ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'habituation",
-              "explanation": "L'habituation reste très spécifique au stimulus répété : un bruit différent peut de nouveau faire réagir."
-            },
-            {
-              "id": "b",
-              "text": "La sensibilisation",
-              "explanation": "La sensibilisation se généralise à d'autres stimuli neutres : après un violent coup de tonnerre, un enfant peut sursauter aussi au bruit d'une chaise. L'habituation, elle, reste spécifique au stimulus répété."
-            },
-            {
-              "id": "c",
-              "text": "Les deux",
-              "explanation": "Seule la sensibilisation se généralise ; l'habituation reste spécifique au stimulus répété."
-            },
-            {
-              "id": "d",
-              "text": "Aucune des deux",
-              "explanation": "La sensibilisation se généralise à d'autres stimuli neutres ; seule l'habituation reste spécifique."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "fd79a5cc66205eb8"
-          ]
-        },
-        {
-          "id": "Q6",
-          "prompt": "Laquelle de ces caractéristiques est propre à l'habituation ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Une usure cumulée de systèmes sollicités trop intensément ou trop longtemps.",
-              "explanation": "On reconnaît ici la charge allostatique, le coût cumulé d'adaptations trop intenses ou prolongées."
-            },
-            {
-              "id": "b",
-              "text": "Une libération de neurotransmetteurs qui diminue à la synapse.",
-              "explanation": "C'est le mécanisme synaptique de l'habituation, la dépression synaptique : la libération de neurotransmetteurs baisse et la réponse diminue. Dans la sensibilisation, la facilitation synaptique l'augmente et renforce la transmission."
-            },
-            {
-              "id": "c",
-              "text": "Une adaptation qui peut intervenir par anticipation.",
-              "explanation": "C'est une propriété de l'allostasie : le cœur s'accélère avant même la peur."
-            },
-            {
-              "id": "d",
-              "text": "Un stimulus intense, nocif, douloureux ou surprenant.",
-              "explanation": "C'est la nature du stimulus qui déclenche la sensibilisation, comme un choc électrique."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": false,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "f3eafdef17e715d0",
-            "fd79a5cc66205eb8"
-          ]
-        },
-        {
-          "id": "Q7",
-          "prompt": "Depuis une chute douloureuse sur le trottoir, un enfant réagit vivement à tous les bruits de la rue, même faibles. Quel mécanisme cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'habituation",
-              "explanation": "L'habituation fait diminuer la réponse à un stimulus répété et inoffensif. Ici, la réponse augmente."
-            },
-            {
-              "id": "b",
-              "text": "La maturation",
-              "explanation": "La maturation est une évolution interne de l'organisme. La réaction fait suite ici à un événement précis."
-            },
-            {
-              "id": "c",
-              "text": "La sensibilisation",
-              "explanation": "Après un stimulus intense ou menaçant, la réponse s'amplifie et peut s'étendre à d'autres stimuli, même neutres : c'est la sensibilisation."
-            },
-            {
-              "id": "d",
-              "text": "Le conditionnement opérant",
-              "explanation": "Il relie un comportement à ses conséquences. Aucune conséquence n'est décrite."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N14",
-          "attenteId": "D05",
-          "compatibleRevisions": [
-            "f3eafdef17e715d0",
-            "fd79a5cc66205eb8"
-          ]
-        }
-      ],
-      "qcmRevision": "b0a3383ad57d7aa3"
-    },
-    {
-      "id": "DEV-A-F09",
-      "familyId": "DEV-A-F09",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Trois idées différentes : garder l'équilibre, s'adapter au changement, subir le coût d'adaptations répétées.",
-        "Pour décider. Homéostasie : Capacité d'un système (cellule, organisme) à maintenir ses constantes internes (température, pH du sang, glycémie) à un niveau stable et optimal pour sa survie, malgré les variations de l'environnement ; retour à la normale. Allostasie : Processus par lequel l’organisme atteint la stabilité (ou homéostasie) par le changement, en modifiant ses paramètres physiologiques ou comportementaux pour répondre de manière adaptative à des situations de stress. Elle peut aussi intervenir par anticipation. Charge allostatique : Usure, coût métabolique cumulé pour l'organisme, lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "3 Comprendre les effets du stress et le rôle protecteur des relations ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce que l'allostasie ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La diminution progressive d'une réponse face à un stimulus répété ou constant.",
-              "explanation": "C'est l'habituation, un apprentissage élémentaire qui concerne une réponse à un stimulus."
-            },
-            {
-              "id": "b",
-              "text": "La capacité de maintenir ses constantes internes à un niveau stable malgré les variations du milieu.",
-              "explanation": "L'homéostasie est le maintien des constantes internes à un niveau stable malgré les variations de l'environnement. La définition demandée ici met au premier plan l'adaptation au changement, face au stress : l'allostasie."
-            },
-            {
-              "id": "c",
-              "text": "Le processus par lequel l'organisme atteint la stabilité par le changement, en s'adaptant à des situations de stress.",
-              "explanation": "L'adaptation de l'allostasie peut être physiologique ou comportementale, et elle peut intervenir par anticipation. Là où l'homéostasie maintient un équilibre constant, elle s'adapte au changement face au stress."
-            },
-            {
-              "id": "d",
-              "text": "Le coût cumulé pour l'organisme d'adaptations devenues trop intenses ou trop prolongées.",
-              "explanation": "Cela décrit la charge allostatique : le prix à payer d'une allostasie sollicitée trop souvent."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N16",
-          "attenteId": "D06",
-          "compatibleRevisions": [
-            "9b9804e4ee6fa7c3",
-            "2e22f6d5c833e52c"
-          ]
-        },
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce que l'homéostasie ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La capacité de maintenir ses constantes internes stables malgré les variations du milieu.",
-              "explanation": "Homéostasie : capacité d'un système (cellule, organisme) à maintenir ses constantes internes (température, pH du sang, glycémie) à un niveau stable et optimal pour sa survie, malgré les variations de l'environnement ; retour à la normale. Exemple : l'enfant a faim, mange, et retrouve la satiété."
-            },
-            {
-              "id": "b",
-              "text": "L'atteinte de la stabilité par le changement, pour s'adapter au stress.",
-              "explanation": "C'est l'allostasie : l'organisme modifie son fonctionnement pour s'adapter au stress, parfois par anticipation."
-            },
-            {
-              "id": "c",
-              "text": "L'usure de l'organisme quand l'adaptation au stress est trop intense ou trop longue.",
-              "explanation": "C'est la charge allostatique : le coût cumulé quand les mécanismes d'adaptation au stress sont trop sollicités."
-            },
-            {
-              "id": "d",
-              "text": "La régulation continue de l'expression des gènes par des processus moléculaires.",
-              "explanation": "C'est l'épigénétique (McEwen) : elle concerne l'usage de l'information des gènes, pas l'équilibre des constantes internes."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N16",
-          "attenteId": "D06",
-          "compatibleRevisions": [
-            "2e22f6d5c833e52c"
-          ]
-        },
-        {
-          "id": "Q9",
-          "prompt": "Quel mécanisme d'adaptation peut agir par anticipation ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'allostasie",
-              "explanation": "L'allostasie atteint la stabilité par le changement et peut intervenir par anticipation : le cœur d'un enfant s'accélère à l'écoute d'une sirène, avant même la peur."
-            },
-            {
-              "id": "b",
-              "text": "L'homéostasie",
-              "explanation": "L'homéostasie maintient les constantes internes à un niveau stable et les ramène à la normale ; le cours ne lui attribue pas d'anticipation."
-            },
-            {
-              "id": "c",
-              "text": "La charge allostatique",
-              "explanation": "La charge allostatique est le coût cumulé d'adaptations trop intenses ou trop longues, pas une réponse d'anticipation."
-            },
-            {
-              "id": "d",
-              "text": "L'habituation",
-              "explanation": "L'habituation est la diminution d'une réponse face à un stimulus répété et inoffensif."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N16",
-          "attenteId": "D06",
-          "compatibleRevisions": [
-            "2e22f6d5c833e52c"
-          ]
-        }
-      ],
-      "qcmRevision": "a1275a703b728acc"
-    },
-    {
-      "id": "DEV-A-F10",
-      "familyId": "DEV-A-F10",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Le stress vécu pendant l'enfance peut laisser des effets biologiques durables, notamment sur la manière dont les gènes sont utilisés.",
-        "Pour décider. Épigénétique : Régulation continue de l'activité (l'expression) des gènes par des processus moléculaires, par exemple des modifications post-traductionnelles des histones et la méthylation de l'ADN. Diversité génétique : Variabilité des gènes au sein d'un même groupe d'organismes vivants. La plasticité réorganise les connexions du cerveau ; la charge allostatique est un coût cumulé."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "3 Comprendre les effets du stress et le rôle protecteur des relations ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que l'épigénétique (McEwen) ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La réorganisation des connexions et des réseaux de neurones du cerveau.",
-              "explanation": "C'est la plasticité cérébrale, qui porte sur les connexions, et non sur l'usage de l'information des gènes."
-            },
-            {
-              "id": "b",
-              "text": "Le coût cumulé pour l'organisme d'adaptations devenues trop intenses ou trop prolongées.",
-              "explanation": "On reconnaît ici la charge allostatique : le stress qui la produit peut aussi avoir des effets épigénétiques, mais elle n'est pas l'épigénétique."
-            },
-            {
-              "id": "c",
-              "text": "La régulation continue de l'expression des gènes par des processus moléculaires.",
-              "explanation": "L'expression d'un gène correspond à la manière dont son information est utilisée par les cellules. Le cours évoque ici les effets épigénétiques du stress lié aux EAP."
-            },
-            {
-              "id": "d",
-              "text": "La variabilité des gènes au sein d'un même groupe d'organismes vivants.",
-              "explanation": "C'est la diversité génétique. Les erreurs génétiques de la reproduction y apportent de la variation, et cette diversité est probablement une « stratégie » utile dans l'évolution."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N17",
-          "attenteId": "D07"
-        }
-      ],
-      "qcmRevision": "0efdbea4e2885534"
-    },
-    {
-      "id": "DEV-A-F11",
-      "familyId": "DEV-A-F11",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "L'adulte soutient l'enfant pour qu'il retrouve le calme après le stress ; l'affiche du cours présente cinq familles de stratégies.",
-        "Pour décider. Co-régulation : Fait d'aider l'enfant à redescendre après le stress, pour éviter que l'adaptation ne devienne une usure (charge allostatique). Cinq familles : montrer une régulation calme (respiration, voix posée, posture, présence) ; accompagner la respiration et l'attention aux sensations présentes ; proposer un soutien sensoriel et corporel (mouvement) ; rendre l'environnement plus prévisible (espace calme, moins de stimulations) ; ajuster la communication verbale et non verbale."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "3 Comprendre les effets du stress et le rôle protecteur des relations ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que la co-régulation ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'usure de l'organisme quand l'adaptation au stress est trop intense ou trop longue.",
-              "explanation": "C'est la charge allostatique, que la co-régulation cherche justement à réduire."
-            },
-            {
-              "id": "b",
-              "text": "Le fait d'aider l'enfant à redescendre après le stress.",
-              "explanation": "L'adulte aide l'enfant à sortir d'un état de mobilisation prolongée. La relation et l'environnement aident alors à réduire la charge allostatique."
-            },
-            {
-              "id": "c",
-              "text": "Le fait pour l'enfant de retrouver seul son calme après le stress.",
-              "explanation": "C'est l'autorégulation (cours UF1 05) : l'enfant se régule seul, avec ses propres stratégies. Dans la co-régulation, l'adulte l'accompagne."
-            },
-            {
-              "id": "d",
-              "text": "L'amplification de la réponse à un stimulus intense ou menaçant.",
-              "explanation": "C'est la sensibilisation, une réponse de l'enfant, alors que la co-régulation est un soutien apporté par l'adulte."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N18",
-          "attenteId": "D07",
-          "compatibleRevisions": [
-            "aab6121003b99706"
-          ]
-        }
-      ],
-      "qcmRevision": "fa66889f3f40f22b"
-    },
-    {
       "id": "DEV-A-F12",
       "familyId": "DEV-A-F12",
       "module": "BP1-18DEV",
@@ -2223,217 +1203,6 @@
         }
       ],
       "qcmRevision": "f26b7a40c095575c"
-    },
-    {
-      "id": "DEV-A-F15",
-      "familyId": "DEV-A-F15",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_01-02",
-      "referenceId": "UF1_01-02",
-      "courseGroupKey": "01-02",
-      "hasWrittenExercise": false,
-      "title": "Cours 1–2 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Le modèle de Bronfenbrenner situe l'enfant au centre de milieux reliés entre eux, qui évoluent avec le temps.",
-        "Pour décider : le microsystème désigne les activités, les rôles sociaux et les relations interpersonnelles que l'enfant vit en face à face dans un milieu donné (famille, école, pairs) ; le mésosystème, les relations entre deux milieux ou plus (un système d'au moins deux microsystèmes) ; l'exosystème, les liens entre milieux dont l'un au moins ne contient pas l'enfant, mais où des événements influencent indirectement son milieu immédiat ; le macrosystème, les attitudes et idéologies de la culture ; le chronosystème, la dimension du temps. Restituer une difficulté dans une anamnèse, c'est la replacer dans l'histoire de la situation."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_01-02.docx",
-          "location": "5 Situer l'enfant dans ses milieux et dans son histoire ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q7",
-          "prompt": "Un enfant joue chaque soir au ballon avec deux voisins sur l'aire de jeux du quartier. De quel niveau du modèle écosystémique de Bronfenbrenner relève cette situation ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Du microsystème",
-              "explanation": "L'aire de jeux du voisinage est un milieu dans lequel l'enfant vit des activités et des relations en face à face : c'est un microsystème. Rappel : chez Bronfenbrenner, le microsystème est le premier niveau, celui des milieux vécus directement par l'enfant."
-            },
-            {
-              "id": "b",
-              "text": "Du macrosystème",
-              "explanation": "Le macrosystème désigne les attitudes de la culture. Le cas décrit des relations concrètes entre enfants."
-            },
-            {
-              "id": "c",
-              "text": "Du mésosystème",
-              "explanation": "Le mésosystème relie deux milieux ou plus. Le cas décrit un seul milieu."
-            },
-            {
-              "id": "d",
-              "text": "De l'exosystème",
-              "explanation": "L'exosystème concerne un milieu où l'enfant n'est pas présent. Il joue ici lui-même."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "efdc26b32e79ea1d",
-            "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1",
-            "2b8f83037a46d894"
-          ]
-        },
-        {
-          "id": "Q10",
-          "prompt": "Une enseignante invite les parents d'un élève à un échange sur son travail en classe. Quel niveau du modèle écosystémique de Bronfenbrenner cet échange met-il en jeu ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le macrosystème",
-              "explanation": "Le macrosystème regroupe les attitudes et les idéologies de la culture, non un échange entre deux milieux précis."
-            },
-            {
-              "id": "b",
-              "text": "Le microsystème",
-              "explanation": "Le microsystème est un milieu vécu en face à face, la famille ou l'école prise séparément."
-            },
-            {
-              "id": "c",
-              "text": "Le mésosystème",
-              "explanation": "Le mésosystème désigne les relations entre deux milieux ou plus, ici la famille et l'école, où l'enfant est présent."
-            },
-            {
-              "id": "d",
-              "text": "L'exosystème",
-              "explanation": "L'exosystème relie des milieux dont l'un ne contient pas l'enfant. Ici, l'enfant est présent dans la famille comme à l'école."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "efdc26b32e79ea1d",
-            "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1",
-            "2b8f83037a46d894"
-          ]
-        },
-        {
-          "id": "Q12",
-          "prompt": "Le passage de la maternelle à l'école primaire modifie les milieux et les relations d'un enfant. Quel niveau du modèle écosystémique de Bronfenbrenner cette lecture met-elle en avant ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le microsystème",
-              "explanation": "Le microsystème décrit un milieu vécu en face à face, sans en suivre l'évolution."
-            },
-            {
-              "id": "b",
-              "text": "L'exosystème",
-              "explanation": "L'exosystème relie des milieux dont l'un ne contient pas l'enfant. Ici, l'enfant change lui-même de milieu."
-            },
-            {
-              "id": "c",
-              "text": "Le macrosystème",
-              "explanation": "Le macrosystème désigne les attitudes et les idéologies de la culture, non un changement de milieu."
-            },
-            {
-              "id": "d",
-              "text": "Le chronosystème",
-              "explanation": "Le chronosystème est la dimension temporelle : l'enfant, les milieux et leurs relations se transforment au fil du temps."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "efdc26b32e79ea1d",
-            "d18b5e353f55fb10",
-            "acfc33f31fe7b9b1",
-            "2b8f83037a46d894"
-          ]
-        },
-        {
-          "id": "Q13",
-          "prompt": "Qu'est-ce que l'exosystème, dans le modèle de Bronfenbrenner ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les milieux que l'enfant fréquente lui-même : famille, école, pairs.",
-              "explanation": "Ce sont des microsystèmes : sur la figure, famille, école, pairs, garderie, services de santé, groupe religieux, aire de jeux du quartier."
-            },
-            {
-              "id": "b",
-              "text": "Les relations entre la famille et l'école.",
-              "explanation": "C'est un exemple de mésosystème : les relations entre les microsystèmes, par exemple entre la famille et l'école."
-            },
-            {
-              "id": "c",
-              "text": "Le temps, représenté par la flèche « t ».",
-              "explanation": "C'est le chronosystème : le temps, représenté par la flèche « t » de la figure."
-            },
-            {
-              "id": "d",
-              "text": "La famille élargie, les voisins, les médias, les services sociaux.",
-              "explanation": "L'exosystème regroupe, sur la figure : la famille élargie, les amis de la famille, les voisins, les médias, les services sociaux et les services juridiques."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "2b8f83037a46d894"
-          ]
-        },
-        {
-          "id": "Q14",
-          "prompt": "Qu'est-ce que le macrosystème, dans le modèle de Bronfenbrenner ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les attitudes et les idéologies de la culture.",
-              "explanation": "Le macrosystème désigne les attitudes et les idéologies de la culture (figure du cours)."
-            },
-            {
-              "id": "b",
-              "text": "Les amis de la famille et les services juridiques.",
-              "explanation": "Sur la figure, ce sont des exemples d'exosystème. Le macrosystème est plus large : les attitudes et les idéologies de la culture."
-            },
-            {
-              "id": "c",
-              "text": "Les relations entre les milieux que l'enfant fréquente.",
-              "explanation": "C'est le mésosystème : les relations entre deux microsystèmes ou plus, par exemple entre la famille et l'école."
-            },
-            {
-              "id": "d",
-              "text": "La dimension du temps, indiquée par la flèche « t ».",
-              "explanation": "C'est le chronosystème : le temps, indiqué par la flèche « t » de la figure."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N24",
-          "attenteId": "D09",
-          "compatibleRevisions": [
-            "2b8f83037a46d894"
-          ]
-        }
-      ],
-      "qcmRevision": "d7829d2b783673b7"
     },
     {
       "id": "DEV-C-P260",
@@ -3492,6 +2261,827 @@
       "qcmRevision": "efb9768bf49af549"
     },
     {
+      "id": "DEV-C-P236",
+      "familyId": "DEV-C-P236",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous d'où vient chaque changement : d'un programme interne propre à l'espèce, ou d'une interaction de l'élève avec son milieu.",
+        "Pour décider. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique (du corps ou de l'esprit) se met en place. Elle implique toujours, voire uniquement, une évolution interne de l'organisme, qui suit un programme de développement propre à l'espèce. Apprentissage : L'apprentissage est un changement du comportement (activités motrices ou mentales : ce qu'on fait ou ce qu'on pense) qui résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme, c'est-à-dire lui donne de nouvelles possibilités. Il se distingue des changements dus à la maturation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A1. Développement, apprentissage, maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 12 (définitions de Bronckart et de Prévost et Richelle) ; notes du cours (p. 10 : « maturation, par exemple la puberté »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Léa, 12 ans, entre dans la puberté. Pendant la même période, après de nombreux essais guidés par son enseignante, elle a appris à tracer seule des cercles avec un compas. Quelle interprétation de ces deux changements est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux changements relèvent de l'apprentissage, car ils se produisent pendant l'année scolaire, au contact de l'école.",
+              "explanation": "Faux : ce qui distingue maturation et apprentissage n'est pas le moment ni le lieu, mais l'origine du changement. La maturation suit un programme interne propre à l'espèce (Prévost et Richelle, diapositive 12) ; les notes du cours donnent justement la puberté comme exemple de maturation."
+            },
+            {
+              "id": "b",
+              "text": "La puberté relève de la maturation, car elle suit un programme interne, et le compas aussi, car l'entraînement révèle une capacité déjà programmée.",
+              "explanation": "Faux : l'usage du compas vient des essais guidés, donc d'une interaction avec le milieu. Or l'apprentissage, selon la définition du cours (diapositive 12), résulte de cette interaction et accroît le répertoire de l'organisme : il lui donne de nouvelles possibilités, il ne se borne pas à révéler un programme."
+            },
+            {
+              "id": "c",
+              "text": "La puberté relève de la maturation, car elle suit un programme interne, alors que le tracé au compas relève de l'apprentissage, car il vient d'échanges avec son milieu.",
+              "explanation": "Juste : la maturation implique une évolution interne qui suit un programme de développement propre à l'espèce, et les notes du cours donnent la puberté comme exemple. L'apprentissage, lui, résulte d'une interaction avec le milieu et accroît le répertoire de l'organisme (diapositive 12) : c'est le cas du compas, appris par des essais guidés."
+            },
+            {
+              "id": "d",
+              "text": "La puberté relève de la maturation, car l'école ne l'enseigne pas, alors que le compas relève de l'apprentissage, car l'école l'enseigne.",
+              "explanation": "Faux : les deux notions sont bien attribuées, mais pas la raison. Ce qui les distingue n'est pas que l'école enseigne ou non le changement, mais son origine : un programme interne propre à l'espèce, ou une interaction avec le milieu, à l'école ou ailleurs (diapositive 12)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N236",
+          "attenteId": "D01"
+        }
+      ],
+      "qcmRevision": "989e479c9b88f15f"
+    },
+    {
+      "id": "DEV-C-P237",
+      "familyId": "DEV-C-P237",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que la diapositive sur la myélinisation dit de sa fonction principale, et quelles cellules produisent la myéline.",
+        "Pour décider. Myélinisation : La myélinisation est le processus biologique de formation d'une gaine lipidique, une gaine de graisse (la myéline), autour des axones des neurones, qui isole le signal électrique."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A4. La myélinisation, un exemple de maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 15"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de la myéline :\nAffirmation 1 : La myéline accélère la conduction de l'influx nerveux, mais au prix d'une dépense d'énergie plus grande pour le cerveau.\nAffirmation 2 : La myéline est produite par les oligodendrocytes dans le système nerveux central et par les cellules de Schwann dans le système nerveux périphérique.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : c'est l'affirmation 1 qui est fausse. Selon la diapositive 15, la fonction principale de la myéline est d'augmenter la vitesse de conduction (jusqu'à 100 fois plus rapide) et d'économiser de l'énergie : elle n'en coûte pas davantage. L'affirmation 2 est exacte."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Juste : l'affirmation 2 reprend la diapositive 15 : la myéline est produite par les oligodendrocytes dans le système nerveux central et par les cellules de Schwann dans le système périphérique. L'affirmation 1 est fausse : la myéline rend la conduction jusqu'à 100 fois plus rapide et permet une économie d'énergie métabolique."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est fausse. La diapositive 15 associe la myéline à une économie d'énergie métabolique, pas à une dépense plus grande. Seule l'affirmation 2 est exacte."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est exacte : la diapositive 15 attribue la production de la myéline aux oligodendrocytes (système nerveux central) et aux cellules de Schwann (système périphérique). Seule l'affirmation 1 est fausse."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N237",
+          "attenteId": "D04"
+        }
+      ],
+      "qcmRevision": "06cb813ca79e46bc"
+    },
+    {
+      "id": "DEV-C-P238",
+      "familyId": "DEV-C-P238",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous dans quelle direction progresse la myélinisation, et de quoi dépend le geste fin des doigts.",
+        "Pour décider. Myélinisation : La myélinisation est le processus biologique de formation d'une gaine lipidique, une gaine de graisse (la myéline), autour des axones des neurones, qui isole le signal électrique."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A4. La myélinisation, un exemple de maturation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 15 ; notes du cours (p. 15 : « Les bébés tiennent d'abord le coup et la tête, puis coudes épaules et tout à la fin les jambes. La dextérité et les fonctions motrices fines dépendent totalement de cela. Dépend de beaucoup de facteur environnemental. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une mère raconte à l'enseignante que son enfant a tenu sa tête bien avant de se tenir assis, et qu'il a bougé ses bras bien avant de saisir de petits objets entre le pouce et l'index. Quelle interprétation de cet ordre est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Cet ordre suit la myélinisation, céphalo-caudale puis proximo-distale, mais le geste fin des doigts relève de l'entraînement de la main, et non de la myélinisation.",
+              "explanation": "Faux : les deux directions sont bien nommées, mais les notes du cours précisent que la dextérité et les fonctions motrices fines dépendent entièrement de la myélinisation. Le geste fin des doigts n'en est pas détaché."
+            },
+            {
+              "id": "b",
+              "text": "Cet ordre suit la myélinisation, céphalo-caudale puis proximo-distale, de la tête vers le bas et du centre vers les extrémités : le geste fin vient plus tard.",
+              "explanation": "Juste : la myélinisation procède d'abord dans la direction céphalo-caudale, puis proximo-distale (diapositive 15). Les notes du cours l'illustrent : le bébé tient d'abord sa tête, puis les épaules et les coudes, et la dextérité, la motricité fine, en dépend."
+            },
+            {
+              "id": "c",
+              "text": "Cet ordre suit la myélinisation, céphalo-caudale puis proximo-distale, dont le rythme dépend de l'âge de l'enfant plutôt que de ce qu'il vit.",
+              "explanation": "Faux : la direction est juste, mais pas ce qui règle le processus. Selon la diapositive 15, la myélinisation semble rester sensible à l'expérience et à l'apprentissage tout au long du développement, « contrairement à une vision statique » ; les notes ajoutent qu'elle dépend de beaucoup de facteurs environnementaux."
+            },
+            {
+              "id": "d",
+              "text": "Cet ordre vient de ce que l'enfant a d'abord exercé sa tête et ses bras, ce qui a préparé ensuite le geste fin des doigts.",
+              "explanation": "Faux : le cours présente la myélinisation comme un exemple de maturation (diapositive 15), dont la direction est céphalo-caudale puis proximo-distale. L'ordre des progrès ne vient pas de ce que l'enfant a exercé en premier."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N238",
+          "attenteId": "D04"
+        }
+      ],
+      "qcmRevision": "1076f36488a34458"
+    },
+    {
+      "id": "DEV-C-P239",
+      "familyId": "DEV-C-P239",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous quelle région du cerveau mûrit tôt, laquelle mûrit tard, et ce que porte le cortex préfrontal.",
+        "Pour décider. Maturation : La maturation est le processus par lequel un organisme atteint la maturité, ou par lequel une fonction biologique ou psychologique (du corps ou de l'esprit) se met en place. Elle implique toujours, voire uniquement, une évolution interne de l'organisme, qui suit un programme de développement propre à l'espèce."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A4. La myélinisation, un exemple de maturation (le décalage de l'adolescence) ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 15 et 16 (d'après Giedd, 2015) ; notes du cours (p. 15 : régulation, planification, contrôle du comportement ; p. 16 : « Système limbique est mur dès la puberté et maturation région pré frontal jusqu'à 25/30ans. Mismatch développemental »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante remarque que plusieurs élèves de 14 ans réagissent très vivement à la remarque d'un camarade, puis peinent à planifier la suite de leur travail de groupe. Quelle interprétation est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ces réactions reflètent un décalage : le système limbique a mûri avec la puberté, tandis que le cortex préfrontal, siège de la régulation, mûrit jusque vers 25 à 30 ans.",
+              "explanation": "Juste : selon les notes du cours, le système limbique est mûr dès la puberté, alors que la région préfrontale mûrit jusque vers 25 à 30 ans : c'est le décalage (« mismatch ») de l'adolescence (diapositive 16). Le cortex préfrontal porte la régulation, la planification et le contrôle du comportement."
+            },
+            {
+              "id": "b",
+              "text": "Ces réactions signalent un développement anormal : à cet âge, le système limbique et le cortex préfrontal devraient avoir achevé leur maturation ensemble.",
+              "explanation": "Faux : les deux régions ne mûrissent pas au même rythme. La diapositive 16 présente ce décalage comme propre à l'adolescence, et la diapositive 15 dit que la maturation (la myélinisation) se poursuit de manière hétérogène jusqu'au début de l'âge adulte."
+            },
+            {
+              "id": "c",
+              "text": "Ces réactions s'expliquent par un retard du système limbique : il mûrit après le cortex préfrontal, qui régule déjà bien le comportement à cet âge.",
+              "explanation": "Faux : l'ordre est inverse. Le système limbique est mûr dès la puberté, et c'est le cortex préfrontal qui mûrit plus tard, jusque vers 25 à 30 ans (notes du cours ; diapositive 16)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N239",
+          "attenteId": "D04"
+        }
+      ],
+      "qcmRevision": "95851038eb0bad3c"
+    },
+    {
+      "id": "DEV-C-P240",
+      "familyId": "DEV-C-P240",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que le tableau du cours dit du mécanisme de chacune, et quel type de stimulus la déclenche.",
+        "Pour décider. Habituation : L'habituation est une forme d'apprentissage élémentaire qui se traduit par la diminution progressive d'une réponse face à un stimulus répété ou constant : on réagit de moins en moins à quelque chose qui se répète ou qui dure. Sensibilisation : La sensibilisation est une forme d'apprentissage élémentaire qui augmente ou amplifie la réponse face à un stimulus, souvent intense ou menaçant : on réagit plus fort à quelque chose, souvent quelque chose de fort ou de menaçant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A5. Habituation et sensibilisation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 18 et 19 (tableau : effet, stimulus, mécanisme, généralisation, rôle adaptatif)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelle affirmation décrit correctement ce qui se passe dans l'habituation et dans la sensibilisation ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans l'habituation, les organes des sens captent de moins en moins le stimulus répété, alors que dans la sensibilisation, ils le captent de mieux en mieux.",
+              "explanation": "Faux : le cours situe le changement dans la transmission entre neurones, pas dans les organes des sens : dépression synaptique dans l'habituation, facilitation synaptique dans la sensibilisation (diapositive 19)."
+            },
+            {
+              "id": "b",
+              "text": "Dans l'habituation, l'élève apprend à ignorer le stimulus, alors que dans la sensibilisation, sa réaction suit un programme interne de maturation.",
+              "explanation": "Faux : la diapositive 18 définit l'habituation et la sensibilisation comme deux formes d'apprentissage élémentaire. La sensibilisation n'est pas une maturation : elle vient de l'expérience d'un stimulus."
+            },
+            {
+              "id": "c",
+              "text": "Dans l'habituation, la réponse baisse face à un stimulus intense qu'on cesse de craindre, alors que dans la sensibilisation, elle augmente face à un stimulus neutre et régulier.",
+              "explanation": "Faux : le tableau de la diapositive 19 associe l'habituation à un stimulus neutre, inoffensif et régulier (le tic-tac d'une horloge), et la sensibilisation à un stimulus intense, nocif ou surprenant (un bruit violent)."
+            },
+            {
+              "id": "d",
+              "text": "Dans l'habituation, la transmission entre neurones s'affaiblit par une moindre libération de neurotransmetteurs, alors que dans la sensibilisation, elle se renforce par une libération accrue.",
+              "explanation": "Juste : le tableau de la diapositive 19 décrit l'habituation par une dépression synaptique (baisse de la libération de neurotransmetteurs) et la sensibilisation par une facilitation synaptique (augmentation de cette libération)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N240",
+          "attenteId": "D05"
+        }
+      ],
+      "qcmRevision": "33d7d4204429c25e"
+    },
+    {
+      "id": "DEV-C-P241",
+      "familyId": "DEV-C-P241",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous à quoi sert chacun de ces deux apprentissages, selon la dernière ligne du tableau du cours.",
+        "Pour décider. Habituation : L'habituation est une forme d'apprentissage élémentaire qui se traduit par la diminution progressive d'une réponse face à un stimulus répété ou constant : on réagit de moins en moins à quelque chose qui se répète ou qui dure. Sensibilisation : La sensibilisation est une forme d'apprentissage élémentaire qui augmente ou amplifie la réponse face à un stimulus, souvent intense ou menaçant : on réagit plus fort à quelque chose, souvent quelque chose de fort ou de menaçant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A5. Habituation et sensibilisation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 19 (ligne « Rôle adaptatif »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos de l'habituation et de la sensibilisation en classe :\nAffirmation 1 : Qu'un bruit de fond régulier finisse par ne plus distraire les élèves leur est utile, car cela économise de l'énergie et élimine des distractions inutiles.\nAffirmation 2 : La réaction amplifiée d'un élève après une forte frayeur a une utilité, car elle lui permet d'économiser son énergie face aux bruits suivants.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Juste : l'affirmation 1 reprend le rôle adaptatif de l'habituation : économie d'énergie et élimination des distractions inutiles (diapositive 19). L'affirmation 2 est fausse par sa raison : la sensibilisation sert la survie et la protection en mettant l'organisme en alerte face au danger ; l'économie d'énergie est le rôle que le tableau donne à l'habituation."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : c'est l'affirmation 2 qui est fausse par sa raison. Selon la diapositive 19, la sensibilisation sert la survie et la protection, en plaçant l'organisme en état d'alerte face au danger, et non l'économie d'énergie. L'affirmation 1 est exacte."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : l'affirmation 2 est fausse par sa raison : économiser de l'énergie est le rôle de l'habituation ; la sensibilisation sert la survie et la protection (diapositive 19)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : l'affirmation 1 est exacte : l'habituation a pour rôle l'économie d'énergie et l'élimination des distractions inutiles (diapositive 19). Seule l'affirmation 2 est fausse."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N241",
+          "attenteId": "D05"
+        }
+      ],
+      "qcmRevision": "7019cd7b8ef59106"
+    },
+    {
+      "id": "DEV-C-P242",
+      "familyId": "DEV-C-P242",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous laquelle des deux réactions ramène l'organisme à un état d'équilibre, et laquelle le modifie à l'avance face à un stress.",
+        "Pour décider. Homéostasie : L'homéostasie est la capacité d'un système (cellule, organisme) à maintenir ses constantes physiologiques internes, ses réglages internes (température, pH sanguin, glycémie, c'est-à-dire le sucre dans le sang), à un niveau stable et optimal pour sa survie, malgré les fluctuations de l'environnement, ce qui change autour de lui. Allostasie : L'allostasie est le processus par lequel l'organisme atteint la stabilité (ou homéostasie) par le changement : face à des situations de stress, il modifie ses paramètres physiologiques ou comportementaux (ses réglages internes ou son comportement) pour répondre de manière adaptative. Par exemple, l'enfant entend une sirène : son cœur s'accélère et il se met en alerte. Charge allostatique : La charge allostatique est l'usure, le coût métabolique cumulé pour l'organisme (ce que cela lui coûte), lorsque les mécanismes d'adaptation au stress sont sollicités de manière trop intense ou trop prolongée : l'effort du corps pour s'adapter finit par l'user, et cette usure s'accumule."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A6. Le stress : homéostasie, allostasie, charge allostatique ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 23 et 25 (tableau : ce que c'est, exemple chez l'enfant, rôle de l'adulte)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Le matin d'une évaluation annoncée, le cœur de Maé s'accélère dès qu'elle entre en classe, avant même de voir la feuille. À midi, elle a faim, mange, et la faim disparaît. Quelle interprétation de ces deux réactions est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le repas relève de l'homéostasie, alors que le cœur qui s'accélère relève de l'allostasie, qui ajuste l'organisme par anticipation.",
+              "explanation": "Juste : le tableau de la diapositive 25 décrit l'homéostasie comme le maintien de l'équilibre, avec retour à la normale (l'enfant a faim, mange, retrouve la satiété), et l'allostasie comme l'adaptation au changement, par anticipation (la sirène : le cœur s'accélère avant même d'avoir peur)."
+            },
+            {
+              "id": "b",
+              "text": "Les deux réactions relèvent de l'homéostasie : dans les deux cas, l'organisme garde ses réglages internes constants, même face au stress.",
+              "explanation": "Faux : face au stress, l'organisme ne garde pas ses réglages constants. Selon la diapositive 23, l'allostasie atteint la stabilité par le changement : l'organisme modifie ses paramètres physiologiques, comme le rythme du cœur, pour répondre de manière adaptative."
+            },
+            {
+              "id": "c",
+              "text": "Le repas relève de l'homéostasie, alors que le cœur qui s'accélère montre déjà une charge allostatique, l'usure que laisse chaque réaction au stress.",
+              "explanation": "Faux : selon la diapositive 23, la charge allostatique est l'usure qui apparaît lorsque les mécanismes d'adaptation sont sollicités de manière trop intense ou trop prolongée. Une accélération du cœur avant une évaluation est une adaptation (allostasie), pas encore une usure."
+            },
+            {
+              "id": "d",
+              "text": "Le repas relève de l'homéostasie, alors que le cœur qui s'accélère montre un échec de cet équilibre, l'organisme ne parvenant pas à rester stable.",
+              "explanation": "Faux : l'accélération du cœur n'est pas un échec. Selon la diapositive 23, l'allostasie est le processus par lequel l'organisme atteint la stabilité par le changement, en répondant de manière adaptative au stress."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N242",
+          "attenteId": "D06"
+        }
+      ],
+      "qcmRevision": "27621e3e7f464345"
+    },
+    {
+      "id": "DEV-C-P243",
+      "familyId": "DEV-C-P243",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que la colonne « Rôle de l'adulte » du tableau du cours attend de l'adulte, et dans quel but.",
+        "Pour décider. Homéostasie : L'homéostasie est la capacité d'un système (cellule, organisme) à maintenir ses constantes physiologiques internes, ses réglages internes (température, pH sanguin, glycémie, c'est-à-dire le sucre dans le sang), à un niveau stable et optimal pour sa survie, malgré les fluctuations de l'environnement, ce qui change autour de lui. Co-régulation : La co-régulation, c'est aider l'enfant à redescendre après le stress, pour éviter que l'adaptation ne devienne une usure (la charge allostatique)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A6. Le stress : homéostasie, allostasie, charge allostatique ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 25 (colonne « Rôle de l'adulte »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du rôle de l'adulte face aux besoins et au stress de l'enfant :\nAffirmation 1 : Pour l'homéostasie, l'adulte assure des repas réguliers et du repos, car il ramène ainsi les réglages internes de l'enfant à l'équilibre à la place de son corps.\nAffirmation 2 : La co-régulation consiste à aider l'enfant à redescendre après le stress, car l'adulte empêche ainsi son organisme de s'adapter à ce qu'il vit.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 1 est fausse par sa raison : l'adulte fournit les conditions de base pour que le corps puisse s'autoréguler (diapositive 25), il ne le fait pas à sa place. L'affirmation 2 est fausse elle aussi."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 2 est fausse par sa raison : la co-régulation n'empêche pas l'adaptation, elle évite que l'adaptation ne devienne une usure, la charge allostatique (diapositive 25). L'affirmation 1 est fausse elle aussi."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Faux : les deux actions de l'adulte sont bien décrites, mais les deux raisons sont fausses : le corps s'autorégule grâce aux conditions de base, et la co-régulation évite l'usure sans empêcher l'adaptation (diapositive 25)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Juste : les deux affirmations sont fausses par leur raison. L'adulte fournit les conditions de base (repas réguliers, température adéquate, repos) pour que le corps puisse s'autoréguler, sans le faire à sa place ; la co-régulation aide l'enfant à redescendre après le stress pour que l'adaptation (l'allostasie) ne devienne pas une usure (diapositive 25)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N243",
+          "attenteId": "D06"
+        }
+      ],
+      "qcmRevision": "c24f1ee7dbc25de3"
+    },
+    {
+      "id": "DEV-C-P244",
+      "familyId": "DEV-C-P244",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que règle l'épigénétique, et ce que la diapositive 27 dit des traces du stress dans l'organisme et de ce qui peut les atténuer.",
+        "Pour décider. Épigénétique : L'épigénétique est la régulation continue de l'activité (l'expression) des gènes par des processus moléculaires, des mécanismes chimiques dans les cellules qui font qu'un gène s'exprime plus ou moins : par exemple des modifications post-traductionnelles des histones et la méthylation de l'ADN."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A7. Les expériences adverses précoces et le « tampon » de la relation ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 26 (McEwen, 2017) et 27"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelle affirmation décrit l'épigénétique et son lien avec les expériences adverses précoces, telles que le cours les présente ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle désigne des marques déposées sur les gènes à la conception, qui fixent dès ce moment la façon dont l'enfant réagira au stress.",
+              "explanation": "Faux : selon la définition de McEwen (diapositive 26), l'épigénétique est une régulation continue de l'activité des gènes. Et la diapositive 27 montre que le stress des expériences adverses vécues dans l'enfance touche le gène du récepteur au cortisol (NR3C1)."
+            },
+            {
+              "id": "b",
+              "text": "Elle règle l'activité des gènes, par exemple par la méthylation de l'ADN : le stress des expériences adverses touche ainsi le gène du récepteur au cortisol.",
+              "explanation": "Juste : McEwen définit l'épigénétique comme la régulation continue de l'activité des gènes par des processus moléculaires, comme la méthylation de l'ADN (diapositive 26). La diapositive 27 indique que le stress et la surcharge allostatique liés aux expériences adverses touchent le gène du récepteur au cortisol (NR3C1)."
+            },
+            {
+              "id": "c",
+              "text": "Elle montre que les expériences adverses agissent sur le comportement de l'enfant, à travers ses habitudes, plutôt que sur son corps et son cerveau.",
+              "explanation": "Faux : la diapositive 27 indique que le stress lié à ces expériences touche le corps et le cerveau : le gène du récepteur au cortisol, le développement du système immunitaire, l'architecture et l'activité du cerveau (hippocampe, amygdale)."
+            },
+            {
+              "id": "d",
+              "text": "Elle règle l'activité des gènes, si bien que la relation avec un adulte stable arrive trop tard pour atténuer les traces du stress.",
+              "explanation": "Faux : la diapositive 27 précise que la plasticité et la relation servent de « tampon », surtout chez le jeune enfant : une relation stable, bienveillante et prévisible, et un soutien à la régulation du stress."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N244",
+          "attenteId": "D07"
+        }
+      ],
+      "qcmRevision": "ad9f34d389416db7"
+    },
+    {
+      "id": "DEV-C-P245",
+      "familyId": "DEV-C-P245",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l'enfant fréquente lui-même ce milieu, ou s'il s'agit d'une relation entre deux de ses milieux.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation (l'ajustement) progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels il vit : la personne et ses milieux, eux-mêmes changeants, s'ajustent peu à peu l'un à l'autre, dans les deux sens. Ce processus est influencé par les relations entre ces milieux et par les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure de « Garabino »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans le modèle écosystémique de Bronfenbrenner présenté au cours, lequel de ces éléments relève de l'exosystème de l'enfant ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'aire de jeux du quartier, où il retrouve presque chaque jour les enfants de ses voisins.",
+              "explanation": "Faux : sur la figure du cours (diapositive 32), l'aire de jeux du quartier fait partie du microsystème, avec la famille, l'école et les pairs : l'enfant la fréquente lui-même. Ce sont les voisins, et non l'aire de jeux, que la figure place dans l'exosystème."
+            },
+            {
+              "id": "b",
+              "text": "Les échanges réguliers entre ses parents et son enseignante au sujet de ses progrès.",
+              "explanation": "Faux : ces échanges relient deux milieux que l'enfant fréquente, la famille et l'école : c'est le mésosystème, les relations entre microsystèmes (diapositive 32 ; notes du cours, p. 32 : « il y a une relation entre les microsystèmes »)."
+            },
+            {
+              "id": "c",
+              "text": "Les services sociaux auxquels ses parents font appel pour les besoins de la famille.",
+              "explanation": "Juste : la figure du cours (diapositive 32) place dans l'exosystème des milieux que l'enfant ne fréquente pas lui-même : la famille élargie, les amis de la famille, les voisins, les médias, les services juridiques et les services sociaux."
+            },
+            {
+              "id": "d",
+              "text": "La garderie où il passe ses fins de journée, tenue par une amie de ses parents.",
+              "explanation": "Faux : la figure du cours (diapositive 32) place la garderie (« Daycare center ») dans le microsystème : l'enfant la fréquente lui-même. Que l'amie de ses parents la tienne n'en fait pas un milieu de l'exosystème."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N245",
+          "attenteId": "D09"
+        }
+      ],
+      "qcmRevision": "f7657d58f60e84d1"
+    },
+    {
+      "id": "DEV-C-P246",
+      "familyId": "DEV-C-P246",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que la figure du cours place dans le cercle le plus large, et ce qu'y représente la flèche du temps.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation (l'ajustement) progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels il vit : la personne et ses milieux, eux-mêmes changeants, s'ajustent peu à peu l'un à l'autre, dans les deux sens. Ce processus est influencé par les relations entre ces milieux et par les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure : macrosystème, chronosystème et flèche « t ») ; notes du cours (p. 32 : « On a besoin de restituer une problématique dans une anamnèse (histoire). »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "À propos du modèle écosystémique de Bronfenbrenner :\nAffirmation 1 : Le macrosystème comprend les attitudes et les idéologies de la culture dans laquelle l'enfant grandit.\nAffirmation 2 : Le modèle tient compte du temps avec le chronosystème, et la difficulté d'un élève gagne à être resituée dans son histoire.\nQuelle réponse est correcte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'affirmation 1 seulement",
+              "explanation": "Faux : l'affirmation 2 est exacte elle aussi : la figure ajoute un chronosystème avec une flèche du temps (diapositive 32), et les notes demandent de resituer une problématique dans une anamnèse, l'histoire de l'enfant."
+            },
+            {
+              "id": "b",
+              "text": "L'affirmation 2 seulement",
+              "explanation": "Faux : l'affirmation 1 est exacte elle aussi : la figure place dans le macrosystème les attitudes et les idéologies de la culture (diapositive 32)."
+            },
+            {
+              "id": "c",
+              "text": "Les deux affirmations",
+              "explanation": "Juste : la figure du cours (diapositive 32) place dans le macrosystème les attitudes et les idéologies de la culture, et elle ajoute le chronosystème, le temps ; les notes demandent de resituer une difficulté dans l'histoire de l'enfant (anamnèse)."
+            },
+            {
+              "id": "d",
+              "text": "Aucune des deux affirmations",
+              "explanation": "Faux : les deux affirmations sont exactes (diapositive 32 et notes du cours, p. 32)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N246",
+          "attenteId": "D09"
+        }
+      ],
+      "qcmRevision": "6ec8d0b6cb119565"
+    },
+    {
+      "id": "DEV-C-P250",
+      "familyId": "DEV-C-P250",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l'élève fréquente lui-même ce milieu, s'il s'agit d'une relation entre deux de ses milieux, ou de la culture qui les englobe.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation (l'ajustement) progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels il vit : la personne et ses milieux, eux-mêmes changeants, s'ajustent peu à peu l'un à l'autre, dans les deux sens. Ce processus est influencé par les relations entre ces milieux et par les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure de « Garabino ») ; notes du cours (p. 32 : « Il y a une relation entre les microsystèmes. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans le modèle écosystémique de Bronfenbrenner, quelle affirmation situe correctement un élément de la vie d'un élève ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Son école relève du macrosystème, car elle lui transmet la culture de la société.",
+              "explanation": "Faux : la figure du cours (diapositive 32) place l'école dans le microsystème, parmi les milieux que l'élève fréquente. Le macrosystème réunit les attitudes et les idéologies de la culture."
+            },
+            {
+              "id": "b",
+              "text": "Les amis de ses parents relèvent du mésosystème, car ils font le lien entre sa famille et la société.",
+              "explanation": "Faux : la figure du cours (diapositive 32) place les amis de la famille dans l'exosystème. Le mésosystème désigne les relations entre les microsystèmes, comme celle entre la famille et l'école."
+            },
+            {
+              "id": "c",
+              "text": "Le lien entre sa famille et son école relève du microsystème, car l'élève fréquente les deux.",
+              "explanation": "Faux : la famille et l'école sont chacune un microsystème, mais la relation entre elles forme le mésosystème (diapositive 32 ; notes du cours, p. 32 : « il y a une relation entre les microsystèmes »)."
+            },
+            {
+              "id": "d",
+              "text": "Ses camarades relèvent du microsystème, car l'élève les côtoie lui-même au quotidien.",
+              "explanation": "Juste : la figure du cours (diapositive 32) place les pairs (« Peers ») dans le microsystème, avec la famille, l'école et la garderie : ce sont des milieux que l'enfant fréquente lui-même."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N250",
+          "attenteId": "D09"
+        }
+      ],
+      "qcmRevision": "9c5a5304a7362a12"
+    },
+    {
+      "id": "DEV-C-P251",
+      "familyId": "DEV-C-P251",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que la loi de Haeckel rapprochait, et ce que les notes du cours disent de sa valeur aujourd'hui.",
+        "Pour décider. Ontogenèse : L'ontogenèse est le développement d'un individu de la conception à la maturité. Phylogenèse : La phylogenèse est l'évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A2. Ontogenèse et phylogenèse ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositives 4, 5 et 7 (« Haeckel (1866) Loi biogénétique fondamentale (de récapitulation) » ; embryons d'espèces différentes) ; notes du cours (p. 3 : « loi biogénétique fondamentale (fausse ajd) différence ontogenèse et phylogénèse individu vs espèce » ; p. 5 : « différentiation progressive lors du développement du fœtus »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelle affirmation sur la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation, correspond à ce que le cours en retient ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle voulait que l'individu repasse en raccourci par les étapes de son espèce, et la ressemblance des embryons le confirme aujourd'hui.",
+              "explanation": "Faux : les notes du cours précisent que cette loi est fausse aujourd'hui. La ressemblance des embryons au début de leur développement est l'observation sur laquelle elle s'appuyait, pas une confirmation."
+            },
+            {
+              "id": "b",
+              "text": "Elle voulait que l'individu repasse en raccourci par les étapes de son espèce, et le cours la présente comme fausse aujourd'hui.",
+              "explanation": "Juste : la loi biogénétique fondamentale, ou loi de récapitulation (Haeckel, 1866, diapositives 4 et 7), faisait du développement de l'individu un raccourci de l'évolution de son espèce ; les notes du cours la disent « fausse ajd » et demandent de distinguer ontogenèse (l'individu) et phylogenèse (l'espèce)."
+            },
+            {
+              "id": "c",
+              "text": "Elle jugeait le développement de l'individu sans lien avec l'évolution de son espèce, et le cours reprend cette idée aujourd'hui.",
+              "explanation": "Faux : la loi de Haeckel affirmait au contraire un lien étroit : en se développant, l'individu repasserait en raccourci par les étapes de l'évolution de son espèce (diapositives 4 et 7). C'est cette loi que les notes du cours disent fausse aujourd'hui."
+            },
+            {
+              "id": "d",
+              "text": "Elle voulait que les embryons d'espèces différentes se distinguent dès le début, et le cours la présente comme fausse aujourd'hui.",
+              "explanation": "Faux : la loi partait au contraire de la ressemblance des embryons d'espèces différentes, qui ne se différencient que progressivement (diapositive 5 ; notes du cours, p. 5)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "DEV-N251",
+          "attenteId": "D02"
+        }
+      ],
+      "qcmRevision": "494ff46a869ca182"
+    },
+    {
+      "id": "DEV-C-P252",
+      "familyId": "DEV-C-P252",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_01-02",
+      "referenceId": "UF1_01-02",
+      "courseGroupKey": "01-02",
+      "hasWrittenExercise": false,
+      "title": "Cours 1–2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l'élève fréquente lui-même ce milieu, s'il s'agit d'une relation entre deux de ses milieux, ou de la culture qui les englobe.",
+        "Pour décider. Approche écosystémique : L'approche écosystémique est l'étude scientifique de l'accommodation (l'ajustement) progressive et mutuelle entre un être humain qui grandit et les changements des propriétés des milieux dans lesquels il vit : la personne et ses milieux, eux-mêmes changeants, s'ajustent peu à peu l'un à l'autre, dans les deux sens. Ce processus est influencé par les relations entre ces milieux et par les contextes qui les englobent."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "A9. L'approche écosystémique de Bronfenbrenner ; support : 2026-09-16_BP1-18DEV_Seances_1_et_2_Developpement_cognitif_et_socio-affectif.pdf, diapositive 32 (figure de « Garabino ») ; notes du cours (p. 32 : « Il y a une relation entre les microsystèmes. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante rencontre régulièrement les parents d'un élève pour parler de son travail. Dans le modèle écosystémique de Bronfenbrenner, de quoi ces échanges relèvent-ils ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Du microsystème, car l'élève fréquente lui-même sa famille et son école, les deux milieux concernés.",
+              "explanation": "Faux : la famille et l'école sont chacune un microsystème, mais la relation entre elles forme le mésosystème (diapositive 32 ; notes du cours, p. 32)."
+            },
+            {
+              "id": "b",
+              "text": "De l'exosystème, car l'élève ne participe pas lui-même à ces rencontres entre adultes.",
+              "explanation": "Faux : la figure (diapositive 32) place dans l'exosystème des milieux, comme les amis de la famille ou les services sociaux, et non la relation entre deux milieux de l'élève."
+            },
+            {
+              "id": "c",
+              "text": "Du macrosystème, car ces rencontres traduisent l'importance que la culture donne à l'école.",
+              "explanation": "Faux : le macrosystème réunit les attitudes et les idéologies de la culture (diapositive 32), pas une rencontre entre la famille et l'école."
+            },
+            {
+              "id": "d",
+              "text": "Du mésosystème, car ils mettent en relation deux milieux que l'élève fréquente lui-même.",
+              "explanation": "Juste : le mésosystème désigne les relations entre les microsystèmes, ici la famille et l'école (diapositive 32 ; notes du cours, p. 32 : « il y a une relation entre les microsystèmes »)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N252",
+          "attenteId": "D09"
+        }
+      ],
+      "qcmRevision": "26e5550c47ea4450"
+    },
+    {
       "id": "DEV-A-F16",
       "familyId": "DEV-A-F16",
       "module": "BP1-18DEV",
@@ -3743,144 +3333,6 @@
       "qcmRevision": "ee08272a310152aa"
     },
     {
-      "id": "DEV-A-F28",
-      "familyId": "DEV-A-F28",
-      "module": "BP1-18DEV",
-      "collection": "dev-qcm-uf1",
-      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
-      "course": "UF1_03-04",
-      "referenceId": "UF1_03-04",
-      "courseGroupKey": "03-04",
-      "hasWrittenExercise": false,
-      "title": "Cours 3–4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Trois conceptions de l'accès : donner la même chose à tous, aider selon les besoins, lever l'obstacle commun.",
-        "Pour décider : l'égalité simple donne à tous la même chose ou les traite de la même manière ; l'équité par compensation apporte une aide différente selon les besoins pour compenser un désavantage ; l'équité par accessibilité agit sur les obstacles de l'environnement pour que chacun accède à la même situation."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18DEV_S1_COURS_UF1_03-04.docx",
-          "location": "5 Accueillir une population scolaire hétérogène ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q5",
-          "prompt": "Dans une classe, tous les élèves reçoivent la même fiche d'exercices, même si certains ne lisent pas encore couramment. Quelle conception cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La différentiation structurelle",
-              "explanation": "Elle regroupe les élèves selon un critère. Ici, la classe reste unie."
-            },
-            {
-              "id": "b",
-              "text": "L'égalité simple",
-              "explanation": "Tous reçoivent la même ressource, sans tenir compte de ce qui leur permet d'y accéder. Rappel : l'équité complète l'égalité en s'intéressant à l'accès effectif, par la compensation ou par l'accessibilité."
-            },
-            {
-              "id": "c",
-              "text": "L'équité par accessibilité",
-              "explanation": "Elle rendrait la fiche accessible à tous. Ici, rien n'est modifié."
-            },
-            {
-              "id": "d",
-              "text": "L'équité par compensation",
-              "explanation": "Elle aiderait certains élèves selon leurs besoins. Ici, la fiche est la même."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13",
-          "compatibleRevisions": [
-            "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0",
-            "0cafced416f081f5"
-          ]
-        },
-        {
-          "id": "Q6",
-          "prompt": "Un enseignant accorde du temps supplémentaire à un élève qui lit lentement, alors que les autres gardent le temps habituel. Quelle conception cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'équité par accessibilité",
-              "explanation": "Elle supprimerait un obstacle commun. Ici, l'aide est individuelle."
-            },
-            {
-              "id": "b",
-              "text": "L'égalité simple",
-              "explanation": "Elle donnerait le même temps à tous. Ici, un élève reçoit plus de temps."
-            },
-            {
-              "id": "c",
-              "text": "L'équité par compensation",
-              "explanation": "Une aide différente est apportée à un élève selon son besoin, pour compenser un désavantage. Rappel : parmi les trois conceptions du cours, la compensation est celle qui adapte l'aide aux besoins de chacun."
-            },
-            {
-              "id": "d",
-              "text": "La différentiation structurelle",
-              "explanation": "Elle regroupe les élèves selon un critère. Ici, personne n'est regroupé."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13",
-          "compatibleRevisions": [
-            "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0",
-            "0cafced416f081f5"
-          ]
-        },
-        {
-          "id": "Q7",
-          "prompt": "Une école installe une rampe d'accès à l'entrée, utilisable par tous les élèves, plutôt que d'aider certains à franchir les marches. Quelle conception cela illustre-t-il ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La différentiation structurelle",
-              "explanation": "Elle regroupe les élèves selon un critère. Ici, aucun regroupement n'est décrit."
-            },
-            {
-              "id": "b",
-              "text": "L'égalité simple",
-              "explanation": "L'égalité simple désigne un traitement ou une ressource identique pour tous. Le critère mis en avant ici est la transformation d'un obstacle commun à l'accès : l'accessibilité."
-            },
-            {
-              "id": "c",
-              "text": "L'équité par compensation",
-              "explanation": "Elle aiderait certains à franchir les marches. Ici, c'est l'obstacle qui est transformé pour tous."
-            },
-            {
-              "id": "d",
-              "text": "L'équité par accessibilité",
-              "explanation": "La rampe change une condition commune de l'environnement : chacun accède à la même situation sans aide particulière. Rappel : parmi les trois conceptions du cours, l'accessibilité est celle qui agit sur l'obstacle commun plutôt que sur l'aide."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N48",
-          "attenteId": "D13",
-          "compatibleRevisions": [
-            "f1c4fab7e2487fe6",
-            "5b84e0dfdc6e14e0",
-            "0cafced416f081f5"
-          ]
-        }
-      ],
-      "qcmRevision": "f113b3d54a6ac017"
-    },
-    {
       "id": "DEV-A-F29",
       "familyId": "DEV-A-F29",
       "module": "BP1-18DEV",
@@ -4113,6 +3565,173 @@
         }
       ],
       "qcmRevision": "baeac2ee550c11c1"
+    },
+    {
+      "id": "DEV-C-P247",
+      "familyId": "DEV-C-P247",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_03-04",
+      "referenceId": "UF1_03-04",
+      "courseGroupKey": "03-04",
+      "hasWrittenExercise": false,
+      "title": "Cours 3–4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l'enseignante fait la même chose pour tous, donne plus à certains, ou retire dès le départ un obstacle pour toute la classe.",
+        "Pour décider. Égalité simple : L'égalité simple, c'est faire la même chose avec tout le monde. Équité par compensation : L'équité par compensation consiste à donner plus à ceux qui ont le plus besoin et à compenser les désavantages. Équité par accessibilité : L'équité par accessibilité (ou accès universel) : l'élimination a priori des barrières (dès le départ) permet un accès universel. En éducation, cela implique de planifier l'enseignement en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (adapter après coup pour quelques-uns)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "B4. La diversité des élèves : égalité et équité ; support : 2026-09-30_BP1-18DEV-1_COURS_Seances_3_et_4_Intelligence_neurodiversite_scolarisation.pdf, diapositive 49 (p. 47 du PDF ; image du Conseil supérieur de l'éducation, 2017) ; notes du cours UF1 03-04 (« égalité = on fait la même chose avec tout le monde. / Equité = donner plus a ceux qui ont le plus besoin. / Compenser les désaventages. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pendant une lecture, l'enseignante accorde plus de temps et une aide individuelle aux deux élèves qui lisent le plus difficilement ; les autres lisent seuls. Comment situer ce choix au regard de l'égalité et de l'équité ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une entorse à l'équité, car l'aide individuelle met ces deux élèves à part de la classe au lieu de les traiter comme les autres.",
+              "explanation": "Faux : traiter tout le monde de la même façon, c'est l'égalité simple. Selon les notes du cours, l'équité complète l'égalité : elle consiste à donner plus à ceux qui en ont le plus besoin et à compenser les désavantages ; c'est l'une des deux formes d'équité de la diapositive 49."
+            },
+            {
+              "id": "b",
+              "text": "C'est une équité par compensation, car l'enseignante donne plus à ceux qui en ont le plus besoin pour compenser un désavantage.",
+              "explanation": "Juste : selon les notes du cours, l'équité consiste à donner plus à ceux qui en ont le plus besoin et à compenser les désavantages ; c'est l'équité par compensation de la diapositive 49. Sur l'image, le plus petit reçoit une caisse de plus et voit enfin le match."
+            },
+            {
+              "id": "c",
+              "text": "C'est une équité par accessibilité, car l'aide permet à ces deux élèves d'accéder au texte comme les autres.",
+              "explanation": "Faux : l'équité par accessibilité élimine a priori les barrières, pour tous, en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49). Ici, l'aide est ajoutée pour deux élèves : c'est une compensation."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N247",
+          "attenteId": "D13"
+        }
+      ],
+      "qcmRevision": "aec647c0bad01f38"
+    },
+    {
+      "id": "DEV-C-P248",
+      "familyId": "DEV-C-P248",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_03-04",
+      "referenceId": "UF1_03-04",
+      "courseGroupKey": "03-04",
+      "hasWrittenExercise": false,
+      "title": "Cours 3–4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que chacune change : l'aide reçue par certains élèves, ou la barrière elle-même, et à quel moment.",
+        "Pour décider. Équité par compensation : L'équité par compensation consiste à donner plus à ceux qui ont le plus besoin et à compenser les désavantages. Équité par accessibilité : L'équité par accessibilité (ou accès universel) : l'élimination a priori des barrières (dès le départ) permet un accès universel. En éducation, cela implique de planifier l'enseignement en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (adapter après coup pour quelques-uns)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "B4. La diversité des élèves : égalité et équité ; support : 2026-09-30_BP1-18DEV-1_COURS_Seances_3_et_4_Intelligence_neurodiversite_scolarisation.pdf, diapositive 49 (p. 47 du PDF ; image du Conseil supérieur de l'éducation, 2017) ; notes du cours UF1 03-04 (« égalité = on fait la même chose avec tout le monde. / Equité = donner plus a ceux qui ont le plus besoin. / Compenser les désaventages. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une barrière désavantage certains élèves. Qu'est-ce qui distingue l'équité par accessibilité de l'équité par compensation ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'accessibilité supprime la barrière elle-même, si bien que tous ont accès, alors que la compensation aide en plus les élèves désavantagés par cette barrière.",
+              "explanation": "Juste : l'équité par accessibilité élimine a priori les barrières et mise sur l'inclusion de tous les élèves (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49) ; l'équité par compensation donne plus à ceux qui ont le plus besoin (notes du cours). Sur l'image, la palissade est remplacée par un grillage et tous voient sans caisse, alors que la compensation donne une caisse de plus au plus petit."
+            },
+            {
+              "id": "b",
+              "text": "L'accessibilité laisse la barrière en place et donne à chaque élève la même aide, alors que la compensation garde cette aide pour les élèves désavantagés.",
+              "explanation": "Faux : l'accessibilité ne laisse pas la barrière en place : elle l'élimine a priori (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49). Sur l'image, la palissade est remplacée par un grillage et tous voient sans caisse ; donner la même caisse à chacun, c'est l'égalité simple."
+            },
+            {
+              "id": "c",
+              "text": "L'accessibilité supprime la barrière au moment où un élève y bute, alors que la compensation prévoit l'aide en plus dès la préparation.",
+              "explanation": "Faux : l'accessibilité agit a priori, dès le départ ; elle mise sur l'inclusion de tous plutôt que sur l'accommodement en fonction de besoins particuliers, c'est-à-dire l'adaptation après coup (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49)."
+            },
+            {
+              "id": "d",
+              "text": "L'accessibilité supprime les barrières pour les élèves en situation de handicap, alors que la compensation aide en plus les élèves en difficulté scolaire.",
+              "explanation": "Faux : l'accessibilité vise un accès universel, en misant sur l'inclusion de tous les élèves (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49). Ce qui distingue les deux formes d'équité n'est pas le public, mais ce qu'elles changent : l'aide reçue par certains ou la barrière pour tous."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N248",
+          "attenteId": "D13"
+        }
+      ],
+      "qcmRevision": "6b2390b9a0d8a3a7"
+    },
+    {
+      "id": "DEV-C-P249",
+      "familyId": "DEV-C-P249",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf1",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF1_A",
+      "course": "UF1_03-04",
+      "referenceId": "UF1_03-04",
+      "courseGroupKey": "03-04",
+      "hasWrittenExercise": false,
+      "title": "Cours 3–4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l'enseignante fait la même chose pour tous, et si l'obstacle que rencontre cet élève a été retiré.",
+        "Pour décider. Égalité simple : L'égalité simple, c'est faire la même chose avec tout le monde. Équité par accessibilité : L'équité par accessibilité (ou accès universel) : l'élimination a priori des barrières (dès le départ) permet un accès universel. En éducation, cela implique de planifier l'enseignement en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (adapter après coup pour quelques-uns)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF1.docx (v07)",
+          "location": "B4. La diversité des élèves : égalité et équité ; support : 2026-09-30_BP1-18DEV-1_COURS_Seances_3_et_4_Intelligence_neurodiversite_scolarisation.pdf, diapositive 49 (p. 47 du PDF ; image du Conseil supérieur de l'éducation, 2017) ; notes du cours UF1 03-04 (« égalité = on fait la même chose avec tout le monde. / Equité = donner plus a ceux qui ont le plus besoin. / Compenser les désaventages. »)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pour une sortie, l'enseignante distribue à chaque élève la même fiche, imprimée en petits caractères. Un élève malvoyant ne parvient pas à la lire. Quelle conclusion est la plus appropriée ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C'est une démarche équitable : l'élève reste gêné, mais il a reçu le même support que les autres, sans être mis à part.",
+              "explanation": "Faux : donner la même chose à tous, c'est l'égalité simple (notes du cours). Sur l'image de la diapositive 49, chacun reçoit la même caisse, mais le plus petit ne voit toujours pas : l'équité, par compensation ou par accessibilité, va plus loin."
+            },
+            {
+              "id": "b",
+              "text": "C'est une équité par accessibilité : l'élève reste gêné, mais la fiche a été prévue d'avance pour toute la classe.",
+              "explanation": "Faux : l'accessibilité ne consiste pas à donner la même chose à tous dès le départ, mais à éliminer a priori les barrières (Conseil supérieur de l'éducation, 2017, p. 33, source de l'image de la diapositive 49). Ici, la barrière, les petits caractères, reste en place."
+            },
+            {
+              "id": "c",
+              "text": "C'est une égalité simple : tous reçoivent la même fiche, mais ce traitement identique laisse cet élève désavantagé.",
+              "explanation": "Juste : l'égalité simple, c'est faire la même chose avec tout le monde (notes du cours). Sur l'image de la diapositive 49, chacun reçoit la même caisse et le plus petit ne voit toujours pas : le traitement identique laisse un désavantage, que l'équité compense ou supprime."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "DEV-N249",
+          "attenteId": "D13"
+        }
+      ],
+      "qcmRevision": "077ee5bcbeb5a2b5"
     },
     {
       "id": "DEV-B-F01",
@@ -15372,5 +14991,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v06"
   },
-  "bankRevision": "304bf5b4ceb67107"
+  "bankRevision": "d4f48fdb953b9b6d"
 }
