@@ -1072,38 +1072,35 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Qu'étudie le béhaviorisme ?",
+          "prompt": "Sur quoi le béhaviorisme fonde-t-il l'étude du fonctionnement psychologique ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
             {
               "id": "a",
-              "text": "Des performances comparées à une population de référence.",
-              "explanation": "Cette réponse décrit le principe de construction d'un score standard, par comparaison à une population de référence (cours 03-04), pas le fondement méthodologique du behaviourisme."
+              "text": "Sur la comparaison des performances à une population de référence.",
+              "explanation": "Cette réponse décrit le principe de construction d'un score standard, par comparaison à une population de référence (cours 03-04), pas le fondement méthodologique du béhaviorisme."
             },
             {
               "id": "b",
-              "text": "La maturation interne du système nerveux.",
-              "explanation": "Cette réponse met au premier plan une explication par la maturation interne. Le behaviourisme cité fonde l'étude scientifique du fonctionnement psychologique sur les seules données observables du comportement."
+              "text": "Sur la maturation interne du système nerveux.",
+              "explanation": "Cette réponse met au premier plan une explication par la maturation interne. Le béhaviorisme s'appuie sur les seules données observables du comportement."
             },
             {
               "id": "c",
-              "text": "Le seul comportement observable.",
-              "explanation": "Le béhaviorisme étudie le seul comportement observable. Le cours l'illustre par les antécédents et les conséquences."
+              "text": "Sur les seules données observables du comportement.",
+              "explanation": "Le béhaviorisme s'appuie sur les seules données observables du comportement. Le cours l'illustre par les antécédents et les conséquences."
             },
             {
               "id": "d",
-              "text": "Les relations entre l'enfant et ses milieux de vie.",
+              "text": "Sur les relations entre l'enfant et ses milieux de vie.",
               "explanation": "C'est le point de départ de l'approche écosystémique de Bronfenbrenner."
             }
           ],
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N20",
-          "attenteId": "D08",
-          "compatibleRevisions": [
-            "1c8e99c0bf6db310"
-          ]
+          "attenteId": "D08"
         },
         {
           "id": "Q3",
@@ -1139,11 +1136,13 @@
           "compatibleRevisions": [
             "3af8df583d0e2e90",
             "83929ff0a242d861",
-            "1c8e99c0bf6db310"
+            "1c8e99c0bf6db310",
+            "48c45b9c08c74c89",
+            "a1ccecb96aa79b00"
           ]
         }
       ],
-      "qcmRevision": "48c45b9c08c74c89"
+      "qcmRevision": "00f769ddcde31290"
     },
     {
       "id": "DEV-A-F14",
@@ -7367,7 +7366,8 @@
           "attenteId": "D24",
           "compatibleRevisions": [
             "9185a7f54a98cf5c",
-            "37640d6bd6609dbb"
+            "37640d6bd6609dbb",
+            "19ac7b457c1dcdda"
           ]
         },
         {
@@ -7403,12 +7403,13 @@
           "attenteId": "D26",
           "compatibleRevisions": [
             "9185a7f54a98cf5c",
-            "37640d6bd6609dbb"
+            "37640d6bd6609dbb",
+            "19ac7b457c1dcdda"
           ]
         },
         {
           "id": "Q3",
-          "prompt": "Quelle capacité la tâche de Sally et Anne permet-elle d'évaluer ?",
+          "prompt": "Dans la tâche de Sally et Anne, Sally met sa bille dans son panier et sort ; Anne la place alors dans une boîte, puis on demande à l'enfant où Sally ira la chercher. Quelle capacité cette tâche permet-elle d'évaluer ?",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -7450,14 +7451,10 @@
                 "page": 16
               }
             ]
-          },
-          "compatibleRevisions": [
-            "9185a7f54a98cf5c",
-            "37640d6bd6609dbb"
-          ]
+          }
         }
       ],
-      "qcmRevision": "19ac7b457c1dcdda"
+      "qcmRevision": "462ed5f3746f875e"
     },
     {
       "id": "DEV-B-F19",
@@ -8441,7 +8438,7 @@
             {
               "id": "d",
               "text": "Percevoir les pensées d'autrui sur son visage, comme on perçoit d'un regard une couleur ou une forme.",
-              "explanation": "Faux : cette réponse rend les états mentaux visibles. Le cours les dit « par définition inobservables » : on les infère à partir d'indices, on ne les perçoit pas comme une couleur."
+              "explanation": "Faux : cette réponse rend les pensées visibles. Une expression du visage peut servir d'indice, mais elle ne montre pas ce que l'autre pense : le cours dit les états mentaux « par définition inobservables », on les infère."
             }
           ],
           "level": "essentiel",
@@ -8450,7 +8447,7 @@
           "attenteId": "D24"
         }
       ],
-      "qcmRevision": "5215e93707780a46"
+      "qcmRevision": "453a819077cf9ec0"
     },
     {
       "id": "DEV-C-P170",
@@ -14991,5 +14988,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v06"
   },
-  "bankRevision": "d4f48fdb953b9b6d"
+  "bankRevision": "47ba758f1d56fc49"
 }

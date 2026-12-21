@@ -4934,7 +4934,9 @@
           "sansChoix": true,
           "attenteId": "L1",
           "compatibleRevisions": [
-            "41fc281083a063db"
+            "41fc281083a063db",
+            "143a1b40c0858f21",
+            "a75157da14e4d40e"
           ]
         },
         {
@@ -4968,7 +4970,9 @@
           "sansChoix": true,
           "attenteId": "L1",
           "compatibleRevisions": [
-            "41fc281083a063db"
+            "41fc281083a063db",
+            "143a1b40c0858f21",
+            "a75157da14e4d40e"
           ]
         },
         {
@@ -5003,7 +5007,9 @@
           "notionId": "N113",
           "attenteId": "L1",
           "compatibleRevisions": [
-            "41fc281083a063db"
+            "41fc281083a063db",
+            "143a1b40c0858f21",
+            "a75157da14e4d40e"
           ]
         },
         {
@@ -5030,7 +5036,7 @@
             {
               "id": "d",
               "text": "Le langage est l'activité d'un sujet qui produit du sens ; la langue, le système de signes d'une communauté ; la parole, son usage concret.",
-              "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue. La langue est l'ensemble de signes qu'une communauté utilise pour communiquer : elle est de nature sociale. La parole est l'utilisation concrète de ces signes dans un contexte précis : « Je voudrais un croissant », dit à la boulangère, est de la parole."
+              "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue. La langue est l'ensemble de signes qu'une communauté utilise pour communiquer : elle est de nature sociale. La parole est l'utilisation concrète de ces signes dans un contexte précis. Par exemple, dire « Je voudrais un croissant » à la boulangère, c'est de la parole."
             }
           ],
           "level": "essentiel",
@@ -5039,7 +5045,7 @@
           "attenteId": "L1"
         }
       ],
-      "qcmRevision": "143a1b40c0858f21"
+      "qcmRevision": "dc13aa87f9219b85"
     },
     {
       "id": "ORAL-P-F17",
@@ -11249,11 +11255,14 @@
           ],
           "level": "approfondissement",
           "sansChoix": true,
-          "attenteId": "L6b"
+          "attenteId": "L6b",
+          "compatibleRevisions": [
+            "0424c2fd2254071e"
+          ]
         },
         {
           "id": "Q3",
-          "prompt": "Quelle étape du développement du langage ce comportement illustre-t-il ?\nUn enfant de 2 ans apprend plusieurs mots nouveaux chaque jour, de huit à dix selon les semaines.",
+          "prompt": "Quelle étape du développement du langage ce comportement illustre-t-il ?\nDepuis quelques semaines, un enfant de 2 ans apprend huit à dix mots nouveaux par jour.",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -11311,10 +11320,13 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "L7"
+          "attenteId": "L7",
+          "compatibleRevisions": [
+            "0424c2fd2254071e"
+          ]
         }
       ],
-      "qcmRevision": "0424c2fd2254071e"
+      "qcmRevision": "d409ae1bd07de4f9"
     },
     {
       "id": "ORAL-P-F66",
@@ -19672,5 +19684,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v20"
   },
-  "bankRevision": "9032a58343e1"
+  "bankRevision": "3a66023a49df"
 }
