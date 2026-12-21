@@ -2532,7 +2532,7 @@
       "context": "",
       "prompt": "",
       "hints": [
-        "Demandez-vous ce que chaque terme décrit (un individu ou une espèce) et ce que le cours dit aujourd'hui de la loi de Haeckel.",
+        "Demandez-vous ce que chaque terme décrit (un individu ou une espèce) et ce que le cours dit aujourd'hui de l'idée que l'individu repasse par les étapes de son espèce (loi de Haeckel).",
         "Pour décider. Ontogenèse : L'ontogenèse est le développement d'un individu de la conception à la maturité. Phylogenèse : La phylogenèse est l'évolution des espèces vivantes selon un mode continu et progressif dont le déterminisme est encore mal connu."
       ],
       "sources": [
@@ -2544,29 +2544,29 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "À propos de l'ontogenèse et de la phylogenèse, selon ce que le cours en retient :\nAffirmation 1 : L'ontogenèse porte sur le développement d'un individu, de la conception à la maturité, et la phylogenèse sur l'évolution des espèces.\nAffirmation 2 : La loi de Haeckel, selon laquelle l'individu repasse en raccourci par les étapes de l'évolution de son espèce, reste admise aujourd'hui.\nQuelle réponse est correcte ?",
+          "prompt": "À propos de l'ontogenèse et de la phylogenèse, selon ce que le cours en retient :\nAffirmation 1 : L'ontogenèse reproduit en raccourci la phylogenèse, car en se développant, l'individu repasse par les étapes de l'évolution de son espèce.\nAffirmation 2 : L'ontogenèse se distingue de la phylogenèse par son objet, car l'une suit un individu jusqu'à sa maturité, l'autre une espèce qui évolue.\nQuelle réponse est correcte ?",
           "requiresContext": false,
-          "correctId": "a",
+          "correctId": "b",
           "choices": [
             {
               "id": "a",
               "text": "L'affirmation 1 seulement",
-              "explanation": "Juste : seule l'affirmation 1 est exacte. L'ontogenèse concerne l'individu, la phylogenèse l'espèce (notes du cours : « individu vs espèce »). L'affirmation 2 est fausse : le cours nomme la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4), et la dessine (ligne violette de la diapositive 7), mais les notes précisent qu'elle est fausse aujourd'hui. Sa formulation (« repasser en raccourci par les étapes de son espèce ») est celle de la synthèse ; le support ne l'écrit pas en toutes lettres."
+              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est fausse : elle énonce la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4, dessinée à la diapositive 7), que les notes du cours présentent comme fausse aujourd'hui. L'affirmation 2 est exacte (ontogenèse = l'individu, phylogenèse = l'espèce)."
             },
             {
               "id": "b",
               "text": "L'affirmation 2 seulement",
-              "explanation": "Faux : c'est l'inverse. L'affirmation 1 est exacte (ontogenèse = l'individu, phylogenèse = l'espèce). L'affirmation 2 est fausse : la loi de récapitulation de Haeckel est présentée en cours comme fausse aujourd'hui (notes du cours)."
+              "explanation": "Juste : seule l'affirmation 2 est exacte. L'ontogenèse concerne l'individu, de la conception à la maturité, la phylogenèse l'évolution des espèces (notes du cours : « individu vs espèce »). L'affirmation 1 est fausse : c'est la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation, que le cours nomme (diapositive 4) et dessine (ligne violette de la diapositive 7), mais dont les notes précisent qu'elle est fausse aujourd'hui. Sa formulation (« repasser en raccourci par les étapes de son espèce ») est celle de la synthèse ; le support ne l'écrit pas en toutes lettres."
             },
             {
               "id": "c",
               "text": "Les deux affirmations",
-              "explanation": "Faux : l'affirmation 1 est exacte, mais pas l'affirmation 2. Le cours nomme et dessine la loi de Haeckel (diapositives 4 et 7), mais les notes précisent qu'elle est fausse aujourd'hui."
+              "explanation": "Faux : l'affirmation 2 est exacte, mais pas l'affirmation 1. Le cours nomme et dessine la loi de récapitulation de Haeckel (diapositives 4 et 7), mais les notes précisent qu'elle est fausse aujourd'hui : l'individu ne repasse pas par les étapes de l'évolution de son espèce."
             },
             {
               "id": "d",
               "text": "Aucune des deux affirmations",
-              "explanation": "Faux : l'affirmation 2 est bien fausse (loi de Haeckel, abandonnée), mais l'affirmation 1 est exacte : l'ontogenèse est le développement d'un individu de la conception à la maturité, la phylogenèse l'évolution des espèces."
+              "explanation": "Faux : l'affirmation 1 est bien fausse (loi de Haeckel, abandonnée), mais l'affirmation 2 est exacte : l'ontogenèse est le développement d'un individu de la conception à la maturité, la phylogenèse l'évolution des espèces."
             }
           ],
           "level": "essentiel",
@@ -2575,7 +2575,7 @@
           "attenteId": "D02"
         }
       ],
-      "qcmRevision": "a508c2c1ac52d4f7"
+      "qcmRevision": "a4e9526ff201fbc1"
     },
     {
       "id": "DEV-C-P263",
@@ -2664,27 +2664,27 @@
           "id": "Q1",
           "prompt": "Que dit le cours de l'effet des conditions de vie de l'enfant sur la myélinisation ?",
           "requiresContext": false,
-          "correctId": "d",
+          "correctId": "b",
           "choices": [
             {
               "id": "a",
-              "text": "Elles peuvent la perturber, comme l'isolement social ou une mauvaise alimentation, alors qu'un environnement enrichi la laisse à peu près inchangée.",
-              "explanation": "Faux : la figure de Forbes et Gallo (diapositive 30) montre aussi des influences positives : la méditation, la pratique musicale et l'enrichissement de l'environnement favorisent la myélinisation."
+              "text": "Elle suit un programme biologique, mais des carences peuvent la freiner, comme l'isolement social, alors qu'un milieu riche la laisse suivre son cours.",
+              "explanation": "Faux : les influences négatives existent bien (mauvaise alimentation, naissance prématurée, isolement social), mais l'erreur est de croire qu'un milieu riche ne change rien. La figure de Forbes et Gallo (diapositive 30) montre aussi des influences positives : la méditation, la pratique musicale et l'enrichissement de l'environnement favorisent la myélinisation."
             },
             {
               "id": "b",
-              "text": "Elles agissent sur ce que l'enfant apprend, alors que la myélinisation elle-même suit le programme biologique propre à l'espèce.",
-              "explanation": "Faux : la myélinisation est un processus de maturation, mais elle « reste sensible à l'expérience et à l'apprentissage tout au long du développement » (diapositive 15), et la diapositive 30 montre des influences de l'environnement sur elle."
+              "text": "Elle suit un programme biologique, mais des conditions de vie peuvent la favoriser, comme la musique, ou la perturber, comme l'isolement social.",
+              "explanation": "Juste : selon la figure de Forbes et Gallo (diapositive 30), la méditation, la musique et l'enrichissement de l'environnement favorisent la myélinisation ; une mauvaise alimentation, une naissance prématurée et l'isolement social peuvent entraîner des anomalies. La myélinisation est un processus de maturation, mais « contrairement à une vision statique », elle reste sensible à l'expérience et à l'apprentissage tout au long du développement (diapositive 15). Les notes ajoutent l'effet de l'exposition aux écrans sur la matière blanche."
             },
             {
               "id": "c",
-              "text": "Elles peuvent la favoriser ou la perturber, mais surtout pendant les premiers mois de vie ; ensuite, elle suit son programme.",
-              "explanation": "Faux : les influences de la diapositive 30 existent bien dans les deux sens, mais pas seulement au début de la vie : la myélinisation se poursuit jusqu'au début de l'âge adulte et reste sensible à l'expérience et à l'apprentissage « tout au long du développement » (diapositive 15)."
+              "text": "Elle suit un programme biologique, et des conditions de vie agissent sur ce que l'enfant apprend, mais sans modifier la myélinisation elle-même.",
+              "explanation": "Faux : l'erreur est de croire la myélinisation fermée à l'environnement parce qu'elle relève de la maturation. Elle « reste sensible à l'expérience et à l'apprentissage tout au long du développement » (diapositive 15), et la diapositive 30 montre des influences de l'environnement sur elle, dans les deux sens."
             },
             {
               "id": "d",
-              "text": "Elles peuvent la favoriser, comme la musique, ou la perturber, comme l'isolement social, même si elle suit un programme biologique.",
-              "explanation": "Juste : selon la figure de Forbes et Gallo (diapositive 30), la méditation, la musique et l'enrichissement de l'environnement favorisent la myélinisation ; une mauvaise alimentation, une naissance prématurée et l'isolement social peuvent entraîner des anomalies. La myélinisation est un processus de maturation, mais « contrairement à une vision statique », elle reste sensible à l'expérience et à l'apprentissage tout au long du développement (diapositive 15). Les notes ajoutent l'effet de l'exposition aux écrans sur la matière blanche."
+              "text": "Elle suit un programme biologique, mais des conditions de vie peuvent la favoriser ou la perturber jusqu'à son achèvement, dans les premiers mois de vie.",
+              "explanation": "Faux : les influences de la diapositive 30 existent bien dans les deux sens, mais l'erreur porte sur la durée : la myélinisation ne s'achève pas dans les premiers mois. Elle se poursuit jusqu'au début de l'âge adulte et reste sensible à l'expérience et à l'apprentissage « tout au long du développement » (diapositive 15)."
             }
           ],
           "level": "essentiel",
@@ -2693,7 +2693,7 @@
           "attenteId": "D04"
         }
       ],
-      "qcmRevision": "224ab8aec07ff4a4"
+      "qcmRevision": "cdb216105f71b5fe"
     },
     {
       "id": "DEV-C-P266",
@@ -2782,27 +2782,27 @@
           "id": "Q1",
           "prompt": "Un pétard a éclaté devant la fenêtre de la classe. Depuis, Léo sursaute au moindre claquement de porte, ce qu'il ne faisait pas avant. Comment comprendre sa réaction ?",
           "requiresContext": false,
-          "correctId": "d",
+          "correctId": "c",
           "choices": [
             {
               "id": "a",
-              "text": "C'est une réaction de stress passagère plutôt qu'un apprentissage, car apprendre suppose de vivre plusieurs fois la même situation.",
-              "explanation": "Faux : la sensibilisation est une « forme d'apprentissage élémentaire » qui amplifie la réponse face à un stimulus « souvent intense ou menaçant » (diapositive 18) : un seul événement fort peut suffire, sans répétition. Et la réaction de Léo dure depuis l'événement."
+              "text": "Ce n'est pas encore un apprentissage, car un apprentissage, même élémentaire, demande que la même situation se répète plusieurs fois.",
+              "explanation": "Faux : l'erreur est de lier tout apprentissage à la répétition. La sensibilisation est une « forme d'apprentissage élémentaire » qui amplifie la réponse face à un stimulus « souvent intense ou menaçant » (diapositive 18) ; c'est l'habituation qui suppose un stimulus répété (diapositive 19), pas la sensibilisation."
             },
             {
               "id": "b",
-              "text": "C'est une réaction à un autre motif que le pétard, car l'effet d'un bruit fort reste lié à ce bruit précis.",
-              "explanation": "Faux : c'est l'habituation qui est spécifique au stimulus exact. La sensibilisation est « généralisée à d'autres stimuli neutres. Un individu sensibilisé surréagira à d'autres bruits mineurs » (diapositive 19). Le pétard explique donc sa réaction aux portes."
+              "text": "C'est une réaction à un autre motif que le pétard, car un apprentissage élémentaire reste lié au stimulus précis qui l'a déclenché.",
+              "explanation": "Faux : la raison applique à la sensibilisation un trait de l'habituation. C'est l'habituation qui est spécifique au stimulus exact ; la sensibilisation est « généralisée à d'autres stimuli neutres. Un individu sensibilisé surréagira à d'autres bruits mineurs » (diapositive 19). Le pétard explique donc sa réaction aux portes."
             },
             {
               "id": "c",
-              "text": "C'est un dérèglement de sa réponse au danger, car une réaction plus forte que la menace réelle n'a plus d'utilité pour l'organisme.",
-              "explanation": "Faux : selon le tableau du cours, la sensibilisation sert la « survie et protection en plaçant l'organisme en état d'alerte maximale face au danger » (diapositive 19). C'est une réponse qui a une fonction, pas un dysfonctionnement."
+              "text": "C'est un apprentissage élémentaire, car le bruit intense du pétard a amplifié sa réponse, qui s'étend maintenant à d'autres bruits.",
+              "explanation": "Juste : c'est une sensibilisation, une forme d'apprentissage élémentaire qui amplifie la réponse après un stimulus intense ou menaçant (diapositive 18) ; la répétition est le trait de l'habituation (diapositive 19). Elle se généralise : un individu sensibilisé surréagit à d'autres bruits mineurs (diapositive 19)."
             },
             {
               "id": "d",
-              "text": "C'est un apprentissage élémentaire, même après un seul événement, car un bruit intense amplifie la réponse et l'étend à d'autres bruits.",
-              "explanation": "Juste : c'est une sensibilisation, une forme d'apprentissage élémentaire qui amplifie la réponse après un stimulus intense ou menaçant (diapositive 18). Elle se généralise : un individu sensibilisé surréagit à d'autres bruits mineurs (diapositive 19)."
+              "text": "C'est un dérèglement de sa réponse au danger, car réagir plus fort que la menace réelle n'apporte rien à l'organisme.",
+              "explanation": "Faux : l'erreur est de croire cette réaction inutile. Selon le tableau du cours, la sensibilisation sert la « survie et protection en plaçant l'organisme en état d'alerte maximale face au danger » (diapositive 19). C'est une réponse qui a une fonction, pas un dysfonctionnement."
             }
           ],
           "level": "essentiel",
@@ -2811,7 +2811,7 @@
           "attenteId": "D05"
         }
       ],
-      "qcmRevision": "229afe89ecd8746d"
+      "qcmRevision": "aa88f457f70f34ff"
     },
     {
       "id": "DEV-C-P268",
@@ -2900,27 +2900,27 @@
           "id": "Q1",
           "prompt": "Après une dispute violente dans la cour, Samir revient en classe agité, le souffle court, incapable de travailler. Quelle réaction de l'enseignante est la plus appropriée ?",
           "requiresContext": false,
-          "correctId": "a",
+          "correctId": "d",
           "choices": [
             {
               "id": "a",
-              "text": "S'asseoir près de lui et lui parler calmement, car l'aider à redescendre évite que son stress devienne une usure.",
-              "explanation": "Juste : c'est la co-régulation. Le rôle de l'adulte est d'« aider l'enfant à redescendre après le stress (co-régulation) pour éviter que l'adaptation ne devienne une usure (charge allostatique) » (diapositive 25). La diapositive 28 cite des gestes de co-régulation : s'asseoir avec l'enfant, une voix calme. Le soutien à la régulation du stress réduit la charge allostatique (diapositive 27)."
+              "text": "Lui laisser le temps de se calmer à sa place, car c'est en traversant ce stress par lui-même qu'il apprendra à se réguler.",
+              "explanation": "Faux : laisser du temps n'est pas en cause ; c'est la raison (« par lui-même ») que le cours contredit. Il donne à l'adulte un rôle actif : aider l'enfant à redescendre après le stress (diapositive 25). Une relation stable, prévisible, et le soutien à la régulation du stress font « tampon » et réduisent la charge allostatique (diapositive 27)."
             },
             {
               "id": "b",
-              "text": "Le laisser se calmer à sa place, car c'est en traversant ce stress par lui-même qu'il apprendra à se réguler.",
-              "explanation": "Faux : le cours donne à l'adulte un rôle actif : aider l'enfant à redescendre après le stress (diapositive 25). Une relation stable, prévisible, et le soutien à la régulation du stress font « tampon » et réduisent la charge allostatique (diapositive 27). L'autonomie n'est pas en cause : c'est la raison donnée (« seul ») que le cours contredit."
-            },
-            {
-              "id": "c",
-              "text": "Lui retirer un moment de récréation, car la sanction l'aidera ensuite à adopter un comportement plus calme et approprié.",
+              "text": "Lui donner une conséquence mesurée pour la dispute, car la sanction l'aidera ensuite à adopter un comportement plus calme et approprié.",
               "explanation": "Faux : selon les notes du cours (diapositive 31), la punition peut réduire un comportement inapproprié, mais elle n'augmente pas le comportement approprié. Elle n'aide pas non plus l'élève à redescendre après le stress, ce que le cours attend de l'adulte (diapositive 25)."
             },
             {
+              "id": "c",
+              "text": "Alléger ses activités exigeantes de la journée, car chaque épisode de stress, même bref, use un peu plus son organisme.",
+              "explanation": "Faux : la raison est contraire au cours. Une réaction de stress est d'abord une réponse adaptative (allostasie, diapositive 23). Elle n'use l'organisme que si elle est sollicitée de manière trop intense ou trop prolongée (charge allostatique). Le cours attend de l'adulte qu'il aide l'enfant à redescendre (diapositive 25)."
+            },
+            {
               "id": "d",
-              "text": "Le dispenser des activités exigeantes de la journée, car chaque épisode de stress use un peu plus son organisme.",
-              "explanation": "Faux : une réaction de stress est d'abord une réponse adaptative (allostasie, diapositive 23). Elle n'use l'organisme que si elle est sollicitée de manière trop intense ou trop prolongée (charge allostatique). Le cours demande d'aider l'enfant à redescendre, pas d'écarter toute exigence."
+              "text": "S'asseoir près de lui et lui parler d'une voix calme, car l'aider à redescendre évite que son stress ne devienne une usure.",
+              "explanation": "Juste : c'est la co-régulation. Le rôle de l'adulte est d'« aider l'enfant à redescendre après le stress (co-régulation) pour éviter que l'adaptation ne devienne une usure (charge allostatique) » (diapositive 25). La diapositive 28 cite des gestes de co-régulation : s'asseoir avec l'enfant, une voix calme. Le soutien à la régulation du stress réduit la charge allostatique (diapositive 27)."
             }
           ],
           "level": "essentiel",
@@ -2929,7 +2929,7 @@
           "attenteId": "D06"
         }
       ],
-      "qcmRevision": "06618a5801dea6ff"
+      "qcmRevision": "56013dadc363bfe3"
     },
     {
       "id": "DEV-C-P270",
@@ -2959,27 +2959,27 @@
           "id": "Q1",
           "prompt": "Que retenir des effets, pour un élève, du stress vécu lors d'expériences adverses précoces ?",
           "requiresContext": false,
-          "correctId": "d",
+          "correctId": "a",
           "choices": [
             {
               "id": "a",
-              "text": "Il laisse surtout des marques psychologiques, plus que sur l'activité des gènes ou sur la structure du cerveau de l'enfant.",
-              "explanation": "Faux : selon la diapositive 27, le stress et la surcharge allostatique affectent le gène du récepteur au cortisol (NR3C1), le système immunitaire et l'architecture du cerveau (hippocampe, amygdale) : ce sont des effets épigénétiques. Les notes ajoutent que ces expériences modifient structurellement le cerveau."
+              "text": "Il laisse des marques sur les gènes et le cerveau, mais une relation stable peut les atténuer, car le cerveau de l'enfant garde sa plasticité.",
+              "explanation": "Juste : le stress lié aux expériences adverses précoces affecte le gène du récepteur au cortisol, le système immunitaire et le cerveau (diapositive 27), mais la plasticité et la relation font « tampon », surtout chez le jeune enfant : une relation stable, bienveillante, prévisible, un soutien à la régulation du stress et un environnement sécurisant. Les notes relient ce tampon au métier de l'enseignant : l'école en fait partie."
             },
             {
               "id": "b",
-              "text": "Il laisse des marques sur les gènes et le cerveau, qui restent fixées, faute de plasticité du cerveau pour les modifier.",
-              "explanation": "Faux : le cours insiste sur la plasticité et la relation comme « tampon » (diapositive 27) ; la plasticité du cerveau est aussi soulignée pour la myélinisation (diapositive 15). Les notes parlent du « bénéfice de la plasticité et de la relation », qui recoupe le métier de l'enseignant."
+              "text": "Il laisse des marques psychologiques, qu'une relation stable peut atténuer, car ce stress reste dans les souvenirs de l'enfant sans atteindre ses gènes.",
+              "explanation": "Faux : l'atténuation par la relation est juste, mais la raison est fausse. Selon la diapositive 27, le stress et la surcharge allostatique affectent le gène du récepteur au cortisol (NR3C1), le système immunitaire et l'architecture du cerveau (hippocampe, amygdale) : ce sont des effets épigénétiques. Les notes ajoutent que ces expériences modifient structurellement le cerveau."
             },
             {
               "id": "c",
-              "text": "Il laisse des marques sur les gènes et le cerveau, que la famille peut atténuer, mais sur lesquelles l'école a peu de prise.",
-              "explanation": "Faux : selon les notes du cours, les environnements scolaires sont fondamentaux, pour des raisons biologiques, et il y a une obligation éthique d'agir, par exemple contre le harcèlement (diapositive 22). Le tampon décrit à la diapositive 27 (relation stable, bienveillante, prévisible ; soutien à la régulation du stress) « recoupe avec le métier de l'enseignant »."
+              "text": "Il laisse des marques sur les gènes et le cerveau, que l'enfant gardera, car ce qui s'inscrit dans la biologie ne se modifie plus ensuite.",
+              "explanation": "Faux : les marques sur les gènes et le cerveau sont exactes, mais pas l'idée qu'elles sont définitives. Le cours insiste sur la plasticité et la relation comme « tampon » (diapositive 27) ; l'épigénétique est une régulation continue de l'expression des gènes (maître des définitions), et la plasticité du cerveau est aussi soulignée pour la myélinisation (diapositive 15). Les notes parlent du « bénéfice de la plasticité et de la relation »."
             },
             {
               "id": "d",
-              "text": "Il laisse des marques sur les gènes et le cerveau, que la plasticité et une relation stable peuvent atténuer, surtout chez le jeune enfant.",
-              "explanation": "Juste : le stress lié aux expériences adverses précoces affecte le gène du récepteur au cortisol, le système immunitaire et le cerveau (diapositive 27), mais la plasticité et la relation font « tampon », surtout chez le jeune enfant : une relation stable, bienveillante, prévisible, un soutien à la régulation du stress et un environnement sécurisant. Les notes relient ce tampon au métier de l'enseignant : l'école en fait partie."
+              "text": "Il laisse des marques sur les gènes et le cerveau, que la famille peut atténuer, car ce rôle de tampon revient aux parents, non à l'école.",
+              "explanation": "Faux : la raison écarte l'école à tort. Selon les notes du cours, les environnements scolaires sont fondamentaux, pour des raisons biologiques, et il y a une obligation éthique d'agir, par exemple contre le harcèlement (diapositive 22). Le tampon décrit à la diapositive 27 (relation stable, bienveillante, prévisible ; soutien à la régulation du stress) « recoupe avec le métier de l'enseignant »."
             }
           ],
           "level": "essentiel",
@@ -2988,7 +2988,7 @@
           "attenteId": "D07"
         }
       ],
-      "qcmRevision": "8b7223eedfc4b71a"
+      "qcmRevision": "2dc74ad40d315d89"
     },
     {
       "id": "DEV-C-P271",
@@ -3018,26 +3018,26 @@
           "id": "Q1",
           "prompt": "Une enseignante s'inquiète des difficultés d'un élève et veut les comprendre dans l'esprit de l'approche écosystémique de Bronfenbrenner. Quelle démarche est la plus cohérente avec cette approche ?",
           "requiresContext": false,
-          "correctId": "c",
+          "correctId": "b",
           "choices": [
             {
               "id": "a",
-              "text": "Chercher la cause dans la famille, car c'est le premier milieu de vie de l'enfant et celui qui pèse le plus sur son développement.",
-              "explanation": "Faux : l'approche écosystémique ne ramène pas une difficulté à un seul milieu. Elle regarde les relations entre les milieux et les contextes qui les englobent (diapositive 32) ; les notes du cours insistent sur la relation famille/école."
+              "text": "Chercher l'origine de la difficulté dans sa famille, car c'est le premier milieu de vie de l'enfant, celui dont dépendent tous les autres.",
+              "explanation": "Faux : l'approche écosystémique ne ramène pas une difficulté à un seul milieu, fût-il le premier. Elle regarde les relations entre les milieux et les contextes qui les englobent (diapositive 32) ; les notes du cours insistent sur la relation famille/école."
             },
             {
               "id": "b",
-              "text": "Se concentrer sur les milieux que l'élève fréquente, car ce sont eux qui agissent sur son développement.",
-              "explanation": "Faux : les milieux que l'élève fréquente agissent bien sur lui, mais pas eux seuls : la figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, médias, services sociaux), qui agissent sur lui par ses milieux proches, et les relations entre ses milieux comptent aussi (notes du cours)."
-            },
-            {
-              "id": "c",
-              "text": "S'intéresser à la relation entre sa famille et l'école, car ce lien, au-delà de chaque milieu pris seul, influence son développement.",
+              "text": "Regarder comment sa famille et l'école fonctionnent ensemble, car leur relation influence elle-même le développement de l'enfant.",
               "explanation": "Juste : selon les notes du cours, « on doit regarder la relation famille/école comme une variable qui influence le développement de l'enfant » : il y a une relation entre les microsystèmes (diapositive 32)."
             },
             {
+              "id": "c",
+              "text": "Observer l'élève dans chacun des milieux qu'il fréquente, car un milieu où il ne va pas lui-même ne peut pas agir sur lui.",
+              "explanation": "Faux : observer l'élève dans ses milieux n'est pas en cause ; c'est la raison que le cours contredit. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, famille élargie, services sociaux, services juridiques), qui figurent dans le modèle autour de l'enfant ; et les relations entre ses milieux comptent aussi (notes du cours)."
+            },
+            {
               "id": "d",
-              "text": "S'en tenir à la situation actuelle de l'élève, car c'est elle qui explique la difficulté qu'il rencontre maintenant.",
+              "text": "Partir de ce qui se passe en classe en ce moment, car la difficulté s'explique par la situation présente plutôt que par son histoire.",
               "explanation": "Faux : selon les notes du cours, on a besoin de resituer une problématique dans une anamnèse, c'est-à-dire dans l'histoire de l'enfant ; la figure ajoute la dimension du temps (chronosystème, diapositive 32)."
             }
           ],
@@ -3047,7 +3047,7 @@
           "attenteId": "D09"
         }
       ],
-      "qcmRevision": "e64963c987399171"
+      "qcmRevision": "d74aa62a4dcb4003"
     },
     {
       "id": "DEV-C-P272",
@@ -3075,29 +3075,29 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "À propos de l'approche écosystémique de Bronfenbrenner :\nAffirmation 1 : Les milieux que l'enfant ne fréquente pas lui-même, comme le cercle d'amis de ses parents, comptent peu dans cette approche, centrée sur ses milieux proches.\nAffirmation 2 : Les liens entre la famille et l'école comptent pour l'organisation de la scolarité, mais peu pour le développement de l'enfant lui-même.\nQuelle réponse est correcte ?",
+          "prompt": "À propos de l'approche écosystémique de Bronfenbrenner :\nAffirmation 1 : Le cercle d'amis des parents ou les services sociaux restent hors de l'écosystème de l'enfant, car il ne fréquente pas lui-même ces milieux.\nAffirmation 2 : La famille et l'école agissent sur l'enfant chacune de son côté, sans que leur lien compte, car c'est dans chacune qu'il vit ses expériences.\nQuelle réponse est correcte ?",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
             {
               "id": "a",
               "text": "L'affirmation 1 seulement",
-              "explanation": "Faux : l'affirmation 1 est fausse. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, famille élargie, médias, services sociaux), qui font partie de son écosystème. L'affirmation 2 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 1 est fausse. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même (exosystème : amis de la famille, famille élargie, services sociaux, services juridiques), qui font partie de son écosystème. L'affirmation 2 est fausse elle aussi."
             },
             {
               "id": "b",
               "text": "L'affirmation 2 seulement",
-              "explanation": "Faux : l'affirmation 2 est fausse. Selon les notes du cours, « on doit regarder la relation famille/école comme une variable qui influence le développement de l'enfant » : il y a une relation entre les microsystèmes. L'affirmation 1 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 2 est fausse. Chaque milieu agit bien, mais leur lien compte aussi : selon les notes du cours, « on doit regarder la relation famille/école comme une variable qui influence le développement de l'enfant » ; il y a une relation entre les microsystèmes. L'affirmation 1 est fausse elle aussi."
             },
             {
               "id": "c",
               "text": "Les deux affirmations",
-              "explanation": "Faux : aucune des deux n'est exacte. Les milieux que l'enfant ne fréquente pas font partie de son écosystème (exosystème, diapositive 32), et la relation entre la famille et l'école influence son développement (notes du cours)."
+              "explanation": "Faux : aucune des deux n'est exacte. Les milieux que l'enfant ne fréquente pas font partie de son écosystème (exosystème, diapositive 32), et la relation entre la famille et l'école influence elle-même son développement (notes du cours)."
             },
             {
               "id": "d",
               "text": "Aucune des deux affirmations",
-              "explanation": "Juste : les deux affirmations sont fausses. La figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même, comme les amis de la famille ou les services sociaux. Et la relation entre la famille et l'école est elle-même une variable qui influence son développement (notes du cours : « il y a une relation entre les microsystèmes »)."
+              "explanation": "Juste : les deux affirmations sont fausses. Affirmation 1 : la figure du cours (diapositive 32) place autour de l'enfant des milieux qu'il ne fréquente pas lui-même, comme les amis de la famille ou les services sociaux (exosystème). Affirmation 2 : chaque milieu agit, mais la relation entre la famille et l'école est elle-même une variable qui influence son développement (notes du cours : « il y a une relation entre les microsystèmes »)."
             }
           ],
           "level": "essentiel",
@@ -3106,7 +3106,7 @@
           "attenteId": "D09"
         }
       ],
-      "qcmRevision": "aa8d1a5377530ea2"
+      "qcmRevision": "4ba7f4dd9dcc657a"
     },
     {
       "id": "DEV-C-P275",
@@ -3136,27 +3136,27 @@
           "id": "Q1",
           "prompt": "Qu'est-ce qui distingue l'ontogenèse de la phylogenèse ?",
           "requiresContext": false,
-          "correctId": "a",
+          "correctId": "d",
           "choices": [
             {
               "id": "a",
-              "text": "Elles se distinguent par l'échelle : le développement d'un individu d'un côté, l'évolution de son espèce au fil des générations de l'autre.",
-              "explanation": "Juste : l'ontogenèse est le développement d'un individu de la conception à la maturité ; la phylogenèse est l'évolution des espèces vivantes. Les notes du cours résument : « individu vs espèce »."
-            },
-            {
-              "id": "b",
               "text": "Elles se distinguent par la cause du changement : la part des gènes d'un côté, la part du milieu de vie de l'autre.",
               "explanation": "Faux : l'opposition entre ontogenèse et phylogenèse porte sur l'échelle (un individu, une espèce), pas sur les facteurs. Sur les facteurs, le cours écarte d'ailleurs les théories « tout génétique » et « tout social » : les deux s'entrelacent (notes du cours, p. 3)."
             },
             {
-              "id": "c",
+              "id": "b",
               "text": "Elles se distinguent par la période : le développement de l'embryon avant la naissance d'un côté, celui de l'enfant après de l'autre.",
               "explanation": "Faux : l'ontogenèse couvre tout le développement d'un individu, de la conception à la maturité, avant comme après la naissance (sur la diapositive 7, sa ligne va de l'embryon à l'adulte). La phylogenèse ne porte pas sur l'enfant, mais sur l'évolution de l'espèce."
             },
             {
+              "id": "c",
+              "text": "Elles se distinguent par la durée : en quelques années, l'individu parcourt en raccourci les étapes franchies par son espèce.",
+              "explanation": "Faux : c'est la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4, dessinée à la diapositive 7), que les notes du cours présentent comme fausse aujourd'hui. L'individu ne repasse pas par les étapes de son espèce : ontogenèse et phylogenèse se distinguent par l'échelle, pas par une durée de la même histoire."
+            },
+            {
               "id": "d",
-              "text": "Elles se distinguent à peine : en se développant, l'individu repasse en raccourci par les étapes de l'évolution de son espèce.",
-              "explanation": "Faux : c'est la loi biogénétique fondamentale de Haeckel, ou loi de récapitulation (diapositive 4, dessinée à la diapositive 7), que les notes du cours présentent comme fausse aujourd'hui. Ontogenèse et phylogenèse ne se confondent pas."
+              "text": "Elles se distinguent par l'échelle : un individu qui se développe d'un côté, une espèce qui évolue sur des générations de l'autre.",
+              "explanation": "Juste : l'ontogenèse est le développement d'un individu de la conception à la maturité ; la phylogenèse est l'évolution des espèces vivantes. Les notes du cours résument : « individu vs espèce »."
             }
           ],
           "level": "essentiel",
@@ -3165,7 +3165,7 @@
           "attenteId": "D02"
         }
       ],
-      "qcmRevision": "3b806322c838f165"
+      "qcmRevision": "63cbc2ba1357270c"
     },
     {
       "id": "DEV-C-P276",
@@ -3195,27 +3195,27 @@
           "id": "Q1",
           "prompt": "Des parents confient à l'enseignante que leur fils présente un risque génétique connu pour une difficulté d'apprentissage. Quelle attitude est la plus cohérente avec le cours ?",
           "requiresContext": false,
-          "correctId": "c",
+          "correctId": "a",
           "choices": [
             {
               "id": "a",
-              "text": "Ajuster ses attentes à ce que ce risque laisse prévoir, car les gènes fixent en grande partie ce que l'élève pourra apprendre.",
-              "explanation": "Faux : le cours rejette ce déterminisme. Selon les notes, « c'est pas parce qu'il y a des risques génétiques qu'il n'y a pas d'effets environnementaux sur lesquels on peut travailler », et les théories « tout génétique » sont écartées (p. 3)."
-            },
-            {
-              "id": "b",
-              "text": "Attendre qu'il soit plus mûr avant d'insister, car ce qui vient des gènes se met en place sans que le milieu y change rien.",
-              "explanation": "Faux : qu'une partie du développement suive un programme interne est exact pour la maturation (diapositive 12) ; mais le cours ne dit pas que le milieu n'y change rien. Les gènes et le milieu s'entrelacent ; les théories « tout génétique » sont écartées (notes du cours, p. 3), et un risque génétique laisse des effets de l'environnement sur lesquels on peut travailler (p. 13). Même un processus de maturation comme la myélinisation reste sensible à l'expérience et à l'apprentissage (diapositive 15)."
-            },
-            {
-              "id": "c",
-              "text": "Tenir compte de ce risque sans renoncer à des situations riches, car un risque génétique n'empêche pas le milieu d'agir sur ses progrès.",
+              "text": "Lui proposer des situations riches en restant attentive à ce risque, car gènes et milieu s'entrelacent dans son développement.",
               "explanation": "Juste : un risque génétique n'exclut pas des effets de l'environnement sur lesquels on peut travailler (notes du cours, p. 13). Le cours écarte à la fois le « tout génétique » et le « tout social » : les deux s'entrelacent (p. 3). L'école garde donc un rôle, sans ignorer le risque."
             },
             {
+              "id": "b",
+              "text": "Rester attentive à ce risque et ajuster ses attentes à ce qu'il laisse prévoir, car les gènes tracent d'avance les limites de ses progrès.",
+              "explanation": "Faux : être attentive au risque est juste, mais la raison est déterministe, et le cours la rejette. Selon les notes, « c'est pas parce qu'il y a des risques génétiques qu'il n'y a pas d'effets environnementaux sur lesquels on peut travailler » (p. 13), et les théories « tout génétique » sont écartées (p. 3)."
+            },
+            {
+              "id": "c",
+              "text": "Lui laisser le temps de mûrir avant d'insister, car ce qui vient des gènes suit son propre calendrier, sur lequel l'école n'a pas de prise.",
+              "explanation": "Faux : qu'une partie du développement suive un programme interne est exact pour la maturation (diapositive 12) ; mais le cours ne dit pas que le milieu n'y change rien. Les gènes et le milieu s'entrelacent ; les théories « tout génétique » sont écartées (notes du cours, p. 3), et un risque génétique laisse des effets de l'environnement sur lesquels on peut travailler (p. 13). Même un processus de maturation comme la myélinisation reste sensible à l'expérience et à l'apprentissage (diapositive 15)."
+            },
+            {
               "id": "d",
-              "text": "Ne rien changer à sa pédagogie pour lui, car c'est surtout l'environnement qui façonne le développement d'un enfant.",
-              "explanation": "Faux : le cours écarte aussi les théories « tout social » : gènes et milieu s'entrelacent (notes du cours, p. 3). Ignorer le risque génétique revient à cette autre erreur."
+              "text": "Miser sur un milieu riche sans tenir compte de ce risque, car c'est l'environnement qui façonne le développement d'un enfant.",
+              "explanation": "Faux : miser sur un milieu riche est juste, mais pas en ignorant le risque. Le cours écarte aussi les théories « tout social » : gènes et milieu s'entrelacent (notes du cours, p. 3). Attribuer le développement au seul environnement revient à cette autre erreur."
             }
           ],
           "level": "essentiel",
@@ -3224,7 +3224,7 @@
           "attenteId": "D03"
         }
       ],
-      "qcmRevision": "ff8a5c2a7611abc0"
+      "qcmRevision": "80e93c2022f4df77"
     },
     {
       "id": "DEV-C-P277",
@@ -3941,22 +3941,22 @@
           "id": "Q1",
           "prompt": "En préparant une activité, une enseignante prévoit dès le départ, pour toute la classe, une consigne écrite, lue à voix haute et accompagnée d'un dessin. Comment situer ce choix au regard de l'égalité et de l'équité ?",
           "requiresContext": false,
-          "correctId": "b",
+          "correctId": "c",
           "choices": [
             {
               "id": "a",
-              "text": "C'est une équité par compensation, car la lecture à voix haute et le dessin profitent surtout aux élèves qui lisent difficilement.",
+              "text": "C'est une équité par compensation, car elle ajoute des aides pour les élèves qui lisent mal, même si toute la classe en profite.",
               "explanation": "Faux : l'équité par compensation consiste à donner plus à ceux qui en ont le plus besoin (notes du cours) ; sur l'image de la diapositive 49, ce sont les caisses en plus pour les plus petits. Ici, rien n'est donné en plus à certains : toute la classe reçoit dès le départ la même consigne, rendue accessible."
             },
             {
               "id": "b",
-              "text": "C'est une équité par accessibilité, car elle retire dès le départ, pour toute la classe, un obstacle à la compréhension de la consigne.",
-              "explanation": "Juste : l'équité par accessibilité élimine a priori les barrières, ce qui permet un accès universel ; en éducation, on planifie en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (diapositive 49, Conseil supérieur de l'éducation, 2017). Sur l'image, la palissade est remplacée par un grillage : tous voient, sans caisse."
+              "text": "C'est une bonne pratique plutôt qu'une mesure d'équité, car toute la classe reçoit la même consigne, sans aide de plus pour certains.",
+              "explanation": "Faux : la raison réduit l'équité à la compensation. La diapositive 49 présente deux formes d'équité, par compensation et par accessibilité. Donner plus à ceux qui en ont besoin n'est que la première ; retirer dès le départ un obstacle pour tous est la seconde."
             },
             {
               "id": "c",
-              "text": "C'est une bonne pratique générale plus qu'une mesure d'équité, car être équitable consiste à donner plus à ceux qui en ont besoin.",
-              "explanation": "Faux : la diapositive 49 présente deux formes d'équité, par compensation et par accessibilité. Donner plus à ceux qui en ont besoin n'est que la première ; retirer dès le départ un obstacle pour tous est la seconde."
+              "text": "C'est une équité par accessibilité, car elle retire d'avance un obstacle à la compréhension, sans attendre de voir qui en a besoin.",
+              "explanation": "Juste : l'équité par accessibilité élimine a priori les barrières, ce qui permet un accès universel ; en éducation, on planifie en misant sur l'inclusion de tous les élèves plutôt que sur l'accommodement en fonction de besoins particuliers (définition du Conseil supérieur de l'éducation, 2017, p. 33, reprise par le maître des définitions ; nom et image : diapositive 49). Sur l'image, la palissade est remplacée par un grillage : tous voient, sans caisse."
             }
           ],
           "level": "essentiel",
@@ -3965,7 +3965,7 @@
           "attenteId": "D13"
         }
       ],
-      "qcmRevision": "dc7b3c13c7bf64ea"
+      "qcmRevision": "6107873e40db0041"
     },
     {
       "id": "DEV-C-P274",
@@ -11643,35 +11643,35 @@
         },
         {
           "file": "2026-12-02_BP1-18DEV_SUPPORT_COURS_UF1_11.pdf",
-          "location": "diapositives 15, 17, 18, 26, 28 et 31 ; notes 2026-12-02_BP1-18DEV-1_NOTES_COURS_UF1_11.docx, p. 15 et 28"
+          "location": "diapositives 8, 15, 17, 18, 26, 28 et 31 ; notes 2026-12-02_BP1-18DEV-1_NOTES_COURS_UF1_11.docx, p. 8, 15, 26 et 28"
         }
       ],
       "steps": [
         {
           "id": "Q1",
-          "prompt": "À propos des fonctions exécutives dans les activités scolaires :\nAffirmation 1 : Quand un élève planifie ses révisions, c'est sa planification qui travaille, car chaque tâche scolaire ne fait appel qu'à une seule fonction exécutive.\nAffirmation 2 : Pour rendre un élève autonome dans son organisation, mieux vaut ne pas lui fournir de liste d'étapes, car c'est en les trouvant seul qu'il apprend.\nQuelle réponse est correcte ?",
+          "prompt": "À propos des fonctions exécutives dans les activités scolaires :\nAffirmation 1 : Quand un élève planifie ses révisions, il mobilise sa planification sans avoir besoin de son inhibition, car organiser des étapes ne demande pas de résister à certaines actions.\nAffirmation 2 : Pour rendre un élève autonome dans son organisation, on le laisse construire lui-même sa liste d'étapes, car une liste fournie par l'enseignante le rendrait dépendant de cette aide.\nQuelle réponse est correcte ?",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
             {
               "id": "a",
               "text": "L'affirmation 1 seulement",
-              "explanation": "Faux : l'affirmation 1 est fausse. Le début est exact (c'est bien la planification qui est principalement mobilisée), mais la raison est fausse : planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour : c'est l'exemple même de fonctions exécutives qui interviennent conjointement. Une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives. L'affirmation 2 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 1 est fausse. La planification est bien la fonction principalement mobilisée, mais pas la seule : sur ce même exemple, les notes du cours (p. 15) disent que planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour, exemple de l'interdépendance des fonctions exécutives ; elles sont « souvent mobilisées conjointement » (diapositive 28) et « une même tâche peut mobiliser plusieurs FE » (diapositive 18). L'affirmation 2 est fausse elle aussi."
             },
             {
               "id": "b",
               "text": "L'affirmation 2 seulement",
-              "explanation": "Faux : l'affirmation 2 est fausse. Le cours recommande de proposer des supports externes, comme des listes d'étapes, et d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée. L'affirmation 1 est fausse elle aussi."
+              "explanation": "Faux : l'affirmation 2 est fausse. Le cours recommande de « proposer des supports externes : listes d'étapes, repères visuels, procédures » et d'« accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée » (diapositive 26). L'affirmation 1 est fausse elle aussi."
             },
             {
               "id": "c",
               "text": "Les deux affirmations",
-              "explanation": "Faux : aucune des deux n'est exacte. Une même tâche, comme planifier ses révisions, mobilise plusieurs fonctions exécutives ; et l'autonomie s'accompagne avec des supports, puis une aide qui se réduit peu à peu, plutôt qu'en laissant l'élève seul d'emblée."
+              "explanation": "Faux : aucune des deux n'est exacte. Planifier ses révisions mobilise aussi l'inhibition, la flexibilité et la mise à jour (notes, p. 15 ; diapositives 18 et 28) ; et l'autonomie s'accompagne avec des supports comme une liste d'étapes, puis une aide qui se réduit peu à peu (diapositive 26), plutôt qu'en laissant l'élève construire seul ses étapes d'emblée."
             },
             {
               "id": "d",
               "text": "Aucune des deux affirmations",
-              "explanation": "Les deux affirmations sont fausses. Affirmation 1 : le début est exact (la planification est la fonction principalement mobilisée), mais la raison est fausse, car les fonctions exécutives sont souvent mobilisées conjointement dans les activités scolaires ; planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour, et une même tâche peut mobiliser plusieurs fonctions exécutives et d'autres capacités cognitives. On reconnaît la fonction principalement mobilisée, pas la seule. Affirmation 2 : le cours recommande de proposer des supports externes, comme des listes d'étapes, et d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée."
+              "explanation": "Juste : les deux affirmations sont fausses. Affirmation 1 : la planification est la fonction principalement mobilisée, mais pas la seule : c'est une « fonction complexe mobilisant plusieurs processus exécutifs » (diapositive 8 ; notes p. 8) ; sur ce même exemple, les notes (p. 15) disent que planifier ses révisions fait aussi appel à l'inhibition, à la flexibilité et à la mise à jour, car les fonctions exécutives sont « souvent mobilisées conjointement » (diapositive 28) et une même tâche peut mobiliser plusieurs fonctions exécutives (diapositive 18). On reconnaît la fonction principalement mobilisée, pas la seule. Affirmation 2 : le cours recommande de proposer des supports externes, comme des listes d'étapes, et d'accompagner progressivement l'autonomie : guider les stratégies, puis réduire l'aide apportée (diapositive 26)."
             }
           ],
           "level": "essentiel",
@@ -11680,7 +11680,7 @@
           "attenteId": "D48"
         }
       ],
-      "qcmRevision": "ffacd30ea4ef2be5"
+      "qcmRevision": "5f6941cc93ef5628"
     },
     {
       "id": "DEV-C-P233",
@@ -14994,5 +14994,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v06"
   },
-  "bankRevision": "aa48411f51e50fa8"
+  "bankRevision": "2cb540db05f3eefd"
 }
