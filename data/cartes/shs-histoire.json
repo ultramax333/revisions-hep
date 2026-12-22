@@ -18,6 +18,10 @@
   "schema": {
    "nom": "Un schéma à reconstruire",
    "menu": "Un schéma à reconstruire"
+  },
+  "guidee": {
+   "nom": "Une réponse entière, étape par étape",
+   "menu": "Réponses complètes"
   }
  },
  "pied": [
@@ -1239,6 +1243,279 @@
    "retenir": "On part de son propre temps et on va vers un passé de plus en plus large.",
    "source": "question H33 ; exercice en ligne du cours 03, Q8 (corrigé)",
    "bloc": "rubrique 3.4"
+  },
+  {
+   "id": "rep-h1",
+   "type": "guidee",
+   "notion": "Juger une démarche avec Prost",
+   "bloc": "rubrique 1.1",
+   "situation": "En 5H, la classe passe devant l’ancien lavoir. L’enseignante demande : « Nous avons l’eau à la maison : qui venait laver ici, et pourquoi cela a-t-il changé ? » Les élèves observent le lavoir et deux photos anciennes, puis écoutent une habitante âgée. Pour finir, ils rédigent « Une journée au lavoir, exactement comme c’était ». Là où leurs documents ne disent rien, chacun complète à son idée.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Dans quelle mesure ces élèves font-ils de l’histoire au sens de Prost ? Justifie avec la situation.",
+   "etapes": [
+    [
+     "Rappelle la définition de Prost et ses trois éléments.",
+     "Une **reconstitution toujours en élaboration** du passé, à partir des **traces** conservées et des **questions spécifiques** que l’historien leur adresse en écho à son propre présent."
+    ],
+    [
+     "Les traces : présentes ou non ? Lesquelles ?",
+     "Présentes : le **lavoir** (un bâtiment) et les **photos**, des restes du passé. Le récit de l’habitante apporte aussi des informations : un souvenir, à traiter comme une source."
+    ],
+    [
+     "La question en écho au présent : présente ou non ?",
+     "Présente : elle part de ce que les élèves vivent (**l’eau à la maison**) pour interroger le passé : qui venait laver, pourquoi cela a changé."
+    ],
+    [
+     "La reconstitution toujours en élaboration : présente ou non ?",
+     "Elle s’amorce, mais elle est faussée : « **exactement comme c’était** » fait croire que le passé est restitué tel quel, une fois pour toutes, et ce que chacun **imagine** comble les lacunes à la place des sources."
+    ],
+    [
+     "Conclus en degré : dans quelle mesure ?",
+     "**En partie.** Les traces et la question sont là. La reconstitution, elle, devrait s’appuyer sur les sources, dire ce qu’on ignore et rester ouverte ; rien ne montre non plus que les élèves critiquent ou croisent leurs documents."
+    ]
+   ],
+   "reponse": [
+    [
+     "Une amélioration (proposée)",
+     "Récrire le texte en marquant ce que les traces montrent, ce qu’on suppose (« on peut penser que… ») et ce qu’on ignore encore."
+    ]
+   ],
+   "coche": [
+    "J’ai rappelé la définition avec ses trois éléments.",
+    "J’ai rattaché chaque élément à un fait de la situation.",
+    "J’ai dit ce qui manque ou ce qui fausse la démarche.",
+    "J’ai conclu en degré (« dans quelle mesure »)."
+   ],
+   "retenir": "La définition, chaque élément cherché dans la situation, ce qui manque, puis un degré : pas un simple oui ou non.",
+   "source": "Bloc histoire 1.1 ; démarche du corrigé du devoir 1, p. 3-4 ; exercice en ligne corrigé du cours 01. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-h2",
+   "type": "guidee",
+   "notion": "Reconnaître une problématique",
+   "bloc": "rubrique 1.2",
+   "situation": "Une classe de 6H enquête sur la fontaine du village. Trois groupes proposent une question. A : « Comment était la fontaine autrefois ? » B : « En quelle année a-t-on construit la fontaine ? » C : « Dans quelle mesure l’arrivée de l’eau dans les maisons a-t-elle changé la place de la fontaine dans la vie du village ? »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Laquelle est une problématique au sens de Mével et Tutiaux-Guillon ? Justifie, et dis ce qu’il faut encore pour parler de problématisation.",
+   "etapes": [
+    [
+     "Rappelle ce qu’est une problématique.",
+     "Une question qui oriente l’organisation des faits pour construire un discours qui fait sens : **ouverte** (éventuellement une hypothèse), elle lance une **recherche et un tri** d’informations, puis leur **interprétation**."
+    ],
+    [
+     "Écarte les questions qui ne conviennent pas, avec la raison.",
+     "A appelle une réponse **entièrement descriptive**. B appelle une réponse **immédiate** : une date, rien à interpréter. Ces questions peuvent servir, mais ce ne sont pas des problématiques."
+    ],
+    [
+     "Vérifie les trois composantes sur la question que tu retiens.",
+     "C’est **C**. **Ouverte** : plusieurs réponses sont possibles (beaucoup, un peu ou guère changé). **Recherche et tri** : les usages de la fontaine avant et après. **Interprétation** : évaluer ce changement, puis revenir à la question."
+    ],
+    [
+     "Est-elle propre au cas ? Que change « dans quelle mesure » ?",
+     "Elle porte sur cette fontaine et ce village, pas sur toutes les fontaines. « Dans quelle mesure » oblige à **évaluer** les faits et les documents au lieu de seulement décrire."
+    ],
+    [
+     "Que faut-il pour parler de problématisation ?",
+     "**Tout le processus** que la question ouvre : chercher, trier, interpréter, avec des connaissances en amont ; ce qu’on trouve peut faire **évoluer la question**. La seule curiosité ne suffit pas."
+    ]
+   ],
+   "reponse": [
+    [
+     "Une hypothèse possible (proposée)",
+     "« La fontaine a cessé d’être un lieu de rencontre. » L’enquête pourra la valider ou l’invalider."
+    ]
+   ],
+   "coche": [
+    "J’ai donné la définition et ses composantes.",
+    "J’ai écarté les deux autres questions avec une raison précise.",
+    "J’ai vérifié chaque composante sur la question retenue.",
+    "J’ai distingué problématique et problématisation."
+   ],
+   "retenir": "Ouverte, recherche et tri, interprétation avec retour sur la question : les trois se vérifient une à une.",
+   "source": "Bloc histoire 1.2 ; corrigé du devoir 1, p. 1-3. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-h3",
+   "type": "guidee",
+   "notion": "Appliquer les heuristiques à un document",
+   "bloc": "rubrique 2.1",
+   "situation": "En 7H, la classe se demande pourquoi la laiterie du village a fermé. Elle lit un article du journal local de 1968, signé par le président de la société de laiterie : « La fermeture n’est pas un recul, c’est un pas vers le progrès. Nos paysans, soulagés, porteront désormais leur lait à la grande centrale. » Les élèves soulignent « progrès » et « soulagés » et se demandent pourquoi l’auteur a choisi ces mots.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Quelle heuristique de Wineburg les élèves mobilisent-ils déjà ? Applique ensuite les trois autres à ce document.",
+   "etapes": [
+    [
+     "Ce que les élèves font déjà : quelle heuristique, à quel indice ?",
+     "La **lecture attentive** : ils repèrent les mots qui cherchent à persuader (« progrès », « soulagés ») et ce qu’ils disent du point de vue de l’auteur."
+    ],
+    [
+     "Sourcing : une question à poser, avec un élément du document.",
+     "Qui écrit, quand, pourquoi, peut-on s’y fier ? Le **président de la société**, en 1968 : il est partie prenante et a sans doute intérêt à présenter la fermeture comme une bonne chose."
+    ],
+    [
+     "Contextualisation : que faut-il replacer dans son temps ?",
+     "Quelle était la situation de cette laiterie et des paysans vers 1968 ? Comment transportait-on le lait ? Qu’est-ce qui était différent d’aujourd’hui ? (On le cherche, on ne le devine pas.)"
+    ],
+    [
+     "Corroboration : avec quoi croiser l’article ?",
+     "Avec d’autres sources : comptes ou procès-verbaux de la société, lettres de paysans, autre journal, témoignages. Concordent-elles ? Sinon, pourquoi ?"
+    ],
+    [
+     "Que peut conclure la classe à ce stade ?",
+     "Que **le président présente** la fermeture comme un progrès ; pas que les paysans étaient soulagés, ni pourquoi la laiterie a fermé. **Un document seul ne suffit pas.**"
+    ]
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "D’autres questions du tableau de la pensée historique, si elles s’accrochent à un élément de l’article."
+    ]
+   ],
+   "coche": [
+    "J’ai nommé l’heuristique déjà à l’œuvre avec son indice.",
+    "J’ai posé au moins une question par heuristique.",
+    "J’ai cité un élément du document à chaque fois que possible.",
+    "J’ai limité la conclusion à ce que le document permet."
+   ],
+   "retenir": "Une question par heuristique, accrochée au document ; la source étudiée est le document lui-même.",
+   "source": "Bloc histoire 2.1 ; critères du corrigé du devoir 2, p. 1-2 ; corrigé des questions de révision, p. 1-2. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-h4",
+   "type": "guidee",
+   "notion": "Histoire, mémoire et temps",
+   "bloc": "rubriques 2.2 et 3.2",
+   "situation": "Il y a une quarantaine d’années, une crue a emporté le pont d’un village. Chaque année, des habitants déposent des fleurs à cet endroit et répètent que « le village n’a jamais montré autant de courage ». Une classe de 8H invite un ancien pompier : il s’arrête au milieu de son récit, la gorge serrée, « j’entends encore l’eau ». Les élèves comparent ensuite son récit avec le registre communal et des articles, constatent que la date qu’il donne ne concorde pas, placent la crue sur une frise et comparent les protections d’alors et d’aujourd’hui.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Travail de mémoire, démarche d’histoire, ou les deux ? Justifie avec Frank, puis distingue temps de la mémoire et temps de l’histoire avec Prost.",
+   "etapes": [
+    [
+     "Frank : qu’est-ce qui relève de la mémoire ?",
+     "Les fleurs et la phrase sur le courage : une **mémoire de groupe** (les habitants), qui fait partie de la mémoire collective. Le passé y est reconstruit à partir du présent, de façon **sélective**, **sacralisé**, au service d’une **identité** du village."
+    ],
+    [
+     "Frank : qu’est-ce qui relève de l’histoire ?",
+     "Comparer le récit au registre et aux articles, relever un désaccord : on **analyse** et on cherche la vérité. Le récit du pompier devient une **mémoire-source**, à traiter comme une source, avec une méthode adaptée."
+    ],
+    [
+     "Prost : où est le temps de la mémoire ?",
+     "Chez le pompier, qui **revit** la crue avec une charge affective (« j’entends encore l’eau »). Son souvenir a pu se remanier depuis."
+    ],
+    [
+     "Prost : où est le temps objectivé ?",
+     "Dans la frise et la comparaison des protections : le passé est **mis à distance**, daté, et comparé au présent dans un va-et-vient."
+    ],
+    [
+     "Ta conclusion, et sa condition.",
+     "**Les deux.** La mémoire recueillie peut rejoindre l’histoire si elle est rattachée à un groupe, confrontée à d’autres sources et **analysée, non sacralisée**. On ne sait pas si la classe questionne aussi la phrase sur le courage."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Les deux : commémoration et émotion relèvent de la mémoire ; confrontation des sources, frise et comparaison relèvent de l’histoire."
+    ]
+   ],
+   "coche": [
+    "J’ai cité des éléments de la mémoire et dit pourquoi.",
+    "J’ai cité des éléments de l’histoire et dit pourquoi.",
+    "J’ai distingué les deux temps avec un indice pour chacun.",
+    "J’ai conclu avec la condition pour que la mémoire rejoigne l’histoire."
+   ],
+   "retenir": "Des éléments de la situation de chaque côté, puis la condition : analyser et ne pas sacraliser.",
+   "source": "Bloc histoire 2.2 et 3.2 ; corrigé du devoir 2, p. 3. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-h5",
+   "type": "guidee",
+   "notion": "Le temps des psychologues de l’enfance",
+   "bloc": "rubrique 3.1",
+   "situation": "En 1H (élèves de 4 à 5 ans), en fin de matinée, chaque élève reçoit quatre photos de la matinée de classe et les remet dans l’ordre en disant « d’abord », « après », « à la fin ». L’enseignante demande : « Et la récréation, c’était long ? » Noé répond : « Très long, parce que j’avais froid. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Cette situation se rattache-t-elle au temps des psychologues de l’enfance ? Justifie avec Piaget et Tartas, et dis ce qu’elle ne touche pas.",
+   "etapes": [
+    [
+     "Piaget : quel stade, et qu’est-ce que cela implique ?",
+     "**Pré-opératoire** (2 à 6 ou 7 ans) : le temps qui passe est très difficile ; le **concret**, le vécu et le **langage** sont primordiaux. La tâche part de leur matinée, avec des photos et des mots."
+    ],
+    [
+     "Temps vécu, perçu, conçu : que montre Noé ? Que travaille le tri des photos ?",
+     "Noé juge la durée par ce qu’il a ressenti : **temps vécu**, subjectif. Ordonner les photos fait aller vers le **temps conçu** (ordonner, classer), avec un support : un début, pas une acquisition."
+    ],
+    [
+     "Tartas : quelles constructions temporelles vois-tu ?",
+     "Les **marques temporelles** du langage (d’abord, après, à la fin) et le **script** : se représenter des événements dans leur ordre et les raconter sous une forme typique. Des activités **médiatisées** par le langage et les autres."
+    ],
+    [
+     "Que sont les photos, et qu’apportent-elles ?",
+     "Un **artefact temporel** (un agenda simplifié de la matinée) : il rend le temps visible et manipulable et aide à passer du vécu au perçu, puis au conçu. Les remettre en ordre ne prouve pas qu’on sait se repérer dans le temps."
+    ],
+    [
+     "Conclus : ce qu’elle touche et ce qu’elle ne touche pas.",
+     "Elle relève du **temps des psychologues de l’enfance**. Pas du temps des historiens : aucun passé reconstitué à partir de traces, ni changement ni permanence dans la vie d’autrefois."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Oui : stade pré-opératoire, temps vécu vers temps conçu, marques temporelles, script et artefact ; pas le temps des historiens."
+    ]
+   ],
+   "coche": [
+    "J’ai situé le stade et ce qu’il implique.",
+    "J’ai distingué les temps vécu et conçu avec un geste d’élève.",
+    "J’ai nommé au moins deux éléments de Tartas avec leur indice.",
+    "J’ai dit ce que la situation ne travaille pas."
+   ],
+   "retenir": "Stade, temps vécu / perçu / conçu, script et artefact : chaque terme avec un geste d’élève.",
+   "source": "Bloc histoire 3.1 et 3.4 ; corrigé des questions de révision, p. 2-3. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-h6",
+   "type": "guidee",
+   "notion": "Les concepts de temps de Martineau",
+   "bloc": "rubrique 3.3",
+   "situation": "Une classe de 7H étudie l’ancien moulin du village, qui a cessé de tourner. a) Elle date des photos et les met en ordre. b) Elle cherche pourquoi le moulin s’est arrêté. c) Elle étudie ce que cet arrêt a entraîné pour les paysans. d) Elle essaie de comprendre comment le meunier voyait la fermeture, sans le juger avec ce que l’on sait aujourd’hui. e) Elle repère ce qui est resté pareil dans la vie du village.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Pour chaque activité, quel concept relatif au temps de Martineau ? Justifie, puis propose une activité pour un concept absent.",
+   "etapes": [
+    [
+     "a) Dater et mettre en ordre.",
+     "**Chronologie** : vérifier la datation, situer et mettre en ordre dans la durée."
+    ],
+    [
+     "b) Chercher pourquoi il s’est arrêté.",
+     "**Causalité** : les causes d’une situation et l’influence du contexte."
+    ],
+    [
+     "c) Ce que l’arrêt a entraîné.",
+     "**Incidence** : les conséquences."
+    ],
+    [
+     "d) Comment le meunier voyait la fermeture.",
+     "**Empathie historique** : ses idées et son point de vue, compris par le contexte, sans s’identifier à lui ni le juger."
+    ],
+    [
+     "e) Ce qui est resté pareil.",
+     "**Continuité** : ce qui demeure entre des situations d’époques différentes."
+    ],
+    [
+     "Propose une activité pour un concept absent.",
+     "Par exemple **diachronie** : comparer la façon de moudre le grain au Moyen Âge, au temps du moulin et aujourd’hui. D’autres propositions valent si la définition les justifie (périodisation, synchronie, occurrence, changement)."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "a chronologie, b causalité, c incidence, d empathie historique, e continuité ; une activité de diachronie convient en plus."
+    ]
+   ],
+   "coche": [
+    "J’ai nommé un concept pour chacune des cinq activités.",
+    "J’ai justifié chaque concept par un élément de l’activité.",
+    "Mon activité ajoutée correspond à la définition du concept choisi."
+   ],
+   "retenir": "Nomme le concept, puis le mot de l’activité qui le justifie : causes, conséquences, ce qui demeure…",
+   "source": "Bloc histoire 3.3 (définitions de Martineau) ; corrigé du devoir 3, p. 1-2 (un exemple d’activité pour quatre concepts). Les étapes ne sont pas un barème."
   }
  ]
 }

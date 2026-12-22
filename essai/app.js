@@ -354,10 +354,14 @@
   const maReponse = c => c.item.txt ? `<p class="ma-reponse"><strong>Ta réponse</strong> ${esc(c.item.txt)}</p>` : '';
   function cardView(c) {
     const { card, deck } = c;
-    const head = `${etiquette(c, deck.types[card.type].nom)}${card.situation ? `<div class="exercise-context carte-situation">${md(card.situation)}</div>` : ''}<h2 class="carte-question${card.schema ? ' de-schema' : ''}" tabindex="-1">${md(card.question)}</h2>${card.copie ? `<p class="help-text carte-origine"><strong>La copie</strong> (inventée, avec une erreur ou un manque) :</p><blockquote class="carte-copie">${md(card.copie)}</blockquote>` : ''}`;
+    // Une réponse guidée dit dès le début que sa réponse est proposée (comme cartes.js du site).
+    const guidee = card.type === 'guidee';
+    const mention = [card.origine, guidee && !/propos/i.test(card.origine || '') ? 'Réponse proposée pour l’entraînement : ce n’est pas un barème.' : ''].filter(Boolean).join(' ');
+    const ligne = mention ? `<p class="help-text carte-source">${esc(mention)}</p>` : '';
+    const head = `${etiquette(c, deck.types[card.type].nom)}${card.situation ? `<div class="exercise-context carte-situation">${md(card.situation)}</div>` : ''}${guidee ? ligne : ''}<h2 class="carte-question${card.schema ? ' de-schema' : ''}" tabindex="-1">${md(card.question)}</h2>${card.copie ? `<p class="help-text carte-origine"><strong>La copie</strong> (inventée, avec une erreur ou un manque) :</p><blockquote class="carte-copie">${md(card.copie)}</blockquote>` : ''}`;
     if (card.schema) return head + schemaView(c);
     if (ui.guide) return head + guideView(c);
-    const origine = card.origine ? `<p class="help-text carte-source">${esc(card.origine)}</p>` : '';
+    const origine = guidee ? '' : ligne;
     return head + (ui.revealed
       ? `${maReponse(c)}<section class="carte-reponse" tabindex="-1" aria-label="Réponse">${[...(card.etapes || []), ...(card.reponse || [])].map(x => block(x)).join('')}${checklist(card)}${retain(card)}${source(card)}${origine}${dejaFait()}</section>`
       : saisie(c) + origine);

@@ -18,6 +18,10 @@
   "schema": {
    "nom": "Un schéma à reconstruire",
    "menu": "Un schéma à reconstruire"
+  },
+  "guidee": {
+   "nom": "Une réponse entière, étape par étape",
+   "menu": "Réponses complètes"
   }
  },
  "pied": [
@@ -1394,6 +1398,231 @@
    "retenir": "Veiller, solliciter, nourrir.",
    "source": "question EC57 ; cours 03, d. 18 et 31 ; corrigé du quiz 03",
    "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "rep-e1",
+   "type": "guidee",
+   "notion": "Analyser un manuel (1) : principe, finalités, diversité, altérité",
+   "bloc": "rubriques I.3, I.4, I.6 et I.9",
+   "situation": "Double page imaginée d’un manuel de 4P, « À table, les jours de fête ». Trois encadrés, dans cet ordre. « Chez nous, à Noël » : un repas de famille près d’une Bible ouverte, avec « Nous fêtons la naissance de Jésus. » « Eux, le vendredi soir » : une table de shabbat, avec « Les juifs se retrouvent pour ce repas. » « Eux aussi » : une famille musulmane partage un repas pendant le ramadan, avec « Leur livre est le Coran. » Consigne : raconte à un camarade une fête de ta famille, puis dites ce qui est pareil et ce qui est différent.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Dans quelle mesure cette double page respecte-t-elle la neutralité confessionnelle ? Puis analyse ses finalités, les formes de diversité religieuse et la place de l’altérité.",
+   "etapes": [
+    [
+     "Qu’est-ce qui respecte, ou non, la neutralité confessionnelle ?",
+     "Principe : prendre en compte **toutes les conceptions** d’une société pluraliste, **sans esprit partisan**. Trois religions sont présentées, mais le texte dit « **Chez nous** » et « **Nous** » pour les chrétiens, « **Eux** » et « leur » pour les autres : il se place du côté d’un groupe. Aucune conception non religieuse n’apparaît. Le principe n’est respecté qu’**en partie**."
+    ],
+    [
+     "Quelles finalités des SHS, à quel degré ? Un indicateur pour chacune.",
+     "**Civique ou patrimoniale** : la plus travaillée (fêtes, repas, Bible, Coran : des repères). **Intellectuelle ou critique** : faiblement ; dire « pareil » ou « différent » fait classer, ni le sens des fêtes ni le « nous » ne sont questionnés. **Pratique** : pas en tant que telle ; elle pourrait l’être (dialogue entre camarades de religions différentes)."
+    ],
+    [
+     "Quelles formes de diversité religieuse ? Donne des exemples et dis ce qui manque.",
+     "**Culturelle** : des fêtes, des repas et des livres différents. **Individuelle** : la page ne fait parler aucune personne sur ce qu’elle croit ; elle ne peut apparaître que dans les récits des élèves. **Sociale** : non montrée (ni répartition, ni poids dans la société, ni liens avec l’État). La diversité interne à chaque religion manque aussi."
+    ],
+    [
+     "Comment l’altérité transparaît-elle, et qu’est-ce que cela change ici ?",
+     "L’altérité renvoie à **l’autre et à l’ailleurs**, par opposition à l’identité. Le « **nous** » et le « **eux** » la rendent visible : juifs et musulmans sont placés hors du groupe, et un élève juif ou musulman peut se trouver rangé parmi les « autres ». Cette clef fait reconnaître la différence et demander qui est ce « nous »."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Neutralité partielle (« nous » contre « eux ») ; finalité patrimoniale surtout, critique faible, pratique non travaillée ; diversité culturelle ; altérité marquée par l’opposition nous / eux."
+    ]
+   ],
+   "coche": [
+    "J’ai dit ce qui respecte et ce qui ne respecte pas la neutralité, avec des indices.",
+    "J’ai donné un degré et un indicateur pour chaque finalité.",
+    "J’ai exemplifié les formes de diversité et dit laquelle manque.",
+    "J’ai défini l’altérité et l’ai montrée dans l’extrait."
+   ],
+   "retenir": "Une notion définie, puis un indice précis de l’extrait ; dire aussi ce qui manque ou ce qui la fausse.",
+   "source": "Bloc ECR I.3, I.4, I.6 et I.9 ; questions 1 à 4 de la tâche corrigée (bilan, d. 13-16), sur un autre extrait. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-e2",
+   "type": "guidee",
+   "notion": "Analyser un manuel (2) : composantes, contexte, fait religieux, tâches",
+   "bloc": "rubriques I.8, I.9 et II.5",
+   "situation": "Double page imaginée d’un manuel de 4P, « À table, les jours de fête ». Trois encadrés, dans cet ordre. « Chez nous, à Noël » : un repas de famille près d’une Bible ouverte, avec « Nous fêtons la naissance de Jésus. » « Eux, le vendredi soir » : une table de shabbat, avec « Les juifs se retrouvent pour ce repas. » « Eux aussi » : une famille musulmane partage un repas pendant le ramadan, avec « Leur livre est le Coran. » Consigne : raconte à un camarade une fête de ta famille, puis dites ce qui est pareil et ce qui est différent. En bas de page : « Dans notre canton, il y a des églises, des synagogues et des mosquées. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Suite de l’analyse : quelles composantes de SHS 15 (tu peux les avoir sous les yeux), quels niveaux de contexte socio-religieux, quelles dimensions du fait religieux ? Y a-t-il une tâche d’enquête ? Sinon, sur quoi pourrait porter une tâche de chaque type ?",
+   "etapes": [
+    [
+     "Quelles composantes de SHS 15 la page permet-elle de travailler ? Justifie.",
+     "**Les trois grandes religions monothéistes** et leurs caractéristiques : l’objet. **Observer la diversité** de la culture et de la pratique religieuse dans le quotidien : les repas et le récit de famille. **Respect de soi et des autres** : indirectement, et fragilisé par le « eux »."
+    ],
+    [
+     "Quels niveaux de contexte socio-religieux ? Justifie.",
+     "**Micro** : la fête de sa famille, le quotidien immédiat de l’élève. **Méso** : « dans notre canton », une collectivité plus large que la classe mais locale. Pas de **macro** : aucun pays n’est évoqué."
+    ],
+    [
+     "Quelles dimensions du fait religieux ? Un exemple par dimension montrée.",
+     "**Matérielle** : la Bible, la table. **Collective** : des familles qui se retrouvent. **Expérientielle et sensible** : le repas tel qu’on le vit, mais aucun vécu religieux n’est raconté sur la page. **Symbolique** : amorcée pour Noël (« la naissance de Jésus ») ; le sens des deux autres repas n’est pas expliqué."
+    ],
+    [
+     "Y a-t-il une tâche d’enquête ? Sinon, propose une tâche de chaque type.",
+     "Pas vraiment : raconter sa propre fête n’est pas encore enquêter sur un phénomène religieux. **Ethnographique** : interroger une personne qui prépare l’un de ces repas. **« Traduction »** : chercher ce que signifie le repas du shabbat pour les personnes concernées. **Comparatiste** : mettre côte à côte le repas de Noël et celui du shabbat."
+    ]
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "La consigne « pareil / différent » amorce une tâche comparatiste, si les deux fêtes comparées sont religieuses. Le repas partagé peut illustrer la dimension collective ou l’expérientielle : dis ton indice."
+    ]
+   ],
+   "coche": [
+    "J’ai relié chaque composante retenue à un élément de l’extrait.",
+    "J’ai justifié chaque échelle par un élément de l’extrait.",
+    "J’ai donné un exemple par dimension montrée et signalé les limites.",
+    "J’ai proposé trois tâches liées à ce que l’extrait montre."
+   ],
+   "retenir": "Composante, échelle, dimension, type de tâche : le nom, puis la phrase ou l’image qui le justifie.",
+   "source": "Bloc ECR I.8, I.9 et II.5 ; questions 5 à 8 de la tâche corrigée (bilan, d. 17-20), sur un autre extrait. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-e3",
+   "type": "guidee",
+   "notion": "Problématiser une question philosophique",
+   "bloc": "rubrique III.2",
+   "situation": "Après un récit sur le partage d’un gâteau, des élèves de 6P proposent la question : « Peut-on être juste sans traiter tout le monde de la même façon ? »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Montre que c’est une question philosophique, puis problématise-la (opérations de Tozzi ; leur ordre n’est pas demandé).",
+   "etapes": [
+    [
+     "Pourquoi est-ce une question philosophique ?",
+     "Contenu : elle interroge le sens et la **valeur** de la justice pour l’être humain. Forme : **générale** (« on »), notions abstraites, **ouverte**. Une réponse scientifique ou technique ne la règle pas."
+    ],
+    [
+     "L’embrayeur : que demande ici « Peut-on » ?",
+     "Si c’est **concevable et légitime** : a-t-on le droit d’appeler juste un traitement différent ? Ce n’est pas demander une permission à quelqu’un."
+    ],
+    [
+     "La notion-clé, puis les notions secondaires à distinguer.",
+     "Notion-clé : **être juste**. Secondaire : « traiter de la même façon », à distinguer de « traiter équitablement ». On distingue aussi juste de gentil ou de permis."
+    ],
+    [
+     "Quels présupposés ?",
+     "Qu’il est possible d’être juste ; qu’on peut traiter les gens différemment ; qu’on pourrait croire que justice et même traitement vont ensemble."
+    ],
+    [
+     "Quel champ de l’interrogation ?",
+     "Surtout **éthique** (le rapport au juste) ; aussi **politique** (le vivre ensemble)."
+    ],
+    [
+     "Quel problème sous la question ?",
+     "Une question plus générale : **« Qu’est-ce qui rend un traitement juste ? »** (ou : l’égalité suffit-elle à la justice ?)"
+    ]
+   ],
+   "reponse": [
+    [
+     "Et après (Tozzi)",
+     "Problématiser demande de conceptualiser, c’est-à-dire définir une notion (ici « juste ») ; argumenter, c’est donner les raisons de ce qu’on affirme."
+    ]
+   ],
+   "coche": [
+    "J’ai justifié le caractère philosophique par le contenu et la forme.",
+    "J’ai analysé l’embrayeur, la notion-clé et une notion secondaire.",
+    "J’ai formulé au moins un présupposé et un champ.",
+    "J’ai dégagé un problème plus général, sans répondre à la question."
+   ],
+   "retenir": "Embrayeur, notion-clé et secondaires, présupposés, champ, problème : on travaille la question, on n’y répond pas.",
+   "source": "Bloc ECR III.2 ; retour sur la tâche du 24.09, partie B (réponse modèle sur une autre question) ; cours 01, d. 23-29. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-e4",
+   "type": "guidee",
+   "notion": "Construire une enquête compréhensive",
+   "bloc": "rubriques II.1 à II.5",
+   "situation": "En 7P, un élève apporte le chapelet de sa grand-mère. La classe s’y intéresse ; un camarade demande : « Est-ce que prier avec ça, ça marche vraiment ? » L’enseignante veut en faire une enquête d’ECR.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Transforme cette situation en une enquête qui met au travail la pensée compréhensive.",
+   "etapes": [
+    [
+     "La question du camarade relève de quelle approche ? Que devient-elle dans l’autre approche ?",
+     "Elle est du côté **positiviste** (est-ce vrai, est-ce prouvé ?). Par le sens : « Quel sens la prière avec un chapelet a-t-elle pour ceux qui la pratiquent, et comment s’inscrit-elle dans leur religion ? »"
+    ],
+    [
+     "Qu’est-ce que cet objet ? Que fait la pensée compréhensive (trois points) ?",
+     "Un **artefact religieux** : un objet créé ou utilisé par des croyants, souvent doté d’une signification sacrée ou symbolique. On le **situe dans une histoire** plus générale, on **recompose le sens** de la pratique, de l’intérieur et de l’extérieur, on porte attention aux **symboles**."
+    ],
+    [
+     "Problématise : émique, étique, évolution, comparaison.",
+     "**Émique** : quel sens la grand-mère donne-t-elle à ce geste ? **Étique** : comment des chercheurs l’interprètent-ils ? Ce sens a-t-il **évolué** ? **Comparaison différentielle** : qu’est-ce qui le distingue d’un autre objet de prière ?"
+    ],
+    [
+     "Quelle est la condition, et comment la remplir ?",
+     "La **mise à distance** : se rapprocher de l’objet pour voir dedans, s’en éloigner pour voir autour, en **confrontant** des sources (témoignage, textes, images)."
+    ],
+    [
+     "Imagine une tâche de chaque type.",
+     "**Ethnographique** : interroger des personnes qui l’utilisent, observer dans un lieu de culte. **« Traduction »** : à partir de témoignages et de textes, chercher ce que signifient l’objet et le geste. **Comparatiste** : le mettre à côté d’un tapis de prière."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Passer à la question du sens, problématiser (émique, étique, évolution, comparaison) avec mise à distance, puis trois types de tâches."
+    ]
+   ],
+   "coche": [
+    "J’ai distingué approche positiviste et approche par le sens.",
+    "J’ai mobilisé les trois points de la pensée compréhensive.",
+    "J’ai posé des questions émiques et étiques, et sur l’évolution ou la comparaison.",
+    "J’ai expliqué la mise à distance et proposé trois tâches."
+   ],
+   "retenir": "Du « est-ce vrai ? » au « quel sens ? », puis émique, étique, mise à distance et trois tâches.",
+   "source": "Bloc ECR II.1 à II.5 ; modèle de questionnement : retour sur la tâche du 24.09, partie A (Compostelle). Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-e5",
+   "type": "guidee",
+   "notion": "Analyser une communauté de recherche",
+   "bloc": "rubriques III.3 à III.6",
+   "situation": "En 8H, après un récit où un enfant ment pour protéger un ami, la classe discute : « Un mensonge peut-il être bien ? » Ana : « Oui, quand il évite de faire de la peine. » Karim : « Pas si l’ami l’apprend : il aura encore plus de peine. » Ana : « Alors je change : quand il protège d’un danger. » Luc : « Moi, j’ai menti une fois et il ne s’est rien passé, donc mentir n’est pas grave. » Mina demande à Luc comment il passe de son histoire à sa conclusion. L’enseignante demande : « Qui connaît un cas différent ? », puis termine : « La bonne réponse, c’est qu’il ne faut jamais mentir. Tout le monde est d’accord ? »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "À quoi reconnais-tu une communauté de recherche, et qu’est-ce qui s’en écarte ? Analyse l’inférence, les habiletés, le care, le faillibilisme et le rôle de l’enseignante.",
+   "etapes": [
+    [
+     "Quelles caractéristiques d’une communauté de recherche vois-tu ?",
+     "Une question commune et problématique ; on construit à partir des idées des autres ; on s’offre un **contre-exemple** (Karim) ; on **questionne une inférence** (Mina) ; on poursuit la recherche (Ana reformule)."
+    ],
+    [
+     "Quelle inférence fait Luc ? Propose une relance.",
+     "D’**un seul cas** (son mensonge sans suite), il conclut que mentir n’est pas grave. Relance : « Qu’il ne se soit rien passé une fois suffit-il pour dire que ce n’est pas grave ? »"
+    ],
+    [
+     "Une habileté cognitive pour deux élèves.",
+     "Karim **recherche** (contre-exemple, conséquences) ; Mina travaille le **raisonnement** (la conclusion découle-t-elle ?). Pour Ana, **définir** se défend : préciser à quelles conditions."
+    ],
+    [
+     "Quels objets du care vois-tu ?",
+     "Les **procédures** (vérifier comment on conclut), les **objets** de la recherche (l’idée d’un mensonge « bien »), **soi-même et autrui** : peu visible ; on pourrait encourager ceux qui n’ont rien dit."
+    ],
+    [
+     "Qui montre le faillibilisme, et que ne veut-il pas dire ?",
+     "Ana **revoit son jugement** : nul n’a toujours raison. Cela ne veut pas dire que tous les points de vue se valent : on examine les raisons."
+    ],
+    [
+     "L’enseignante : que fait-elle bien, que changer ?",
+     "« Un cas différent ? » : elle **sollicite** une habileté. La fin impose une réponse et un accord : il n’y a ni bonne solution à imposer ni consensus obligé. Mieux : une nouvelle question qui nourrit la discussion."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Construction commune, contre-exemple et inférence questionnée ; la conclusion imposée contredit le rôle de l’animateur."
+    ]
+   ],
+   "coche": [
+    "J’ai relié au moins trois caractéristiques à des répliques.",
+    "J’ai formulé l’inférence et une relance qui la questionne.",
+    "J’ai nommé des habiletés et les objets du care avec un indice.",
+    "J’ai dit ce que l’enseignante doit changer, et pourquoi."
+   ],
+   "retenir": "Chaque notion avec la réplique qui la montre ; la fin imposée sort de la communauté de recherche.",
+   "source": "Bloc ECR III.3 à III.6 ; exercices en ligne corrigés du cours 03. Les étapes ne sont pas un barème."
   }
  ]
 }

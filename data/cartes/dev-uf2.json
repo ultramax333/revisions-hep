@@ -2089,6 +2089,453 @@
    ],
    "retenir": "Comprendre ce que chacune apporte, sans les réciter.",
    "source": "question EN36 ; cours UF2 02, p. 12-37"
+  },
+  {
+   "id": "g5",
+   "type": "guidee",
+   "notion": "Mettre en lien : apprentissage, développement, ZPD",
+   "bloc": "rubriques 4 et 7",
+   "question": "Quels liens y a-t-il entre l’**apprentissage**, le **développement** et la **zone de potentiel développement** ? Définissez-les, reliez-les et donnez un exemple de classe.",
+   "origine": "Question construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Définis les trois concepts, une phrase chacun.",
+     [
+      "Apprentissage : l’**appropriation** des outils de la culture ; on les fait siens et on sait s’en servir.",
+      "Développement : la **transformation** des fonctions psychiques et l’apparition de nouvelles.",
+      "ZPD : la différence entre ce que l’élève résout **seul** et ce qu’il résout **guidé** par un adulte ou avec des pairs plus experts."
+     ]
+    ],
+    [
+     "Relie-les : écris une phrase avec un verbe pour chaque lien.",
+     [
+      "L’apprentissage **précède et provoque** le développement.",
+      "L’apprentissage **engendre** la ZPD.",
+      "Dans la ZPD, ce que l’élève fait aujourd’hui **avec aide**, il pourra le faire **seul** demain."
+     ]
+    ],
+    [
+     "Montre ces liens dans un exemple de classe.",
+     "Un élève de 4P ne sait pas encore chercher un mot dans le dictionnaire. L’enseignante le fait avec lui en disant comment elle s’y prend (il apprend, dans sa ZPD). Plus tard, il cherche seul : ce qu’il faisait à deux est devenu une capacité à lui. (Exemple proposé.)"
+    ],
+    [
+     "Conclus : qu’est-ce que cela change pour l’enseignant ?",
+     [
+      "Il n’attend pas que l’élève soit « prêt » : « Le seul bon enseignement est celui qui précède le développement. »",
+      "Il ne simplifie pas la tâche : il **adapte le soutien**, puis transfère peu à peu la responsabilité à l’élève."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** les trois concepts.",
+    "J’ai donné un **verbe** à chaque lien.",
+    "J’ai donné un **exemple** qui montre les liens.",
+    "J’ai dit ce que cela change pour **enseigner**."
+   ],
+   "reponse": [
+    [
+     "Une opposition utile",
+     "Pour Piaget, c’est l’inverse : l’apprentissage est subordonné au développement."
+    ],
+    [
+     "Se mobilisent aussi",
+     "La médiation et l’imitation intellectuelle."
+    ],
+    [
+     "Statut de cette réponse",
+     "Question construite pour l’entraînement, sur le type « mettre en lien des concepts » cité par l’équipe. Réponse **proposée**, pas un corrigé : d’autres liens attestés par le cours se défendent."
+    ]
+   ],
+   "retenir": "L’apprentissage engendre la ZPD et provoque le développement.",
+   "source": "questions EN09 et EN21 ; cours UF2 03, p. 11 ; cours UF2 04, p. 5-6 ; bloc, rubriques 4.1 et 7"
+  },
+  {
+   "id": "g6",
+   "type": "guidee",
+   "notion": "Mettre en lien : médiation, outil sémiotique, fonctions supérieures",
+   "bloc": "rubriques 2, 5 et 6",
+   "question": "Mettez en lien la **médiation**, l’**outil sémiotique** et les **fonctions psychiques supérieures**. Définissez ces concepts et illustrez leur lien par un exemple.",
+   "origine": "Question construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Définis les trois concepts, une phrase chacun.",
+     [
+      "Médiation : nous sommes les modèles ; nous donnons accès à l’outil par nos **gestes et notre parole**, et à son sens en **dépliant notre pensée**.",
+      "Outil sémiotique : il agit sur nous et sur les autres et **modifie nos manières de penser**.",
+      "Fonctions psychiques supérieures : **conscientes et volontaires**, médiatisées et intériorisées."
+     ]
+    ],
+    [
+     "Explique le chemin qui va de l’un à l’autre.",
+     [
+      "La médiation de l’expert **donne accès** à l’outil.",
+      "L’élève **intériorise** l’outil : d’abord avec les autres (inter-psychique), puis en lui-même (intra-psychique).",
+      "L’outil devient à son tour médiateur de sa pensée : c’est la **double médiation**.",
+      "Cette appropriation **transforme** les fonctions élémentaires en fonctions supérieures."
+     ]
+    ],
+    [
+     "Donne un exemple qui montre tout le chemin.",
+     "En 1P, la maîtresse montre le semainier et dit comment elle y lit le jour. Les élèves l’utilisent avec elle, puis seuls. Plus tard, il prend une autre forme (l’agenda). Ils apprennent à organiser le temps et à anticiper : la mémoire devient volontaire. (Exemple proposé à partir du semainier du séminaire 04.)"
+    ],
+    [
+     "Conclus avec une conséquence pour l’enseignement.",
+     "Choisir des outils qui font **sens** pour l’élève, les lui faire **utiliser**, montrer comment on s’en sert, puis retirer l’aide, pour qu’il les **intériorise** progressivement."
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** les trois concepts.",
+    "J’ai dit **comment** on passe de l’un à l’autre.",
+    "J’ai donné un **exemple**.",
+    "J’ai tiré une conséquence pour **enseigner**."
+   ],
+   "reponse": [
+    [
+     "Se mobilisent aussi",
+     "Le langage, la double formation, la ZPD."
+    ],
+    [
+     "Statut de cette réponse",
+     "Question construite pour l’entraînement, sur le type « mettre en lien des concepts » cité par l’équipe. Réponse **proposée**, pas un corrigé : d’autres liens attestés par le cours se défendent."
+    ]
+   ],
+   "retenir": "L’expert médiatise l’outil ; l’outil intériorisé médiatise la pensée.",
+   "source": "questions EN06, EN14 et EN17 ; cours UF2 03, p. 14-15 ; cours UF2 04, p. 8 et 11 ; séminaire 04, p. 4-5"
+  },
+  {
+   "id": "g7",
+   "type": "guidee",
+   "notion": "Mettre en lien : hétéro-régulation, étayage, autorégulation",
+   "bloc": "rubrique 8",
+   "question": "Mettez en lien l’**hétéro-régulation**, l’**étayage** et l’**autorégulation**. Quels mots de l’approche **historico-culturelle** s’en rapprochent ? Illustrez.",
+   "origine": "Question construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Définis les trois concepts.",
+     [
+      "Hétéro-régulation : **autrui** prend en charge la régulation (objectif, planification, contrôle, ajustement).",
+      "Étayage : l’expert prend en charge ce qui **dépasse encore** le débutant, qui se concentre sur ce qu’il peut mener à terme.",
+      "Autorégulation : **l’élève** garde le but, planifie, contrôle, évalue et ajuste lui-même."
+     ]
+    ],
+    [
+     "Relie-les.",
+     [
+      "L’étayage est l’une des médiations qui régulent l’élève de l’extérieur.",
+      "Le **désétayage** retire peu à peu cette aide.",
+      "L’élève **intériorise** ces régulations : « L’autorégulation est l’intériorisation des médiations/hétéro-régulations. »"
+     ]
+    ],
+    [
+     "Rapproche les deux approches.",
+     [
+      "Hétéro-régulation se rapproche de l’**inter-psychique** ; autorégulation, de l’**intra-psychique**.",
+      "Ce ne sont pas des synonymes : hétéro-régulation et autorégulation viennent des **sciences cognitives** ; inter- et intra-psychique, de l’approche **historico-culturelle**."
+     ]
+    ],
+    [
+     "Illustre par un exemple de classe.",
+     "Problèmes de mathématiques en 6P : l’enseignante lit l’énoncé avec la classe et contrôle chaque étape ; puis les élèves suivent une liste d’étapes ; enfin ils planifient et vérifient seuls. (Exemple proposé.)"
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** les trois concepts.",
+    "J’ai expliqué le **passage** de l’un à l’autre.",
+    "J’ai rapproché les deux approches **sans les confondre**.",
+    "J’ai donné un **exemple**."
+   ],
+   "reponse": [
+    [
+     "Le piège",
+     "Si la question demande des concepts **historico-culturels**, hétéro-régulation et autorégulation ne comptent pas."
+    ],
+    [
+     "Statut de cette réponse",
+     "Question construite pour l’entraînement, sur le type « mettre en lien des concepts » cité par l’équipe. Réponse **proposée**, pas un corrigé : d’autres liens attestés par le cours se défendent."
+    ]
+   ],
+   "retenir": "Étayer, puis désétayer : la régulation passe de l’enseignant à l’élève.",
+   "source": "questions EN24 et EN25 ; cours UF2 05, p. 10-17 ; cours UF2 06, p. 4 ; forum du 17.12.2026"
+  },
+  {
+   "id": "g8",
+   "type": "guidee",
+   "notion": "Mettre en lien : langage, médiation, métacognition",
+   "bloc": "rubriques 1, 6 et 9",
+   "question": "Quels liens y a-t-il entre le **langage**, la **médiation** et la **métacognition** ? Définissez-les et donnez des gestes professionnels qui les relient.",
+   "origine": "Question construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Définis les trois concepts.",
+     [
+      "Langage : l’outil fondamental, qui permet de construire des connaissances et d’agir sur soi et sur autrui.",
+      "Médiation : nous sommes les modèles ; nous donnons accès à l’outil par nos gestes et notre parole, et à son sens en dépliant notre pensée.",
+      "Métacognition : le regard porté sur sa propre **démarche mentale**, pour planifier, évaluer, ajuster et vérifier son apprentissage."
+     ]
+    ],
+    [
+     "Relie-les.",
+     [
+      "La médiation **passe par le langage** : l’enseignant dit sa pensée à voix haute.",
+      "En verbalisant ses propres processus, il sert de **modèle** de métacognition.",
+      "Le **questionnement métacognitif** est une des médiations : il amène l’élève à dire sa démarche et à en prendre conscience.",
+      "Ce que l’élève fait d’abord avec ces questions, il peut ensuite se le demander seul (vers l’autorégulation)."
+     ]
+    ],
+    [
+     "Donne deux ou trois gestes professionnels.",
+     [
+      "Modeler : « Je lis d’abord la question, puis je me demande ce qu’il me faut… »",
+      "Questionner au début, pendant et à la fin : « Comment vas-tu t’y prendre ? », « Comment as-tu fait ? »",
+      "Faire comparer les stratégies en collectif."
+     ]
+    ],
+    [
+     "Conclus : pourquoi est-ce utile à l’apprentissage ?",
+     "L’élève ne réussit pas seulement la tâche : il apprend **comment** il s’y prend, peut l’ajuster et le réutiliser."
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** les trois concepts.",
+    "J’ai dit ce qui les **relie**.",
+    "J’ai donné des **gestes** précis.",
+    "J’ai **conclu** sur l’apprentissage."
+   ],
+   "reponse": [
+    [
+     "Le lien avec la carte du cours",
+     "Les deux approches, historico-culturelle (langage, outils) et sciences cognitives (métacognition), nourrissent la **médiation**."
+    ],
+    [
+     "Statut de cette réponse",
+     "Question construite pour l’entraînement, sur le type « mettre en lien des concepts » cité par l’équipe. Réponse **proposée**, pas un corrigé : d’autres liens attestés par le cours se défendent."
+    ]
+   ],
+   "retenir": "« Les enseignant-e-s médiateurs verbalisent leurs propres processus métacognitifs ! »",
+   "source": "questions EN03, EN31 et EN32 ; cours UF2 03, p. 14 ; cours UF2 05, p. 17 et 19 ; cours UF2 06, p. 10 et 23"
+  },
+  {
+   "id": "g9",
+   "type": "guidee",
+   "notion": "Analyser une situation : la démarche de l’élève",
+   "bloc": "rubriques 9 et 8",
+   "question": "Analysez cette situation avec des concepts du cours. Définissez-les, justifiez avec la situation et proposez ce que vous feriez.",
+   "situation": "En 5P, Aylin termine un problème de mathématiques et rend sa feuille sans la relire : sa réponse est fausse. Quand son enseignant lui demande comment elle a fait, elle répond : « Je sais pas, j’ai calculé. » À l’exercice suivant, elle refait la même erreur.",
+   "origine": "Situation construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Relève les faits utiles.",
+     [
+      "Elle rend sa feuille sans la relire, et sa réponse est fausse.",
+      "Elle ne sait pas dire comment elle a fait.",
+      "Elle refait la même erreur à l’exercice suivant."
+     ]
+    ],
+    [
+     "Choisis les concepts et définis-les.",
+     [
+      "**Métacognition** : le regard porté sur sa propre démarche mentale, pour planifier, évaluer, ajuster et vérifier.",
+      "**Habiletés métacognitives** : planifier, contrôler, réguler."
+     ]
+    ],
+    [
+     "Justifie : relie chaque concept à un fait.",
+     [
+      "Elle ne sait pas dire comment elle a fait : elle n’a pas **pris conscience** de sa démarche.",
+      "Pas de relecture : le **contrôle** manque.",
+      "La même erreur revient : elle ne **régule** pas, elle ne change pas sa façon de faire."
+     ]
+    ],
+    [
+     "Propose des gestes professionnels.",
+     [
+      "Modeler une relecture en disant sa pensée à voix haute.",
+      "Poser des questions métacognitives au début, pendant et à la fin : « Comment vas-tu t’y prendre ? », « Comment sais-tu que c’est juste ? »",
+      "Comparer en collectif les stratégies des élèves."
+     ]
+    ],
+    [
+     "Conclus : où veux-tu l’amener ?",
+     "De l’hétéro-régulation (mes questions) à l’**autorégulation** : elle se pose ces questions seule et corrige."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé et défini** les concepts.",
+    "J’ai relié **chacun à un fait**.",
+    "J’ai proposé des **gestes** précis.",
+    "J’ai **conclu**."
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "L’autorégulation et l’hétéro-régulation ; la clarté cognitive si tu montres qu’elle ne sait pas **comment** on apprend."
+    ]
+   ],
+   "retenir": "Réussir ou non un calcul ne suffit pas : il faut regarder comment l’élève s’y prend.",
+   "source": "questions EN29 à EN32 ; cours UF2 06, p. 10-13 et 17-23 ; cours UF2 05, p. 16-17"
+  },
+  {
+   "id": "g10",
+   "type": "guidee",
+   "notion": "Analyser une situation : un moment de jeu",
+   "bloc": "rubriques 1 et 3",
+   "question": "En quoi ce moment sert-il l’apprentissage et le développement ? Mobilisez au moins trois concepts de l’approche historico-culturelle et justifiez.",
+   "situation": "En 1-2P, au coin « magasin », des élèves jouent la vendeuse et le client. Une boîte devient la caisse, et une élève rappelle qu’« on doit payer avant de partir ». L’enseignante joue avec eux, dit à voix haute ce qu’elle fait et demande : « Et si le magasin n’avait plus de pommes ? »",
+   "origine": "Situation construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Relève les faits utiles.",
+     [
+      "Les élèves jouent la vendeuse et le client ; une boîte devient une caisse.",
+      "Une élève rappelle une règle du rôle : on paie avant de partir.",
+      "L’enseignante joue avec eux, dit ce qu’elle fait et pose une question ouverte."
+     ]
+    ],
+    [
+     "Relie un concept à chaque fait.",
+     [
+      "La boîte-caisse et les rôles : le **jeu de faire semblant**.",
+      "La question « plus de pommes » : l’**imagination**.",
+      "L’enseignante qui joue et parle sa pensée : la **médiation**."
+     ]
+    ],
+    [
+     "Définis chaque concept en une phrase.",
+     [
+      "Jeu de faire semblant : les enfants créent une situation imaginaire, jouent des rôles et en suivent les règles.",
+      "Imagination : se rappeler, combiner et transformer nos expériences en quelque chose de nouveau.",
+      "Médiation : l’adulte est un modèle ; il donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée."
+     ]
+    ],
+    [
+     "Conclus : réponds à la question.",
+     "Ce jeu est l’**activité maîtresse** des jeunes élèves, la plus susceptible de provoquer des progrès du développement : l’imagination, fonction psychique supérieure, s’y développe. L’imagination doit donc être enseignée, pas attendue."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** trois concepts.",
+    "J’ai **défini** chacun en une phrase.",
+    "J’ai relié **chacun à un fait**.",
+    "J’ai **conclu** sur l’apprentissage et le développement."
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "Le langage, le collectif d’apprentissage, le passage de l’inter- à l’intra-psychique."
+    ]
+   ],
+   "retenir": "Le jeu de faire semblant, guidé par l’adulte, développe l’imagination.",
+   "source": "questions EN07 et EN08 ; cours UF2 04, p. 9-10 ; cours UF2 03, p. 14 ; séminaire 03, p. 6 ; bloc, rubriques 1.3 et 3"
+  },
+  {
+   "id": "g11",
+   "type": "guidee",
+   "notion": "Analyser une situation : des idées d’élève à faire évoluer",
+   "bloc": "rubriques 4 et 6",
+   "question": "Expliquez l’idée de Lou et ce que fait son enseignante avec des concepts du cours. Définissez-les et justifiez.",
+   "situation": "En 4P, Lou affirme que la chauve-souris est un oiseau « parce qu’elle vole », et que le manchot n’en est pas un « parce qu’il nage ». Son enseignante fait observer et comparer plusieurs animaux, puis choisir des critères avec la classe : des plumes, un bec. Lou explique ensuite pourquoi le manchot est un oiseau et pas la chauve-souris.",
+   "origine": "Situation construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Relève les faits utiles.",
+     [
+      "Lou classe les animaux d’après ce qu’elle a vu : voler, nager.",
+      "L’enseignante fait observer et comparer selon des critères choisis ensemble (plumes, bec).",
+      "Lou peut alors dire pourquoi le manchot est un oiseau et pas la chauve-souris."
+     ]
+    ],
+    [
+     "Choisis les concepts et définis-les.",
+     [
+      "**Concept quotidien** : né de l’expérience, du concret vers l’abstrait ; on s’en sert sans pouvoir le définir.",
+      "**Concept scientifique** : né de l’apprentissage systématique ; on peut le définir et s’en servir volontairement.",
+      "**Médiation** : l’adulte donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée."
+     ]
+    ],
+    [
+     "Justifie avec la situation.",
+     [
+      "« Il vole, donc c’est un oiseau » vient de l’expérience : c’est un concept quotidien.",
+      "Avec des critères identiques pour tous les animaux, Lou construit un concept scientifique d’oiseau.",
+      "L’enseignante est médiatrice : elle propose les comparaisons et met les critères en mots."
+     ]
+    ],
+    [
+     "Conclus : quel lien entre les deux sortes de concepts ?",
+     "Le concept scientifique **prend appui** sur le concept quotidien, puis le **transforme**. On part donc de l’idée de Lou au lieu de la rejeter."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé et défini** les concepts.",
+    "J’ai cité les **faits** de la situation.",
+    "J’ai expliqué le **rôle de l’enseignante**.",
+    "J’ai **relié** les deux sortes de concepts."
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "La ZPD, l’apprentissage qui précède le développement, le langage pour apprendre."
+    ]
+   ],
+   "retenir": "Le concept quotidien est le terreau du concept scientifique.",
+   "source": "question EN11 ; cours UF2 04, p. 15-17 ; cours UF2 03, p. 14 ; bloc, rubrique 4.3"
+  },
+  {
+   "id": "g12",
+   "type": "guidee",
+   "notion": "Analyser une situation : un élève qui ne s’y met pas",
+   "bloc": "rubriques 10 et 8",
+   "question": "Comment analysez-vous cette situation en tant qu’enseignant·e ? Mobilisez des concepts du cours, justifiez et dites ce que vous feriez.",
+   "situation": "En 6P, l’enseignante dit : « Écrivez un texte. » Yanis ne commence pas, bavarde, puis lâche : « C’est nul. » Son enseignante en conclut qu’il n’est pas motivé.",
+   "origine": "Situation construite pour l’entraînement. La réponse est proposée : ce n’est pas un corrigé de l’équipe.",
+   "etapes": [
+    [
+     "Relève les faits, sans juger.",
+     [
+      "Yanis ne commence pas et bavarde.",
+      "La consigne rapportée est seulement « Écrivez un texte ».",
+      "L’enseignante conclut tout de suite : il n’est pas motivé."
+     ]
+    ],
+    [
+     "Choisis les concepts et définis-les.",
+     [
+      "**Démarche clinique** : chercher à comprendre les réactions des élèves pour adapter son action à leurs besoins.",
+      "**Clarté cognitive** : savoir qu’on apprend, ce qu’on apprend, pourquoi et comment.",
+      "**Volition** : se mettre au travail et maintenir l’effort jusqu’au but."
+     ]
+    ],
+    [
+     "Justifie : quelles hypothèses fais-tu ?",
+     [
+      "Le jugement « pas motivé » ne garde qu’une explication : la démarche clinique en demande plusieurs.",
+      "La consigne est peut-être peu claire : il ne sait pas ce qu’il doit apprendre ni pourquoi (clarté cognitive).",
+      "Peut-être veut-il réussir mais n’arrive pas à s’y mettre (volition), ou ne sait-il pas comment commencer."
+     ]
+    ],
+    [
+     "Dis ce que tu fais, dans l’ordre.",
+     [
+      "Observer : ses brouillons, ce qu’il dit quand on lui demande par quoi commencer.",
+      "Planifier : dire le but et le sens ; donner un outil (une liste d’étapes) ; commencer avec lui, puis retirer l’aide.",
+      "Mettre en œuvre, observer l’effet et ajuster : chaque événement relance un cycle."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** les concepts.",
+    "J’ai fait **plusieurs hypothèses**.",
+    "J’ai relié mes hypothèses aux **faits**.",
+    "J’ai proposé une action et dit comment je l’**ajuste**."
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "Les processus affectifs et cognitifs, l’étayage, l’autorégulation."
+    ]
+   ],
+   "retenir": "« Le problème ne vient pas toujours du côté de l’élève. »",
+   "source": "questions EN27, EN28 et EN34 ; cours UF2 01, p. 14-16 ; cours UF2 06, p. 31-33 ; séminaire 01, p. 12"
   }
  ]
 }

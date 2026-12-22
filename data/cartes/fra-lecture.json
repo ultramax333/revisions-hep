@@ -1251,6 +1251,217 @@
    ],
    "retenir": "Une piste, la composante visée, et pourquoi elle aide tous les élèves.",
    "source": "corrigé « Enseigner en contexte hétérogène » (pistes non exhaustives) ; séminaire 08"
+  },
+  {
+   "id": "l36",
+   "type": "guidee",
+   "notion": "Analyser les unités d’un mot",
+   "bloc": "rubriques 1.1 et 2.2",
+   "situation": "Une élève de 4P écrit sur son affiche : « des radeaux ».",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "etapes": [
+    [
+     "Transcris « radeaux » en API.",
+     "/ʁado/"
+    ],
+    [
+     "Combien de syllabes à l’oral ? Découpe la première en attaque et rime.",
+     "Deux : /ʁa/ et /do/. Dans /ʁa/, l’**attaque** est /ʁ/ et la **rime** /a/ (le noyau, sans coda)."
+    ],
+    [
+     "Combien de lettres, de phonèmes et de graphèmes ?",
+     "**7 lettres** ; **4 phonèmes** ; **5 graphèmes** : r, a, d, eau, x."
+    ],
+    [
+     "Que fait le dernier graphème ?",
+     "Le **x** ne note aucun son : il code le **pluriel**, un sens grammatical."
+    ],
+    [
+     "Trouve une paire minimale et nomme l’opération.",
+     "« radeau » et « cadeau » : on **commute** (on remplace) un seul phonème, /ʁ/ par /k/, à la même place."
+    ]
+   ],
+   "question": "Analyse le mot « radeaux » : transcription, syllabes (avec attaque et rime), lettres, phonèmes et graphèmes, puis une paire minimale.",
+   "reponse": [
+    [
+     "Le piège",
+     "Compter « eau » pour trois sons, ou oublier le x dans les graphèmes parce qu’on ne l’entend pas."
+    ]
+   ],
+   "retenir": "Les phonèmes se comptent à l’oreille ; les graphèmes sur le mot écrit, muets compris.",
+   "source": "cours 05 et 06 ; forum du 15.12.2026 (graphèmes du pluriel) ; bloc lecture 1.1 et 2.2"
+  },
+  {
+   "id": "l37",
+   "type": "guidee",
+   "notion": "Une erreur dans une syllabe à deux consonnes",
+   "bloc": "rubrique 2.3",
+   "situation": "Un élève de 3P lit « pume » à la place de « plume ».",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "etapes": [
+    [
+     "Compare ce qui est écrit et ce qu’il dit : qu’a-t-il fait ?",
+     "Il a **omis** le /l/ : la syllabe « plu » (consonne, consonne, voyelle) devient « pu » (consonne, voyelle)."
+    ],
+    [
+     "Pourquoi cette syllabe est-elle difficile ?",
+     "La syllabe **consonne-consonne-voyelle** est difficile pour la plupart des élèves, qui la ramènent à consonne-voyelle en ajoutant une voyelle, en omettant ou en permutant des lettres."
+    ],
+    [
+     "Comment t’appuyer sur le sens ?",
+     "« pume » n’existe pas : « Est-ce un mot réel ? » Lui laisser d’abord la chance de **s’autocorriger**."
+    ],
+    [
+     "Comment t’appuyer sur la façon de lire le mot ?",
+     "**Isoler la première consonne** (p-lume), faire prononcer les deux éléments, puis de plus en plus vite."
+    ],
+    [
+     "Quelle troisième aide, sur le trajet des yeux ?",
+     "Rappeler qu’on lit **de gauche à droite**, au besoin en suivant avec le doigt."
+    ]
+   ],
+   "question": "Explique cette erreur et propose comment l’aider.",
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Nommer l’opération : il **déchiffre** par la **voie indirecte** (assemblage) et la **fusion** n’est pas encore sûre pour deux consonnes qui se suivent."
+    ]
+   ],
+   "retenir": "Regarder ce que l’élève a changé, puis aider par le sens, par le découpage et par le sens de lecture.",
+   "source": "bloc lecture 2.3 (Giasson : la syllabe consonne-consonne-voyelle) ; cours 07"
+  },
+  {
+   "id": "l38",
+   "type": "guidee",
+   "notion": "Planifier une correspondance",
+   "bloc": "rubrique 2.4",
+   "situation": "Au temps 3 du module Décodage-encodage de 3P, tu dois enseigner la correspondance « on » [ɔ̃].",
+   "origine": "Tâche construite pour l’entraînement. Plan proposé, sur le modèle de la leçon « ou » du séminaire 07.",
+   "etapes": [
+    [
+     "Première étape : son nom et une activité.",
+     "**Introduction**, en collectif et court : nommer des images (mouton, savon, bouton), trouver le son commun [ɔ̃], puis montrer « on »."
+    ],
+    [
+     "Deuxième étape : son nom et des activités.",
+     "**Mise en œuvre**, en petits groupes : dire si on entend [ɔ̃] et où ; repérer « on » ; lire « ton », « mon » ; tracer « on » ; écrire « savon » sous dictée."
+    ],
+    [
+     "Troisième étape : son nom et une activité.",
+     "**Entraînement** : étiquettes, lettres mobiles, page Code, pour exercer, mémoriser et restituer la correspondance."
+    ],
+    [
+     "Quatrième étape : son nom et son moment.",
+     "**Consolidation**, à la fin du temps 3 : réviser toutes les correspondances du temps et des temps précédents."
+    ],
+    [
+     "Justifie tes choix : ordre, rythme, entrée.",
+     [
+      "**Ordre** : des correspondances fréquentes et régulières vers les plus complexes ; « on » vient au temps 3, après celles des temps 1 et 2, et les mots choisis n’utilisent que celles-ci et « on ».",
+      "**Rythme** : rapide au début, environ deux correspondances par semaine, puis il ralentit ; le rythme pèse sur la réussite.",
+      "**Entrée** : ici par le phonème, comme Giasson le recommande en 3P ; le type d’entrée ne prédit pas la réussite."
+     ]
+    ]
+   ],
+   "question": "Planifie l’enseignement de « on » avec la démarche du module, puis justifie tes choix.",
+   "reponse": [
+    [
+     "Le piège",
+     "Confondre les **cinq temps** du module (des groupes de correspondances) avec les **quatre étapes** de la démarche, qui se répètent dans chaque temps."
+    ]
+   ],
+   "retenir": "Introduction, mise en œuvre, entraînement, consolidation : les étapes restent, le savoir change.",
+   "source": "séminaire 07, d. 28 ; MER, Décodage-encodage ; bloc lecture 2.4"
+  },
+  {
+   "id": "l39",
+   "type": "guidee",
+   "notion": "Analyser un dispositif de compréhension",
+   "bloc": "rubriques 3.2 et 4.2",
+   "situation": "En 2P, une enseignante montre une seule double page d’un album inconnu, couverture cachée : un renard trempé frappe à une porte éclairée. Les élèves décrivent l’image, imaginent ce qui s’est passé avant et ce qui va suivre, et montrent l’indice qui le leur fait dire. Ensuite seulement, elle lit l’album.",
+   "origine": "Situation et album inventés pour l’entraînement. Corrigé proposé.",
+   "etapes": [
+    [
+     "Quel dispositif est-ce, qu’est-ce qui le montre, et que fait-il faire aux élèves ?",
+     "La **lecture par effraction** : on entre dans le récit par un passage choisi, pas par le début, sans connaître le reste ni la couverture. Il fait **décrire** le passage, **construire des scénarios** (avant, après) en montrant les indices, puis les **comparer** et discuter leur **vraisemblance**."
+    ],
+    [
+     "Que travaille-t-il : quelle composante, quelles stratégies ?",
+     "La **compréhension de textes écrits**, surtout : **combler les blancs**, **activer ses connaissances**, **s’interroger sur les pensées des personnages**."
+    ],
+    [
+     "Pourquoi le faire ainsi ?",
+     "La lecture est ralentie, les élèves disent leurs stratégies, qui deviennent visibles ; les idées s’appuient sur des indices ; le morcellement et les échanges allègent la charge."
+    ],
+    [
+     "Que doit faire l’enseignante pendant les échanges ?",
+     [
+      "séparer la **description** (ce qu’on voit) de l’**interprétation** ;",
+      "faire discuter la **vraisemblance** des scénarios ;",
+      "les comparer avec celui des auteurs, sans jouer à la devinette."
+     ]
+    ],
+    [
+     "Qu’a-t-elle dû préparer avant ?",
+     "Une **analyse a priori** de l’album (intrigue, format et péritexte, contenu, rapport texte-image, langue) pour choisir le passage, idéalement un nœud du récit."
+    ]
+   ],
+   "question": "Analyse ce dispositif : ce qu’il fait faire, ce qu’il travaille, pourquoi, et la place de l’enseignante.",
+   "reponse": [
+    [
+     "Se défend aussi",
+     "D’autres stratégies selon ce que l’élève fait : **repérer les informations importantes** en décrivant, **réagir pour mieux comprendre** en discutant."
+    ],
+    [
+     "Le piège",
+     "Répondre par les tâches (décrire, imaginer) sans nommer les stratégies."
+    ]
+   ],
+   "retenir": "Ce qu’il fait faire, ce qu’il travaille, pourquoi, et ce que fait l’adulte.",
+   "source": "cours 08 ; C. Taisson, forum du 16.12.2026 ; bloc lecture 4.2"
+  },
+  {
+   "id": "l40",
+   "type": "guidee",
+   "notion": "Composante et médiation didactique",
+   "bloc": "rubriques 4.1 et 4.3",
+   "situation": "En 2P, un enseignant lit à la classe un épisode : « Lina finit sa tour. Son petit frère pose un dernier cube tout en haut. La tour tombe. Lina crie. Son frère baisse la tête, un cube à la main. » Il veut que les élèves le comprennent puis le racontent.",
+   "origine": "Situation et texte inventés pour l’entraînement. Corrigé proposé.",
+   "etapes": [
+    [
+     "Quelle composante de la lecture travaille-t-on ? Justifie.",
+     "La **compréhension de textes écrits** : un texte à comprendre. Les élèves ne décodent pas ; l’enseignant lit à leur place."
+    ],
+    [
+     "Qu’est-ce que le texte ne dit pas et que l’élève doit comprendre ?",
+     "Que le frère voulait sans doute **aider** ou participer, et ce que chacun **ressent** : colère de Lina, peine du frère. Il faut combler les blancs et penser aux pensées des personnages."
+    ],
+    [
+     "Propose une aide par la voix, une par le corps, une par des objets.",
+     [
+      "**voix** : douce et lente quand le frère pose le cube, une pause avant la chute, forte pour le cri ;",
+      "**corps** : mimer Lina qui se fâche et le frère qui baisse la tête ;",
+      "**objets** : de vrais cubes et deux figurines pour rejouer la scène."
+     ]
+    ],
+    [
+     "Comment l’élève reprend-il cette aide à son compte ?",
+     "Un élève **raconte seul** en rejouant avec les cubes et les figurines, puis les autres complètent. La médiation **externe** (l’aide de l’adulte) devient peu à peu **intériorisée**, dans la zone proximale de développement."
+    ]
+   ],
+   "question": "Nomme la composante travaillée, puis propose une médiation didactique (voix, corps, objets) et dis comment l’élève la reprendra.",
+   "reponse": [
+    [
+     "La définition",
+     "La **médiation didactique** : les interventions de l’enseignant·e et les outils qu’il ou elle propose, qui permettent à l’élève de s’approprier un objet de savoir."
+    ],
+    [
+     "Le piège",
+     "Classer le récit raconté en production de textes : dans le corrigé de l’exercice de révision 1 du cours 08, rappeler le récit d’un album relève de la **compréhension**. La « narration en production » de la rubrique sur les dispositifs désigne le fait de raconter, pas la composante « production de textes écrits »."
+    ]
+   ],
+   "retenir": "Choisir une aide qui rend visible l’implicite, et que l’élève pourra reprendre.",
+   "source": "cours 08 ; C. Taisson, forum du 17.12.2026 ; bloc lecture 4.1 et 4.3"
   }
  ]
 }

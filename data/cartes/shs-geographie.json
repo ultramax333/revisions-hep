@@ -2106,6 +2106,144 @@
    ],
    "retenir": "Retenir les types et leur idée, pas les exemples.",
    "source": "cours 03, d. 36-45 ; notes du cours 03. Corrigé proposé."
+  },
+  {
+   "id": "rep-g1",
+   "type": "guidee",
+   "notion": "Justifier et situer une étude géographique",
+   "bloc": "rubriques 1.1, 1.2, 2.1 et 2.2",
+   "situation": "En 7H, un centre commercial doit s’installer à l’entrée du bourg. La classe reçoit : a) un schéma des trajets des clients et des livraisons, avec ses nœuds et ses flux ; b) la lettre de commerçants qui s’y opposent et celle de la commune qui le soutient ; c) les cartes mentales des élèves, « là où on aime aller » ; d) un dossier sur les effets du chantier sur le ruisseau, et en retour sur les riverains.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Justifie que c’est de la géographie avec la définition et les quatre concepts, rattache chaque document à un paradigme, puis dis de quelle manière de faire de la géographie à l’école il s’agit et quelle finalité du PER ce travail sert.",
+   "etapes": [
+    [
+     "Pourquoi est-ce de la géographie ? Pars de la définition.",
+     "La géographie étudie les **relations** des êtres humains avec l’espace, et entre eux à travers lui. Ici, des acteurs veulent transformer un espace, qui en retour change leurs déplacements et leurs rapports."
+    ],
+    [
+     "Les quatre concepts intégrateurs : une question de chacun sur ce cas.",
+     "**Acteurs** : qui veut quoi (commune, commerçants, clients, riverains) ? **Localisation** : pourquoi à l’entrée du bourg ? **Organisation de l’espace** : pour quoi aménage-t-on routes et parkings ? **Échelle** : d’où viennent les clients, jusqu’où vont les effets ?"
+    ],
+    [
+     "Quel paradigme pour a, b, c, d ? Sur quel indice ?",
+     "a) **structuraliste** (structure, nœuds, flux) ; b) **sociopolitique** (conflit autour de l’espace) ; c) **culturel** (représentations d’un groupe) ; d) **environnementaliste** (interactions société et nature, effets en retour)."
+    ],
+    [
+     "Quelle manière de faire de la géographie à l’école ?",
+     "**Actorielle (herméneutique)** : comment des acteurs utilisent, aménagent et transforment l’espace, par enquête et interprétation. C’est une géographie des **processus**."
+    ],
+    [
+     "Quelle finalité du PER cela sert-il ?",
+     "Prendre conscience de la manière dont les sociétés se **représentent** l’espace, l’**organisent** et **résolvent les problèmes** liés à son exploitation et à son aménagement."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Relations entre acteurs et espace ; structuraliste, sociopolitique, culturel, environnementaliste ; géographie actorielle, des processus."
+    ]
+   ],
+   "coche": [
+    "J’ai donné la définition et l’ai appliquée au cas.",
+    "J’ai posé une question par concept intégrateur.",
+    "J’ai rattaché chaque document à un paradigme avec son indice.",
+    "J’ai nommé la manière de faire et la finalité."
+   ],
+   "retenir": "La relation avant tout ; puis un concept par question, un paradigme par point de départ.",
+   "source": "Bloc géographie 1.1, 1.2, 2.1 et 2.2. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-g2",
+   "type": "guidee",
+   "notion": "Faire évoluer des modes de pensée",
+   "bloc": "rubriques 3.1 à 3.4",
+   "situation": "En 6H, la classe parle d’une nouvelle ligne de bus. a) « Le syndic n’a qu’à dire oui et on aura le bus. » b) « Un quartier, c’est des maisons. » c) « Ce qui compte, c’est maintenant ; dans vingt ans, on s’en fiche. » d) « Moi, je viens à vélo, donc le bus ne sert à personne. » e) « S’il y a un bus, il y aura moins de voitures, c’est tout. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Pour les phrases a) à d), nomme le mode de pensée spontané et le mode scientifique à développer. Complexifie ensuite la phrase e), puis dis comment faire évoluer la classe.",
+   "etapes": [
+    [
+     "a) Quel mode spontané, vers quoi ?",
+     "**Conception mécaniste** des actions humaines, vers des **processus de décision complexes**."
+    ],
+    [
+     "b) Quel mode spontané, vers quoi ?",
+     "**Mot-étiquette**, vers un **concept** défini par des attributs."
+    ],
+    [
+     "c) Quel mode spontané, vers quoi ?",
+     "**Présentisme**, vers l’inscription du présent dans des **durées** (temps court, moyen, long)."
+    ],
+    [
+     "d) Quel mode spontané, vers quoi ?",
+     "**Explication égocentrique** (tout ramener à soi), vers des **explications fondées sur des enquêtes**. « Prendre en compte d’autres vécus » se défend aussi."
+    ],
+    [
+     "e) Complexifie avec deux relations de la pensée complexe.",
+     "**Effets multiples** : un bus peut changer les trajets, le bruit, la fréquentation des commerces. **Rétroaction positive** (hypothèse) : plus de passagers, des bus plus fréquents, donc encore plus de passagers."
+    ],
+    [
+     "Comment passer de la géographie spontanée à la géographie raisonnée ?",
+     "Partir des trajets des élèves (démarche **expérientielle**), puis enquêter avec des outils et les concepts, changer d’échelle, viser l’**intérêt collectif**. Les **4I** : immersion (se confronter à ses trajets et à ceux d’autres habitants), interaction (les comparer sur un plan), institutionnalisation (définir les concepts en jeu), implémentation (les réutiliser pour juger la ligne)."
+    ]
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Pour e) : des causalités multiples (le prix, le stationnement ou les pistes cyclables jouent aussi sur le nombre de voitures) ou une rétroaction négative (moins de voitures, une route plus fluide, et certains reprennent la leur)."
+    ]
+   ],
+   "coche": [
+    "J’ai nommé chaque mode spontané avec son mode scientifique.",
+    "J’ai complexifié la phrase avec deux relations nommées.",
+    "J’ai proposé une démarche qui relie spontané et raisonné."
+   ],
+   "retenir": "Nommer le mode, sa visée, puis le geste qui met le vécu à distance.",
+   "source": "Bloc géographie 3.1 à 3.4. Les exemples de la question e) sont proposés. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "rep-g3",
+   "type": "guidee",
+   "notion": "Terminer une enquête et réinvestir",
+   "bloc": "rubriques 4.7, 4.8 et 4.11",
+   "situation": "En 6H, la classe a enquêté sur la question « Pourquoi y a-t-il tant de voitures devant l’école le matin ? ». Les groupes rapportent : des parents déposent leurs enfants en allant au travail ; le parking touche l’entrée ; beaucoup d’élèves viennent de hameaux éloignés ; un tronçon de la route n’a pas de trottoir.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Termine l’enquête : synthétiser, conceptualiser, institutionnaliser, laisser une trace écrite et réinvestir.",
+   "etapes": [
+    [
+     "Synthétiser : qui fait quoi ?",
+     "Les **élèves** rassemblent les informations en un tout cohérent : par exemple une carte des trajets avec les constats, reliée à la question."
+    ],
+    [
+     "Conceptualiser : range les constats sous les concepts.",
+     "**Acteurs** : des parents qui déposent leurs enfants en allant travailler. **Localisation** : le parking à l’entrée, le tronçon sans trottoir. **Échelle** : des trajets depuis les hameaux. **Organisation de l’espace** : routes, parking et trottoirs orientent la façon de venir. Puis les relier."
+    ],
+    [
+     "Institutionnaliser : que fait l’enseignant·e ?",
+     "Il ou elle montre que ce que la classe a trouvé est un **savoir de la géographie** et demande à chacun de le maîtriser : par exemple, l’organisation de l’espace pèse sur les déplacements des acteurs."
+    ],
+    [
+     "La trace écrite : usage, forme, moment.",
+     "Construite **avec les élèves**, pas recopiée : par exemple un **schéma** en fin de séance, pour comprendre et conceptualiser ; il garde la problématique, le raisonnement et la réponse."
+    ],
+    [
+     "Réinvestir : quel dispositif, et quelle idée ?",
+     "Par exemple un **jeu de rôle** : parents, élèves à pied, commune, riverains défendent leurs intérêts. Débat, scénarios prospectifs et représentation des territoires se défendent aussi."
+    ]
+   ],
+   "reponse": [
+    [
+     "Ta réponse en une ligne",
+     "Carte de synthèse par les élèves, constats sous les quatre concepts, institutionnalisation, schéma construit ensemble, jeu de rôle."
+    ]
+   ],
+   "coche": [
+    "J’ai distingué les trois gestes et dit qui agit.",
+    "J’ai rangé les constats sous les quatre concepts.",
+    "J’ai précisé l’usage, la forme et le moment de la trace.",
+    "J’ai nommé un dispositif et son idée."
+   ],
+   "retenir": "Les élèves synthétisent et conceptualisent ; l’enseignant·e institutionnalise ; la trace se construit à plusieurs ; puis on réutilise.",
+   "source": "Bloc géographie 1.2, 4.7, 4.8 et 4.11. Les étapes ne sont pas un barème."
   }
  ],
  "format": "hep-cartes/1"

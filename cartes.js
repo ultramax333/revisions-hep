@@ -263,9 +263,11 @@
       if (node) { node.focus({ preventScroll: true }); node.scrollIntoView({ block: focus === '.qcm-verdict' ? 'nearest' : 'start' }); }
     } else window.scrollTo(0, 0);
   }
+  // Une réponse guidée dit dès le début que sa réponse est proposée, avec ou sans situation.
+  const origineOf = card => [card.origine, card.type === 'guidee' && !/propos/i.test(card.origine || '') ? 'Réponse proposée pour l’entraînement : ce n’est pas un barème.' : ''].filter(Boolean).join(' ');
   function cardView(c) {
-    const { card, deck } = c, type = deck.types[card.type];
-    const head = `<p class="carte-type">${esc(type.nom)}</p>${card.situation ? `<div class="exercise-context carte-situation">${md(card.situation)}</div>${card.origine ? `<p class="help-text carte-origine">${esc(card.origine)}</p>` : ''}` : ''}<h2 class="carte-question${card.schema ? ' de-schema' : ''}">${md(card.question)}</h2>${card.copie ? `<p class="help-text carte-origine"><strong>La copie</strong> (inventée, avec une erreur ou un manque) :</p><blockquote class="carte-copie">${md(card.copie)}</blockquote>` : ''}`;
+    const { card, deck } = c, type = deck.types[card.type], origine = origineOf(card);
+    const head = `<p class="carte-type">${esc(type.nom)}</p>${card.situation ? `<div class="exercise-context carte-situation">${md(card.situation)}</div>` : ''}${origine ? `<p class="help-text carte-origine">${esc(origine)}</p>` : ''}<h2 class="carte-question${card.schema ? ' de-schema' : ''}">${md(card.question)}</h2>${card.copie ? `<p class="help-text carte-origine"><strong>La copie</strong> (inventée, avec une erreur ou un manque) :</p><blockquote class="carte-copie">${md(card.copie)}</blockquote>` : ''}`;
     if (card.schema) return head + schemaView(c);
     if (ui.guide) return head + guideView(c);
     const answered = session.res[session.pos];

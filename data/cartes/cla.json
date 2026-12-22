@@ -1153,6 +1153,148 @@
    ],
    "retenir": "Le fait, l’effet sur les élèves, l’apport avec son auteur, puis la piste critiquée.",
    "source": "question CL58 ; séminaire 06, d. 3 à 11. Les étapes viennent du séminaire ; ce n’est pas un barème."
+  },
+  {
+   "id": "g2",
+   "type": "guidee",
+   "notion": "Analyser un cas en entier",
+   "bloc": "modèle d’analyse",
+   "question": "Analyse comme à l’examen : une pratique efficace et son apport, une pratique problématique et son apport, puis une piste avec un avantage et un inconvénient.",
+   "situation": "En 6P, Mme Keller donne un problème de mathématiques que personne ne sait encore résoudre. Chaque élève cherche d’abord seul, puis des groupes de quatre comparent leurs idées, avec un rapporteur qui change à chaque fois. Pendant les groupes, le bruit monte. Mme Keller parle de plus en plus fort, puis crie par-dessus les voix pour demander le calme.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
+   "etapes": [
+    [
+     "Une pratique efficace",
+     "Faire chercher chaque élève **seul avant** le travail en groupes de quatre, avec un rapporteur à tour de rôle."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "Ce sont des conditions du **travail de groupe** (Rey, 2016) : chacun a d’abord cherché, le groupe est petit, chacun tient le rôle à son tour. Les élèves ont quelque chose à apporter et leurs désaccords peuvent les faire progresser (conflit sociocognitif)."
+    ],
+    [
+     "Une pratique problématique",
+     "Parler de plus en plus fort, puis crier, pour couvrir le bruit de la classe."
+    ],
+    [
+     "Pourquoi elle est problématique",
+     "Le **bruit** est un **stresseur de l’environnement** (Morval, 2007). Le cours propose de moduler sa voix : crier ajoute du bruit. La tension monte, et les groupes ont plus de peine à réfléchir et à s’écouter."
+    ],
+    [
+     "La piste, son avantage, son inconvénient",
+     "Avant les groupes, convenir d’un signe (main levée) qui demande de baisser la voix, puis l’utiliser tôt : une **intervention non verbale** (Gaudreau). Avantage : le calme revient sans une voix de plus et sans arrêter le travail. Inconvénient : un groupe absorbé par sa discussion peut ne pas voir le signe, et le bruit dure."
+    ]
+   ],
+   "coche": [
+    "J’ai cité le fait du texte.",
+    "J’ai nommé l’apport **et** son auteur·e.",
+    "J’ai dit l’effet sur les élèves.",
+    "Ma piste a un avantage et un inconvénient liés à elle.",
+    "J’ai jugé la pratique, pas la personne."
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "La tâche qui pose problème à tous est aussi une condition de Rey : elle vaut comme pratique efficace. Pour le cri : le besoin de **sécurité** (Marsollier). Comme piste : des règles de volume trouvées avec la classe (Moner). Ne prends pas deux fois le même auteur."
+    ]
+   ],
+   "retenir": "Un fait, son effet, un apport avec son auteur ; la piste a ses deux faces.",
+   "source": "séminaire 06, d. 3 à 11 (les étapes ; ce n’est pas un barème) ; bloc, rubriques 2.2, 3.5 et 5.1 ; feuille, lignes 2.2, 3.5 et 5.1"
+  },
+  {
+   "id": "g3",
+   "type": "guidee",
+   "notion": "Analyser un cas en entier",
+   "bloc": "modèle d’analyse",
+   "question": "Analyse comme à l’examen : une pratique efficace et son apport, une pratique problématique et son apport, puis une piste avec un avantage et un inconvénient.",
+   "situation": "En 5P, à la rentrée, M. Rochat demande : « Que peut-il arriver si on court en classe ? Quelle règle proposez-vous ? » Il garde la phrase des élèves, « Je marche en classe », et l’affiche. Le mercredi, Nina court jusqu’à la bibliothèque : il ne dit rien. Le jeudi, elle recommence : il la prive de récréation et lui fait copier vingt fois la règle.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
+   "etapes": [
+    [
+     "Une pratique efficace",
+     "Faire trouver la règle par les élèves à partir de son motif, et l’écrire au « je » et au positif."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "C’est la **négociation** (Moner, 2010) : les élèves énoncent eux-mêmes la règle. Ils lui donnent un sens et peuvent la faire leur ; les initiatives des élèves vont le plus souvent avec elle."
+    ],
+    [
+     "Une pratique problématique",
+     "Laisser passer un geste un jour, puis le sanctionner fortement le lendemain."
+    ],
+    [
+     "Pourquoi elle est problématique",
+     "Le **cadre stable** (Robbes, 2022) est constant dans l’exigence et fiable. Ici les élèves ne savent plus si la règle tient : ils ne peuvent pas compter sur elle, et la sécurité de tous est en jeu quand on court."
+    ],
+    [
+     "La piste, son avantage, son inconvénient",
+     "Réagir à chaque fois, sans ignorer (la sécurité est en jeu) mais en commençant bas : faire un signe ou se rapprocher, puis, si le geste continue, rappeler l’attente devant la classe (**gradation des interventions** ; Papillon, 2003 ; Bissonnette et Gauthier, 2017). Avantage : Nina sait ce qui arrive à chaque fois, et la leçon continue. Inconvénient : si le signe ne suffit pas, le geste peut se répéter avant le niveau suivant et déranger les autres plus longtemps."
+    ]
+   ],
+   "coche": [
+    "J’ai cité le fait du texte.",
+    "J’ai nommé l’apport **et** son auteur·e.",
+    "J’ai dit l’effet sur les élèves.",
+    "Ma piste a un avantage et un inconvénient liés à elle.",
+    "J’ai jugé la pratique, pas la personne."
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Pour la copie : elle n’apprend pas à faire autrement (Galand), c’est une punition plutôt qu’une **sanction éducative** (Prairat). Comme piste : enseigner le comportement, par démonstration, pratique guidée puis autonome (Gaudreau)."
+    ],
+    [
+     "Le piège",
+     "Défendre le silence du mercredi comme une ignorance intentionnelle : ce qui touche à la sécurité ne s’ignore pas."
+    ]
+   ],
+   "retenir": "La même réaction pour le même écart, à la mesure de sa gravité.",
+   "source": "séminaire 06, d. 3 à 11 (les étapes ; ce n’est pas un barème) ; bloc, rubriques 4.3, 4.4, 5.2 et 5.3 ; feuille, lignes 4.3, 4.4 et 5.3"
+  },
+  {
+   "id": "g4",
+   "type": "guidee",
+   "notion": "Analyser un cas en entier",
+   "bloc": "modèle d’analyse",
+   "question": "Analyse comme à l’examen : une pratique efficace et son apport, une pratique problématique et son apport, puis une piste avec un avantage et un inconvénient.",
+   "situation": "En 4P, en arrivant, les élèves accrochent leur sac, ouvrent leur agenda et prennent un livre sans que M. Jaquier le demande : ils l’ont exercé les premières semaines. Puis il explique une seule fois, à l’oral, un travail en trois étapes, sans rien écrire au tableau. Plusieurs élèves, dont une élève qui parle encore peu le français, ne commencent pas. Il leur dit : « Il fallait écouter. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
+   "etapes": [
+    [
+     "Une pratique efficace",
+     "Avoir enseigné et fait exercer une routine d’entrée en classe."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "Une **routine** (Harper et al., 2017) donne de la **stabilité** : chacun sait à quoi s’attendre et quoi faire. Les élèves sont autonomes et le travail commence sans consigne répétée."
+    ],
+    [
+     "Une pratique problématique",
+     "Donner la consigne une seule fois, à l’oral, et renvoyer la difficulté aux élèves qui ne démarrent pas."
+    ],
+    [
+     "Pourquoi elle est problématique",
+     "La **conception universelle des apprentissages** (Bergeron et al., 2011) prévoit dès la planification plusieurs chemins pour tous. Ici il n’y en a qu’un : une partie de la classe n’accède pas à la tâche, ses apprentissages sont bloqués, et le reproche touche son bien-être."
+    ],
+    [
+     "La piste, son avantage, son inconvénient",
+     "Dire la consigne et laisser au tableau les trois étapes, avec un dessin chacune, que les élèves cochent : un **médiateur externe** (Bodrova et Leong, 2012). Avantage : chacun retrouve l’étape sans attendre l’adulte. Inconvénient : un élève peut tout cocher sans avoir appris ; la liste ne dit rien de l’apprentissage."
+    ]
+   ],
+   "coche": [
+    "J’ai cité le fait du texte.",
+    "J’ai nommé l’apport **et** son auteur·e.",
+    "J’ai dit l’effet sur les élèves.",
+    "Ma piste a un avantage et un inconvénient liés à elle.",
+    "J’ai jugé la pratique, pas la personne."
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Pour la routine : la fonction pédagogique de l’**accueil** (Staquet), l’entrée dans le travail. Pour le reproche : le **droit à l’erreur** et le respect (Marsollier). Ne prends pas deux fois le même auteur."
+    ]
+   ],
+   "retenir": "Prévoir pour tous dès la préparation évite de rattraper les élèves un à un.",
+   "source": "séminaire 06, d. 3 à 11 (les étapes ; ce n’est pas un barème) ; bloc, rubriques 1.4, 3.4 et 3.8 ; feuille, lignes 1.4, 3.4 et 3.8"
   }
  ]
 }
