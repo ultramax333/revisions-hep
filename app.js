@@ -28,7 +28,7 @@
     shs: { court: 'SHS', forme: 'Réponses écrites sur le document. Une feuille A4 manuscrite autorisée.', qcm: 1 / 3, ecrit: true },
     dev: { court: 'DEV', forme: '15 QCM (UF1) et 3 questions ouvertes (UF2). Sans document.', qcm: 1 / 2, ecrit: false },
     cla: { court: 'CLA', forme: 'Analyse d’un cas en 2 h. La liste des apports et des lectures est fournie.', qcm: 1 / 4, ecrit: true },
-    fra: { court: 'Français', forme: 'Écrit de 2 h : oral, lecture, écriture. Une feuille A4 manuscrite et un dictionnaire autorisés.', qcm: 1 / 3, ecrit: true, sansDate: 'En janvier · date à compléter', plan: '2027-01-18' },
+    fra: { court: 'Français', forme: 'Écrit de 2 h : oral, lecture, écriture. Une feuille A4 manuscrite et un dictionnaire autorisés.', qcm: 1 / 3, ecrit: true },
   };
   const paquets = new Map(), banques = new Map();
 
