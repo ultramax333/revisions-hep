@@ -7,7 +7,7 @@
 .v3 h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; outline: none; }
 .v3 h2.section { margin: 26px 0 10px; font-size: 1.125rem; font-weight: 800; }
 .v3 .note { margin-top: 10px; font-size: 0.875rem; }
-.v3 ul.liste, .v3 ul.matieres { list-style: none; margin: 0; padding: 0; }
+.v3 ul.liste { list-style: none; margin: 0; padding: 0; }
 .chevron { color: var(--text-dim); font-size: 1.5rem; line-height: 1; }
 
 /* Jauge : acquis, en cours, à revoir, nouveau. */
@@ -28,16 +28,23 @@ i.j-nouveau { background: var(--nouveau); }
 .haut { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .sous-titre { margin-top: 4px; color: var(--text-dim); }
 .btn.aide { flex: none; min-height: 44px; padding: 8px 14px; border-radius: 999px; font-size: 0.9375rem; }
-.matieres li + li { margin-top: 10px; }
-.matiere { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; align-items: center; padding: 13px 16px 12px; border: 2px solid transparent; border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow); color: var(--text); text-decoration: none; }
-.matiere:active, .partie:active { background: var(--bg-press); }
-.matiere.choisie { border-color: var(--action); }
-.marque { grid-column: 1 / -1; justify-self: start; color: var(--tint-text); font-size: 0.875rem; font-weight: 750; }
-.matiere-titre { font-size: 1.125rem; font-weight: 750; line-height: 1.25; letter-spacing: -0.01em; }
+/* Chaque bloc, rangé sous son examen. */
+.epreuve { margin-bottom: 8px; padding: 2px 8px 8px; border: 2px solid transparent; border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow); }
+.epreuve.choisie { border-color: var(--action); }
+.epreuve-tete { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 4px; color: var(--text); text-decoration: none; white-space: nowrap; }
+.v3 .epreuve-titre { margin: 0; font-size: 1.0625rem; font-weight: 800; }
+.epreuve-date { color: var(--text-dim); font-size: 0.875rem; }
+.epreuve-tout { margin-left: auto; color: var(--tint-text); font-size: 0.875rem; font-weight: 700; }
+.blocs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.blocs-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.blocs-1 { grid-template-columns: minmax(0, 1fr); }
+.bloc { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 58px; padding: 7px 8px; border: 1px solid var(--border); border-radius: 12px; color: var(--text); text-decoration: none; }
+.bloc:active, .epreuve-tete:active, .partie:active { background: var(--bg-press); }
+.bloc-titre { font-size: 0.9375rem; font-weight: 750; line-height: 1.2; }
+.bloc .jauge { height: 6px; }
+.bloc-etat { font-size: 0.8125rem; line-height: 1.2; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.bloc-etat.a-revoir { color: var(--bad); }
 .matiere-date { color: var(--text-dim); font-size: 0.9375rem; }
-.matiere > .matiere-date, .matiere > .jauge, .matiere-jour { grid-column: 1 / -1; }
-.matiere > .jauge { margin: 5px 0 3px; }
-.matiere-jour { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
 .version { margin-top: 14px; color: var(--text-dim); font-size: 0.875rem; text-align: center; }
 .pli { margin-top: 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); }
 .pli > summary { padding: 12px 16px; min-height: 48px; font-weight: 650; }
@@ -140,6 +147,8 @@ i.j-nouveau { background: var(--nouveau); }
 .v3-page .toast { bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
 @media (max-width: 350px) {
   .v3 h1 { font-size: 1.5rem; }
+  .bloc { padding-inline: 5px; }
+  .bloc-titre { font-size: 0.875rem; }
   .barre .btn { font-size: 1rem; }
   .etat dl { grid-template-columns: repeat(2, 1fr); }
   .serie .carte-question { font-size: 1.125rem; }
@@ -154,4 +163,32 @@ i.j-nouveau { background: var(--nouveau); }
   .barre .mots-banque { display: grid; grid-template-rows: auto auto; grid-auto-flow: column; justify-content: start; max-height: none; overflow: auto hidden; margin-inline: calc(-1 * var(--bord)); padding-inline: var(--bord); scrollbar-width: none; }
   .barre .mots-banque .btn { white-space: nowrap; }
   .barre .mots-banque.longs .btn { white-space: normal; min-width: 150px; max-width: 220px; font-size: .875rem; line-height: 1.15; }
+}
+
+/* Avis et signalement pendant une série ; état de la sauvegarde. */
+.pli.avis { margin-top: 16px; }
+.pli.avis .quick-vote { margin: 0; border-top: 0; padding-top: 4px; }
+.pli.avis h3 { margin: 16px 0 4px; }
+.pli.avis .field-label { display: block; margin-top: 10px; }
+.pli.avis .select-input, .pli.avis .text-input, .pli.avis textarea { width: 100%; font-size: 1rem; }
+.pli.avis .actions { margin-top: 10px; }
+.pli > summary .quand { display: block; color: var(--text-dim); font-size: 0.875rem; font-weight: 500; }
+.pli-corps .actions { flex-wrap: wrap; }
+.pli-corps .actions + p { margin-top: 10px; }
+.reprendre-qcm { display: flex; justify-content: center; align-items: center; text-align: center; margin: 0 0 14px; text-decoration: none; }
+/* Petit écran : les dix blocs restent visibles d'un coup sur l'accueil. */
+@media (max-height: 720px) {
+  .v3.accueil { padding-bottom: 8px; }
+  #app > .page.v3.accueil { padding-bottom: 8px; }
+  .accueil .haut { margin-bottom: 6px; align-items: center; }
+  .accueil h1 { font-size: 1.25rem; }
+  .accueil .sous-titre { display: none; }
+  .accueil .btn.aide { min-height: 44px; padding: 4px 12px; }
+  .accueil .epreuve { margin-bottom: 5px; padding: 0 6px 5px; }
+  .accueil .epreuve-tete { min-height: 30px; }
+  .accueil .bloc { min-height: 46px; gap: 2px; padding: 4px 6px; }
+  .accueil .bloc .jauge { height: 5px; }
+  .accueil + .barre { padding-top: 6px; padding-bottom: 6px; }
+  .accueil + .barre .barre-info { display: none; }
+  .accueil + .barre .btn { min-height: 46px; }
 }

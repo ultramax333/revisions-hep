@@ -22,7 +22,8 @@
       if (!index.has(v.c)) index.set(v.c, []);
       index.get(v.c).push(v);
     }
-    index.forEach(list => list.sort((a, b) => a.at.localeCompare(b.at)));
+    // « J’ai deviné » touché puis retiré : la paire s’annule, il reste la réponse juste d’origine.
+    index.forEach((list, cle) => index.set(cle, list.sort((a, b) => a.at.localeCompare(b.at)).reduce((out, v) => { const d = out[out.length - 1]; if (v.g && v.ok && d?.g && !d.ok) out.pop(); else out.push(v); return out; }, [])));
     return index;
   }
 

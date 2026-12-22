@@ -1,14 +1,23 @@
 'use strict';
-const CACHE = 'hep-revisions-v76';
+// Les trois lignes CACHE, CONTENU et CORE sont écrites par preparer_publication.py : ne pas les modifier à la main.
+const CACHE = 'hep-revisions-v77';
+const CONTENU = '2ea1dec7a39e';
+const CORE = ["./", "aide.html", "app-version.js", "app.css", "app.js", "archives.html", "archives.js", "avis.js", "cartes.css", "cartes.html", "cartes.js", "config.js", "data/cartes/cla.json", "data/cartes/dev-uf2.json", "data/cartes/fra-ecriture.json", "data/cartes/fra-lecture.json", "data/cartes/fra-oral.json", "data/cartes/index.json", "data/cartes/shs-ecr.json", "data/cartes/shs-geographie.json", "data/cartes/shs-histoire.json", "data/exercices-fra01.json", "data/exercices-oral.json", "data/qcm-cla.json", "data/qcm-dev.json", "data/qcm-lecture.json", "data/qcm-oral.json", "data/qcm-pilote.json", "data/qcm-shs.json", "data/revision-index.json", "drive.js", "examens.js", "exercices-config.js", "exercices.html", "exercices.js", "feedback-send.js", "feedback-tools.js", "icon.svg", "index.html", "maj.js", "manifest.webmanifest", "memoire.js", "oral-config.js", "oral-navigation.js", "oral.html", "qcm-cla-config.js", "qcm-cla.html", "qcm-config.js", "qcm-dev-config.js", "qcm-dev.html", "qcm-lecture-config.js", "qcm-lecture.html", "qcm-oral-config.js", "qcm-oral.html", "qcm-shs-config.js", "qcm-shs.html", "qcm.html", "qcm.js", "quick-feedback-send.js", "quick-feedback-store.js", "quick-feedback-ui.js", "quick-feedback.css", "quick-level.js", "sans-choix-store.js", "sauvegarde.js", "store.js", "style.css"];
+// La copie de l'appareil s'affiche tout de suite (utile dans les transports). Une nouvelle version s'installe en
+// entier dans un autre cache, puis attend que la page le lui demande (maj.js) : jamais les écrans d'une version
+// avec les questions d'une autre.
+const NOM = CACHE + '-' + CONTENU;
 const ROOT = new URL('./', self.location.href);
-const CORE = ["./", "index.html", "style.css", "icon.svg", "manifest.webmanifest", "config.js", "app-version.js", "store.js", "feedback-tools.js", "feedback-send.js", "archives.html", "archives.js", "drive.js", "exercices.html", "exercices-config.js", "exercices.js", "data/exercices-fra01.json", "oral.html", "oral-config.js", "oral-navigation.js", "data/exercices-oral.json", "qcm.html", "qcm-config.js", "qcm.js", "data/qcm-pilote.json", "qcm-oral.html", "qcm-oral-config.js", "data/qcm-oral.json", "quick-feedback-store.js", "quick-feedback-send.js", "quick-feedback-ui.js", "quick-feedback.css", "qcm-cla.html", "qcm-cla-config.js", "data/qcm-cla.json", "qcm-dev.html", "qcm-dev-config.js", "data/qcm-dev.json", "qcm-lecture.html", "qcm-lecture-config.js", "data/qcm-lecture.json", "sans-choix-store.js", "collections-visibles.js", "quick-level.js", "qcm-shs.html", "qcm-shs-config.js", "data/qcm-shs.json", "aide.html", "aide/schema-1.png", "aide/schema-2.png", "cartes.html", "cartes.css", "cartes.js", "examens.js", "accueil.js", "data/cartes/index.json", "data/cartes/dev-uf2.json", "data/cartes/shs-histoire.json", "data/cartes/shs-geographie.json", "data/cartes/shs-ecr.json", "data/cartes/cla.json", "data/cartes/fra-oral.json", "data/cartes/fra-lecture.json", "data/cartes/fra-ecriture.json"];
-self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE.map(path => new Request(new URL(path, ROOT).href, { cache: 'reload' })))).then(() => self.skipWaiting())); });
-self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('hep-revisions-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
+self.addEventListener('install', event => { event.waitUntil(caches.open(NOM).then(cache => cache.addAll(CORE.map(path => new Request(new URL(path, ROOT).href, { cache: 'reload' }))))); });
+self.addEventListener('message', event => { if (event.data === 'SKIP_WAITING') self.skipWaiting(); });
+self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('hep-revisions-') && key !== NOM).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', event => {
-  const url = new URL(event.request.url);
-  if (event.request.method !== 'GET' || url.origin !== ROOT.origin || !url.pathname.startsWith(ROOT.pathname)) return;
-  event.respondWith(fetch(event.request).then(response => {
-    if (response.ok) { const clone = response.clone(); event.waitUntil(caches.open(CACHE).then(cache => cache.put(event.request, clone))); }
-    return response;
-  }).catch(async () => (await caches.match(event.request)) || (event.request.mode === 'navigate' ? caches.match(new URL('index.html', ROOT).href) : Response.error())));
+  const request = event.request, url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== ROOT.origin || !url.pathname.startsWith(ROOT.pathname) || url.pathname.startsWith(ROOT.pathname + 'essai/')) return;
+  event.respondWith(caches.open(NOM).then(async cache => {
+    const copie = await cache.match(request, { ignoreSearch: true });
+    if (copie) return copie;
+    try { return await fetch(request); }
+    catch (_) { return (request.mode === 'navigate' && await cache.match(new URL('index.html', ROOT).href)) || Response.error(); }
+  }));
 });

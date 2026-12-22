@@ -5,41 +5,38 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1319" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark">
   <title>Comment ça marche · Révisions HEP</title>
-  <meta name="description" content="Le schéma qui explique le site de révision : choisir, répondre, approfondir, donner son avis.">
+  <meta name="description" content="Commencer, répondre, comprendre les couleurs.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=77"><link rel="stylesheet" href="app.css?v=77">
 </head>
 <body>
   <main id="app" class="page aide-page">
-    <p class="aide-back"><a class="btn ghost" href="index.html"><span aria-hidden="true">‹</span> Accueil</a></p>
+    <p class="aide-back"><a class="btn ghost" href="index.html"><span aria-hidden="true">‹</span> Aujourd’hui</a></p>
     <h1>Comment ça marche ?</h1>
-    <p class="aide-lead">Touche un schéma pour l'ouvrir en grand. Sur téléphone, il se lit mieux en tenant l'appareil à l'horizontale.</p>
+    <ol class="aide-etapes">
+      <li><strong>Touche « Commencer ».</strong> Le site choisit la matière et les questions : tes erreurs d’abord, puis du nouveau.</li>
+      <li><strong>Réponds de tête, puis vérifie.</strong> Dis si tu savais. Un QCM réussi par chance ? Touche « J’ai deviné » : il reviendra.</li>
+      <li><strong>Arrête quand tu veux.</strong> La série reprend où tu l’as laissée.</li>
+    </ol>
+    <h2>Les couleurs</h2>
+    <ul>
+      <li><strong>Acquis</strong> : réussi deux jours différents.</li>
+      <li><strong>En cours</strong> : réussi un jour. La question revient trois jours plus tard.</li>
+      <li><strong>À revoir</strong> : ratée, ou réussie le jour même de l’erreur et à confirmer un autre jour.</li>
+      <li><strong>Nouveau</strong> : pas encore vu.</li>
+    </ul>
+    <h2>Combien par jour ?</h2>
+    <p>Le nombre du jour répartit ce qui reste jusqu’à l’examen. C’est un repère, pas une obligation.</p>
+    <h2>Choisir soi-même</h2>
+    <p>Chaque bloc est sur l’accueil, rangé sous son examen : touche-le pour n’avoir que lui (QCM, cartes, schémas, réponses complètes, tes erreurs). « Mélanger » réunit les blocs d’un même examen. En bas d’un bloc, « Tous les QCM, par cours » garde les réglages complets.</p>
+    <h2>Une erreur dans une question ?</h2>
+    <p>Après la réponse, touche « Donner un avis ou signaler un problème ». Pour un QCM, l’avis et le signalement partent à Maxim. Pour une carte, copie ta remarque et envoie-la-lui.</p>
+    <h2>Garder ta progression</h2>
+    <p>En bas de « Aujourd’hui », « Sauvegarde de tout » : Google Drive ou un fichier. Fais une copie de temps en temps : vider les données du navigateur efface ce qui est sur le téléphone.</p>
+    <p>Le site s’ouvre aussi sans réseau, après une première ouverture.</p>
 
-    <figure class="aide-schema">
-      <a href="aide/schema-1.png"><img src="aide/schema-1.png" width="1920" height="1080" alt="Schéma : on choisit sa matière, puis sa façon de réviser (QCM ou sans les choix), puis quoi réviser (un cours, tout mélanger, ou mes erreurs et difficiles). Ensuite, question après question : une question générale, sa correction, puis la question générale suivante. Le bouton « Approfondir ce savoir » ouvre les questions de détail, « Retour au parcours » ramène où l'on était. Après chaque réponse, on peut marquer « Difficile » et donner son avis avec les pouces, et envoyer à Maxim un commentaire complet." decoding="async"></a>
-    </figure>
-    <figure class="aide-schema">
-      <a href="aide/schema-2.png"><img src="aide/schema-2.png" width="1920" height="1080" alt="Schéma : après chaque question. En QCM, on touche une des quatre réponses, la correction donne juste ou faux avec l'explication, puis « QCM suivant ». Sans les choix, on écrit ou pense sa réponse, on touche « Voir la réponse », on compare avec la réponse attendue et son explication, on touche « Je savais » ou « À revoir », puis « Question suivante ». Les réponses fausses en QCM, les « À revoir » et les questions marquées « Difficile » vont dans « Mes erreurs et difficiles ». Une erreur en sort quand on la réussit." decoding="async"></a>
-    </figure>
-
-    <details class="aide-text">
-      <summary>Le même schéma en texte</summary>
-      <ol>
-        <li>Choisis ta matière.</li>
-        <li>Choisis ta façon de réviser : <strong>QCM</strong> (4 réponses proposées, d'abord, pour apprendre) ou <strong>Sans les choix</strong> (tu réponds seul·e, puis tu compares ; ensuite, plus proche de l'examen).</li>
-        <li>Choisis quoi réviser : un cours, « Tout mélanger » ou « Mes erreurs et difficiles ».</li>
-        <li>Question après question : la question, la correction (bonne réponse et explication), puis la question suivante. L’« Essentiel » est la base : ce qu’il faut pour répondre à l’examen. « Approfondir ce savoir » ouvre les questions de détail sur ce savoir ; « Retour au parcours » te ramène où tu étais.</li>
-      </ol>
-      <ul>
-        <li>Après chaque réponse, « Difficile » garde la question pour plus tard dans « Mes erreurs et difficiles ».</li>
-        <li>👍 et 👎 envoient ton avis sur la question à Maxim.</li>
-        <li>Une remarque ou un problème : tu peux écrire un commentaire complet et l'envoyer à Maxim.</li>
-        <li>« Mes erreurs et difficiles » réunit tes réponses fausses (QCM), tes « À revoir » (sans les choix) et tes « Difficile ». Une erreur en sort quand tu la réussis.</li>
-      </ul>
-    </details>
-
-    <p class="aide-back aide-back-end"><a class="btn primary" href="index.html"><span aria-hidden="true">‹</span> Accueil</a></p>
+    <p class="aide-back aide-back-end"><a class="btn primary" href="index.html"><span aria-hidden="true">‹</span> Aujourd’hui</a></p>
   </main>
-  <script src="config.js"></script><script src="app-version.js"></script>
+  <script src="config.js?v=77"></script><script src="app-version.js?v=77"></script>
 </body>
 </html>
