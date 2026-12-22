@@ -1,7 +1,7 @@
 'use strict';
 // VERSION D'ESSAI. Portée …/essai/ seulement : plus précise que celle du vrai site, elle la remplace pour ces pages.
 // Cache à part (« hep-essai- », que le vrai site n'efface pas) ; il ne contient que des fichiers de essai/.
-const CACHE = 'hep-essai-d07a552377bd';
+const CACHE = 'hep-essai-4db54de3b315';
 const ROOT = new URL('./', self.location.href);
 const SITE = new URL('../', ROOT);
 const CORE = ["./", "aide.html", "app.css", "app.js", "archives.html", "cartes.html", "config.js", "data/revision-index.json", "examens.js", "exercices.html", "exercices.js", "icon.svg", "index.html", "memoire.js", "oral.html", "qcm-cla-config.js", "qcm-cla.html", "qcm-dev-config.js", "qcm-dev.html", "qcm-lecture-config.js", "qcm-lecture.html", "qcm-oral-config.js", "qcm-oral.html", "qcm-shs-config.js", "qcm-shs.html", "qcm.html", "qcm.js", "quick-feedback-ui.js"];

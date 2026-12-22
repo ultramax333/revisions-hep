@@ -1295,6 +1295,412 @@
    ],
    "retenir": "Prévoir pour tous dès la préparation évite de rattraper les élèves un à un.",
    "source": "séminaire 06, d. 3 à 11 (les étapes ; ce n’est pas un barème) ; bloc, rubriques 1.4, 3.4 et 3.8 ; feuille, lignes 1.4, 3.4 et 3.8"
+  },
+  {
+   "id": "au1",
+   "type": "situation",
+   "notion": "L’accueil (Staquet)",
+   "bloc": "séance 1",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En novembre, une nouvelle élève arrive dans la classe de 3P de Mme Tissot. Mme Tissot reprend les règles avec toute la classe, propose un jeu pour faire connaissance et demande à deux élèves d’accompagner la nouvelle la première semaine.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Préparer l’arrivée d’une élève pour qu’elle entre dans le groupe (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "L’**accueil** (**Staquet**, 1999)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Les règles reprises, le jeu et les deux accompagnants servent les fonctions **relationnelles et affectives** de l’accueil : appartenance à la classe, confiance, sécurité. L’élève peut alors entrer plus vite dans le travail."
+    ],
+    [
+     "Se défend aussi",
+     "Le besoin d’**appartenance** (Marsollier). Aussi **développer des relations positives** : connaître et accueillir les élèves (Gaudreau)."
+    ]
+   ],
+   "retenir": "L’accueil vaut aussi pour l’élève qui arrive en cours d’année.",
+   "source": "bloc Étude de cas, ligne 1.5"
+  },
+  {
+   "id": "au2",
+   "type": "situation",
+   "notion": "Justice et respect (Marsollier)",
+   "bloc": "séance 1",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 6P, deux élèves se disputent pour un ballon. M. Nicod écoute les deux, dit quelle règle s’applique et pourquoi il décide ainsi, puis applique la même décision aux deux, sans hausser la voix.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Trancher un conflit en écoutant, en expliquant et en traitant les deux élèves de la même façon (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **besoins psychologiques pour apprendre**, ici **justice et respect** (**Marsollier**, 2012)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Il écoute les deux, explique sa décision et l’applique à chacun : la décision paraît **légitime et acceptable**. Sa manière de parler respecte les élèves, ce qui préserve la relation favorable aux apprentissages."
+    ],
+    [
+     "Se défend aussi",
+     "Des **repères clairs** : l’adulte fait connaître la règle et en explique le sens (Guérin). Aussi l’**argumentation** : dire le motif (Moner)."
+    ]
+   ],
+   "retenir": "Une décision juste s’explique et vaut pour chacun.",
+   "source": "bloc Étude de cas, lignes 1.3 et 4.5"
+  },
+  {
+   "id": "au3",
+   "type": "situation",
+   "notion": "Les fonctions d’un local (Steele)",
+   "bloc": "séance 2",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "Dans la classe de 2P de Mme Favrat, le matériel est dans des bacs étiquetés à hauteur d’enfant, un tapis avec des coussins invite à lire, et un panneau porte la photo et un dessin de chaque élève.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Aménager le local pour les élèves (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **six fonctions d’un local d’enseignement** (**Steele**, 1973)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     [
+      "les bacs : l’**instrumentation** (matériel accessible et rangé, élèves autonomes)",
+      "le tapis et les coussins : le **plaisir** (une salle agréable)",
+      "le panneau : l’**appartenance** (« ma classe »)"
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "Pour les bacs : l’**accessibilité** du matériel (Dupuis Brouillette et Saint-Jean, 2020)."
+    ]
+   ],
+   "retenir": "Un même aménagement peut servir plusieurs fonctions : on dit quel fait montre chacune.",
+   "source": "bloc Étude de cas, ligne 2.1"
+  },
+  {
+   "id": "au4",
+   "type": "situation",
+   "notion": "Les stratégies réactives (Gaudreau)",
+   "bloc": "séance 5",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "Pendant le travail individuel, Noé fait de petits bruits en regardant ses camarades, qui ne le suivent pas. M. Perrin ne les relève pas. Dès que Noé revient à sa fiche, il lui dit : « Tu t’es remis au travail, c’est bien. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Ne pas donner d’attention au bruit, puis en donner au travail (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **stratégies réactives** (**Gaudreau**, 2024) : l’**ignorance intentionnelle**, puis le **renforcement des comportements attendus**."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Noé cherche l’attention, il peut s’arrêter seul et les autres ne suivent pas : on peut ignorer. La remarque positive l’encourage à continuer. Gaudreau juge l’ignorance bien plus efficace quand elle va avec le renforcement."
+    ],
+    [
+     "Se défend aussi",
+     "La **gradation**, niveau 1 : ne pas intervenir (Papillon ; Bissonnette et Gauthier)."
+    ]
+   ],
+   "retenir": "Ignorer ne suffit pas : on relève aussi ce que l’élève fait bien.",
+   "source": "bloc Étude de cas, ligne 5.1"
+  },
+  {
+   "id": "au5",
+   "type": "situation",
+   "notion": "La matrice des attentes (Bissonnette et Gauthier)",
+   "bloc": "séance 4",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En début d’année, Mme Girard choisit avec sa classe trois valeurs, puis écrit pour chacune ce qu’on fait en classe, au vestiaire et en sortie. Pendant la semaine, elle repère les élèves qui le font et le leur dit.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Traduire quelques valeurs en conduites précises selon les lieux, puis les repérer et les renforcer (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Cerner **trois à cinq valeurs** et en faire une **matrice**, une carte comportementale (**Bissonnette et Gauthier**, 2017, lecture 13)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Chaque élève sait ce qu’on attend de lui à chaque endroit : la classe devient **prévisible** et il a prise sur sa conduite. La matrice sert aussi de repère à l’enseignante pour relever les bons comportements."
+    ],
+    [
+     "Se défend aussi",
+     "La composante **établir des attentes claires** et sa matrice comportementale (Gaudreau)."
+    ]
+   ],
+   "retenir": "Une valeur devient une attente quand on dit la conduite, dans un lieu précis.",
+   "source": "bloc Auteurs, « Bissonnette et Gauthier » ; bloc Étude de cas, ligne 4.6 ; lecture 13"
+  },
+  {
+   "id": "au6",
+   "type": "situation",
+   "notion": "Les repères clairs (Guérin)",
+   "bloc": "séance 4",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 5P, les règles de la classe tenaient en quinze lignes et personne ne s’en souvenait. Mme Sutter fait ressortir avec les élèves celles qui sont fondamentales et dit pour chacune à quoi elle sert.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Mettre en avant les règles fondamentales et en expliquer le sens (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **repères clairs** (**Guérin**, 2023)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "L’adulte **hiérarchise** les règles et en **explique le sens** : l’élève peut concentrer son effort, et la règle devient un repère qui sécurise et aide à se situer."
+    ],
+    [
+     "Se défend aussi",
+     "L’**argumentation** : présenter la règle avec son motif (Moner, 2010)."
+    ]
+   ],
+   "retenir": "Trop de règles au même niveau ne guident plus.",
+   "source": "bloc Étude de cas, lignes 4.5 et 4.6"
+  },
+  {
+   "id": "au7",
+   "type": "situation",
+   "notion": "La sanction éducative (Prairat)",
+   "bloc": "séance 5",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "Yanis a écrit au feutre sur la table d’un camarade. En aparté, M. Rossier l’écoute, rappelle la règle, lui fait nettoyer la table à la récréation et lui retire le feutre pour le reste de la journée.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Répondre à l’acte par une sanction qui fait réparer (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "La **sanction éducative** (**Prairat**, 2003, 2020)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Elle vise Yanis seul et son **acte**, le **prive** d’un droit et lui fait **réparer** : elle rappelle la loi, le rend responsable et l’aide à retrouver sa place, sans l’humilier."
+    ],
+    [
+     "Se défend aussi",
+     "**Galand** (2014) : élargir les sanctions aux conséquences logiques et à la réparation. Aussi les **conséquences logiques et naturelles** : un lien visible entre le geste et la réponse (Gaudreau)."
+    ]
+   ],
+   "retenir": "Une sanction éducative porte sur un acte et va avec une réparation.",
+   "source": "bloc Étude de cas, ligne 5.2"
+  },
+  {
+   "id": "au8",
+   "type": "situation",
+   "notion": "La punition répétée (Galand)",
+   "bloc": "séance 5",
+   "question": "Quelle pratique cette situation met-elle en évidence ? Quel apport, de quel auteur ou autrice, en explique les effets ?",
+   "situation": "Depuis trois semaines, M. Baud fait copier des lignes à Tom chaque fois qu’il court dans la classe. Tom court toujours autant, en veut à son enseignant, et des camarades l’applaudissent quand il recommence.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Répéter la même punition alors que le comportement continue (pratique problématique)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "**Galand** (2014), punition et sanction."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "La punition interrompt parfois, mais **prévient rarement le retour** : elle **n’apprend pas à faire autrement**. Plus on l’utilise, moins elle agit ; la relation se dégrade et l’élève peut être **valorisé aux yeux de ses camarades**, comme ici."
+    ],
+    [
+     "Se défend aussi",
+     "La différence entre punition et **sanction éducative** (Prairat)."
+    ]
+   ],
+   "retenir": "Quand une punition se répète sans effet, on enseigne le comportement attendu.",
+   "source": "bloc Étude de cas, ligne 5.2 ; lecture de Galand"
+  },
+  {
+   "id": "au9",
+   "type": "situation",
+   "notion": "La gradation, après la classe (Papillon ; Bissonnette et Gauthier)",
+   "bloc": "séance 5",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 7P, Lina répond de nouveau sèchement à une consigne, malgré plusieurs rappels cette semaine. M. Clerc ne s’arrête pas sur le moment : il lui fixe un rendez-vous à la fin de la matinée, le note dans son agenda et commence par écouter sa version.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Reporter la discussion après la classe et écouter l’élève (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "La **gradation des stratégies réactives**, **niveau 4 : intervenir après la classe** (**Papillon**, 2003 ; **Bissonnette et Gauthier**, 2017)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "L’écart persiste, il relève donc des niveaux 3 ou 4. La leçon continue et il n’y a pas d’affrontement devant les autres ; en écoutant, l’enseignant peut voir si l’élève pose un problème ou en rencontre un."
+    ],
+    [
+     "Se défend aussi",
+     "La composante **intervenir face à l’indiscipline** : rester calme, préserver la relation (Gaudreau)."
+    ]
+   ],
+   "retenir": "Le niveau suit le degré de l’écart, pas l’agacement du moment.",
+   "source": "bloc Étude de cas, ligne 5.3"
+  },
+  {
+   "id": "au10",
+   "type": "situation",
+   "notion": "Le modèle RAI (Fuchs et Fuchs ; Bissonnette)",
+   "bloc": "séance 5",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 4P, l’enseignante a montré et fait pratiquer les comportements attendus à toute la classe. Trois élèves n’y arrivent toujours pas : avec l’aide d’une collègue, elle les reprend en petit groupe deux fois par semaine.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Ajouter une aide en sous-groupe pour ceux qui ne progressent pas (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Le **modèle RAI**, réponse à l’intervention (**Fuchs et Fuchs**, 2006 ; **Bissonnette**, 2013) : **niveau 2**."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Le niveau 1, pour tous, n’a pas suffi à ces trois élèves : une aide **plus intensive en sous-groupe** les fait progresser sans retenir toute la classe, et l’enseignante ne reste pas seule. Si les difficultés persistent : niveau 3, individuel."
+    ]
+   ],
+   "retenir": "On ajoute de l’aide par niveaux, et on en demande.",
+   "source": "bloc Étude de cas, ligne 5.4"
+  },
+  {
+   "id": "au11",
+   "type": "situation",
+   "notion": "Les fonctions de la loi (Maheu)",
+   "bloc": "séance 4",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "À la récréation, les plus grands de la classe de 3P gardaient toujours l’unique ballon. L’enseignante fixe avec la classe un tour de rôle et le fait respecter : les plus petits jouent aussi.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Poser une règle commune et la faire respecter (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **fonctions de la loi** (**Maheu**, 2018)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "La fonction **politique** : protéger de la **loi du plus fort**. La fonction **sociale** : apporter de la sécurité et distribuer les responsabilités. Les plus petits sont protégés et participent."
+    ],
+    [
+     "Se défend aussi",
+     "L’objectif **sécuriser** d’un cadre (Blin et Gallais). Aussi **justice et respect** : chacun a sa part (Marsollier)."
+    ]
+   ],
+   "retenir": "La règle protège d’abord celui qui ne peut pas s’imposer.",
+   "source": "bloc Étude de cas, ligne 4.1"
+  },
+  {
+   "id": "au12",
+   "type": "situation",
+   "notion": "Les trois objectifs du cadre (Blin et Gallais)",
+   "bloc": "séance 4",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 2P, M. Monnet montre dès la première semaine où poser ses affaires et comment demander la parole, puis il s’y tient. Les élèves inquiets du début se détendent ; en novembre, certains rappellent d’eux-mêmes à un camarade d’attendre son tour.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Établir un cadre dès le début et le tenir (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **trois objectifs de l’établissement d’un cadre** (**Blin et Gallais**, 2001)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     [
+      "les élèves se détendent : **sécuriser**",
+      "ils apprennent où poser et comment demander : **structurer**",
+      "ils font la règle leur et la rappellent : **socialiser**"
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "Le **cadre stable**, constant dans l’exigence (Robbes). Aussi les **routines**, qui rassurent (Harper et al.)."
+    ]
+   ],
+   "retenir": "Sécuriser, structurer, socialiser.",
+   "source": "bloc Étude de cas, lignes 4.2 et 4.3"
+  },
+  {
+   "id": "au13",
+   "type": "situation",
+   "notion": "Le temps d’apprentissage (Elliott)",
+   "bloc": "séance 3",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "En 6P, pendant trente minutes, toute la classe remplit sans bavarder une fiche d’additions qu’elle maîtrise déjà. La semaine suivante, Mme Bovet la remplace par des problèmes à la portée des élèves, mais qu’ils ne savent pas encore résoudre.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Choisir une tâche qui convient aux élèves (pratique efficace ; la fiche déjà maîtrisée posait problème)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **composantes du temps scolaire** (**Elliott et al.**, 1996, cités par **Gauthier et al.**, 2003)."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "La classe était engagée, mais la tâche ne convenait pas : le **temps d’engagement** ne devenait pas du **temps d’apprentissage scolaire**. Avec une tâche appropriée, les mêmes trente minutes font apprendre."
+    ]
+   ],
+   "retenir": "Des élèves calmes et occupés n’apprennent pas forcément.",
+   "source": "bloc Étude de cas, ligne 3.1"
+  },
+  {
+   "id": "au14",
+   "type": "situation",
+   "notion": "Le travail collectif (Rey)",
+   "bloc": "séance 3",
+   "question": "Quelle pratique cette situation met-elle en évidence ? À quel apport, de quel auteur ou autrice, la rapportes-tu ?",
+   "situation": "Après une recherche en groupes pour mesurer la cour, Mme Zbinden réunit toute la classe, fait comparer les démarches, puis formule avec les élèves ce qu’il faut retenir et l’écrit au tableau.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La pratique",
+     "Conclure la recherche par une mise en commun qui dégage le savoir (pratique efficace)."
+    ],
+    [
+     "L’apport et son auteur·e",
+     "Les **modalités de travail** (**Rey**, 2016) : ici le **collectif**, pour l’**institutionnalisation**."
+    ],
+    [
+     "Le fait et l’effet sur les élèves",
+     "Les démarches sont confrontées, puis le savoir est **formulé et commun à tous** : les élèves savent ce qu’ils ont à retenir de leur recherche."
+    ],
+    [
+     "Se défend aussi",
+     "Pour le moment en groupes : le **conflit sociocognitif** (Doise et Mugny ; Perret-Clermont et Nicolet, présentés par Rey)."
+    ]
+   ],
+   "retenir": "Chercher ne suffit pas : on dit ensuite ce qu’on retient.",
+   "source": "bloc Étude de cas, ligne 3.5"
   }
  ]
 }

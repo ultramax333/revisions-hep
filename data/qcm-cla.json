@@ -1663,7 +1663,8 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "S1-N21",
-          "attenteId": "CL16"
+          "attenteId": "CL16",
+          "appui": "Les **stratégies réactives** (Gaudreau, 2024), à distinguer des interventions préventives."
         },
         {
           "id": "Q2",
@@ -2469,6 +2470,7 @@
           "sansChoix": true,
           "notionId": "N302",
           "attenteId": "CL58",
+          "appui": "Relever aussi ce qui fonctionne : la **pratique efficace** (Pulido et Allaire, 2023).",
           "compatibleRevisions": [
             "9468a0bb5209f801"
           ]
@@ -2530,7 +2532,8 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "N303",
-          "attenteId": "CL58"
+          "attenteId": "CL58",
+          "appui": "Relever aussi ce qui fonctionne : la **pratique efficace** (Pulido et Allaire, 2023)."
         },
         {
           "id": "Q2",
@@ -2748,7 +2751,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N305",
-          "attenteId": "CL05"
+          "attenteId": "CL05",
+          "appui": "Les **transitions** (Gauthier et al., 2003) : un passage court, avec des signaux clairs. La **règle négociée** avec les élèves (Moner, 2010)."
         },
         {
           "id": "Q2",
@@ -2780,7 +2784,8 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "N305",
-          "attenteId": "CL05"
+          "attenteId": "CL05",
+          "appui": "Les **transitions** (Gauthier et al., 2003) : des signaux clairs au passage d’une activité à l’autre. Les **composantes du temps scolaire** (Elliott et al., 1996, cités par Gauthier et al., 2003) : départs lents et transitions réduisent le temps d’enseignement."
         },
         {
           "id": "Q3",
@@ -2812,7 +2817,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N305",
-          "attenteId": "CL05"
+          "attenteId": "CL05",
+          "appui": "Les **routines** (Harper et al., 2017) : présenter, modeler, faire pratiquer jusqu’à la maîtrise, puis bonifier."
         }
       ],
       "qcmRevision": "750cdebe44639a0a"
@@ -2871,7 +2877,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N306",
-          "attenteId": "CL06"
+          "attenteId": "CL06",
+          "appui": "Les **routines** (Harper et al., 2017) : une routine réussit quand elle devient automatique."
         }
       ],
       "qcmRevision": "08aacb5af6a722af"
@@ -2930,7 +2937,8 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
-          "attenteId": "CL07"
+          "attenteId": "CL07",
+          "appui": "Les **six fonctions d’un local d’enseignement** (Steele, 1973)."
         },
         {
           "id": "Q2",
@@ -2962,7 +2970,8 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
-          "attenteId": "CL07"
+          "attenteId": "CL07",
+          "appui": "Les **règles de vie** : quatre catégories (Guérin, 2023) et pistes de rédaction (Guérin ; Moner)."
         }
       ],
       "qcmRevision": "5a7797d04b39da16"
@@ -3021,7 +3030,8 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N306",
-          "attenteId": "CL06"
+          "attenteId": "CL06",
+          "appui": "Les **six fonctions d’un local d’enseignement** (Steele, 1973) : sécurité et instrumentation."
         },
         {
           "id": "Q3",
@@ -5425,7 +5435,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N404",
-          "attenteId": "CL45"
+          "attenteId": "CL45",
+          "appui": "Le **rapport à la règle** : le cours 04 ne nomme pas d’auteur pour ce passage ; il se rattache au cadre stable (Robbes, 2022)."
         }
       ],
       "qcmRevision": "dc10ae70a39dacaf"
@@ -6141,7 +6152,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N410",
-          "attenteId": "CL51"
+          "attenteId": "CL51",
+          "appui": "Les **trois objectifs de l’établissement d’un cadre** (Blin et Gallais, 2001)."
         }
       ],
       "qcmRevision": "0ec8c1a16a348a76"
@@ -6204,7 +6216,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N411",
-          "attenteId": "CL50"
+          "attenteId": "CL50",
+          "appui": "Les **quatre catégories de règles** (Guérin, 2023)."
         },
         {
           "id": "Q2",
@@ -6363,7 +6376,8 @@
           "level": "essentiel",
           "sansChoix": false,
           "notionId": "N412",
-          "attenteId": "CL51"
+          "attenteId": "CL51",
+          "appui": "Les **règles de vie** : les pistes de rédaction (Guérin ; Moner)."
         },
         {
           "id": "Q2",
@@ -6395,7 +6409,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N412",
-          "attenteId": "CL51"
+          "attenteId": "CL51",
+          "appui": "Les **règles de vie** : les pistes de rédaction (Guérin ; Moner)."
         },
         {
           "id": "Q3",
@@ -6427,7 +6442,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N412",
-          "attenteId": "CL51"
+          "attenteId": "CL51",
+          "appui": "Les **règles de vie** : les pistes de rédaction (Guérin ; Moner)."
         },
         {
           "id": "Q4",
@@ -6522,7 +6538,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N413",
-          "attenteId": "CL52"
+          "attenteId": "CL52",
+          "appui": "Établir les règles : **expérimenter** (Libratti et Passerieux)."
         }
       ],
       "qcmRevision": "a5cd9339e3f9f0fa"
@@ -7204,7 +7221,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N305",
-          "attenteId": "CL05"
+          "attenteId": "CL05",
+          "appui": "La **gestion du temps** (Gaudreau, 2024) : parmi ses stratégies, prévoir une activité d’enrichissement pour ceux qui finissent tôt."
         },
         {
           "id": "Q4",
@@ -7236,7 +7254,8 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N306",
-          "attenteId": "CL06"
+          "attenteId": "CL06",
+          "appui": "La **gestion du temps** (Gaudreau, 2024) : parmi ses stratégies, prévoir une activité d’enrichissement pour ceux qui finissent tôt."
         }
       ],
       "qcmRevision": "06a8b79382a2e235"
@@ -7300,6 +7319,7 @@
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07",
+          "appui": "Les **transitions** (Gauthier et al., 2003).",
           "compatibleRevisions": [
             "7a9fa0a65551fc43"
           ]
@@ -7335,6 +7355,7 @@
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07",
+          "appui": "Les **routines** (Harper et al., 2017).",
           "compatibleRevisions": [
             "2bba5b2c36c5df64",
             "7a9fa0a65551fc43"
@@ -7371,6 +7392,7 @@
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07",
+          "appui": "Les **modalités de travail** : collectif, individuel, groupe (Rey, 2016).",
           "compatibleRevisions": [
             "2bba5b2c36c5df64",
             "7a9fa0a65551fc43"
@@ -9681,5 +9703,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v12"
   },
-  "bankRevision": "149f9c52caa21b91"
+  "bankRevision": "dbeb90895bd4a902"
 }

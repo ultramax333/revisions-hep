@@ -350,9 +350,11 @@
   // Après la réponse seulement (le nom du savoir peut être la réponse) : le savoir visé et sa phrase « À retenir »,
   // identiques pour toutes les questions de ce savoir (grille : libellé + savoir). Sans attente ou sans phrase : rien.
   function retainBox(step) {
-    const a = attenteById.get(step?.attenteId);
-    if (!a || typeof a.savoir !== 'string' || !a.savoir.trim()) return '';
-    return `<aside class="retain-box" aria-label="Savoir visé et à retenir"><p class="retain-kicker">Savoir visé</p><p class="retain-label">${esc(a.label)}</p><p class="retain-kicker">À retenir</p><p class="retain-text">${rich(a.savoir)}</p></aside>`;
+    const a = attenteById.get(step?.attenteId), savoir = typeof a?.savoir === 'string' && a.savoir.trim();
+    // « appui » (quand la question le porte) : l'auteur·e et le concept de l'analyse, montrés seulement après la réponse.
+    const appui = typeof step?.appui === 'string' && step.appui.trim() ? `<p class="retain-kicker">Auteur·e et concept</p><p class="retain-text retain-appui">${rich(step.appui)}</p>` : '';
+    if (!savoir && !appui) return '';
+    return `<aside class="retain-box" aria-label="Savoir visé et à retenir">${appui}${savoir ? `<p class="retain-kicker">Savoir visé</p><p class="retain-label">${esc(a.label)}</p><p class="retain-kicker">À retenir</p><p class="retain-text">${rich(a.savoir)}</p>` : ''}</aside>`;
   }
   const levelBadge = step => THREE_LEVELS.includes(step?.level) ? `<span class="level-badge level-${step.level}"><span class="visually-hidden">Niveau de la question : </span>${LEVEL_NAMES[step.level]}</span>` : '';
   // « À confirmer » (reprise espacée, 02.12.2026) : question réussie le jour de son erreur, revenue dans « Mes erreurs et difficiles ».

@@ -376,7 +376,7 @@
 
   // ---------- QCM dans la série ----------
   const contexte = (q, step) => step.requiresContext && q.context ? `<div class="exercise-context carte-situation exercise-text">${md(q.context)}</div>` : '';
-  const savoir = c => { const a = c.b.attentes.get(c.e.step.attenteId); return a?.savoir ? `<aside class="retain-box"><p class="retain-kicker">À retenir</p><p class="retain-label">${esc(a.label)}</p><p class="retain-text">${md(a.savoir)}</p></aside>` : ''; };
+  const savoir = c => { const a = c.b.attentes.get(c.e.step.attenteId), appui = c.e.step.appui ? `<p class="retain-kicker">Auteur·e et concept</p><p class="retain-text retain-appui">${md(c.e.step.appui)}</p>` : '', retenir = a?.savoir ? `<p class="retain-kicker">À retenir</p><p class="retain-label">${esc(a.label)}</p><p class="retain-text">${md(a.savoir)}</p>` : ''; return appui || retenir ? `<aside class="retain-box">${appui}${retenir}</aside>` : ''; };
   const lienQcm = c => `<p class="carte-lien"><a href="${esc(c.b.page)}#${encodeURIComponent(c.e.q.id + '~' + c.e.step.id)}">Donner un avis ou signaler un problème</a></p>`;
   const cours = c => [c.e.step.ancienExamen ? 'Ancien examen' : 'QCM', c.b.groups.get(c.e.q.courseGroupKey)].filter(Boolean).join(' · ');
   function qcmView(c) {
