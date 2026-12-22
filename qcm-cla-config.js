@@ -7,6 +7,8 @@ window.QCM_COLLECTION = {
   "subject": "Organisation de la classe",
   "block": "Semestre 1",
   "subtitle": "Organisation de la classe · Semestre 1",
+  "cards": "cartes.html#cla",
+  "allTiered": true,
   "hasWriting": false,
   "exportPrefix": "CLA-QCM",
   "searchPlaceholder": "Cours ou notion…"

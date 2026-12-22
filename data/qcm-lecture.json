@@ -29,6 +29,18 @@
     "S06": {
       "label": "Séminaire 6",
       "date": ""
+    },
+    "C06": {
+      "label": "Lot pilote",
+      "date": ""
+    },
+    "S05": {
+      "label": "Séminaire 5",
+      "date": ""
+    },
+    "S08": {
+      "label": "Séminaire 8",
+      "date": ""
     }
   },
   "families": [
@@ -106,6 +118,101 @@
       "id": "FRL-P16",
       "title": "La démarche d’apprentissage du module Décodage-encodage",
       "course": "S07"
+    },
+    {
+      "id": "FRL-P17",
+      "title": "Lettre et graphème",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P18",
+      "title": "Compter les graphèmes d’un mot",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P19",
+      "title": "Structure de la syllabe",
+      "course": "S05"
+    },
+    {
+      "id": "FRL-P20",
+      "title": "Opacité de l’orthographe du français",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P21",
+      "title": "Trois consciences : phonique, phonologique, phonémique",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P22",
+      "title": "Module « Conscience phonologique » : les étapes",
+      "course": "S06"
+    },
+    {
+      "id": "FRL-P23",
+      "title": "Étapes de l’apprentissage initial, 1P à 4P",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P24",
+      "title": "Voie directe et voie indirecte",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P25",
+      "title": "Stratégies de compréhension des MER",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P26",
+      "title": "La lecture théâtralisée comme médiation didactique",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P27",
+      "title": "Connaissance des lettres",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P28",
+      "title": "Voyelle, consonne, mode articulatoire",
+      "course": "C05"
+    },
+    {
+      "id": "FRL-P29",
+      "title": "Oralisation du texte par l’enseignant·e",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P30",
+      "title": "Principes de l’enseignement de la compréhension",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P31",
+      "title": "Rappel de récit",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P32",
+      "title": "Lecture par effraction",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P33",
+      "title": "Narramus : quatre cibles",
+      "course": "S08"
+    },
+    {
+      "id": "FRL-P34",
+      "title": "Projet de lecteur-scripteur : les rôles de l’enseignant·e",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P35",
+      "title": "API et manipulation des unités",
+      "course": "C05"
     }
   ],
   "assessmentConditions": {
@@ -198,29 +305,29 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Quelle notion désigne l’ensemble des mots qu’on reconnait exactement et instantanément en lisant, et qu’on écrit correctement en écrivant ?",
+          "prompt": "Qu’est-ce que le lexique orthographique ?",
           "requiresContext": false,
-          "correctId": "b",
+          "correctId": "d",
           "choices": [
             {
               "id": "a",
-              "text": "La mémorisation orthographique",
+              "text": "La mémorisation de la suite des lettres qui composent les mots",
               "explanation": "C’est la mémorisation orthographique : retenir la suite des lettres qui composent un mot, dans l’ordre. Le bloc la définit comme retenir un mot lettre après lettre, dans l’ordre, et non sa silhouette : elle porte sur la façon de retenir un mot, pas sur l’ensemble des mots que l’élève connait à l’écrit, c’est-à-dire le lexique orthographique."
             },
             {
               "id": "b",
-              "text": "Le lexique orthographique",
-              "explanation": "Définition du cours (d’après Giasson, 2011, p. 145) : en lecture, ensemble des mots reconnus exactement et instantanément ; en écriture, ensemble des mots que l’élève peut écrire correctement ; le répertoire en écriture se développe moins vite que celui de la lecture. Le lexique orthographique est donc un stock de mots, avec ses deux faces : mots reconnus en lisant, mots écrits correctement en écrivant."
-            },
-            {
-              "id": "c",
-              "text": "La voie directe",
+              "text": "La procédure qui retrouve un mot connu sans le déchiffrer",
               "explanation": "C’est la voie directe : la procédure qui utilise le lexique orthographique. Quand le lecteur a déjà l’image orthographique d’un mot en mémoire, il l’identifie sans avoir besoin de passer par le déchiffrage (Goigoux et Cèbe, 2006, p. 22). Le bloc distingue la procédure et le stock de mots qu’elle utilise."
             },
             {
-              "id": "d",
-              "text": "L’identification des mots",
+              "id": "c",
+              "text": "Le processus qui associe un mot écrit à une signification",
               "explanation": "C’est l’identification des mots : le processus par lequel un lecteur associe un mot écrit qu’il a sous les yeux à une signification (Goigoux et Cèbe, 2006, p. 19). C’est une opération de lecture, pas l’ensemble des mots que l’élève connait à l’écrit."
+            },
+            {
+              "id": "d",
+              "text": "Les mots reconnus instantanément en lecture, ou écrits correctement",
+              "explanation": "Définition du cours (d’après Giasson, 2011, p. 145) : en lecture, ensemble des mots reconnus exactement et instantanément ; en écriture, ensemble des mots que l’élève peut écrire correctement ; le répertoire en écriture se développe moins vite que celui de la lecture. Le lexique orthographique est donc un stock de mots, avec ses deux faces : mots reconnus en lisant, mots écrits correctement en écrivant."
             }
           ],
           "level": "essentiel",
@@ -229,7 +336,7 @@
           "attenteId": "C15"
         }
       ],
-      "qcmRevision": "a377b941ae5d65af"
+      "qcmRevision": "910bfee035f6ec93"
     },
     {
       "id": "FRL-P03",
@@ -400,7 +507,7 @@
               "explanation": "Vygotski, cité au cours, explique que plus tôt (à trois ans) on ne peut enseigner à lire et à écrire, parce que l’attention, la mémoire et la pensée ne sont pas suffisamment développées. C’est un moment trop précoce, avant la période sensible, pas le moment où la ZPD est la plus large."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": false,
           "notionId": "FRL-N05",
           "attenteId": "T2"
@@ -493,7 +600,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Comment Barth, reprenant Vygotski, définit-il la lecture ?",
+          "prompt": "Pour Barth, reprenant Vygotski, qu’est-ce que lire ?",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -505,7 +612,7 @@
             {
               "id": "b",
               "text": "Construire une représentation mentale cohérente de la situation évoquée par le texte",
-              "explanation": "C’est la définition de la compréhension en lecture, celle de Cèbe et Goigoux (2009) : construire, à partir des données d’un texte et des connaissances antérieures, une représentation mentale cohérente de la situation évoquée par le texte. C’est une autre définition du cours, d’autres auteurs : Barth, lui, définit la lecture comme une activité sémiotique."
+              "explanation": "C’est la définition de la compréhension en lecture, celle de Cèbe et Goigoux (2009) : construire, à partir des données d’un texte et des connaissances antérieures, une représentation mentale cohérente de la situation évoquée par le texte. C’est une autre définition du cours, d’autres auteurs : Barth, de son côté, définit la lecture comme une activité sémiotique."
             },
             {
               "id": "c",
@@ -524,7 +631,7 @@
           "attenteId": "T2"
         }
       ],
-      "qcmRevision": "4ea59b86d2e1a0a7"
+      "qcmRevision": "8a79f52071db564d"
     },
     {
       "id": "FRL-P08",
@@ -552,7 +659,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Pour la compréhension de textes écrits, à quel niveau de la transposition didactique se situent le plan d’études romand (PER) et les moyens d’enseignement romands (MER) ?",
+          "prompt": "Pour la compréhension, à quel niveau de la transposition didactique se situent le PER et les MER ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -583,7 +690,7 @@
           "attenteId": "F1"
         }
       ],
-      "qcmRevision": "280b0835e4a149b5"
+      "qcmRevision": "dca12ddc63c3807a"
     },
     {
       "id": "FRL-P09",
@@ -724,7 +831,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "En 2P, l’enseignante montre l’image d’un mouton et celle d’un bouton. Les élèves disent quel son change et à quelle place, sans rien d’écrit. Quel concept du code cette activité travaille-t-elle ?",
+          "prompt": "En 2P, sans rien d’écrit, les élèves disent quel son change de « mouton » à « bouton ». Que travaillent-ils ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -755,7 +862,7 @@
           "attenteId": "C18"
         }
       ],
-      "qcmRevision": "785bd228c578906f"
+      "qcmRevision": "cec1065ff06d1319"
     },
     {
       "id": "FRL-P12",
@@ -862,7 +969,7 @@
               "explanation": "En 4P viennent les correspondances complexes et les premiers éléments d’orthographe. L’étude systématique a commencé l’année d’avant, en 3P."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "FRL-N13",
           "attenteId": "C16"
@@ -987,6 +1094,1407 @@
         }
       ],
       "qcmRevision": "ddb5797d32dde148"
+    },
+    {
+      "id": "FRL-P17",
+      "familyId": "FRL-P17",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que chacun note et de combien de signes il peut être fait.",
+        "Pour décider. Lettre : une lettre a trois caractéristiques : son nom, le son qu’elle note et sa forme écrite. Phonème : la plus petite unité de son de la langue orale qui sert à distinguer les mots."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.1 Les unités de la langue, Graphème et Lettre"
+        },
+        {
+          "file": "2026-12-14_BP1-18FRA_FORUM_Graphemes.md",
+          "location": "réponse de V. Degoumois du 15.12.2026"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui distingue une lettre d’un graphème ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La lettre est un signe de l’alphabet ; le graphème, une unité d’une ou plusieurs lettres",
+              "explanation": "Une lettre a son nom, le son qu’elle note et sa forme écrite. Un graphème est une lettre ou un groupe de lettres qui note un phonème : « cadeau » a six lettres et quatre graphèmes (c-a-d-eau). La formatrice précise (15.12) que certains graphèmes ne codent pas un son mais un sens grammatical."
+            },
+            {
+              "id": "b",
+              "text": "La lettre est un signe écrit ; le graphème, le son que notent une ou plusieurs lettres",
+              "explanation": "Le son est le phonème. Le graphème appartient à l’écrit : il note ce son, ou un sens."
+            },
+            {
+              "id": "c",
+              "text": "La lettre est un signe de l’alphabet ; le graphème, un groupe d’au moins deux lettres",
+              "explanation": "Une seule lettre peut être un graphème : « mur » en compte trois, m-u-r. « eau » est aussi un graphème, de trois lettres."
+            },
+            {
+              "id": "d",
+              "text": "La lettre est le nom d’un signe ; le graphème, son tracé en script ou en cursive",
+              "explanation": "Le nom et les tracés (script, cursive, imprimerie) sont ceux d’une même lettre ; ils relèvent de la connaissance des lettres, pas du graphème."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N16",
+          "attenteId": "C1"
+        }
+      ],
+      "qcmRevision": "21ba33138fac49d7"
+    },
+    {
+      "id": "FRL-P18",
+      "familyId": "FRL-P18",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Distinguez ce que l’on voit écrit de ce que l’on entend.",
+        "Pour décider. Graphème : une lettre ou un groupe de lettres, la plus petite unité de l’écrit ; la plupart notent un son, certains autre chose. Phonème : la plus petite unité de son de la langue orale qui sert à distinguer les mots. Syllabe orale : la syllabe prononcée dans l’usage courant d’un mot, sans insister sur le « e » muet."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.1 Graphème ; 1.2 La complexité du système orthographique"
+        },
+        {
+          "file": "2026-12-14_BP1-18FRA_FORUM_Graphemes.md",
+          "location": "réponse de V. Degoumois du 15.12.2026"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans le mot « lettres », que note le s final ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rien : cette lettre muette n’est pas un graphème",
+              "explanation": "Le s est muet, mais il n’est pas vide : il note le pluriel. Pour le cours, c’est un graphème."
+            },
+            {
+              "id": "b",
+              "text": "Aucun son : un sens grammatical, le pluriel",
+              "explanation": "La formatrice le dit (15.12) : certains graphèmes ne codent pas de son mais du sens grammatical, comme le pluriel. Le s de « lettres » ne s’entend pas et reste un graphème."
+            },
+            {
+              "id": "c",
+              "text": "Le phonème /z/, comme dans « oiseaux »",
+              "explanation": "Le s note /z/ entre les deux voyelles d’« oiseaux ». À la fin de « lettres », on n’entend rien."
+            },
+            {
+              "id": "d",
+              "text": "Le phonème /s/, comme au début de « sac »",
+              "explanation": "Le s note /s/ dans « sac » ou dans « un as de pique », mais on ne prononce aucun /s/ à la fin de « lettres »."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N17",
+          "attenteId": "C1"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Comment considère-t-on le « tt » de « lettres » ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un seul graphème, une des façons d’écrire le phonème /t/",
+              "explanation": "Le « tt » est une variante graphémique du phonème /t/ (forum, 15.12) : un même son peut s’écrire de plusieurs façons."
+            },
+            {
+              "id": "b",
+              "text": "Un seul graphème qui note deux phonèmes /t/",
+              "explanation": "La consonne double ne se prononce pas deux fois : « tt » note un seul phonème /t/."
+            },
+            {
+              "id": "c",
+              "text": "Deux graphèmes qui notent chacun un phonème /t/",
+              "explanation": "On n’entend qu’un /t/ dans « lettres » : les deux lettres forment un seul graphème."
+            },
+            {
+              "id": "d",
+              "text": "Une lettre muette suivie du graphème du phonème /t/",
+              "explanation": "Le cours ne découpe pas ainsi la consonne double : « tt » est à prendre d’un bloc, comme variante graphémique de /t/."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N17",
+          "attenteId": "C1"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Combien de graphèmes compte le mot « chameau » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "2",
+              "explanation": "Deux est le nombre de syllabes orales (cha-meau), pas de graphèmes."
+            },
+            {
+              "id": "b",
+              "text": "5",
+              "explanation": "On obtient 5 en coupant « eau » en deux (e-au), alors que les trois lettres notent ici un seul son /o/."
+            },
+            {
+              "id": "c",
+              "text": "7",
+              "explanation": "Sept est le nombre de lettres. Plusieurs lettres peuvent former un seul graphème (ch, eau)."
+            },
+            {
+              "id": "d",
+              "text": "4",
+              "explanation": "On découpe ch-a-m-eau : « ch » note un seul son, et « eau » aussi. Quatre graphèmes, pour quatre phonèmes /ʃamo/."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N17",
+          "attenteId": "C19"
+        }
+      ],
+      "qcmRevision": "341470b80f9ef7e9"
+    },
+    {
+      "id": "FRL-P19",
+      "familyId": "FRL-P19",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S05",
+      "referenceId": "S05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Repartez d’une syllabe comme « mur » : qu’y a-t-il avant la voyelle, et à partir d’elle ?",
+        "Pour décider. Syllabe : unité de souffle, unité physique d’émission des sons. Voyelle : toute syllabe en a une. Graphème : lettre ou groupe de lettres qui note un phonème."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.1 Les unités de la langue, Syllabe et ses constituants"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "De quoi se compose une syllabe ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "D’une rime, faite des consonnes du début, puis d’une attaque avec la voyelle",
+              "explanation": "C’est l’inverse : les consonnes du début forment l’attaque ; la voyelle et ce qui la suit forment la rime."
+            },
+            {
+              "id": "b",
+              "text": "D’une attaque, puis d’une rime faite d’un noyau et d’une coda",
+              "explanation": "L’attaque réunit les consonnes avant la voyelle ; la rime contient le noyau (la voyelle, obligatoire) et la coda (les consonnes qui suivent). « Mur » : attaque /m/, noyau /y/, coda /ʁ/. L’attaque et la coda peuvent manquer."
+            },
+            {
+              "id": "c",
+              "text": "D’une attaque, qui contient la voyelle, puis d’une coda faite des consonnes finales",
+              "explanation": "L’attaque s’arrête avant la voyelle. La voyelle est le noyau, dans la rime, avec la coda."
+            },
+            {
+              "id": "d",
+              "text": "D’une rime faite de l’attaque et du noyau, puis d’une coda à part",
+              "explanation": "La rime réunit le noyau et la coda, pas l’attaque et le noyau : « mur » rime avec « sur » par /yʁ/."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N18",
+          "attenteId": "C2"
+        }
+      ],
+      "qcmRevision": "21c1bf10d7d38868"
+    },
+    {
+      "id": "FRL-P20",
+      "familyId": "FRL-P20",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Comparez le nombre de lettres au nombre de sons du français, puis regardez si la correspondance va un pour un.",
+        "Pour décider. Phonème : la plus petite unité de son qui sert à distinguer les mots. Graphème : lettre ou groupe de lettres qui note un phonème. Lettre : elle a son nom, le son qu’elle note et sa forme écrite."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.2 La complexité du système orthographique du français"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pourquoi dit-on que l’orthographe du français est opaque ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un son a plusieurs écritures, et une même écriture plusieurs valeurs",
+              "explanation": "Il y a 26 lettres pour 36 phonèmes. Le déséquilibre va dans les deux sens : un même son s’écrit de plusieurs façons (/o/ : o, au, eau), et un même graphème peut noter plusieurs sons, ou aucun (s : /s/ dans « un as de pique », /z/ dans « oiseaux », rien dans « tu as »)."
+            },
+            {
+              "id": "b",
+              "text": "Un son a plusieurs écritures, mais chaque écriture ne note qu’un seul son",
+              "explanation": "La difficulté existe aussi en lecture : le graphème s se lit /s/, /z/ ou ne se prononce pas."
+            },
+            {
+              "id": "c",
+              "text": "Chaque son a une seule écriture, mais elle réunit souvent plusieurs lettres",
+              "explanation": "Les groupes de lettres existent (ou, on, ss), mais un son a souvent plusieurs écritures : la correspondance n’est pas un pour un."
+            },
+            {
+              "id": "d",
+              "text": "Une écriture a plusieurs valeurs, mais chaque son ne s’écrit que d’une façon",
+              "explanation": "La difficulté existe aussi en écriture : /o/ s’écrit o, au ou eau."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N19",
+          "attenteId": "C5"
+        }
+      ],
+      "qcmRevision": "a25c5c3ffdf153a1"
+    },
+    {
+      "id": "FRL-P21",
+      "familyId": "FRL-P21",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous sur quoi porte chacune : qu’est-ce que l’enfant écoute ?",
+        "Pour décider. Conscience phonologique : aptitude à se représenter la langue orale comme une séquence d’unités ou de segments. Conscience phonémique : le niveau d’abstraction le plus élevé de la conscience phonologique."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.3 La conscience phonologique : trois consciences"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui distingue les consciences phonique, phonologique et phonémique ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Leur geste : représenter les unités, les manipuler, puis les écrire",
+              "explanation": "Se représenter et manipuler sont les deux capacités de la conscience phonologique, pas ce qui sépare les trois consciences."
+            },
+            {
+              "id": "b",
+              "text": "Leur moment : avant, pendant et après l’étude des correspondances",
+              "explanation": "La progression va bien du large au fin, mais le critère qui distingue les trois est leur objet."
+            },
+            {
+              "id": "c",
+              "text": "Leur objet : les bruits, les unités de la langue orale, les seuls phonèmes",
+              "explanation": "La conscience phonique porte sur les bruits (elle vient avant) ; la conscience phonologique sur les unités de la langue orale (syllabes, rimes, attaques, phonèmes) ; la conscience phonémique sur les phonèmes seulement : elle est la partie la plus fine de la phonologique."
+            },
+            {
+              "id": "d",
+              "text": "Leur support : l’oral, puis les lettres, puis les mots écrits",
+              "explanation": "Les trois portent sur ce qu’on entend : une activité de conscience phonologique se fait à l’oral, sans mots écrits."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N20",
+          "attenteId": "C7"
+        }
+      ],
+      "qcmRevision": "9e97a6903db4ed3f"
+    },
+    {
+      "id": "FRL-P22",
+      "familyId": "FRL-P22",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S06",
+      "referenceId": "S06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la taille des unités travaillées au fil du module.",
+        "Pour décider. Module « Conscience phonologique » : développer la conscience phonologique (syllabe, attaque, rime et phonème) pour découvrir le système de la langue écrite."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.4 Les étapes de l’enseignement de la conscience phonologique"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans quel ordre le module « Conscience phonologique » (1-2P) se parcourt-il ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sons et bruits, syllabes, attaques et rimes, phonèmes",
+              "explanation": "Le module des MER va des unités les plus larges aux plus petites : sons et bruits (conscience phonique), puis syllabes, attaques et rimes, phonèmes."
+            },
+            {
+              "id": "b",
+              "text": "Sons et bruits, phonèmes, attaques et rimes, syllabes",
+              "explanation": "Les phonèmes viennent à la fin : ce sont les unités les plus fines et les plus difficiles à percevoir."
+            },
+            {
+              "id": "c",
+              "text": "Lettres, syllabes, mots, phrases",
+              "explanation": "Ce sont des unités de la langue, mais pas les étapes du module, qui travaille l’oral : sons et bruits, syllabes, attaques et rimes, phonèmes."
+            },
+            {
+              "id": "d",
+              "text": "Syllabes, attaques et rimes, phonèmes, lettres écrites",
+              "explanation": "Le module commence par les sons et bruits et reste à l’oral : l’écrit vient avec d’autres modules et en 3P."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N21",
+          "attenteId": "C9"
+        }
+      ],
+      "qcmRevision": "5ee494e0e81f96a1"
+    },
+    {
+      "id": "FRL-P23",
+      "familyId": "FRL-P23",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l’on travaille surtout l’oral ou le code écrit à ces degrés.",
+        "Pour décider. Principe alphabétique : comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Décodage : identifier les mots écrits à partir d’une construction explicite du principe alphabétique. Fluidité : lire vite, sans se tromper, avec l’intonation qui convient."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.7 Les étapes de l’apprentissage initial de la lecture, de la 1P à la 4P"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que travaille-t-on surtout en 1P-2P pour préparer la lecture ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les correspondances complexes et les premiers éléments d’orthographe",
+              "explanation": "Ils viennent en 4P, après l’étude systématique du code."
+            },
+            {
+              "id": "b",
+              "text": "À l’oral, syllabes puis phonèmes, et la découverte du principe alphabétique",
+              "explanation": "En 1P-2P : à l’oral les syllabes puis les phonèmes, les concepts de « mot » et de « lettre », et la découverte du principe alphabétique (modules Conscience phonologique, Lettres et mots, Passage de l’oral à l’écrit)."
+            },
+            {
+              "id": "c",
+              "text": "La lecture à voix haute fluide, avec l’intonation qui convient",
+              "explanation": "La fluidité se travaille quand l’élève lit : la lecture fluide commence au temps 3 du module de 3P."
+            },
+            {
+              "id": "d",
+              "text": "Les quatre étapes de la démarche du module Décodage-encodage",
+              "explanation": "Cette démarche organise l’étude des correspondances, au module Décodage-encodage de 3P-4P."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N22",
+          "attenteId": "C16"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Que travaille-t-on surtout en 3P-4P dans l’apprentissage initial de la lecture ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La mémorisation de la silhouette des mots les plus fréquents",
+              "explanation": "La reconnaissance par la silhouette ne fonctionne pas : on fait analyser la suite des lettres."
+            },
+            {
+              "id": "b",
+              "text": "Les unités de l’oral, des syllabes aux phonèmes, sans encore étudier le code",
+              "explanation": "C’est le travail de 1P-2P, qui prépare l’étude du code."
+            },
+            {
+              "id": "c",
+              "text": "Le code, de façon systématique : correspondances, décodage et encodage",
+              "explanation": "En 3P-4P, on étudie systématiquement le code : correspondances dans les deux sens, fusion, décodage et encodage jusqu’à l’automatisation ; en 4P, correspondances complexes et premiers éléments d’orthographe."
+            },
+            {
+              "id": "d",
+              "text": "Les concepts de « mot » et de « lettre », avant tout décodage",
+              "explanation": "Ces concepts se travaillent en 1P-2P ; en 3P-4P, les élèves décodent."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N22",
+          "attenteId": "C16"
+        }
+      ],
+      "qcmRevision": "032bc45b6e325d09"
+    },
+    {
+      "id": "FRL-P24",
+      "familyId": "FRL-P24",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Comparez ce que fait le lecteur devant un mot qu’il a déjà vu souvent et devant un mot nouveau.",
+        "Pour décider. Identification des mots : processus par lequel un lecteur associe un mot écrit à une signification. Encodage : écrire les mots à partir d’une construction explicite du principe alphabétique. Recours au contexte : utilisation des indices de syntaxe, du sens de la phrase et des illustrations pour identifier un mot."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.6 Voie directe et voie indirecte"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui distingue la voie directe de la voie indirecte quand on lit un mot ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Directe : le mot est court et simple ; indirecte : il est long ou irrégulier",
+              "explanation": "Ce n’est pas le mot qui décide de la voie, mais ce que le lecteur en connait : un mot long bien connu est reconnu d’emblée."
+            },
+            {
+              "id": "b",
+              "text": "Directe : le mot est retrouvé en mémoire ; indirecte : il est reconstruit par ses sons",
+              "explanation": "Voie directe (adressage) : le mot écrit est connu, le lecteur le retrouve dans son lexique orthographique. Voie indirecte (assemblage) : le mot est inconnu, il le segmente en graphèmes, convertit en phonèmes, synthétise, prononce, puis reconnait le mot s’il le connait à l’oral."
+            },
+            {
+              "id": "c",
+              "text": "Directe : le mot est reconnu à sa silhouette ; indirecte : il est analysé par lettres",
+              "explanation": "La voie directe ne s’appuie pas sur l’allure du mot, mais sur son image orthographique, c’est-à-dire la suite de ses lettres. La mémorisation de la silhouette ne fonctionne pas."
+            },
+            {
+              "id": "d",
+              "text": "Directe : le mot est déchiffré sans aide ; indirecte : il est deviné par le contexte",
+              "explanation": "Déchiffrer, c’est passer par la voie indirecte. Le contexte est un appui, qui ne remplace pas le décodage."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N23",
+          "attenteId": "C14"
+        }
+      ],
+      "qcmRevision": "e970b419fad90db2"
+    },
+    {
+      "id": "FRL-P25",
+      "familyId": "FRL-P25",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que la question posée aux élèves leur fait faire avec l’image ou le texte.",
+        "Pour décider. Activer ses connaissances : mobiliser ce que l’on sait déjà. Repérer les informations importantes : distinguer l’essentiel. Combler les blancs : déduire ce qui n’est pas montré. S’interroger sur les pensées : comprendre intentions et émotions des personnages."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.1 Les stratégies de compréhension ; 4.2 Analyser les dispositifs"
+        },
+        {
+          "file": "2026-12-15_BP1-18FRA_FORUM_Cours_8.md",
+          "location": "réponse de C. Taisson du 16.12.2026"
+        },
+        {
+          "file": "2026-11-19_BP1-18FRA-1_EXERCICE_REVISION_COURS_08_2_CORRIGE.pdf",
+          "location": "exercice de révision 2, corrigé"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Comment utilise-t-on les dix stratégies de compréhension des MER ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "On en retient quelques-unes, à mettre en œuvre avant de lire le texte",
+              "explanation": "Une stratégie peut servir avant, pendant ou après la lecture."
+            },
+            {
+              "id": "b",
+              "text": "On en retient quelques-unes, des plus simples aux plus dures de la liste",
+              "explanation": "La formatrice l’écrit (16.12) : les stratégies ne suivent ni ordre ni hiérarchie."
+            },
+            {
+              "id": "c",
+              "text": "On en retient quelques-unes, fixées pour chaque degré de la 3P à la 8P",
+              "explanation": "La formatrice l’écrit (16.12) : on choisit selon le texte, l’objectif et les obstacles. Les MER les introduisent en 3P et les emploient jusqu’en 8P."
+            },
+            {
+              "id": "d",
+              "text": "On en retient quelques-unes, selon le texte, le but et les obstacles prévus",
+              "explanation": "La formatrice l’écrit (16.12) : ni ordre ni hiérarchie, et pas toutes à chaque fois ; on choisit selon le texte, l’objectif et les obstacles que les élèves risquent de rencontrer, avant, pendant ou après la lecture."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N24",
+          "attenteId": "T7"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Devant la couverture d’un album, on demande à des 1-2P : « Que vois-tu ? Qui est le personnage ? » Quelle stratégie travaille-t-on ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Combler les blancs et les non-dits",
+              "explanation": "Ce serait « Qu’est-ce qui va se passer dans ce livre ? » : inférer ce que la couverture ne montre pas."
+            },
+            {
+              "id": "b",
+              "text": "S’interroger sur les pensées des personnages",
+              "explanation": "Ce serait « Que penses-tu que ressent le personnage ? Comment le sais-tu ? »."
+            },
+            {
+              "id": "c",
+              "text": "Repérer les informations importantes",
+              "explanation": "Le corrigé : décrire et nommer ce qui est visible, avant d’interpréter. « Que vois-tu ? » ne fait pas encore appel à ce que l’élève sait ni à ce que l’image ne montre pas."
+            },
+            {
+              "id": "d",
+              "text": "Activer ses connaissances",
+              "explanation": "Ce serait « Ça te fait penser à quel autre loup que tu connais ? » : on mobilise ce que l’on sait déjà."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N24",
+          "attenteId": "T7"
+        }
+      ],
+      "qcmRevision": "7b26937f172f63b4"
+    },
+    {
+      "id": "FRL-P26",
+      "familyId": "FRL-P26",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous à qui sert la voix ou la marotte, et ce que l’élève pourra en faire ensuite.",
+        "Pour décider. Médiation didactique : les aides proposées par l’enseignant·e (externe), que l’élève s’approprie peu à peu (intériorisée). Transposition didactique : passage du savoir savant et des pratiques sociales de référence aux contenus enseignés puis appris."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.3 Le rôle de la médiation didactique"
+        },
+        {
+          "file": "2026-12-17_BP1-18FRA_FORUM_Pratique_sociale_reference.md",
+          "location": "réponse de C. Taisson du 17.12.2026"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En quoi la lecture théâtralisée avec des marottes est-elle une médiation didactique ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est une aide extérieure, dont l’élève a besoin à chaque nouvelle lecture",
+              "explanation": "La médiation ne reste pas extérieure : d’abord externe, l’aide est peu à peu intériorisée par l’élève."
+            },
+            {
+              "id": "b",
+              "text": "C’est une aide qui donne à voir l’histoire à la place du texte entendu",
+              "explanation": "La voix et les marottes aident à comprendre le texte lu ; elles ne le remplacent pas."
+            },
+            {
+              "id": "c",
+              "text": "C’est une aide qui montre après coup ce que chaque élève a compris",
+              "explanation": "La médiation soutient l’apprentissage pendant qu’il se fait ; évaluer n’est pas enseigner."
+            },
+            {
+              "id": "d",
+              "text": "C’est une aide que l’élève pourra ensuite reprendre à son compte",
+              "explanation": "La voix et les marottes rendent perceptibles qui parle et ce que ressentent les personnages : c’est une aide externe. Des élèves les reprennent pour rejouer l’histoire : l’aide s’intériorise, de l’hétérorégulation vers l’autorégulation, dans la zone proximale de développement."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N25",
+          "attenteId": "T9"
+        }
+      ],
+      "qcmRevision": "d8b9d2cabd7c26a8"
+    },
+    {
+      "id": "FRL-P27",
+      "familyId": "FRL-P27",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à tout ce qu’une lettre réunit, et aux formes sous lesquelles on la rencontre.",
+        "Pour décider. Principe alphabétique : comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Conscience phonémique : capacité à analyser des phonèmes et à les manipuler. Lexique orthographique : les mots reconnus instantanément ou écrits correctement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.6 Connaissance des lettres"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Au cours, que veut dire connaître une lettre ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Entendre et isoler dans un mot parlé le son que la lettre peut noter",
+              "explanation": "C’est la conscience phonémique : elle agit sur les sons à l’oral, sans la lettre."
+            },
+            {
+              "id": "b",
+              "text": "Connaître son nom, son son et sa forme, en script, cursive et imprimerie",
+              "explanation": "La connaissance des lettres (cours 06) : identifier la forme, connaitre le nom et le son, dans les trois écritures, pour reconnaitre la même lettre sous des formes différentes. C’est un préalable et l’un des meilleurs prédicteurs de la réussite en lecture."
+            },
+            {
+              "id": "c",
+              "text": "Reconnaître instantanément les mots courants qui contiennent cette lettre",
+              "explanation": "C’est le lexique orthographique, fait de mots entiers, pas de lettres."
+            },
+            {
+              "id": "d",
+              "text": "Comprendre que les lettres de l’alphabet notent les sons de la langue orale",
+              "explanation": "C’est le principe alphabétique : l’idée d’ensemble, pas la connaissance de chaque lettre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N26",
+          "attenteId": "C10"
+        }
+      ],
+      "qcmRevision": "a6bf42e70d46cadf"
+    },
+    {
+      "id": "FRL-P28",
+      "familyId": "FRL-P28",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à la façon dont on produit chacun de ces sons.",
+        "Pour décider. Voyelle : position de la bouche, lieu d’articulation, résonance. Consonne : type d’articulation, lieu d’articulation, vibration ou non des cordes vocales."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "1.5 Les phonèmes dans l’appareil phonatoire"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui distingue une voyelle d’une consonne ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’air : libre, ou avec explosion ou frottement",
+              "explanation": "La voyelle se prononce par un écoulement libre de l’air (et il n’y a pas de syllabe sans voyelle) ; la consonne est produite par explosion ou frottement. Voyelle et consonne désignent des sons, pas des lettres."
+            },
+            {
+              "id": "b",
+              "text": "La vibration des cordes vocales, présente ou non",
+              "explanation": "La vibration sépare les consonnes sonores des consonnes sourdes, pas les voyelles des consonnes."
+            },
+            {
+              "id": "c",
+              "text": "Le lieu d’articulation : en avant ou en arrière",
+              "explanation": "Voyelles et consonnes se forment les unes comme les autres en avant ou en arrière."
+            },
+            {
+              "id": "d",
+              "text": "La résonance : dans le nez ou dans la bouche",
+              "explanation": "La résonance sert à décrire les voyelles (et l’occlusive nasale) ; elle ne sépare pas voyelle et consonne."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N27",
+          "attenteId": "C3"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Que décrit le mode articulatoire d’un son ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’ouverture plus ou moins grande de la bouche",
+              "explanation": "C’est la position de la bouche, qui sert à décrire les voyelles."
+            },
+            {
+              "id": "b",
+              "text": "L’endroit de la bouche où le son se forme",
+              "explanation": "C’est le lieu d’articulation."
+            },
+            {
+              "id": "c",
+              "text": "La manière dont l’air s’échappe",
+              "explanation": "Le mode articulatoire est la manière dont l’air s’échappe lors de la production d’un son : occlusif (« explosion »), occlusif nasal (par le nez) ou constrictif (frottement)."
+            },
+            {
+              "id": "d",
+              "text": "La vibration ou non des cordes vocales",
+              "explanation": "C’est ce qui rend une consonne sonore ou sourde."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N27",
+          "attenteId": "C3"
+        }
+      ],
+      "qcmRevision": "65eea476fbb531b2"
+    },
+    {
+      "id": "FRL-P29",
+      "familyId": "FRL-P29",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce qu’un élève de 1P ne sait pas encore faire, et ce qu’il peut déjà travailler.",
+        "Pour décider. Lexique orthographique : les mots reconnus instantanément. Modelage : rendre visibles les raisonnements de l’expert·e. Conscience phonologique : se représenter la langue orale comme une séquence d’unités."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.2 Les contraintes et les dispositifs de la compréhension de l’écrit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pourquoi l’enseignant·e lit-il les albums à voix haute aux élèves de 1-2P ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour faire entrer les mots lus dans leur lexique orthographique",
+              "explanation": "Le lexique orthographique se construit quand l’élève décode et relit lui-même les mots."
+            },
+            {
+              "id": "b",
+              "text": "Pour décoder à leur place : ils peuvent travailler la compréhension de l’écrit",
+              "explanation": "Les élèves ne savent pas encore décoder. L’enseignant·e le fait pour eux ; il leur reste à comprendre une langue qui reste écrite, avec ses tournures et son implicite, sur des textes plus complexes que ceux qu’ils liraient seuls (zone proximale de développement)."
+            },
+            {
+              "id": "c",
+              "text": "Pour leur montrer comment déchiffrer et fusionner les sons d’un mot",
+              "explanation": "Ce serait enseigner le code. En lisant un album, l’enseignant·e décharge justement les élèves du décodage."
+            },
+            {
+              "id": "d",
+              "text": "Pour exercer leur conscience phonologique avec les sons du texte",
+              "explanation": "La conscience phonologique se travaille par des activités sur les unités de l’oral ; la lecture d’albums vise ici la compréhension."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N28",
+          "attenteId": "T8"
+        }
+      ],
+      "qcmRevision": "a8aa45f1296c3436"
+    },
+    {
+      "id": "FRL-P30",
+      "familyId": "FRL-P30",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Distinguez ce qui apprend aux élèves à comprendre de ce qui constate seulement leur réussite.",
+        "Pour décider. Modelage : rendre visibles les raisonnements de l’expert·e. Rappel de récit : dire avec ses mots, à l’oral, ce qu’on a compris d’une histoire lue."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.2 Les contraintes et les dispositifs de la compréhension de l’écrit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quels sont les trois principes de l’enseignement de la compréhension ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Décrire un fragment, imaginer des scénarios, puis les vérifier",
+              "explanation": "C’est le déroulement de la lecture par effraction, un dispositif parmi d’autres."
+            },
+            {
+              "id": "b",
+              "text": "Contextualiser l’activité, faire comprendre, puis réinvestir",
+              "explanation": "Ce sont des temps des activités des MER sur les stratégies, pas les trois principes."
+            },
+            {
+              "id": "c",
+              "text": "Enseigner explicitement, pratiquer le modelage, faire échanger à l’oral",
+              "explanation": "Les trois principes : enseigner explicitement (lexique, décodage, stratégies…), pratiquer le modelage, favoriser les échanges oraux autour des textes écrits."
+            },
+            {
+              "id": "d",
+              "text": "Faire lire seul, faire répondre par écrit, puis corriger les réponses",
+              "explanation": "Au cycle 1, un questionnaire écrit évalue la compréhension, il ne l’enseigne pas."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N29",
+          "attenteId": "T8.1"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Au cycle 1, comment enseigne-t-on aux élèves à traiter des questions sur un texte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "À l’oral, un élève à la fois : l’enseignant·e interroge puis valide",
+              "explanation": "Interroger et valider constate qui a compris. Répondre à des questions s’apprend : on verbalise les procédures, on confronte, on justifie."
+            },
+            {
+              "id": "b",
+              "text": "À l’écrit, chacun pour soi : on remplit un questionnaire, puis on corrige",
+              "explanation": "Au cycle 1, un questionnaire papier-crayon évalue la compréhension, il ne l’enseigne pas."
+            },
+            {
+              "id": "c",
+              "text": "À l’oral, en collectif : on confronte les réponses et on les justifie",
+              "explanation": "Répondre à des questions s’apprend (types de questions et procédures), à l’oral et en collectif : on verbalise, on confronte, on justifie. Un questionnaire papier-crayon évalue, il n’enseigne pas."
+            },
+            {
+              "id": "d",
+              "text": "À l’écrit, en collectif : la classe complète un questionnaire au tableau",
+              "explanation": "Au cycle 1, c’est trop tôt pour passer par le questionnaire écrit : les élèves ne maitrisent pas encore l’écrit."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N29",
+          "attenteId": "T8.1"
+        }
+      ],
+      "qcmRevision": "dee209065662fb73"
+    },
+    {
+      "id": "FRL-P31",
+      "familyId": "FRL-P31",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous qui parle, à partir de quoi, et avec quels mots.",
+        "Pour décider. Lecture incarnée : la voix et des marottes, puis les élèves jouent l’histoire. Dictée à l’adulte : l’élève dit un texte que l’enseignant·e écrit. Modelage : rendre visibles les raisonnements de l’expert·e."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.2 Les dispositifs : rappel de récit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce que le rappel de récit ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rejouer avec des figurines ou des mimes une histoire entendue",
+              "explanation": "C’est jouer l’histoire, comme après la lecture incarnée ; le rappel de récit la raconte avec des mots."
+            },
+            {
+              "id": "b",
+              "text": "Écouter l’enseignant·e redire l’histoire et expliquer l’implicite",
+              "explanation": "C’est le geste de l’enseignant·e dans Narramus ; dans le rappel de récit, c’est l’enfant qui raconte."
+            },
+            {
+              "id": "c",
+              "text": "Dicter à l’adulte une histoire que l’on vient d’inventer",
+              "explanation": "C’est la dictée à l’adulte, une production de texte : ici l’enfant ne reprend pas une histoire lue."
+            },
+            {
+              "id": "d",
+              "text": "Dire avec ses mots, à l’oral, ce qu’on a compris d’une histoire lue",
+              "explanation": "Le rappel de récit : l’enfant dit avec ses mots, à l’oral, ce qu’il a compris d’une histoire qu’on lui a lue ; il organise les informations, soigne lexique et syntaxe et assure la cohérence."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N30",
+          "attenteId": "T10"
+        }
+      ],
+      "qcmRevision": "5599dba00ebee626"
+    },
+    {
+      "id": "FRL-P32",
+      "familyId": "FRL-P32",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous par où les élèves entrent dans l’histoire.",
+        "Pour décider. Lecture incarnée : la voix et des marottes. Narramus : un album étudié épisode par épisode. Éveil aux langues : l’album écouté dans d’autres langues."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.2 Les dispositifs : lecture par effraction"
+        },
+        {
+          "file": "2026-12-15_BP1-18FRA_FORUM_Cours_8.md",
+          "location": "réponse de C. Taisson du 16.12.2026"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce que la lecture par effraction ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Entrer dans un récit par un passage, sans connaître le reste",
+              "explanation": "Les élèves entrent par un passage (par exemple une double page), sans connaitre le reste ni la couverture ; ils formulent des hypothèses à partir des indices du texte et des images, les justifient, puis les vérifient en découvrant l’album. L’enseignant·e choisit le passage après une analyse a priori."
+            },
+            {
+              "id": "b",
+              "text": "Lire l’album en jouant avec sa voix et des marottes",
+              "explanation": "C’est la lecture incarnée (théâtralisée)."
+            },
+            {
+              "id": "c",
+              "text": "Étudier un album épisode par épisode pour le raconter",
+              "explanation": "C’est Narramus."
+            },
+            {
+              "id": "d",
+              "text": "Réécouter dans d’autres langues un album déjà compris",
+              "explanation": "C’est l’éveil aux langues."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N31",
+          "attenteId": "T14"
+        }
+      ],
+      "qcmRevision": "3c31308b47105a12"
+    },
+    {
+      "id": "FRL-P33",
+      "familyId": "FRL-P33",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S08",
+      "referenceId": "S08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Narramus vise à comprendre un album et à le raconter seul : quelles compétences cela demande-t-il ?",
+        "Pour décider. Quatre composantes de la lecture : acculturation à l’écrit, identification et production de mots, compréhension de textes, production de textes. Stratégies des MER : activer, repérer, combler les blancs, s’imaginer un film."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.2 Quatre cibles de Narramus"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelles sont les quatre cibles de Narramus ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sons et bruits, syllabes, attaques et rimes, phonèmes",
+              "explanation": "Ce sont les quatre étapes du module « Conscience phonologique »."
+            },
+            {
+              "id": "b",
+              "text": "Narration en réception et en production, lexique et syntaxe, inférences",
+              "explanation": "Les quatre cibles, travaillées ensemble sur un même album : compétences narratives en réception (comprendre), en production (raconter), lexicales et syntaxiques, et inférentielles."
+            },
+            {
+              "id": "c",
+              "text": "Connaissances, informations importantes, blancs, film mental",
+              "explanation": "Ce sont quatre des dix stratégies de compréhension des MER."
+            },
+            {
+              "id": "d",
+              "text": "Acculturation, identification des mots, compréhension et production",
+              "explanation": "Ce sont les quatre composantes de la lecture."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N32",
+          "attenteId": "T11"
+        }
+      ],
+      "qcmRevision": "1bbfd4ba3386b4b1"
+    },
+    {
+      "id": "FRL-P34",
+      "familyId": "FRL-P34",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Le projet vise un rapport durable et positif à la lecture et à l’écriture : que doit faire l’adulte pour cela ?",
+        "Pour décider. Oralisation : l’enseignant·e lit à voix haute. Planifier : fixer l’ordre, le rythme et l’entrée des correspondances."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "3.1 Rapport à la lecture et projet de lecteur-scripteur"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quels rôles l’enseignant·e joue-t-il dans le projet de lecteur-scripteur ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Modèle de lecteur, créateur d’une communauté, organisateur de l’espace",
+              "explanation": "Trois rôles : modèle de lecteur et de scripteur, qui verbalise ses stratégies ; créateur d’une communauté de lecteurs-scripteurs, qui fait discuter les textes ; organisateur de l’espace (coin lecture attractif, livres variés, aussi en d’autres langues)."
+            },
+            {
+              "id": "b",
+              "text": "Planificateur de l’ordre, du rythme et de l’entrée dans le code",
+              "explanation": "Ce sont les trois choix de planification des correspondances."
+            },
+            {
+              "id": "c",
+              "text": "Lecteur à voix haute, correcteur du décodage, évaluateur du récit",
+              "explanation": "Ce sont des gestes ponctuels, pas les trois rôles du projet, qui vise un rapport positif et durable à la lecture."
+            },
+            {
+              "id": "d",
+              "text": "Expert des lettres, entraîneur de la fluence, juge de l’orthographe",
+              "explanation": "Ces tâches touchent le code et l’orthographe ; le projet porte sur le rapport à la lecture et à l’écriture."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N33",
+          "attenteId": "T1"
+        }
+      ],
+      "qcmRevision": "149f7f69becfb536"
+    },
+    {
+      "id": "FRL-P35",
+      "familyId": "FRL-P35",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Dites le mot à voix haute et oubliez l’orthographe : on note et on compte ce qu’on entend.",
+        "Pour décider. Phonème : la plus petite unité de son de la langue orale. Syllabe orale : la syllabe prononcée dans l’usage courant, sans insister sur le « e » muet. Graphème : lettre ou groupe de lettres qui note un phonème."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v32)",
+          "location": "2.1 Transcription phonétique ; 2.2 Manipuler les unités de la langue"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Comment transcrit-on « jonquille » en alphabet phonétique ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "/ʒɔ̃kil/",
+              "explanation": "Ici « ill » ne note pas /l/ mais la semi-voyelle /j/."
+            },
+            {
+              "id": "b",
+              "text": "/ʒɔnkij/",
+              "explanation": "La voyelle nasale de « on » s’écrit avec un seul signe, /ɔ̃/ : on n’entend pas de /n/."
+            },
+            {
+              "id": "c",
+              "text": "/ʒɔ̃kij/",
+              "explanation": "Cinq sons : /ʒ/, /ɔ̃/ (un seul signe pour « on »), /k/ (qu), /i/, /j/ (ill). Le e final ne s’entend pas. Sur papier, on s’entraîne à écrire la transcription soi-même."
+            },
+            {
+              "id": "d",
+              "text": "/ʒɔ̃kijə/",
+              "explanation": "Le e final ne s’entend pas : il ne se note pas."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N34",
+          "attenteId": "C4"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Combien de phonèmes compte le mot « mouton » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "5",
+              "explanation": "On obtient 5 en comptant o et n à part, alors que « on » s’entend comme un seul son, /ɔ̃/."
+            },
+            {
+              "id": "b",
+              "text": "6",
+              "explanation": "Six est le nombre de lettres."
+            },
+            {
+              "id": "c",
+              "text": "2",
+              "explanation": "Deux est le nombre de syllabes orales (mou-ton)."
+            },
+            {
+              "id": "d",
+              "text": "4",
+              "explanation": "/mutɔ̃/ : un phonème par signe de la transcription, /m/, /u/, /t/, /ɔ̃/."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N34",
+          "attenteId": "C19"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Combien de syllabes orales compte le mot « cabane » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "5",
+              "explanation": "Cinq est le nombre de phonèmes (/kaban/)."
+            },
+            {
+              "id": "b",
+              "text": "3",
+              "explanation": "Trois compte une syllabe pour le e final, qui ne s’entend pas."
+            },
+            {
+              "id": "c",
+              "text": "6",
+              "explanation": "Six est le nombre de lettres."
+            },
+            {
+              "id": "d",
+              "text": "2",
+              "explanation": "On compte les syllabes qu’on entend : ca-bane. Le e final ne fait pas une syllabe orale."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "FRL-N34",
+          "attenteId": "C19"
+        }
+      ],
+      "qcmRevision": "ee0f2ff48ef23154"
     }
   ],
   "attentes": [
@@ -1275,5 +2783,5 @@
     "id": "GRILLE_BP1-18FRA_S1_LECTURE",
     "version": "v05"
   },
-  "bankRevision": "67e4adbe575fde0c"
+  "bankRevision": "c8ac3ccc64bc8533"
 }

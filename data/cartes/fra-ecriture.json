@@ -1,0 +1,1449 @@
+{
+ "format": "hep-cartes/1",
+ "id": "fra-ecriture",
+ "titre": "Français : didactique de l’écriture",
+ "intro": [
+  "Tu réponds d’abord avec tes mots. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen, la partie écriture vaut 14 points : production de l’écrit (9 points, 15-20 minutes) et geste d’écriture (5 points, 10-15 minutes). Feuille A4 de notes et dictionnaire autorisés ; l’orthographe compte."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation : réponds avec le cours",
+   "menu": "Répondre sur une situation"
+  },
+  "notion": {
+   "nom": "Une notion : explique-la",
+   "menu": "Expliquer une notion"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Reconstruire un schéma"
+  },
+  "guidee": {
+   "nom": "Une réponse complète, étape par étape",
+   "menu": "Construire une réponse complète"
+  },
+  "geste": {
+   "nom": "À faire à la main",
+   "menu": "Recopier en cursive"
+  }
+ },
+ "pied": [
+  "Les réponses viennent de ton bloc, des cours et des précisions de l’équipe. Les situations, traces et textes sont construits, et leurs corrigés sont proposés : ils ne sont pas un barème."
+ ],
+ "cartes": [
+  {
+   "id": "e1",
+   "type": "situation",
+   "notion": "Les deux sens d’écrire",
+   "bloc": "rubrique 3.1.1",
+   "situation": "Une collègue de 3P explique : « Chaque matin, mes élèves recopient la date et une phrase du tableau. Ils font donc de la production écrite. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Que lui réponds-tu ? Distingue les deux sens d’« écrire » et dis si la copie est de la production de l’écrit. Pourquoi écrire aide-t-il aussi à lire ?",
+   "reponse": [
+    [
+     "Les deux sens",
+     [
+      "**Production de l’écrit** : rédiger un texte (PER, L1 11-12).",
+      "**Geste d’écriture** : tracer des lettres (PER, L1 18)."
+     ]
+    ],
+    [
+     "La copie",
+     "Elle n’est **pas** de la production : on n’y crée pas de texte. Elle n’enseigne pas non plus le programme moteur des lettres."
+    ],
+    [
+     "Pourquoi écrire aide à lire",
+     "En écrivant, l’élève découvre le **principe alphabétique** et développe sa conscience phonologique : le code et la compréhension à la fois."
+    ]
+   ],
+   "retenir": "Produire un texte et tracer des lettres : deux objectifs distincts, deux compétences articulées.",
+   "source": "cours 09, d. 17-20 ; FAQ du séminaire 11 ; bloc, rubriques 3.1.1 et 3.1.5"
+  },
+  {
+   "id": "e2",
+   "type": "situation",
+   "notion": "Le langage écrit, plus abstrait que l’oral",
+   "bloc": "rubrique 3.1.1",
+   "situation": "Léa, en 2P, raconte avec entrain sa sortie au zoo. Quand il faut dicter son texte, elle s’arrête, regarde la feuille et ne sait plus quoi dire.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Explique pourquoi le langage écrit est plus abstrait et plus exigeant que l’oral.",
+   "reponse": [
+    [
+     "Double symbolisation",
+     "On passe **deux fois** par des signes arbitraires : de la chose au mot oral, puis du mot oral au mot écrit."
+    ],
+    [
+     "Double abstraction",
+     [
+      "L’écrit n’a **pas d’intonation**.",
+      "Son **interlocuteur est absent** : il faut l’imaginer."
+     ]
+    ],
+    [
+     "Ce que cela demande",
+     "Un **rapport volontaire et conscient au langage** (Schneuwly). L’oral est un dialogue en situation ; l’écrit est un acte lent et construit."
+    ]
+   ],
+   "retenir": "Vygotski : « le langage écrit est l’algèbre du langage ». On n’apprend pas à écrire dans un bain de langage, comme on apprend à parler.",
+   "source": "cours 09, d. 22-25 ; bloc, rubrique 3.1.1"
+  },
+  {
+   "id": "e3",
+   "type": "situation",
+   "notion": "Les codes du système d’écriture",
+   "bloc": "rubrique 3.1.1",
+   "situation": "En 3P, Inès écrit *enfan* pour enfant et *les ami* pour les amis. Elle met des espaces entre les mots, une majuscule au début et un point à la fin.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Avec Catach : quels codes Inès maîtrise-t-elle déjà, et lequel pas encore ? Définis-les.",
+   "reponse": [
+    [
+     "Code alphabétique : acquis ici",
+     "Les correspondances entre graphèmes et phonèmes : on entend bien *enfant* et *amis* dans ce qu’elle écrit."
+    ],
+    [
+     "Code orthographique : pas encore",
+     "Des graphèmes qui notent du **sens** : le *t* de enfant (enfantin), le *s* du pluriel."
+    ],
+    [
+     "Codes extra-alphabétiques",
+     [
+      "Trois : typographique (forme des lettres), des supports (organisation dans l’espace), textuel (espaces, titres, ponctuation…).",
+      "Inès en montre déjà : espaces entre les mots, majuscule, point."
+     ]
+    ]
+   ],
+   "retenir": "L’alphabétique note des sons, l’orthographique note du sens, les extra-alphabétiques organisent la page et le texte.",
+   "source": "cours 09, d. 27-30 ; bloc, rubrique 3.1.1"
+  },
+  {
+   "id": "e4",
+   "type": "situation",
+   "notion": "L’oral écrivable",
+   "bloc": "rubrique 3.1.2",
+   "situation": "Pendant l’accueil en 2P, Elio dit : « Ma sœur, elle vient pas demain. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Est-ce une faute ? Nomme les marques du français parlé, puis donne la phrase à écrire dans le cahier de vie.",
+   "reponse": [
+    [
+     "À l’oral",
+     "Ce n’est **pas une faute** : ne pas juger l’oral avec les « lunettes de l’écrit »."
+    ],
+    [
+     "Les marques du parlé",
+     [
+      "**Dislocation** (sujet répété) : *Ma sœur, elle*.",
+      "**Négation incomplète** : *vient pas*."
+     ]
+    ],
+    [
+     "Oral écrivable",
+     "Une formulation qu’on pourrait écrire telle quelle : « Ma sœur ne vient pas demain. »"
+    ],
+    [
+     "Les variantes (Canut, Lentin)",
+     "A fonctionne à l’oral, B à l’écrit, **C aux deux** (« écrivables ») : la dictée à l’adulte vise les variantes C."
+    ]
+   ],
+   "retenir": "Le français parlé n’est pas « incorrect », mais on ne peut pas écrire comme on parle.",
+   "source": "RNE, p. 3.1-3.3 ; cours 09, d. 61-66 ; bloc, rubrique 3.1.2"
+  },
+  {
+   "id": "e5",
+   "type": "notion",
+   "notion": "L’entretien d’Emilia Ferreiro",
+   "bloc": "rubrique 3.1.3",
+   "question": "Thomas, 5 ans, écrit HMS pour un canard, trois fois HMS pour trois canards, et dit qu’on ne peut rien écrire s’il n’y a pas de canard. Qu’apprend-on de cet entretien ?",
+   "reponse": [
+    [
+     "Ce que fait Thomas",
+     "Il note **l’objet**, pas la langue : un HMS par canard, rien quand il n’y a pas de canard."
+    ],
+    [
+     "L’apport",
+     "La conceptualisation de l’écrit se construit **progressivement**."
+    ],
+    [
+     "Ce que l’enfant construit",
+     [
+      "L’écrit note la langue, pas l’objet.",
+      "Un mot, c’est plusieurs lettres différentes.",
+      "Les lettres notent des sons.",
+      "Un même son peut s’écrire de plusieurs façons.",
+      "Le sens se marque dans les mots.",
+      "Des mots se mémorisent tels quels."
+     ]
+    ]
+   ],
+   "retenir": "Au départ, l’enfant peut noter l’objet ; il construit peu à peu que l’écrit note la langue.",
+   "source": "cours 09, d. 36-40 ; bloc, rubrique 3.1.3"
+  },
+  {
+   "id": "e6",
+   "type": "schema",
+   "notion": "Modèle stadique d’Uta Frith",
+   "bloc": "rubrique 3.1.3",
+   "question": "Place les trois stades de Frith dans l’ordre. Les exemples de droite restent visibles.",
+   "schema": {
+    "nom": "Schéma du modèle de Frith",
+    "h": 290,
+    "mots": [
+     "Logographique",
+     "Alphabétique",
+     "Orthographique"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 176,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Logographique",
+       "le mot = une image"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 110,
+      "w": 176,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#Alphabétique",
+       "lettres et sons"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 212,
+      "w": 176,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Orthographique",
+       "graphies",
+       "conventionnelles"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M96 70 V107"
+     },
+     {
+      "d": "M96 172 V209"
+     }
+    ],
+    "textes": [
+     {
+      "x": 196,
+      "y": 34,
+      "t": "son prénom, reproduit",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 50,
+      "t": "comme un dessin",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 138,
+      "t": "« bato » pour bateau,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 154,
+      "t": "« jantil » pour gentil",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 242,
+      "t": "le p de « loup »,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 258,
+      "t": "« vin » et « vingt »",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "Trois stades successifs, sur un continuum : des repères pour analyser des écrits émergents.",
+   "source": "cours 09, d. 41 et 54 ; bloc, rubrique 3.1.3. Dessin en colonne fait à partir du schéma et du tableau du cours."
+  },
+  {
+   "id": "e7",
+   "type": "situation",
+   "notion": "Situer des traces dans les stades",
+   "bloc": "rubrique 3.1.3",
+   "situation": "Trois écrits : sous son dessin « moi en trottinette », Noa n’a écrit que NOA. Mila écrit *jiraf* pour girafe. Tom écrit *les loups*, avec le p et le s.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Situe chaque élève par son stade dominant, avec un argument.",
+   "reponse": [
+    [
+     "Noa : logographique",
+     "Il produit seulement son prénom, mémorisé comme une image ; il ne note pas le reste du message."
+    ],
+    [
+     "Mila : alphabétique",
+     "Elle convertit les sons en lettres : graphie **plausible mais non conventionnelle**."
+    ],
+    [
+     "Tom : orthographique",
+     "Il écrit une **lettre muette** et marque le **pluriel** : graphie conventionnelle."
+    ]
+   ],
+   "retenir": "Le stade se justifie toujours par un indice tiré de la trace ; on ne peut pas en être certain sans questionner l’enfant.",
+   "source": "cours 09, d. 41 et 51-55 ; séminaire 09 ; bloc, rubriques 3.1.3 et 3.1.8"
+  },
+  {
+   "id": "e8",
+   "type": "guidee",
+   "notion": "Méthode d’analyse des écrits émergents",
+   "bloc": "rubrique 3.1.8",
+   "situation": "En 2P, à qui l’on a dit « écris comme tu penses », Sara écrit : « LÉ CHA SON DAN LE JARDIN » (elle voulait écrire : « Les chats sont dans le jardin. »).",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cet écrit émergent : stade dominant, argument et exemple, codes extra-alphabétiques, difficulté et piste.",
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Une autre difficulté précise tirée de la trace (la lettre muette de *dans*, par exemple), avec une piste qui y répond."
+    ],
+    [
+     "Si la trace ne suffit pas",
+     "**Entretien d’explicitation** (« Qu’est-ce que tu voulais marquer ? ») : voir ce que la trace ne dit pas."
+    ]
+   ],
+   "etapes": [
+    [
+     "Quel est le stade dominant (Frith) ?",
+     "**Alphabétique**."
+    ],
+    [
+     "Donne un argument et un exemple tiré de l’écrit.",
+     [
+      "Argument : elle convertit les sons en lettres ; ses graphies sont plausibles mais non conventionnelles.",
+      "Exemples : *lé* pour les, *cha* pour chats, *dan* pour dans."
+     ]
+    ],
+    [
+     "Fais une remarque sur les codes extra-alphabétiques.",
+     "Une seule suffit, par exemple : elle utilise les capitales ; il y a des espaces entre les mots ; il manque le point."
+    ],
+    [
+     "Relève une difficulté et propose une piste.",
+     [
+      "Difficulté : les graphèmes qui notent du **sens** manquent, par exemple le pluriel (*lé cha*).",
+      "Piste : enseigner le pluriel des noms, l’entraîner, puis le faire vérifier dans chaque production."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai nommé le **stade dominant**.",
+    "J’ai donné un argument **et** un exemple tiré de la trace.",
+    "J’ai fait une remarque sur les **codes extra-alphabétiques**.",
+    "Ma **piste** répond à la difficulté que j’ai relevée."
+   ],
+   "retenir": "Stade dominant ; argument et exemple ; codes extra-alphabétiques ; difficulté et piste.",
+   "source": "cours 09, d. 43 et 50-55 ; séminaire 09, d. 14 ; bloc, rubrique 3.1.8. Trace construite, corrigé proposé."
+  },
+  {
+   "id": "e9",
+   "type": "situation",
+   "notion": "Écriture émergente provisoire",
+   "bloc": "rubrique 3.1.5",
+   "situation": "En 1P, après la lecture d’un album, tu veux que chaque élève écrive seul une phrase sur son épisode préféré. Aucun ne sait encore écrire.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel dispositif choisis-tu, comment le mènes-tu et quelle posture adoptes-tu ?",
+   "reponse": [
+    [
+     "Le dispositif",
+     "L’**écriture émergente provisoire** ; consigne : « écris comme tu penses »."
+    ],
+    [
+     "Cinq phases",
+     [
+      "But et destinataire expliqués.",
+      "Choix d’un épisode et dessin.",
+      "Projet d’écriture noté par l’enseignant·e.",
+      "Écriture, soutenue par des questions (« Comment as-tu fait ? »).",
+      "L’élève explique : ici le dessin, là l’écriture."
+     ]
+    ],
+    [
+     "La posture (VIP)",
+     "**Valoriser, Interpréter, Poser l’écart** (Brigaudiot)."
+    ],
+    [
+     "Les apports",
+     [
+      "Élève : oser écrire, apprendre la symbolique de l’écriture, percevoir ses progrès.",
+      "Enseignant·e : voir où l’élève en est dans sa conception de l’écrit."
+     ]
+    ]
+   ],
+   "retenir": "L’élève écrit seul, « comme il pense » ; l’enseignant·e valorise, interprète, pose l’écart.",
+   "source": "cours 09, d. 47-48 et 56 ; corrigé de l’exercice de révision 2 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e10",
+   "type": "notion",
+   "notion": "Dictée à l’adulte",
+   "bloc": "rubrique 3.1.5",
+   "question": "Qu’est-ce que la dictée à l’adulte ? Donne son but et ses cinq phases.",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Une situation d’écriture où l’élève **élabore oralement un texte**, en passant par une étape d’**oral écrivable** : il apprend à formuler son propos sous une forme compatible avec l’écrit, avant que l’enseignant·e ne le transcrive sous ses yeux en **explicitant les conventions** de l’écrit."
+    ],
+    [
+     "Son but",
+     "Passer du langage oral à une formulation **qu’on peut écrire**."
+    ],
+    [
+     "Cinq phases",
+     [
+      "Les enjeux (but, destinataire).",
+      "Le projet d’écriture dit oralement.",
+      "L’oral écrivable, avec des interactions.",
+      "La dictée ralentie, mot à mot.",
+      "La relecture, en cours et à la fin."
+     ]
+    ]
+   ],
+   "retenir": "L’élève compose à voix haute un oral écrivable ; l’enseignant·e l’écrit sous ses yeux en explicitant les conventions.",
+   "source": "cours 09, d. 58 et 61 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e33",
+   "type": "notion",
+   "notion": "Dictée à l’adulte : modalités et niveaux",
+   "bloc": "rubrique 3.1.5",
+   "question": "Dictée à l’adulte : quelles sont les trois modalités, et quels trois niveaux peux-tu observer chez l’élève ?",
+   "reponse": [
+    [
+     "Trois modalités",
+     [
+      "L’élève dit son texte et observe l’adulte, qui oralise ce qu’il écrit.",
+      "Interactive : une activité conjointe (« comment je dois faire pour écrire ce mot ? »).",
+      "Participative : l’élève écrit quelques mots."
+     ]
+    ],
+    [
+     "Trois niveaux",
+     [
+      "Il est **dans l’oral** : il reste dans la conversation.",
+      "Il **prend conscience de l’écrit** : il regarde la main, ralentit.",
+      "Il **dicte** : « il s’installe dans le registre de l’écrit »."
+     ]
+    ]
+   ],
+   "retenir": "On choisit la modalité selon les besoins ; on regarde si l’élève parle, prend conscience de l’écrit ou dicte.",
+   "source": "RNE, p. 4.1 ; cours 09, d. 68 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e11",
+   "type": "guidee",
+   "notion": "Analyser une interaction",
+   "bloc": "rubrique 3.1.7",
+   "situation": "1. Ens : « On va écrire aux parents pour raconter la visite à la ferme. Qu’est-ce qu’on leur dit ? » 2. Lou : « La chèvre, elle a mangé notre pain. » 3. Ens : « D’accord. Quand on écrit, comment on pourrait le dire ? » 4. Lou : « La chèvre a mangé notre pain. » 5. Ens, en écrivant lentement : « La… chèvre… a… mangé… »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cet échange : quel dispositif, à quels indices, et que cherche l’enseignante au troisième tour de parole ?",
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Ajouter que l’enseignante est ici un **médiateur** : elle reformule, propose ou accepte des formulations et étaye."
+    ]
+   ],
+   "etapes": [
+    [
+     "Nomme le dispositif.",
+     "La **dictée à l’adulte**."
+    ],
+    [
+     "Relève les indices dans l’échange.",
+     [
+      "But et destinataire annoncés (tour 1).",
+      "L’élève dicte, l’enseignante écrit (tour 5).",
+      "La phrase est négociée (tours 3 et 4).",
+      "La dictée ralentit (tour 5)."
+     ]
+    ],
+    [
+     "Que cherche l’enseignante au tour 3 ?",
+     "Un **oral écrivable** : faire disparaître la répétition du sujet (*la chèvre, elle*), une marque du français parlé. C’est la **négociation discursive**."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** le dispositif.",
+    "J’ai cité des **indices** de l’échange.",
+    "J’ai dit ce qu’elle **cherche**, avec un terme du cours."
+   ],
+   "retenir": "Nommer le dispositif, le prouver par des indices de l’échange, puis dire ce que l’enseignant·e cherche avec les mots du cours.",
+   "source": "séminaire 09, d. 3 et 29 ; exercices de révision 2 et 3 ; bloc, rubrique 3.1.7. Échange construit, corrigé proposé."
+  },
+  {
+   "id": "e12",
+   "type": "situation",
+   "notion": "Points sensibles de la dictée à l’adulte",
+   "bloc": "rubrique 3.1.5",
+   "situation": "En 2P, une stagiaire veut un beau texte pour les parents : elle reformule elle-même chaque phrase des élèves avant de l’écrire.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel point sensible vois-tu (Tabourdeau) ? Comment accompagner autrement, et qu’apporte la dictée à l’adulte bien menée ?",
+   "reponse": [
+    [
+     "Le point sensible",
+     "L’enseignant·e **transforme seul·e** l’énoncé : l’élève n’a plus qu’à reprendre."
+    ],
+    [
+     "Quatre micro-gestes fréquents",
+     [
+      "Aider à se remémorer un fait.",
+      "Recentrer sur l’objectif et le destinataire.",
+      "Amorcer l’énoncé.",
+      "Pointer une amélioration à apporter."
+     ]
+    ],
+    [
+     "Les apports",
+     [
+      "Des énoncés préparés, plus longs ; l’élève planifie et pense au destinataire.",
+      "« Les progrès sont les plus nets en syntaxe, moindres en lexique. »"
+     ]
+    ]
+   ],
+   "retenir": "Accompagner sans faire à la place : l’enjeu, ce sont les interactions et le travail sur les énoncés, pas seulement le texte final.",
+   "source": "cours 09, d. 59-60 ; cours 10, d. 10 ; Tabourdeau 2024, p. 68-73 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e13",
+   "type": "situation",
+   "notion": "Production avec des références",
+   "bloc": "rubrique 3.1.5",
+   "situation": "En 2P, pour écrire une nouvelle strophe de la comptine « Une souris verte », les élèves ont la comptine affichée et une banque de mots illustrée.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Comment s’appelle ce dispositif ? Quelles sortes de références peut-on proposer, et comment aident-elles ?",
+   "reponse": [
+    [
+     "Le dispositif",
+     "La **production avec des références** : l’élève prend en charge l’écriture normée des mots, en s’appuyant sur un support stable, disponible pendant l’écriture."
+    ],
+    [
+     "Trois sortes",
+     [
+      "Des lettres et des mots (banque de mots, affichages).",
+      "Des formulations (« à la manière de »).",
+      "Des textes et des documents."
+     ]
+    ],
+    [
+     "Ici",
+     "La comptine donne la structure, la banque donne les mots : l’élève change un élément et écrit son propre texte."
+    ]
+   ],
+   "retenir": "Les références sont un appui pour produire un nouveau texte ; recopier n’est pas produire.",
+   "source": "cours 10, d. 8 et 12-19 ; RNE, p. 4.2 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e14",
+   "type": "schema",
+   "notion": "Les trois dispositifs et la visée",
+   "bloc": "rubrique 3.1.5",
+   "question": "Place les trois dispositifs, puis ce qu’ils visent à la fin du cycle 1.",
+   "schema": {
+    "nom": "Schéma des dispositifs et de leur visée",
+    "h": 270,
+    "mots": [
+     "Écriture émergente provisoire",
+     "Dictée à l’adulte",
+     "Production avec des références",
+     "Production textuelle orthographique"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 8,
+      "w": 114,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Écriture",
+       "#émergente",
+       "#provisoire",
+       "1P-2P"
+      ]
+     },
+     {
+      "x": 123,
+      "y": 8,
+      "w": 114,
+      "h": 92,
+      "c": "#fff0c9",
+      "l": [
+       "#Dictée",
+       "#à l’adulte",
+       "1P à 4P"
+      ]
+     },
+     {
+      "x": 242,
+      "y": 8,
+      "w": 114,
+      "h": 92,
+      "c": "#e0eedb",
+      "l": [
+       "#Production",
+       "#avec des",
+       "#références",
+       "1P à 4P"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 190,
+      "w": 256,
+      "h": 74,
+      "c": "#fbe2cf",
+      "l": [
+       "#Production textuelle",
+       "#orthographique",
+       "visée, 3P-4P"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M61 148 L120 187"
+     },
+     {
+      "d": "M180 148 V187"
+     },
+     {
+      "d": "M299 148 L240 187"
+     }
+    ],
+    "textes": [
+     {
+      "x": 61,
+      "y": 120,
+      "t": "il écrit seul,",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 61,
+      "y": 136,
+      "t": "comme il pense",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 120,
+      "t": "il dit,",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 136,
+      "t": "l’adulte écrit",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 299,
+      "y": 120,
+      "t": "il écrit avec",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 299,
+      "y": 136,
+      "t": "des appuis",
+      "a": "middle",
+      "s": 12.5,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "La visée de fin de cycle 1 : un texte entier, avec ou sans références, en travaillant le genre et l’orthographe. On fait écrire souvent (activités ritualisées et activités plus longues).",
+   "source": "cours 10, d. 8, 29 et 52 ; séminaire 10, d. 28 ; bloc, rubrique 3.1.5. Redessiné à partir de la figure du cours 10."
+  },
+  {
+   "id": "e32",
+   "type": "situation",
+   "notion": "Activité ritualisée",
+   "bloc": "rubrique 3.1.5",
+   "situation": "En 4P, tu lances chaque matin la phrase du jour à écrire. Un parent demande si ce n’est pas une simple routine.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Est-ce une simple routine ? Définis l’activité ritualisée et dis à quoi elle sert.",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Des moments répétés qui ont des **contenus de savoir**, toujours avec le même dispositif."
+    ],
+    [
+     "Rituel ou routine",
+     "Dans un rituel, ce qu’on apprend **évolue** avec les progrès de la classe, en lien avec les séquences d’enseignement."
+    ],
+    [
+     "À quoi ça sert",
+     "Entraîner régulièrement les élèves ; soutenir leur attention, mobiliser leurs connaissances, émettre des hypothèses ; mise au travail rapide."
+    ]
+   ],
+   "retenir": "Un rituel a des contenus de savoir, et ce qu’on y apprend évolue ; une routine, non.",
+   "source": "cours 10, d. 42-46 et 52 ; notes du cours 10 ; bloc, rubrique 3.1.5"
+  },
+  {
+   "id": "e15",
+   "type": "situation",
+   "notion": "Médiation didactique",
+   "bloc": "rubrique 3.1.6",
+   "situation": "En 2P, Arthur veut écrire « Le loup mange la galette ». L’enseignante lui montre du doigt le mot « loup » dans le répertoire de la classe, l’aide à le chercher, puis relit avec lui en pointant.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Définis la médiation didactique, puis montre par quoi elle passe ici : corps, voix, objets.",
+   "reponse": [
+    [
+     "La définition",
+     "L’ensemble des **interventions** de l’enseignant·e et des **outils** qu’il ou elle propose (questions, supports, consignes, reformulations), qui permettent à l’élève de s’approprier un objet de savoir. Elle est **externe** (les aides de l’enseignant·e), puis **intériorisée** (l’élève se les est appropriées)."
+    ],
+    [
+     "Ici",
+     [
+      "**Objets** : le répertoire de mots, outil médiateur.",
+      "**Corps** : le doigt qui montre et pointe.",
+      "**Voix** : l’aide dite et la relecture."
+     ]
+    ],
+    [
+     "La visée",
+     "D’abord apprendre à s’en servir ; ensuite Arthur consulte le répertoire de plus en plus seul."
+    ]
+   ],
+   "retenir": "La médiation didactique : les interventions et les outils de l’enseignant·e qui permettent à l’élève de s’approprier un savoir.",
+   "source": "forum du 17.12.2026 (C. Taisson) ; cours 10, d. 20 ; séminaire 09, d. 29 ; bloc, rubrique 3.1.6. Lire les gestes et la voix comme médiation est une proposition du bloc."
+  },
+  {
+   "id": "e16",
+   "type": "schema",
+   "notion": "De la médiation externe à la médiation intériorisée",
+   "bloc": "rubrique 3.1.6",
+   "question": "Que devient l’aide quand l’élève apprend à écrire ? Place les cinq mots.",
+   "schema": {
+    "nom": "Schéma de la médiation didactique en production de l’écrit",
+    "h": 330,
+    "mots": [
+     "Médiation externe",
+     "Hétérorégulation",
+     "ZPD",
+     "Médiation intériorisée",
+     "Autorégulation"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 8,
+      "w": 204,
+      "h": 90,
+      "c": "#dbe7f4",
+      "l": [
+       "#Médiation externe",
+       "les aides que",
+       "l’enseignant·e",
+       "propose"
+      ]
+     },
+     {
+      "x": 224,
+      "y": 8,
+      "w": 132,
+      "h": 90,
+      "c": "#eeeeee",
+      "l": [
+       "#Hétérorégulation",
+       "guidé",
+       "par autrui"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 130,
+      "w": 204,
+      "h": 70,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "avec aide aujourd’hui,",
+       "seul demain"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 232,
+      "w": 204,
+      "h": 90,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation intériorisée",
+       "les aides appropriées :",
+       "il s’en sert seul"
+      ]
+     },
+     {
+      "x": 224,
+      "y": 232,
+      "w": 132,
+      "h": 90,
+      "c": "#eeeeee",
+      "l": [
+       "#Autorégulation",
+       "il se guide",
+       "lui-même"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M106 98 V127",
+      "sans": 1
+     },
+     {
+      "d": "M106 200 V229"
+     },
+     {
+      "d": "M290 98 V229"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Les aides externes deviennent des ressources que l’élève s’approprie : de l’hétérorégulation à l’autorégulation.",
+   "source": "cours 10, d. 20 ; séminaire 10, d. 12 ; forum du 17.12.2026. Redessiné en colonnes à partir du schéma du cours."
+  },
+  {
+   "id": "e17",
+   "type": "situation",
+   "notion": "Proposer une médiation",
+   "bloc": "rubrique 3.1.10",
+   "situation": "En 3P, après la visite d’une boulangerie, les élèves doivent écrire une phrase sous leur dessin. Ils reçoivent une page illustrée avec les noms des objets et des gestes du boulanger.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Nomme le dispositif et les supports, propose une médiation et dis ce qu’elle doit permettre.",
+   "reponse": [
+    [
+     "Dispositif et support",
+     "**Production avec des références** ; la page est une référence, donc un **outil médiateur**."
+    ],
+    [
+     "La médiation (voix, corps, objet)",
+     [
+      "Lire et expliquer la page avec les élèves avant d’écrire.",
+      "Pointer les mots importants et montrer comment en chercher un.",
+      "Pendant l’écriture : questionner, reformuler, relire en pointant."
+     ]
+    ],
+    [
+     "Les conditions",
+     "La page est **accessible** à des élèves qui décodent peu (images), **visible** de toutes et tous, bien disposée et assez grande."
+    ],
+    [
+     "Ce que cela permet",
+     "Se servir de la page sans l’enseignant·e, puis chercher seul des références utiles (médiation intériorisée)."
+    ]
+   ],
+   "retenir": "Une référence n’aide que si l’on apprend à s’en servir.",
+   "source": "corrigé de l’exercice de révision 4 ; cours 10, d. 12 et 20 ; forum du 17.12.2026 ; bloc, rubrique 3.1.10. Corrigé proposé pour cette situation."
+  },
+  {
+   "id": "e18",
+   "type": "situation",
+   "notion": "Les caractéristiques du récit écrit",
+   "bloc": "rubrique 3.1.4",
+   "situation": "En fin de 2P, deux textes dictés à l’adulte après une sortie : le premier ne fait que nommer ce qu’on voit sur la photo, sans raconter aucun évènement ; le second raconte la journée, du départ au retour, avec des connecteurs variés.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Avec quelles caractéristiques d’un récit écrit dis-tu où en est chaque élève ?",
+   "reponse": [
+    [
+     "Cohérence et cohésion",
+     [
+      "**Cohérence** : les évènements sont organisés logiquement.",
+      "**Cohésion** : connecteurs et pronoms de reprise marquent leurs liens."
+     ]
+    ],
+    [
+     "S’il relate un vécu",
+     "Évènements réels, présent ou passé composé, indicateurs chronologiques et logiques, « je, nous, vous »."
+    ],
+    [
+     "Cinq étapes (Tabourdeau)",
+     [
+      "Peu cohérent ; cohérent mais court ; effet de liste ; trop de connecteurs ; diversité maîtrisée.",
+      "Ici : le premier n’a aucun élément de narration, il en reste à l’image : étape 1, peu cohérent. Le second relate la journée avec des connecteurs variés : il va vers l’étape 5."
+     ]
+    ]
+   ],
+   "retenir": "Un récit organise des évènements (cohérence) et marque leurs liens (cohésion).",
+   "source": "cours 09, d. 59 ; Tabourdeau 2024, p. 69 ; cours 02, d. 49 ; cours 04, d. 35 ; bloc, rubrique 3.1.4"
+  },
+  {
+   "id": "e19",
+   "type": "guidee",
+   "notion": "Analyser et évaluer un récit d’élève",
+   "bloc": "rubrique 3.1.9",
+   "situation": "Texte d’un élève de 4P : « La caserne. On est allé à la caserne avec la maitresse. Il y avait un camion rouge. Il y avait des casques. Un pompier nous a montré la grande échelle. C’était super. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "La consigne était : « Raconte la visite à la caserne pour les parents. » Analyse ce texte et aide l’élève.",
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "Une autre aide, si elle vise un manque relevé : ajouter la date au début, enrichir un moment, remplacer « Il y avait »."
+    ]
+   ],
+   "etapes": [
+    [
+     "Répond-il à la consigne ? Prouve-le avec le texte.",
+     [
+      "Oui : il parle de la visite (caserne, camion, casques, pompier).",
+      "But respecté : un petit texte pour les parents, avec un titre et le contexte posé (« avec la maitresse »).",
+      "On comprend que c’est vécu : « on est allé », « nous a montré ».",
+      "Temps du récit : passé composé ; l’imparfait n’est pas une erreur."
+     ]
+    ],
+    [
+     "Que manque-t-il, ou qu’est-ce qui est peu précis ?",
+     [
+      "On ne sait pas **quand**.",
+      "Pas d’indicateurs chronologiques : on ne suit pas le déroulement.",
+      "Peu de détails ; « Il y avait » est répété."
+     ]
+    ],
+    [
+     "Propose une aide ciblée.",
+     "Choisis un manque et dis comment : par exemple, faire redire les moments dans l’ordre, puis ajouter « d’abord », « ensuite », « à la fin »."
+    ]
+   ],
+   "coche": [
+    "J’ai répondu à la consigne **oui / non**, avec des éléments du texte.",
+    "J’ai nommé ce qui **manque**.",
+    "Mon aide vise **un** de ces manques."
+   ],
+   "retenir": "Répond-il à la consigne (avec des preuves) ? Que manque-t-il ? Quelle aide ciblée ?",
+   "source": "séminaire 10, d. 22-24 ; exercice de révision 5 et son corrigé ; cours 04, d. 35 ; bloc, rubrique 3.1.9. Texte construit, corrigé proposé."
+  },
+  {
+   "id": "e20",
+   "type": "situation",
+   "notion": "Le statut de l’écrit",
+   "bloc": "rubrique 0.1",
+   "situation": "En sciences, des élèves de 4P légendent le schéma d’une plante avec un lexique illustré. Puis, en français, ils apprennent comment on écrit une légende.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel est le statut de l’écrit dans chaque moment ? Quel risque court la classe, et comment l’éviter ?",
+   "reponse": [
+    [
+     "Deux statuts",
+     [
+      "En sciences : un **outil** pour apprendre et montrer ce qu’on sait.",
+      "En français : un **objet d’enseignement**, le savoir à apprendre."
+     ]
+    ],
+    [
+     "Le risque",
+     "Le **brouillage** : les élèves ne savent plus ce qu’ils apprennent."
+    ],
+    [
+     "Rendre visible",
+     "Discipline et statut de l’écrit ; objectif ; critères de réussite ; lien entre les deux ; bilan. Cela construit la **conscience disciplinaire**."
+    ]
+   ],
+   "retenir": "L’écrit est tantôt un outil pour apprendre, tantôt le savoir à apprendre : on le dit aux élèves.",
+   "source": "cours 10, d. 25-27 ; séminaire 10, d. 14-16 ; bloc, rubriques 0.1 et 0.2"
+  },
+  {
+   "id": "e21",
+   "type": "notion",
+   "notion": "Pratique sociale de référence",
+   "bloc": "rubrique 0.3",
+   "question": "Qu’est-ce qu’une pratique sociale de référence ? Donne un exemple, avec tes mots.",
+   "reponse": [
+    [
+     "La définition",
+     "Les liens entre les **buts et les contenus** de l’enseignement avec les situations et les tâches de **pratiques existantes en dehors de l’école**."
+    ],
+    [
+     "Un exemple à l’oral",
+     "Le débat politique (on veut récolter des votes) et le débat scolaire (écouter, tenir compte de l’avis de l’autre, reformuler)."
+    ],
+    [
+     "Un exemple en lecture",
+     "Lire des histoires avec un adulte, à la maison ou à la bibliothèque, en parler, les raconter."
+    ]
+   ],
+   "retenir": "On relie ce que l’école vise et enseigne (buts, contenus) à des situations et à des tâches qui existent en dehors de l’école.",
+   "source": "forum du 17.12.2026 (R. Gagnon, d’après Martinand, 1989) ; corrigé « Éléments généraux de didactique » ; bloc, rubrique 0.3"
+  },
+  {
+   "id": "e22",
+   "type": "situation",
+   "notion": "Les langues de la classe",
+   "bloc": "rubrique 0.4",
+   "situation": "En 2P, Elif, qui parle allemand à la maison, écrit le son [ʃ] avec *sch*. Marco, italophone, s’étonne qu’on n’entende pas le s de *chats*.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quels défis les langues des élèves posent-elles à l’enseignement de l’écrit ? Donne une piste.",
+   "reponse": [
+    [
+     "L’idée",
+     "Un même son s’écrit autrement d’une langue à l’autre (*ch*, *sch*, *sh*) ; le pluriel se marque autrement."
+    ],
+    [
+     "Les deux défis",
+     [
+      "Tirer profit de la variété des littéracies familiales.",
+      "Comparer les codes des langues de la classe."
+     ]
+    ],
+    [
+     "Une piste",
+     "Comparer alphabet, sens de l’écriture, majuscules et ponctuation des langues des élèves."
+    ]
+   ],
+   "retenir": "Chaque langue a ses propres codes d’écriture : on les compare.",
+   "source": "cours 09, d. 32-34 ; corrigé « Enseigner en contexte hétérogène » ; bloc, rubrique 0.4"
+  },
+  {
+   "id": "e23",
+   "type": "schema",
+   "notion": "La progression du geste d’écriture",
+   "bloc": "rubrique 3.2.1",
+   "question": "Place les quatre étapes de la progression du PER (L1 18), de haut en bas. Les exemples de droite restent visibles.",
+   "schema": {
+    "nom": "Schéma de la progression du geste d’écriture",
+    "h": 384,
+    "mots": [
+     "Motricité globale",
+     "Motricité fine",
+     "Graphomotricité",
+     "Programme moteur des lettres"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 190,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Motricité globale",
+       "tout le corps"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 108,
+      "w": 190,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Motricité fine",
+       "mains, doigts, vue"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 208,
+      "w": 190,
+      "h": 66,
+      "c": "#fff0c9",
+      "l": [
+       "#Graphomotricité",
+       "gestes qui tracent"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 308,
+      "w": 190,
+      "h": 70,
+      "c": "#fbe2cf",
+      "l": [
+       "#Programme moteur",
+       "#des lettres",
+       "forme et taille"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M103 74 V105"
+     },
+     {
+      "d": "M103 174 V205"
+     },
+     {
+      "d": "M103 274 V305"
+     }
+    ],
+    "textes": [
+     {
+      "x": 210,
+      "y": 38,
+      "t": "marelle, lancer,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 54,
+      "t": "parcours",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 138,
+      "t": "enfiler des perles,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 154,
+      "t": "découper",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 238,
+      "t": "tracer des boucles,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 254,
+      "t": "des ponts",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 340,
+      "t": "apprendre à tracer",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 210,
+      "y": 356,
+      "t": "le « a » cursif",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "Motricité globale, puis motricité fine, puis graphomotricité, puis programme moteur des lettres : la base, l’affinement, la spécialisation, puis chaque lettre.",
+   "source": "liste allégée, p. 5 ; séminaire 11, d. 7, 19 et 37 ; DGEO-DP, p. 1-2 ; corrigé de l’exercice du cours 11. Dessin construit à partir de la progression de la liste."
+  },
+  {
+   "id": "e31",
+   "type": "notion",
+   "notion": "Les trois motricités",
+   "bloc": "rubrique 3.2.1",
+   "question": "Définis la motricité globale, la motricité fine et la graphomotricité, avec une activité pour chacune.",
+   "reponse": [
+    [
+     "Motricité globale",
+     "Mouvements impliquant de grands groupes musculaires et **tout le corps** ; elle sous-tend l’équilibre, la posture et la coordination générale. Activité : un parcours moteur."
+    ],
+    [
+     "Motricité fine",
+     "Mouvements précis et minutieux des petits muscles, surtout des **mains et des doigts**, en coordination avec la vue. Activité : enfiler des perles."
+    ],
+    [
+     "Graphomotricité",
+     "Gestes qui permettent de **tracer des lettres** (lignes, boucles, ponts, liaisons) et d’écrire des mots ; elle mobilise la posture, la tenue de l’outil, le contrôle du geste et la mémorisation du programme moteur. Activité : tracer des boucles."
+    ]
+   ],
+   "retenir": "La motricité globale est la base corporelle, la motricité fine affine le geste de la main, la graphomotricité le spécialise pour tracer et écrire.",
+   "source": "séminaire 11, d. 19 ; exercice de révision du cours 11 et son corrigé ; bloc, rubriques 3.2.1 et 3.2.6"
+  },
+  {
+   "id": "e24",
+   "type": "situation",
+   "notion": "La progression degré par degré",
+   "bloc": "rubrique 3.2.1",
+   "situation": "Une collègue de 1P demande pourquoi le moyen d’enseignement lui fait faire de la marelle, du découpage et des boucles au lieu d’apprendre tout de suite les lettres.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Explique-lui pourquoi, puis ce qui se fait à chaque degré du cycle 1.",
+   "reponse": [
+    [
+     "Pourquoi",
+     "Les motricités préparent le geste, et les schèmes sont une « étape préalable et incontournable » de la cursive."
+    ],
+    [
+     "Par degré",
+     [
+      "1P-2P : motricités globale et fine, schèmes ; fin de 2P, démarrage de la cursive.",
+      "3P : programme moteur de chaque minuscule cursive, lettres groupées par parenté graphique et non par leur son.",
+      "4P : majuscules, fluidité, mise en page, clavier."
+     ]
+    ],
+    [
+     "Fin du cycle 1",
+     "Écrire un texte court, de manière fluide et lisible, en cursive."
+    ]
+   ],
+   "retenir": "Le geste se construit du mouvement au tracé, du tracé au graphisme, du graphisme à l’écriture.",
+   "source": "DGEO-DP, p. 1-2 ; séminaire 11, d. 19, 27-37 ; FAQ du séminaire 11 ; bloc, rubrique 3.2.1"
+  },
+  {
+   "id": "e25",
+   "type": "situation",
+   "notion": "Analyser une activité du geste",
+   "bloc": "rubrique 3.2.6",
+   "situation": "En 2P, une élève découpe une bande le long d’une ligne de ponts, trace la forme des ponts avec le doigt en l’air, puis trace des ponts à la craie au tableau.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Liste les tâches, donne l’objectif de chacune et situe l’activité dans la progression.",
+   "reponse": [
+    [
+     "Découper",
+     "**Motricité fine** : précision des gestes, coordination œil-main."
+    ],
+    [
+     "Le doigt en l’air",
+     "**Planifier** le tracé avant de laisser une trace."
+    ],
+    [
+     "Les ponts à la craie",
+     "**Graphomotricité** : un schème, tracé en grand, sur un plan vertical."
+    ],
+    [
+     "Place dans la progression",
+     "Motricité fine, puis graphomotricité (schèmes, 1P-2P), avant le programme moteur des lettres cursives, systématique en 3P."
+    ]
+   ],
+   "retenir": "Pour chaque tâche : ce que fait l’élève, l’habileté visée, sa place dans la progression.",
+   "source": "séminaire 11, d. 7 et 10-19 ; corrigé de l’exercice du cours 11 ; DGEO-DP, p. 1 ; bloc, rubrique 3.2.6. Corrigé proposé."
+  },
+  {
+   "id": "e26",
+   "type": "situation",
+   "notion": "Clavier ou écriture à la main",
+   "bloc": "rubrique 3.2.3",
+   "situation": "Au conseil des maîtres, un collègue propose de remplacer l’écriture à la main par le clavier dès la 3P.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Que lui réponds-tu ? Donne ce qu’apporte chaque outil.",
+   "reponse": [
+    [
+     "À la main",
+     "Meilleure mémorisation et reconnaissance des lettres ; aide la lecture, l’orthographe et la composition ; la prise de notes pousse à synthétiser."
+    ],
+    [
+     "Au clavier",
+     "Lisibilité, organisation ; vitesse plus grande **à partir de 10 ans avec un entraînement**."
+    ],
+    [
+     "La position",
+     "Ne pas remplacer : viser des **scripteurs hybrides**, avec une écriture manuelle automatisée, lisible, rapide et endurante."
+    ]
+   ],
+   "retenir": "« Les scripteurs hybrides sont les plus efficaces » : la main pour apprendre les lettres, le clavier en plus.",
+   "source": "cours 11, p. 11-18 ; bloc, rubrique 3.2.3"
+  },
+  {
+   "id": "e27",
+   "type": "situation",
+   "notion": "Scripte ou cursive",
+   "bloc": "rubrique 3.2.3",
+   "situation": "Une collègue veut enseigner la scripte plutôt que la cursive, « parce qu’elle ressemble aux livres ».",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Que lui réponds-tu ? Compare, cite la recherche et donne le choix des moyens d’enseignement.",
+   "reponse": [
+    [
+     "Comparer",
+     [
+      "Scripte : comme dans les livres, mais plus d’inversions (b, d) et un mouvement non continu.",
+      "Cursive : évite les inversions, sépare les mots, mouvement continu ; lettres plus difficiles à former."
+     ]
+    ],
+    [
+     "La recherche (Morin et al.)",
+     [
+      "Orthographe meilleure si **une seule** écriture est enseignée.",
+      "Production de texte meilleure avec la **cursive seule**.",
+      "La vitesse progresse dans tous les cas ; la qualité du tracé dans aucun."
+     ]
+    ],
+    [
+     "Le choix",
+     "On enseigne le programme moteur de la **cursive** seulement. La liée, tracée d’un seul trait, ne s’enseigne pas. Recommandation : **un seul style au début** ; l’écriture automatisée, l’enfant choisit."
+    ]
+   ],
+   "retenir": "La scripte pour ce que l’élève lit, la cursive pour ce qu’il écrit : un seul programme moteur enseigné.",
+   "source": "cours 11, p. 69-78 ; séminaire 11, d. 8 et 38 ; DGEO-DP, p. 1 ; FAQ du séminaire 11 ; bloc, rubrique 3.2.3"
+  },
+  {
+   "id": "e28",
+   "type": "situation",
+   "notion": "Résultats de recherche sur le geste",
+   "bloc": "rubrique 3.2.4",
+   "situation": "Un collègue de 3P enseigne le geste d’écriture une fois par semaine et fait repasser des lettres en pointillés.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quels résultats de recherche lui présentes-tu, et comment enseigner une lettre ?",
+   "reponse": [
+    [
+     "Deux résultats",
+     [
+      "Quasi quotidien, c’est plus efficace qu’hebdomadaire (idéalement 15 minutes par jour).",
+      "Le modèle en traitillés ne favorise pas la mémorisation."
+     ]
+    ],
+    [
+     "Enseigner une lettre",
+     [
+      "Modèle animé.",
+      "Modèle avec les flèches du mouvement.",
+      "Essais sur feuille blanche et autres supports.",
+      "Feed-back explicatifs.",
+      "Forme comprise : varier vitesse, amplitude, force.",
+      "Forme acquise : série sur papier ligné."
+     ]
+    ],
+    [
+     "Faire réfléchir",
+     "S’autoévaluer, visualiser et verbaliser avant de refaire."
+    ]
+   ],
+   "retenir": "Un enseignement quasi quotidien, avec un modèle du mouvement et des retours, vaut mieux que des pointillés une fois par semaine.",
+   "source": "cours 11, p. 53-55 et 91-106 ; séminaire 11, d. 24 ; FAQ et notes du cours 11 ; bloc, rubrique 3.2.4"
+  },
+  {
+   "id": "e29",
+   "type": "situation",
+   "notion": "Être prêt à écrire",
+   "bloc": "rubrique 3.2.2",
+   "situation": "Des parents s’inquiètent : leur fils de 2P parle bien et reconnaît des mots, mais peine à tracer les lettres.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Explique le lien avec l’oral et la lecture, ce que le geste mobilise, ce qu’il faut avoir acquis pour écrire, et ce que tu regardes dans sa prise de l’outil.",
+   "reponse": [
+    [
+     "Le lien",
+     "Quatre quadrants (Berninger et al.) : oral expressif, écoute, lecture, écriture. Écrire à la main aide à reconnaître les lettres et sert la lecture."
+    ],
+    [
+     "Ce que le geste mobilise",
+     "Le **programme moteur** (mémoire de la forme et de la taille de la lettre) ; des fonctions motrices, perceptives et cognitives (attention, mémoire, conscience phonologique)."
+    ],
+    [
+     "Prêt à écrire",
+     [
+      "Latéralisation ; dextérité digitale ; intégration visuo-motrice (copier les neuf formes de base).",
+      "Fonctions de l’écriture ; lien oral-écrit ; conscience phonologique."
+     ]
+    ],
+    [
+     "Sa prise de l’outil",
+     "Regarder la position du poignet, l’opposition du pouce (appui sur la pulpe) et l’arrondi entre pouce et index."
+    ]
+   ],
+   "retenir": "Parler, écouter, lire et écrire sont liés ; avant 5-6 ans environ, on donne à l’enfant le bagage pour écrire.",
+   "source": "cours 11, p. 11, 20-21, 27-30, 40 et 49 ; notes du cours 11 ; bloc, rubrique 3.2.2"
+  },
+  {
+   "id": "e30",
+   "type": "geste",
+   "notion": "Recopier en cursive",
+   "bloc": "rubrique 3.2.5",
+   "question": "Sur une feuille lignée et **sans modèle**, recopie en cursive romande : « Hier, Kevin et Zoé ont vu au zoo six hiboux, un yak et des kangourous près du vieux kiosque. »",
+   "reponse": [
+    [
+     "Quatre repères de l’entraînement",
+     [
+      "Inscription dans les lignes.",
+      "Régularité du tracé.",
+      "Respect des modèles, hampes et jambages compris.",
+      "Copie complète et orthographe."
+     ]
+    ],
+    [
+     "Lever le crayon",
+     "Avant les lettres rondes (a, c, d, g, o, q) ; pour les accents, les points et la barre du t."
+    ],
+    [
+     "Pour comparer",
+     "Vérifie sur les modèles de Moodle (aussi dans le bloc) : ils ont leurs formes pour k, x, z et pour H, K, X, Z."
+    ]
+   ],
+   "coche": [
+    "Mes lettres tiennent **dans les lignes**.",
+    "Mon tracé est **régulier**.",
+    "Mes majuscules et minuscules suivent les **modèles**.",
+    "Aucun mot oublié, aucune faute de copie."
+   ],
+   "retenir": "Phrase d’environ 20 mots, donnée en script, sans modèle des lettres ; crayon gris accepté.",
+   "source": "forum du 29.11.2026 ; séminaire 09, d. 7 ; FAQ du séminaire 11 ; bloc, rubrique 3.2.5. Phrase construite."
+  },
+  {
+   "id": "e34",
+   "type": "geste",
+   "notion": "Recopier en cursive : la phrase de l’exercice",
+   "bloc": "rubrique 3.2.5",
+   "question": "Sur une feuille lignée et **sans modèle**, recopie en cursive romande : « L’école doit être un lieu où l’on apprend à penser et à vivre ensemble. »",
+   "reponse": [
+    [
+     "Quatre repères de l’entraînement",
+     [
+      "Inscription dans les lignes.",
+      "Régularité du tracé.",
+      "Respect des modèles, hampes et jambages compris.",
+      "Copie complète et orthographe."
+     ]
+    ],
+    [
+     "Pour comparer",
+     "Le corrigé de l’exercice montre la phrase recopiée sur un support ligné ; les modèles des lettres sont dans le bloc."
+    ]
+   ],
+   "coche": [
+    "Mes lettres tiennent **dans les lignes**.",
+    "Mon tracé est **régulier**.",
+    "Mes majuscules et minuscules suivent les **modèles**.",
+    "Accents, apostrophes et mots : rien ne manque."
+   ],
+   "retenir": "On s’entraîne sans modèle, puis on compare avec les modèles des lettres.",
+   "source": "exercice de révision du cours 11 et son corrigé (modèle de copie) ; séminaire 09, d. 7 ; bloc, rubrique 3.2.5"
+  }
+ ]
+}

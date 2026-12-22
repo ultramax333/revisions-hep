@@ -241,11 +241,6 @@
       "course": "C01"
     },
     {
-      "id": "ORAL-P-F17",
-      "title": "Langage, langue ou parole, série 2",
-      "course": "C01"
-    },
-    {
       "id": "ORAL-P-F18",
       "title": "Langage, langue ou parole, série 3",
       "course": "C01"
@@ -431,11 +426,6 @@
       "course": "C01"
     },
     {
-      "id": "ORAL-P-F59",
-      "title": "Se repérer dans le PER : objectifs L1 et rubriques",
-      "course": "S01"
-    },
-    {
       "id": "ORAL-P-F60",
       "title": "Structure du récit selon le genre et distinction de Terwagne et Vanesse",
       "course": "C04"
@@ -591,11 +581,6 @@
       "course": "C03"
     },
     {
-      "id": "ORAL-P-F99",
-      "title": "Schéma narratif et terminologie de Larivaille : équilibre, provocation, action, sanction, transformation",
-      "course": "C04"
-    },
-    {
       "id": "ORAL-P-F100",
       "title": "Les quatre grandes missions de l'enseignement de l'oral à l'école",
       "course": "C03"
@@ -674,6 +659,31 @@
       "id": "ORAL-P-F115",
       "title": "Phrases complexes selon Boisseau : ce que c'est et la première à apparaitre (question générale)",
       "course": "C02"
+    },
+    {
+      "id": "ORAL-P-F116",
+      "title": "Thématiques filées : pratique sociale de référence et médiation didactique",
+      "course": "C01"
+    },
+    {
+      "id": "ORAL-P-F117",
+      "title": "Analyser une production orale d’élève : les quatre plans",
+      "course": "S02"
+    },
+    {
+      "id": "ORAL-P-F118",
+      "title": "Analyser une interaction en collectif",
+      "course": "S01"
+    },
+    {
+      "id": "ORAL-P-F119",
+      "title": "Ce qui favorise le développement du langage (Abdelilah-Bauer)",
+      "course": "C01"
+    },
+    {
+      "id": "ORAL-P-F120",
+      "title": "L’oral, domaine du français à part entière",
+      "course": "C03"
     },
     {
       "id": "ORAL-L-F01",
@@ -3541,7 +3551,7 @@
           "requiresContext": false,
           "level": "essentiel",
           "sansChoix": true,
-          "attenteId": "T2"
+          "attenteId": "A6"
         }
       ],
       "qcmRevision": "2fbac5adfd91",
@@ -3947,7 +3957,7 @@
               "explanation": "Le plan pragmatique concerne l'adaptation de la parole à la situation et au partenaire, et le déroulement de l'échange. Or, ici, l'adulte change le temps du verbe : « va » devient « est allé » pour parler d'hier."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "P2"
         },
@@ -3978,7 +3988,7 @@
               "explanation": "Le plan phonologique concerne les sons et la prononciation des mots. Or, ici, l'adulte demande qui a pris quoi, une information qui manque à celui qui écoute."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "P2"
         }
@@ -4044,7 +4054,7 @@
               "explanation": "Le plan syntaxique concerne l'organisation des mots dans la phrase et leurs liens. Ici, l'adulte corrige l'accord du verbe avec le sujet pluriel : « est » devient « sont », alors que les chevaux et le lieu restent les mêmes."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "P2"
         },
@@ -4075,7 +4085,7 @@
               "explanation": "Le plan lexico-sémantique concerne le choix des mots et leur sens. Or, ici, l'adulte demande ce qui s'est passé ensuite pour faire poursuivre le récit."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "P2"
         }
@@ -4141,7 +4151,7 @@
               "explanation": "Le plan pragmatique concerne l'adaptation de la parole à la situation et au partenaire, et le déroulement de l'échange. Ici, ce n'est pas ce qui change : l'adulte ne demande ni information pour l'auditeur ni changement d'adresse ; il relie les deux phrases par « parce que »."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N114",
           "attenteId": "P2"
@@ -4414,7 +4424,7 @@
               "explanation": "Une reformulation avec extension modifie l'énoncé et y ajoute des informations. Or, ici l'adulte n'ajoute aucune information (l'accord change (« va » devient « vont ») ; les mêmes assiettes et le même événement sont conservés, sans information en plus)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L4"
         }
@@ -4480,7 +4490,7 @@
               "explanation": "Une répétition partielle reprend une partie de l'énoncé de l'enfant, sans la modifier. Or, ici ce qui est repris est modifié (le mot est redit avec la bonne prononciation, sans information en plus)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L4"
         }
@@ -4806,7 +4816,7 @@
               "explanation": "Il a déjà une première langue, entre en français à 4 ans et traverse une phase où il parle peu mais comprend : c'est un bilinguisme précoce consécutif, pas un bilinguisme tardif. Dans le bilinguisme précoce consécutif, une seconde langue s'acquiert entre 3 et 6 ans, après une première langue."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L10"
         }
@@ -4868,7 +4878,7 @@
               "explanation": "Il entend ses deux langues dès la naissance : c'est un bilinguisme précoce simultané, pas un bilinguisme précoce consécutif. Dans le bilinguisme précoce simultané, les deux langues se développent très tôt : le cours situe ce repère de 0 à 3 ans, et Abdelilah-Bauer le réserve aux deux langues présentes dès la naissance ; ce cas entre dans les deux définitions."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L10"
         }
@@ -4936,7 +4946,8 @@
           "compatibleRevisions": [
             "41fc281083a063db",
             "143a1b40c0858f21",
-            "a75157da14e4d40e"
+            "a75157da14e4d40e",
+            "dc13aa87f9219b85"
           ]
         },
         {
@@ -4972,7 +4983,8 @@
           "compatibleRevisions": [
             "41fc281083a063db",
             "143a1b40c0858f21",
-            "a75157da14e4d40e"
+            "a75157da14e4d40e",
+            "dc13aa87f9219b85"
           ]
         },
         {
@@ -4983,131 +4995,32 @@
           "choices": [
             {
               "id": "a",
-              "text": "Le langage est l'activité d'un sujet qui produit du sens au moyen d'une langue ; la parole, l'utilisation concrète des signes dans un contexte précis.",
-              "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue (Brigaudiot) ; la parole est l'utilisation concrète des signes linguistiques dans un contexte précis (Saussure). L'un est l'activité qui construit le sens, l'autre sa réalisation concrète, dite à un moment et à quelqu'un."
+              "text": "L’un est l’activité d’un sujet qui produit du sens ; l’autre, l’emploi concret des signes.",
+              "explanation": "Le langage est l’activité psychologique d’un sujet au moyen d’une langue qui signifie (Brigaudiot) ; la parole est l’utilisation concrète des signes linguistiques dans un contexte précis (Saussure). L’un est l’activité qui construit le sens, l’autre sa réalisation, dite à un moment et à quelqu’un."
             },
             {
               "id": "b",
-              "text": "Le langage est l'ensemble des signes d'une communauté ; la parole, leur usage individuel.",
-              "explanation": "L'ensemble des signes utilisés par une communauté est la langue (Saussure), pas le langage. Le langage est l'activité d'un sujet qui produit du sens au moyen d'une langue."
+              "text": "L’un est de nature sociale, commune à un groupe ; l’autre, individuelle, propre à chacun.",
+              "explanation": "Social et individuel séparent la langue de la parole. Le langage est l’activité d’un sujet au moyen d’une langue."
             },
             {
               "id": "c",
-              "text": "Le langage est la maîtrise des actes de communication, comme demander ou nommer ; la parole, la manière de les exprimer dans une langue définie.",
-              "explanation": "Les actes de communication relèvent du savoir langagier, et leur expression dans une langue du savoir linguistique : ce sont deux notions voisines (Abdelilah-Bauer), qui ne définissent ni le langage ni la parole."
+              "text": "L’un est la maîtrise des actes de communication ; l’autre, leur expression dans une langue.",
+              "explanation": "Ce sont le savoir langagier (les actes de communication, comme demander ou nommer) et le savoir linguistique (leur expression dans une langue définie). Deux notions voisines, qui ne définissent ni le langage ni la parole."
             },
             {
               "id": "d",
-              "text": "Le langage est l'utilisation concrète des signes dans un contexte précis ; la parole, l'activité d'un sujet qui produit du sens au moyen d'une langue.",
-              "explanation": "Les deux notions sont inversées : la parole est l'emploi concret des signes dans un contexte précis, le langage l'activité qui construit le sens."
+              "text": "L’un est une capacité innée chez l’enfant ; l’autre s’apprend au contact de l’entourage.",
+              "explanation": "Des dispositions innées sont ce que l’approche innéiste invoque pour expliquer l’acquisition du langage. Ce n’est pas ce qui sépare le langage (une activité) de la parole (l’emploi concret des signes)."
             }
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N113",
-          "attenteId": "L1",
-          "compatibleRevisions": [
-            "41fc281083a063db",
-            "143a1b40c0858f21",
-            "a75157da14e4d40e"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "Qu'est-ce qui distingue le langage, la langue et la parole ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le langage est l'activité d'un sujet qui produit du sens ; la langue, la forme écrite et normée ; la parole, la forme orale et spontanée.",
-              "explanation": "Le langage est juste, pas la langue ni la parole. La langue n'est pas l'écrit : c'est le système de signes d'une communauté, de nature sociale, qu'on emploie à l'oral comme à l'écrit. La parole n'est pas l'oral : c'est l'utilisation concrète de ces signes dans un contexte précis."
-            },
-            {
-              "id": "b",
-              "text": "Le langage est une capacité innée de parler ; la langue, le système de signes d'une communauté ; la parole, la forme orale et spontanée.",
-              "explanation": "La langue est juste, pas le langage ni la parole. Le langage n'est pas une capacité innée (ce sont les dispositions que l'approche innéiste invoque pour expliquer son acquisition) : c'est l'activité d'un sujet qui produit du sens au moyen d'une langue. La parole est l'utilisation concrète des signes dans un contexte précis, pas seulement l'oral."
-            },
-            {
-              "id": "c",
-              "text": "Le langage est une capacité innée de parler ; la langue, la forme écrite et normée ; la parole, l'usage concret des signes dans un contexte.",
-              "explanation": "La parole est juste, pas le langage ni la langue. Le langage est l'activité d'un sujet qui produit du sens, pas une capacité innée ; la langue est le système de signes d'une communauté, pas sa forme écrite."
-            },
-            {
-              "id": "d",
-              "text": "Le langage est l'activité d'un sujet qui produit du sens ; la langue, le système de signes d'une communauté ; la parole, son usage concret.",
-              "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue. La langue est l'ensemble de signes qu'une communauté utilise pour communiquer : elle est de nature sociale. La parole est l'utilisation concrète de ces signes dans un contexte précis. Par exemple, dire « Je voudrais un croissant » à la boulangère, c'est de la parole."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N158",
           "attenteId": "L1"
         }
       ],
-      "qcmRevision": "dc13aa87f9219b85"
-    },
-    {
-      "id": "ORAL-P-F17",
-      "familyId": "ORAL-P-F17",
-      "module": "BP1-18FRA",
-      "collection": "fra-qcm-oral",
-      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Demande-toi si on parle d'un système de signes partagé, d'un propos dit à un moment précis, ou de l'activité de quelqu'un qui cherche à produire du sens.",
-        "Langage (Brigaudiot, 2004, cité au cours 01, diapositive 36) : Quand on dira langage, on renverra à une activité psychologique d’un sujet au moyen d’une langue qui signifie. Langue (Saussure ; cours) : Ensemble de signes utilisés par une communauté pour communiquer ; de nature sociale. Parole (Saussure ; cours) : Utilisation concrète des signes linguistiques dans un contexte précis ; de nature individuelle. Le savoir langagier (actes comme demander, nommer) et le savoir linguistique (manière de les exprimer dans une langue définie) sont deux notions voisines."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18FRA_S1_COURS_01.docx",
-          "location": "2 Ce qu'un enfant acquiert en apprenant à parler : langage, langue, parole"
-        },
-        {
-          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
-          "location": "Notions : Langage, Langue, Parole"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce qui distingue le langage de la langue ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le langage est l'ensemble des signes d'une communauté ; la langue, l'activité d'un sujet qui produit du sens.",
-              "explanation": "Les deux notions sont inversées : la langue est l'ensemble des signes partagés par une communauté (Saussure), le langage l'activité par laquelle un sujet produit du sens au moyen d'une langue (Brigaudiot)."
-            },
-            {
-              "id": "b",
-              "text": "Le langage est l'activité d'un sujet qui produit du sens ; la langue, l'ensemble des signes d'une communauté.",
-              "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue (Brigaudiot) ; la langue est l'ensemble des signes utilisés par une communauté, de nature sociale (Saussure). L'un est une activité, l'autre un système partagé."
-            },
-            {
-              "id": "c",
-              "text": "Le langage est l'utilisation concrète des signes dans un contexte précis ; la langue, un système de signes partagé.",
-              "explanation": "L'utilisation concrète des signes dans un contexte précis est la parole (Saussure), pas le langage. La seconde moitié de la phrase, sur la langue, est exacte."
-            },
-            {
-              "id": "d",
-              "text": "Le langage est la maîtrise des actes de communication ; la langue, la manière de les exprimer dans une langue définie.",
-              "explanation": "La maîtrise des actes de communication (demander, nommer) est le savoir langagier, et la manière de les exprimer dans une langue définie le savoir linguistique (Abdelilah-Bauer) : ce sont deux notions voisines, pas le langage ni la langue."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "attenteId": "L1"
-        }
-      ],
-      "qcmRevision": "249074a8cabcbc98"
+      "qcmRevision": "484b43036b7abc60"
     },
     {
       "id": "ORAL-P-F18",
@@ -5139,37 +5052,38 @@
       "steps": [
         {
           "id": "Q3",
-          "prompt": "Qu'est-ce qui distingue la langue de la parole ?",
+          "prompt": "Qu’est-ce qui distingue la langue de la parole ?",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
             {
               "id": "a",
-              "text": "La langue est l'utilisation concrète des signes dans un contexte précis ; la parole, l'ensemble des signes d'une communauté.",
-              "explanation": "Les deux notions sont inversées : la langue est l'ensemble des signes partagés par une communauté, la parole leur utilisation concrète dans un contexte précis (Saussure)."
+              "text": "La langue est écrite et normée ; la parole est orale et spontanée.",
+              "explanation": "La langue n’est pas l’écrit : c’est le système de signes d’une communauté, employé à l’oral comme à l’écrit. La parole n’est pas tout l’oral : c’est l’utilisation concrète de ces signes dans un contexte précis."
             },
             {
               "id": "b",
-              "text": "La langue est l'activité d'un sujet qui produit du sens ; la parole, l'usage de cette activité dans un échange.",
-              "explanation": "L'activité par laquelle un sujet produit du sens est le langage (Brigaudiot). La langue, elle, est un système de signes de nature sociale, partagé par une communauté."
+              "text": "La langue est innée ; la parole s’apprend au contact de l’entourage.",
+              "explanation": "L’inné renvoie à l’approche innéiste (Chomsky), qui porte sur la façon d’acquérir le langage, pas sur la distinction entre langue et parole."
             },
             {
               "id": "c",
-              "text": "La langue est la maîtrise des actes de communication ; la parole, la manière de les exprimer dans une langue définie.",
-              "explanation": "La maîtrise des actes de communication est le savoir langagier, la manière de les exprimer dans une langue définie le savoir linguistique (Abdelilah-Bauer) : ce n'est pas la distinction de Saussure."
+              "text": "La langue est le français standard ; la parole réunit les formes familières.",
+              "explanation": "Les formes familières relèvent des variétés de la langue ; associer le parlé à un français « fautif » est une confusion que le cours signale. La distinction porte sur ce qui est commun à un groupe et ce qu’une personne en fait."
             },
             {
               "id": "d",
-              "text": "La langue est l'ensemble des signes d'une communauté ; la parole, l'utilisation concrète de ces signes en contexte.",
-              "explanation": "La langue est l'ensemble des signes utilisés par une communauté pour communiquer, de nature sociale ; la parole est l'utilisation concrète de ces signes dans un contexte précis (Saussure). Le critère est le système partagé d'un côté, l'emploi concret de l'autre."
+              "text": "La langue est un système partagé ; la parole, son emploi par une personne.",
+              "explanation": "La langue est l’ensemble des signes utilisés par une communauté pour communiquer : elle est de nature sociale. La parole est l’utilisation concrète de ces signes dans un contexte précis : elle est de nature individuelle. Dire « Je voudrais un croissant » à la boulangère, c’est de la parole."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
+          "notionId": "N158",
           "attenteId": "L1"
         }
       ],
-      "qcmRevision": "6b7db7927b8c351a"
+      "qcmRevision": "2eb0cc01afa17a02"
     },
     {
       "id": "ORAL-P-F19",
@@ -5297,7 +5211,8 @@
           "notionId": "N103",
           "attenteId": "O5",
           "compatibleRevisions": [
-            "674d06bd0c9ad1af"
+            "674d06bd0c9ad1af",
+            "2e917a26ab99ccad"
           ]
         },
         {
@@ -5330,7 +5245,10 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N103",
-          "attenteId": "O5"
+          "attenteId": "O5",
+          "compatibleRevisions": [
+            "2e917a26ab99ccad"
+          ]
         },
         {
           "id": "Q7",
@@ -5364,7 +5282,8 @@
           "notionId": "N124",
           "attenteId": "O5",
           "compatibleRevisions": [
-            "674d06bd0c9ad1af"
+            "674d06bd0c9ad1af",
+            "2e917a26ab99ccad"
           ]
         },
         {
@@ -5399,12 +5318,13 @@
           "notionId": "N125",
           "attenteId": "O5",
           "compatibleRevisions": [
-            "674d06bd0c9ad1af"
+            "674d06bd0c9ad1af",
+            "2e917a26ab99ccad"
           ]
         },
         {
           "id": "Q1",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève choisit le mot « minuscule » plutôt que « petit » pour décrire un insecte.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève choisit le mot « minuscule » plutôt que « petit » pour décrire un insecte.",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -5431,14 +5351,11 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "O5.1",
-          "compatibleRevisions": [
-            "674d06bd0c9ad1af"
-          ]
+          "attenteId": "O5.1"
         },
         {
           "id": "Q2",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève articule avec soin chaque syllabe d'une comptine.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève articule avec soin chaque syllabe d'une comptine.",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -5465,14 +5382,11 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "O5",
-          "compatibleRevisions": [
-            "674d06bd0c9ad1af"
-          ]
+          "attenteId": "O5"
         },
         {
           "id": "Q3",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève fronce les sourcils sans rien dire.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève fronce les sourcils sans rien dire.",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -5499,14 +5413,11 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "O5.1",
-          "compatibleRevisions": [
-            "674d06bd0c9ad1af"
-          ]
+          "attenteId": "O5.1"
         },
         {
           "id": "Q4",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève écarte les bras pour montrer la taille pendant qu'il dit « il était grand comme ça ».",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève écarte les bras pour montrer la taille pendant qu'il dit « il était grand comme ça ».",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -5533,13 +5444,10 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "O5",
-          "compatibleRevisions": [
-            "674d06bd0c9ad1af"
-          ]
+          "attenteId": "O5"
         }
       ],
-      "qcmRevision": "2e917a26ab99ccad"
+      "qcmRevision": "46afb49f7eddf4a1"
     },
     {
       "id": "ORAL-P-F22",
@@ -5575,7 +5483,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève relie ses idées avec « parce que » et « ensuite ».",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève relie ses idées avec « parce que » et « ensuite ».",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -5600,13 +5508,13 @@
               "explanation": "Le paraverbal relève de la voix : diction, accentuation, rythme, débit. Or, ici, l'élève organise ses idées avec des mots de liaison : ce sont des mots, pas la voix."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O5"
         },
         {
           "id": "Q2",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUne élève parle lentement pour que tous comprennent.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUne élève parle lentement pour que tous comprennent.",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -5631,13 +5539,13 @@
               "explanation": "Le paraverbal relève de la voix : diction, accentuation, rythme, débit. Ici, l'élève règle son débit. Le cours 03 range le débit et l'accentuation dans le paraverbal ; le Plan d'études romand (PER) range volume, débit et intonation sous le non-verbal."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O5"
         },
         {
           "id": "Q3",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUne élève se tient à distance de son interlocuteur.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUne élève se tient à distance de son interlocuteur.",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -5662,13 +5570,13 @@
               "explanation": "Le non-verbal relève du corps : expressions du visage, regards, distance entre les personnes, posture, gestes. Ici, la distance entre interlocuteurs est une conduite proxémique, classée parmi les moyens non verbaux."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O5"
         },
         {
           "id": "Q4",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUne élève pointe l'image du doigt pendant qu'elle dit « c'est celui-là ».",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUne élève pointe l'image du doigt pendant qu'elle dit « c'est celui-là ».",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -5693,12 +5601,12 @@
               "explanation": "Ce geste est bien non verbal : le non-verbal inclut les gestes qui accompagnent la parole. Co-verbal est plus précis, car le geste accompagne les mots et contribue à leur sens."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O5"
         }
       ],
-      "qcmRevision": "a30dc59094f9a5ee"
+      "qcmRevision": "5f08bc7710cd07e2"
     },
     {
       "id": "ORAL-P-F23",
@@ -5734,7 +5642,7 @@
       "steps": [
         {
           "id": "Q2",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève insiste sur le mot important de sa phrase en le prononçant avec force.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève insiste sur le mot important de sa phrase en le prononçant avec force.",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -5759,13 +5667,13 @@
               "explanation": "Le non-verbal relève du corps : expressions du visage, regards, distance entre les personnes, posture, gestes. Or, ici, l'élève marque l'accentuation d'un mot : dans le classement du cours, l'accentuation est un moyen de la voix, pas du corps."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O5"
         },
         {
           "id": "Q3",
-          "prompt": "Dans le classement des moyens de communication du cours (verbal, paraverbal, non-verbal, co-verbal), quelle catégorie désigne le plus précisément ce comportement ?\nUn élève détourne le regard pendant que son camarade parle.",
+          "prompt": "De quel moyen de communication ce comportement relève-t-il le plus précisément ?\nUn élève détourne le regard pendant que son camarade parle.",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -5795,7 +5703,7 @@
           "attenteId": "O5.1"
         }
       ],
-      "qcmRevision": "44d842cd79806e5b"
+      "qcmRevision": "9b09345217d9af63"
     },
     {
       "id": "ORAL-P-F24",
@@ -6008,7 +5916,7 @@
               "explanation": "Le langage en situation parle de ce que l'on voit, ressent ou fait dans l'instant présent. Ici, l'enfant parle de l'action qu'il fait en ce moment."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L9",
           "compatibleRevisions": [
@@ -6042,7 +5950,7 @@
               "explanation": "Le langage en situation parle de ce que l'on voit, ressent ou fait dans l'instant présent. Ici, l'enfant parle de ce qu'il voit en ce moment : ce n'est pas de l'évocation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L9",
           "compatibleRevisions": [
@@ -6076,7 +5984,7 @@
               "explanation": "Le langage d'évocation parle de situations que l'on n'est pas en train de vivre : passées, imaginaires ou à venir. Ici, l'enfant parle d'un événement passé : ce n'est pas du langage en situation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L9",
           "compatibleRevisions": [
@@ -6110,7 +6018,7 @@
               "explanation": "Le langage d'évocation parle de situations que l'on n'est pas en train de vivre : passées, imaginaires ou à venir. Ici, l'enfant parle de son père, absent, même si le verbe est au présent."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "L9"
         }
@@ -6372,7 +6280,7 @@
               "explanation": "L'oral comme outil pour apprendre est l'usage de la parole et de l'écoute pour apprendre autre chose : reformuler, verbaliser, échanger pour coopérer. Ici, la cible est un autre apprentissage : la parole sert à construire le sens d'un texte."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "O1"
         },
@@ -6403,7 +6311,7 @@
               "explanation": "L'oral comme outil pour apprendre est l'usage de la parole et de l'écoute pour apprendre autre chose : reformuler, verbaliser, échanger pour coopérer. Ici, la cible est un autre apprentissage : la parole sert à comprendre un problème de mathématiques."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "O1"
         },
@@ -6434,7 +6342,7 @@
               "explanation": "L'oral comme outil pour apprendre est l'usage de la parole et de l'écoute pour apprendre autre chose : reformuler, verbaliser, échanger pour coopérer. Ici, la cible est un autre apprentissage : la parole sert à retenir ce qu'on observe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "O1"
         }
@@ -6688,7 +6596,7 @@
               "explanation": "L'oral planifié est une parole anticipée et préparée à l'aide d'un support préalablement travaillé. Ici, les idées sont préparées à l'avance, sans texte appris par cœur."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "P3"
         },
@@ -6719,7 +6627,7 @@
               "explanation": "L'oral spontané est une parole formulée dans l'immédiateté de l'échange, avec une relative liberté thématique. Ici, les consignes sont formulées sur le moment."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": false,
           "attenteId": "P3"
         }
@@ -6968,7 +6876,7 @@
               "explanation": "Les capacités langagières argumentatives désignent le travail de pensée dans la discussion : problématiser, recentrer, interpréter, conceptualiser et argumenter. Problématiser, c'est soulever la complexité d'une question et examiner les implicites et les conséquences d'une affirmation. Ici, la relance fait examiner une conséquence de l'affirmation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O6"
         },
@@ -6999,7 +6907,7 @@
               "explanation": "Interpréter, c'est relier un concept aux expériences et aux représentations pour se l'approprier et le comprendre. Or, ici, la relance ramène vers le thème de départ : ce n'est pas ce que cette catégorie décrit d'abord."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O6"
         }
@@ -7061,7 +6969,7 @@
               "explanation": "Les capacités langagières argumentatives désignent le travail de pensée dans la discussion : problématiser, recentrer, interpréter, conceptualiser et argumenter. Recentrer, c'est revenir au thème, à ce que les autres ont dit ou à sa propre idée, pour maintenir le cap. Ici, la relance ramène vers le cap commun, à partir de ce qu'un autre a dit."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O6"
         }
@@ -7123,7 +7031,7 @@
               "explanation": "C'est le rôle énonciatif, observé dans la parodie : l'élève parle comme un personnage. Le rôle langagier est une responsabilité dans l'échange."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N108",
           "attenteId": "A3.2",
@@ -7437,7 +7345,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Un genre de texte oral se décrit selon six composantes : la situation de communication, les contenus thématiques, la structuration, les unités linguistiques, l'oralité et les supports. À quelle composante se rapporte cette observation sur le récit d'un élève ?\nL'élève raconte à un camarade comme s'il parlait à l'enseignante, qui connait déjà l'histoire : l'élève ne se demande pas ce que son destinataire ignore.",
+          "prompt": "À quelle composante d’un genre de texte oral se rapporte cette observation sur le récit d’un élève ?\nL'élève raconte à un camarade comme s'il parlait à l'enseignante, qui connait déjà l'histoire : l'élève ne se demande pas ce que son destinataire ignore.",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -7469,7 +7377,7 @@
         },
         {
           "id": "Q2",
-          "prompt": "Un genre de texte oral se décrit selon six composantes : la situation de communication, les contenus thématiques, la structuration, les unités linguistiques, l'oralité et les supports. À quelle composante se rapporte cette observation sur le récit d'un élève ?\nLe récit s'arrête au moment où le problème apparait : l'élève ne dit pas comment il se résout.",
+          "prompt": "À quelle composante d’un genre de texte oral se rapporte cette observation sur le récit d’un élève ?\nLe récit s'arrête au moment où le problème apparait : l'élève ne dit pas comment il se résout.",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -7501,7 +7409,7 @@
         },
         {
           "id": "Q3",
-          "prompt": "Un genre de texte oral se décrit selon six composantes : la situation de communication, les contenus thématiques, la structuration, les unités linguistiques, l'oralité et les supports. À quelle composante se rapporte cette observation sur le récit d'un élève ?\nL'élève enchaine toutes les actions avec « et puis », sans autre organisateur.",
+          "prompt": "À quelle composante d’un genre de texte oral se rapporte cette observation sur le récit d’un élève ?\nL'élève enchaine toutes les actions avec « et puis », sans autre organisateur.",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -7533,7 +7441,7 @@
         },
         {
           "id": "Q4",
-          "prompt": "Un genre de texte oral se décrit selon six composantes : la situation de communication, les contenus thématiques, la structuration, les unités linguistiques, l'oralité et les supports. À quelle composante se rapporte cette observation sur le récit d'un élève ?\nL'élève fait des pauses et baisse la voix au moment du suspense.",
+          "prompt": "À quelle composante d’un genre de texte oral se rapporte cette observation sur le récit d’un élève ?\nL'élève fait des pauses et baisse la voix au moment du suspense.",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -7564,7 +7472,7 @@
           "attenteId": "A5"
         }
       ],
-      "qcmRevision": "acac5746a4e497f6"
+      "qcmRevision": "b216e41304b5311b"
     },
     {
       "id": "ORAL-P-F40",
@@ -7617,7 +7525,7 @@
               "explanation": "La structuration organise l'enchainement de ces contenus ; pour le conte, c'est le schéma narratif. Or, ici, aucun personnage n'agit dans l'histoire : ce n'est pas ce que cette composante regroupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7649,7 +7557,7 @@
               "explanation": "Ce qui aide à concevoir ou à conduire la production relève des supports. Ici, le matériel soutient la production de l'élève."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7681,7 +7589,7 @@
               "explanation": "Ce qui rend l'organisation du texte audible et visible, la voix et le corps, relève de l'oralité. Or, ici, l'élève a un rôle, un destinataire et un but : ce n'est pas ce que cette composante regroupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7740,7 +7648,7 @@
               "explanation": "Ce qui aide à concevoir ou à conduire la production relève des supports. Or, ici, l'organisation de l'histoire ne repose sur aucun problème : ce n'est pas ce que cette composante regroupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7772,7 +7680,7 @@
               "explanation": "Ce qui entoure le texte (le rôle de celui qui parle, le destinataire, le but) relève de la situation de communication. Or, ici, on observe les désignations qui font suivre le personnage : ce n'est pas ce que cette composante regroupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7804,7 +7712,7 @@
               "explanation": "Les contenus thématiques réunissent les personnages, les actions et les évènements liés logiquement. Or, ici, le temps des verbes change sans raison : ce n'est pas ce que cette composante regroupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N92",
           "attenteId": "A5"
@@ -7842,7 +7750,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Dans la progression souple de Boisseau (repères pour développer la syntaxe parlée), sur quel axe porte cette observation ?\nUn enfant n'emploie que « moi » et « lui » pour désigner les personnes de son histoire.",
+          "prompt": "Dans la progression de Boisseau, sur quel axe porte cette observation ?\nUn enfant n'emploie que « moi » et « lui » pour désigner les personnes de son histoire.",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -7873,7 +7781,7 @@
         },
         {
           "id": "Q2",
-          "prompt": "Dans la progression souple de Boisseau (repères pour développer la syntaxe parlée), sur quel axe porte cette observation ?\nUn enfant dit : « Hier, je vais à la piscine. »",
+          "prompt": "Dans la progression de Boisseau, sur quel axe porte cette observation ?\nUn enfant dit : « Hier, je vais à la piscine. »",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -7904,7 +7812,7 @@
         },
         {
           "id": "Q3",
-          "prompt": "Un enfant dit : « Je prends mon manteau parce que j'ai froid. » Dans la progression souple de Boisseau (repères pour développer la syntaxe parlée), sur quel axe se situe « parce que j'ai froid » ?",
+          "prompt": "Un enfant dit : « Je prends mon manteau parce que j’ai froid. »\nDans la progression de Boisseau, sur quel axe se situe « parce que j’ai froid » ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -7935,7 +7843,7 @@
         },
         {
           "id": "Q4",
-          "prompt": "Dans la progression souple de Boisseau (repères pour développer la syntaxe parlée), sur quel axe porte cette observation ?\nUn enfant décrit ses placements : « La balle est dans la boîte, puis sur la boîte, puis sous la boîte. »",
+          "prompt": "Dans la progression de Boisseau, sur quel axe porte cette observation ?\nUn enfant décrit ses placements : « La balle est dans la boîte, puis sur la boîte, puis sous la boîte. »",
           "requiresContext": false,
           "correctId": "d",
           "choices": [
@@ -7965,7 +7873,7 @@
           "attenteId": "L7"
         }
       ],
-      "qcmRevision": "37b4005c00de6956"
+      "qcmRevision": "919646ba49fb40d9"
     },
     {
       "id": "ORAL-P-F43",
@@ -8022,7 +7930,7 @@
               "explanation": "L'axe des prépositions porte sur les mots qui relient des groupes, notamment les relations de lieu. Or, ici, l'observation porte sur les pronoms qui reprennent les personnages : ce n'est pas ce que cette catégorie décrit d'abord."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7",
           "compatibleRevisions": [
@@ -8056,7 +7964,7 @@
               "explanation": "L'axe des complexités syntaxiques porte sur les liens entre propositions, comme parce que, que, quand, si. Or, ici, les formes verbales situent les moments les uns par rapport aux autres, et « je vais les cuire » est un futur avec aller : aller y sert à former un temps, pas une phrase complexe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7"
         },
@@ -8087,7 +7995,7 @@
               "explanation": "L'axe des prépositions porte sur les mots qui relient des groupes, notamment les relations de lieu. Or, ici, la construction avec « que » en complète une autre : ce n'est pas ce que cette catégorie décrit d'abord."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7",
           "compatibleRevisions": [
@@ -8121,7 +8029,7 @@
               "explanation": "Boisseau organise les repères de développement syntaxique selon les pronoms, les temps, les complexités et les prépositions. L'axe des prépositions porte sur les mots qui relient des groupes, notamment les relations de lieu. Ici, « chez » et « avec » relient des groupes de la phrase. La phrase contient aussi d'autres éléments (pronoms, temps), mais la question désigne la construction observée."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7",
           "compatibleRevisions": [
@@ -8186,7 +8094,7 @@
               "explanation": "L'axe des prépositions porte sur les mots qui relient des groupes, notamment les relations de lieu. Or, ici, l'observation porte sur le choix des pronoms : ce n'est pas ce que cette catégorie décrit d'abord."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7"
         },
@@ -8217,7 +8125,7 @@
               "explanation": "L'axe des complexités syntaxiques porte sur les liens entre propositions, comme parce que, que, quand, si. La phrase contient bien « quand », mais la question désigne les formes « avait mangé », « dormait » et « suis arrivé », qui situent les événements : ce n'est pas ce que cette catégorie décrit d'abord."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "L7"
         }
@@ -8866,7 +8774,8 @@
           "attenteId": "T2",
           "compatibleRevisions": [
             "791b67ef9b98cc40",
-            "bfab0c32a40f26cf"
+            "bfab0c32a40f26cf",
+            "0282275302d3a6aa"
           ]
         },
         {
@@ -8904,7 +8813,10 @@
             "question": "1.2 A",
             "page": 3
           },
-          "attenteId": "T2"
+          "attenteId": "T2",
+          "compatibleRevisions": [
+            "0282275302d3a6aa"
+          ]
         },
         {
           "id": "Q5",
@@ -8941,7 +8853,10 @@
             "question": "1.2 B",
             "page": 3
           },
-          "attenteId": "T2"
+          "attenteId": "T2",
+          "compatibleRevisions": [
+            "0282275302d3a6aa"
+          ]
         },
         {
           "id": "Q6",
@@ -8978,45 +8893,72 @@
             "question": "1.2 C",
             "page": 3
           },
-          "attenteId": "T2"
+          "attenteId": "T2",
+          "compatibleRevisions": [
+            "0282275302d3a6aa"
+          ]
         },
         {
-          "id": "Q7",
-          "prompt": "Qu'est-ce que le triangle didactique : quels sont ses pôles, et que désigne chacune de ses trois relations ?",
+          "id": "Q8",
+          "prompt": "Dans le triangle didactique, quelles actions relèvent de la relation entre l’enseignant·e et l’élève ?",
           "requiresContext": false,
-          "correctId": "b",
+          "correctId": "c",
           "choices": [
             {
               "id": "a",
-              "text": "Enseignant·e–savoirs : sélectionner et transposer le savoir ; élèves–savoirs : restituer ce qui a été transmis ; enseignant·e–élèves : organiser le groupe, quelle que soit la matière.",
-              "explanation": "La relation enseignant·e–savoirs est juste, pas les deux autres. Dans le triangle, l'élève ne restitue pas : il construit ses connaissances et développe ses savoir-faire. Organiser le groupe quelle que soit la matière, c'est le regard de la pédagogie (Simard) ; dans le triangle, l'enseignant·e interagit avec l'élève, l'accompagne, l'observe et l'évalue, à propos d'un savoir."
+              "text": "Sélectionner, transposer, planifier et transmettre.",
+              "explanation": "Ce sont les actions de l’enseignant·e face au savoir : la relation enseignant·e–savoirs."
             },
             {
               "id": "b",
-              "text": "Enseignant·e–savoirs : sélectionner et transposer le savoir ; élèves–savoirs : construire ses connaissances ; enseignant·e–élèves : accompagner, observer et évaluer l'élève.",
-              "explanation": "Le triangle didactique est un modèle à trois pôles : les savoirs, l'enseignant·e et les élèves. Chaque côté est une relation : l'enseignant·e sélectionne, transpose, planifie et transmet le savoir ; l'élève construit ses connaissances et développe ses savoir-faire ; l'enseignant·e interagit avec l'élève, l'accompagne, l'enseigne, l'observe et l'évalue. Il sert à repérer quelle relation est en jeu dans un choix ou un échange en classe."
+              "text": "Construire des connaissances et développer des savoir-faire.",
+              "explanation": "C’est l’activité de l’élève face au savoir : la relation élève–savoirs."
             },
             {
               "id": "c",
-              "text": "Enseignant·e–savoirs : transmettre le savoir des experts tel quel ; élèves–savoirs : construire ses connaissances ; enseignant·e–élèves : organiser le groupe, quelle que soit la matière.",
-              "explanation": "La relation élèves–savoirs est juste, pas les deux autres. L'enseignant·e ne transmet pas le savoir des experts tel quel : il le sélectionne et le transpose pour le rendre enseignable (transposition didactique). Organiser le groupe quelle que soit la matière relève de la pédagogie ; dans le triangle, l'enseignant·e accompagne, observe et évalue l'élève."
+              "text": "Interagir, accompagner, enseigner, observer et évaluer.",
+              "explanation": "Le triangle didactique a trois pôles : les savoirs, l’enseignant·e et l’élève. Ses côtés sont trois relations : l’enseignant·e sélectionne, transpose, planifie et transmet le savoir ; l’élève construit ses connaissances et développe ses savoir-faire ; l’enseignant·e interagit avec l’élève, l’accompagne, l’enseigne, l’observe et l’évalue."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N156",
+          "attenteId": "T2"
+        },
+        {
+          "id": "Q9",
+          "prompt": "Qu’est-ce que le triangle didactique ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les relations entre les savoirs, l’enseignant·e et l’élève.",
+              "explanation": "Le triangle didactique a trois pôles : les savoirs, l’enseignant·e et l’élève. Ses côtés sont trois relations : l’enseignant·e sélectionne, transpose, planifie et transmet le savoir ; l’élève construit ses connaissances et développe ses savoir-faire ; l’enseignant·e interagit avec l’élève, l’accompagne, l’enseigne, l’observe et l’évalue."
+            },
+            {
+              "id": "b",
+              "text": "Les passages entre savoir savant, savoir enseigné et savoir appris.",
+              "explanation": "Ce sont des états du savoir dans la transposition didactique, pas les pôles d’une situation d’enseignement : le triangle réunit le savoir, l’enseignant·e et l’élève."
+            },
+            {
+              "id": "c",
+              "text": "Les relations entre l’enseignant·e, l’élève et le groupe classe.",
+              "explanation": "Il manque le savoir. La relation entre l’élève et l’enseignant·e, quelle que soit la matière, est le regard de la pédagogie ; le triangle didactique place le savoir au troisième pôle."
             },
             {
               "id": "d",
-              "text": "Enseignant·e–savoirs : transmettre le savoir des experts tel quel ; élèves–savoirs : restituer ce qui a été transmis ; enseignant·e–élèves : accompagner, observer et évaluer l'élève.",
-              "explanation": "La relation enseignant·e–élèves est juste, mais les deux autres décrivent un modèle de transmission : un savoir d'experts transmis tel quel, puis restitué. Dans le triangle, l'enseignant·e sélectionne et transpose le savoir, et l'élève construit ses connaissances."
+              "text": "Les liens entre le PER, les MER et les pratiques sociales de référence.",
+              "explanation": "Ce sont des éléments de la transposition didactique : les pratiques sociales de référence en sont un point de départ, le PER et les MER fixent les contenus à enseigner. Ils ne sont pas les pôles du triangle."
             }
           ],
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N156",
-          "attenteId": "T2",
-          "compatibleRevisions": [
-            "bfab0c32a40f26cf"
-          ]
+          "attenteId": "T2"
         }
       ],
-      "qcmRevision": "0282275302d3a6aa"
+      "qcmRevision": "cea58a9950b20a3c"
     },
     {
       "id": "ORAL-P-F51",
@@ -9271,7 +9213,7 @@
               "explanation": "C'est le savoir langagier (Abdelilah-Bauer), maîtrise des actes de communication, acquise grâce aux interactions avec l'entourage. Le langage est l'activité de production de sens en général."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N101",
           "attenteId": "L1"
@@ -9664,7 +9606,7 @@
               "explanation": "L'impartialité est la posture de l'enseignant qui ne favorise personne et n'exprime aucun parti pris, sans être neutre : elle évite à la fois le dogmatisme, qui imposerait une doctrine, et le relativisme, qui traiterait toutes les affirmations comme également fondées. Il guide la recherche des élèves sans leur imposer sa réponse."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "A2",
           "compatibleRevisions": [
@@ -9734,7 +9676,7 @@
               "explanation": "La clôture, avec les salutations finales, et le constat, moment de retour réflexif, sont deux temps distincts : le déroulement compte cinq temps et non quatre. Le déroulement suit cinq temps : les supports inducteurs ; le choix du thème, puis l'élaboration de questions et de sous-questions ; la discussion ; la clôture, avec les salutations finales ; le constat, moment de retour réflexif."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N174",
           "attenteId": "A2",
@@ -9769,7 +9711,7 @@
               "explanation": "Le travail en petits groupes sépare la recherche en plusieurs réponses à présenter ensuite. Dans la DVP, la recherche est commune : tous les élèves, installés en cercle, échangent à partir de la même question."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N175",
           "attenteId": "A2",
@@ -10103,95 +10045,6 @@
       "qcmRevision": "f414dcacd3d4b828"
     },
     {
-      "id": "ORAL-P-F59",
-      "familyId": "ORAL-P-F59",
-      "module": "BP1-18FRA",
-      "collection": "fra-qcm-oral",
-      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
-      "course": "S01",
-      "referenceId": "S01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Dans le PER (Plan d'études romand), le français est organisé en axes, chacun associé à un objectif d'apprentissage codé L1 ; l'oral correspond aux axes de compréhension et de production de l'oral.",
-        "Visée prioritaire (PER, Présentation générale, p. 32 et 47) : Finalité générale d’un domaine du PER : elle décrit globalement ce que les apprentissages du domaine doivent viser et en délimite le cadre. Ce n’est ni un ensemble d’apprentissages ni un objectif (le domaine Langues a quatre visées, le français huit axes). Objectif d’apprentissage (PER, CIIP, 2024, lexique, p. 47) : Forme d’expression des objectifs communs liés aux disciplines retenues pour le programme de formation des sept cantons romands réunis dans la CIIP. Chaque Objectif d’apprentissage est précisé à l’aide de quelques composantes. Dans un axe, il dit ce que l’élève doit construire au cours du cycle ; ses composantes précisent les dimensions du travail. Progression des apprentissages (PER, Présentation générale, p. 34) : Description, pour chaque objectif d’apprentissage, des connaissances et compétences à aborder et à travailler en classe, en principe par demi-cycle aux cycles 1 et 2. Attente fondamentale (PER, Présentation générale, p. 36) : Acquisition nécessaire à la suite des apprentissages, que tous les élèves doivent au moins maitriser au cours, mais au plus tard à la fin du cycle. Repères cycle 1 : L1 11–12 écrit ; L1 13–14 oral ; L1 15 littérature ; L1 16 fonctionnement. Les codes accompagnent les objectifs, sans remplacer leur compréhension."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18FRA_S1_SEMINAIRE_01.docx",
-          "location": "2 Se repérer dans le PER pour définir l'apprentissage visé"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Quel objectif d'apprentissage du PER (Plan d'études romand) vise directement le récit oral au cycle 1 ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L1 15 : Apprécier des ouvrages littéraires.",
-              "explanation": "L1 15 vise à apprécier des ouvrages littéraires : la cible est la rencontre avec des œuvres, alors qu'un récit oral demande de comprendre et de produire un texte dit."
-            },
-            {
-              "id": "b",
-              "text": "L1 13-14 : Comprendre et produire des textes oraux d'usage familier et scolaire.",
-              "explanation": "Dans le PER (Plan d'études romand), objectifs, progression et attentes articulent apprentissages visés, travail au fil du cycle et acquis recherchés. L1 13-14 regroupe la compréhension et la production de textes oraux ; un récit oral relève de cet objectif, qui se précise en six composantes."
-            },
-            {
-              "id": "c",
-              "text": "L1 11-12 : Lire et écrire des textes d'usage familier et scolaire.",
-              "explanation": "L1 11-12 vise à lire et à écrire des textes : la cible est l'écrit. Un récit raconté à voix haute relève de l'oral, même s'il pourra être écrit plus tard."
-            },
-            {
-              "id": "d",
-              "text": "L1 16 : Observer le fonctionnement de la langue et s'approprier des outils de base pour comprendre et produire des textes.",
-              "explanation": "L1 16 vise à observer le fonctionnement de la langue et à s'approprier des outils de base : la cible est l'étude de la langue, pas la production d'un récit dit."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": false,
-          "attenteId": "A1"
-        },
-        {
-          "id": "Q2",
-          "prompt": "Selon l'analyse du cours, à quel objectif d'apprentissage du Plan d'études romand (PER) rattache-t-on la dictée à l'adulte ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L1 16 : Observer le fonctionnement de la langue et s'approprier des outils de base pour comprendre et produire des textes.",
-              "explanation": "L1 16 porte sur l'observation du fonctionnement de la langue ; la dictée à l'adulte vise ici la production d'un texte, pas l'étude de la langue elle-même."
-            },
-            {
-              "id": "b",
-              "text": "L1 15 : Apprécier des ouvrages littéraires.",
-              "explanation": "L1 15 porte sur l'appréciation d'ouvrages littéraires ; la cible annoncée est la production d'un texte, pas l'appréciation d'un ouvrage."
-            },
-            {
-              "id": "c",
-              "text": "L1 11-12 : Lire et écrire des textes d'usage familier et scolaire.",
-              "explanation": "Dans l'analyse du cours, la dictée à l'adulte a pour finalité la production écrite et l'entrée dans l'écrit (L1 11-12) ; l'oral sert cet apprentissage."
-            },
-            {
-              "id": "d",
-              "text": "L1 13-14 : Comprendre et produire des textes oraux d'usage familier et scolaire.",
-              "explanation": "La parole est utilisée pour produire un texte écrit : elle est le moyen de l'activité, tandis que la cible annoncée est l'écrit."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": false,
-          "attenteId": "A1"
-        }
-      ],
-      "qcmRevision": "f00bee568a425661"
-    },
-    {
       "id": "ORAL-P-F60",
       "familyId": "ORAL-P-F60",
       "module": "BP1-18FRA",
@@ -10520,7 +10373,7 @@
               "explanation": "La situation de communication concerne notamment la posture du locuteur, le destinataire et le but. Elle intervient dans le cadre plus large d’analyse du genre oral ; elle ne désigne pas le système des temps et ne constitue pas une quatrième dimension dans le découpage demandé."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "ancienExamen": {
             "examen": "BP13FRA — examen de janvier 2019",
@@ -10616,7 +10469,8 @@
           "compatibleRevisions": [
             "9737dbd42859f990",
             "2d9b12c7eb868501",
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
@@ -10652,7 +10506,8 @@
           "compatibleRevisions": [
             "9737dbd42859f990",
             "2d9b12c7eb868501",
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
@@ -10688,7 +10543,8 @@
           "compatibleRevisions": [
             "9737dbd42859f990",
             "2d9b12c7eb868501",
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
@@ -10718,13 +10574,14 @@
               "explanation": "Cette définition est celle de la compétence syntaxique, qui porte sur l'organisation grammaticale des mots en phrase ; la compétence pragmatique porte sur l'efficacité de la communication selon la situation, les partenaires et le but."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "attenteId": "P2",
           "compatibleRevisions": [
             "9737dbd42859f990",
             "2d9b12c7eb868501",
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
@@ -10760,7 +10617,8 @@
           "attenteId": "P2",
           "compatibleRevisions": [
             "2d9b12c7eb868501",
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
@@ -10790,16 +10648,17 @@
               "explanation": "Cette ligne repère les sons produits et les contrastes confondus ; il faut entendre la production. Elle ne dit rien de l'ordre des évènements."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "attenteId": "P1",
           "compatibleRevisions": [
-            "9c06a63c3bd0c88c"
+            "9c06a63c3bd0c88c",
+            "54910aa9d04749d3"
           ]
         },
         {
           "id": "Q7",
-          "prompt": "Devant une barque, un élève dit : « Il y a un bateau. » L'enseignante répond : « Oui, une barque. » L'élève reprend : « Une barque… la barque est sur l'eau. » Pour analyser cet étayage, que relève-t-on en examinant la suite de l'échange ?",
+          "prompt": "Un élève dit : « Il y a un bateau. » L’enseignante : « Oui, une barque. » L’élève : « Une barque… la barque est sur l’eau. » Que montre la suite de l’échange ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
@@ -10831,7 +10690,7 @@
         },
         {
           "id": "Q8",
-          "prompt": "Avec la grille de la formatrice, on analyse le récit d'élèves de 2P qui racontent la sortie à la piscine. Un élève dit : « On a fait la douche. » Sur quel axe place-t-on la remarque : « faire » est employé à la place d'un verbe plus précis ?",
+          "prompt": "Un élève de 2P raconte la piscine : « On a fait la douche. » La remarque « “faire” remplace un verbe plus précis » porte sur quel axe ?",
           "requiresContext": false,
           "correctId": "b",
           "choices": [
@@ -10862,7 +10721,7 @@
           "attenteId": "P1"
         }
       ],
-      "qcmRevision": "54910aa9d04749d3"
+      "qcmRevision": "c0613334bad101d5"
     },
     {
       "id": "ORAL-P-F63",
@@ -10928,7 +10787,8 @@
           "notionId": "N112",
           "attenteId": "P2",
           "compatibleRevisions": [
-            "8b30be23083e2ffc"
+            "8b30be23083e2ffc",
+            "6afe4a28a3347aac"
           ]
         },
         {
@@ -10962,7 +10822,8 @@
           "sansChoix": false,
           "attenteId": "T4",
           "compatibleRevisions": [
-            "8b30be23083e2ffc"
+            "8b30be23083e2ffc",
+            "6afe4a28a3347aac"
           ]
         },
         {
@@ -10996,7 +10857,8 @@
           "sansChoix": true,
           "attenteId": "P3",
           "compatibleRevisions": [
-            "8b30be23083e2ffc"
+            "8b30be23083e2ffc",
+            "6afe4a28a3347aac"
           ]
         },
         {
@@ -11007,7 +10869,7 @@
           "choices": [
             {
               "id": "a",
-              "text": "Des photographies de l'enfant associées à des textes oraux reprenant ses paroles en les améliorant légèrement.",
+              "text": "Des photos de l’enfant en action, avec des textes qui reprennent ses paroles en les améliorant.",
               "explanation": "L'album écho associe des photographies de l'enfant en activité à des textes oraux qui reprennent ses paroles en les améliorant légèrement ; l'enfant raconte plusieurs fois son album avec l'aide de l'adulte, ce qui enrichit sa formulation."
             },
             {
@@ -11031,7 +10893,7 @@
           "attenteId": "L9"
         }
       ],
-      "qcmRevision": "6afe4a28a3347aac"
+      "qcmRevision": "e35fd54cafce6e7f"
     },
     {
       "id": "ORAL-P-F64",
@@ -11088,7 +10950,7 @@
               "explanation": "Ce sont des voyelles arrondies plus fines, qui viennent après les points d'appui."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "attenteId": "L5",
           "compatibleRevisions": [
@@ -11227,40 +11089,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Quelle étape du développement du langage ce comportement illustre-t-il ?\nUn bébé de 7 mois enchaîne des sons proches de syllabes en jouant avec sa voix.",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les premiers mots",
-              "explanation": "Les premiers mots apparaissent vers 10 à 12 mois et répondent à des situations d'échange : onomatopées, interjections, noms de proches ou d'objets. Or, ici, l'enfant produit une suite de sons proches de syllabes : ce n'est pas ce que cette catégorie décrit d'abord."
-            },
-            {
-              "id": "b",
-              "text": "L'explosion syntaxique",
-              "explanation": "L'explosion syntaxique est le développement rapide des constructions de phrases à partir d'environ 2 ans et demi : phrases plus longues, phrases complexes, dislocation à gauche. Or, ici, l'enfant produit une suite de sons proches de syllabes : ce n'est pas ce que cette catégorie décrit d'abord."
-            },
-            {
-              "id": "c",
-              "text": "L'explosion lexicale",
-              "explanation": "L'explosion lexicale est l'accélération rapide de l'acquisition des mots, surtout entre 18 et 36 mois, avec huit à dix mots assimilés par jour. Or, ici, l'enfant produit une suite de sons proches de syllabes : ce n'est pas ce que cette catégorie décrit d'abord."
-            },
-            {
-              "id": "d",
-              "text": "Le babil",
-              "explanation": "Le babil est une succession de sons proches de syllabes ; il apparaît vers 7 mois. Ici, l'enfant produit une suite de sons proches de syllabes."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "attenteId": "L6b",
-          "compatibleRevisions": [
-            "0424c2fd2254071e"
-          ]
-        },
-        {
           "id": "Q3",
           "prompt": "Quelle étape du développement du langage ce comportement illustre-t-il ?\nDepuis quelques semaines, un enfant de 2 ans apprend huit à dix mots nouveaux par jour.",
           "requiresContext": false,
@@ -11289,7 +11117,10 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "attenteId": "L6"
+          "attenteId": "L6",
+          "compatibleRevisions": [
+            "d409ae1bd07de4f9"
+          ]
         },
         {
           "id": "Q4",
@@ -11322,11 +11153,12 @@
           "sansChoix": true,
           "attenteId": "L7",
           "compatibleRevisions": [
-            "0424c2fd2254071e"
+            "0424c2fd2254071e",
+            "d409ae1bd07de4f9"
           ]
         }
       ],
-      "qcmRevision": "d409ae1bd07de4f9"
+      "qcmRevision": "419ce796f833a0f3"
     },
     {
       "id": "ORAL-P-F66",
@@ -11539,7 +11371,7 @@
               "explanation": "Pendant les deux premières années, un retard relatif dans la production ne prédit pas à lui seul l'intelligence ou la réussite scolaire ; les problèmes de compréhension, eux, doivent toujours être pris en compte et attirer l'attention."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "attenteId": "L6",
           "compatibleRevisions": [
@@ -11641,7 +11473,8 @@
           "notionId": "N109",
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11676,7 +11509,8 @@
           "notionId": "N126",
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11711,7 +11545,8 @@
           "notionId": "N127",
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11746,7 +11581,8 @@
           "notionId": "N153",
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11780,7 +11616,8 @@
           "sansChoix": true,
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11814,7 +11651,8 @@
           "sansChoix": true,
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11848,7 +11686,8 @@
           "sansChoix": true,
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11882,7 +11721,8 @@
           "sansChoix": true,
           "attenteId": "O6",
           "compatibleRevisions": [
-            "ac9e9e502513df5e"
+            "ac9e9e502513df5e",
+            "9199ee3692c77e50"
           ]
         },
         {
@@ -11893,23 +11733,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "La conversation est libre et ouverte aux imprévus ; la discussion examine une question par des arguments ; le dialogue est guidé par un but.",
-              "explanation": "La conversation est un échange moins formel, moins contraint et plus ouvert aux imprévus. La discussion examine une question par la confrontation d'idées et d'arguments. Le dialogue est une interaction guidée par un but ; le dialogue scolaire habituel est structuré par l'enseignant·e, qui pose les questions et valide les réponses."
+              "text": "La conversation est libre, la discussion argumente, le dialogue vise un but.",
+              "explanation": "La conversation est un échange moins formel, moins contraint et plus ouvert aux imprévus. La discussion examine une question en échangeant idées et arguments. Le dialogue est une interaction guidée par un but ; à l’école, il est souvent dirigé par l’enseignant·e."
             },
             {
               "id": "b",
-              "text": "La conversation est libre et ouverte aux imprévus ; la discussion oppose deux camps qui veulent convaincre ; le dialogue lie deux tours de parole.",
-              "explanation": "La conversation est juste. Opposer deux camps qui veulent convaincre, c'est le débat ; la discussion examine une question par des arguments, sans faire gagner un camp. Deux tours liés, comme une question et sa réponse, forment une paire adjacente ; le dialogue est une interaction entière, guidée par un but."
+              "text": "Leur nombre de participants : deux pour le dialogue, davantage pour les autres.",
+              "explanation": "Le nombre de personnes ne définit aucune des trois formes. Le dialogue se reconnaît à son but, la conversation à sa liberté, la discussion à l’examen d’une question."
             },
             {
               "id": "c",
-              "text": "La conversation suit des tours réglés par l'enseignant·e ; la discussion examine une question par des arguments ; le dialogue lie deux tours de parole.",
-              "explanation": "La discussion est juste. Des tours réglés par l'enseignant·e décrivent le dialogue scolaire, pas la conversation, qui est libre et ouverte aux imprévus. Deux tours liés forment une paire adjacente ; le dialogue est une interaction guidée par un but."
+              "text": "Leur préparation : l’une est spontanée, l’autre planifiée, la dernière récitée.",
+              "explanation": "Spontané, planifié et récité sont les trois types d’oraux des MER, qui disent comment la parole est préparée ; ils ne classent pas les formes d’échange."
             },
             {
               "id": "d",
-              "text": "La conversation suit des tours réglés par l'enseignant·e ; la discussion oppose deux camps qui veulent convaincre ; le dialogue est guidé par un but.",
-              "explanation": "Le dialogue est juste. Des tours réglés par l'enseignant·e décrivent le dialogue scolaire, pas la conversation, libre et ouverte aux imprévus. Opposer deux camps qui veulent convaincre, c'est le débat ; la discussion examine une question par des arguments."
+              "text": "La conversation lie deux tours, la discussion oppose deux camps, le dialogue est libre.",
+              "explanation": "Deux tours liés, où le premier guide le second, forment une paire adjacente. Opposer deux camps qui veulent convaincre est le débat. L’échange libre est la conversation ; le dialogue vise un but."
             }
           ],
           "level": "essentiel",
@@ -11918,7 +11758,7 @@
           "attenteId": "O6"
         }
       ],
-      "qcmRevision": "9199ee3692c77e50"
+      "qcmRevision": "f75f78264f0ce686"
     },
     {
       "id": "ORAL-P-F70",
@@ -12608,7 +12448,7 @@
               "explanation": "Verbaliser, reformuler, coopérer et écouter exigent un climat de respect, de confiance et de sécurité : c'est le premier ingrédient pour travailler l'oral, pour l'enseignant·e comme pour l'élève."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "attenteId": "O6"
         }
@@ -13260,7 +13100,7 @@
               "explanation": "Les phrases dans la langue de scolarisation sont la dernière étape. Ici, Ilir ne parle pas encore français."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N84",
           "attenteId": "L10.3",
@@ -13393,7 +13233,7 @@
               "explanation": "Un élève peut avoir des compétences académiques dans sa langue première, et c'est une ressource ; la question porte sur celles à développer dans la langue de scolarisation, qui sont l'enjeu du bilinguisme tardif."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N85",
           "attenteId": "L10"
@@ -13749,42 +13589,13 @@
           "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N88",
-          "attenteId": "A1"
-        },
-        {
-          "id": "Q2",
-          "prompt": "Selon Dolz et de Pietro, à quel moment de la scolarité l'organisation par disciplines apporte-t-elle à l'élève un nouveau regard sur ses manières de communiquer ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "L'entrée à l'école",
-              "explanation": "À l'entrée à l'école, l'élève passe des oraux familiers aux oraux de l'école ; l'organisation par disciplines n'est pas ce qui change alors."
-            },
-            {
-              "id": "b",
-              "text": "L'apprentissage de l'écrit au primaire",
-              "explanation": "Au moment de l'apprentissage de l'écrit, l'élève développe un nouveau rapport à l'oral, l'écrit pouvant être mis au service de l'oral ; ce n'est pas la division disciplinaire."
-            },
-            {
-              "id": "c",
-              "text": "La fin de l'école primaire",
-              "explanation": "À la fin de l'école primaire, ce sont les lectures et l'écriture de textes qui suscitent de nouvelles interactions entre l'oral et l'écrit."
-            },
-            {
-              "id": "d",
-              "text": "Le passage au secondaire",
-              "explanation": "Au passage au secondaire, la division disciplinaire apporte un nouveau regard et de nouvelles perspectives sur les manières de communiquer. Dolz et de Pietro (1997) décrivent quatre étapes de la scolarité qui changent le rapport à l'oral : l'entrée à l'école, l'apprentissage de l'écrit au primaire, la fin de l'école primaire et le passage au secondaire."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "N88",
-          "attenteId": "A1"
+          "attenteId": "A1",
+          "compatibleRevisions": [
+            "f0920cab79c1e80f"
+          ]
         }
       ],
-      "qcmRevision": "f0920cab79c1e80f"
+      "qcmRevision": "7faf2ee2603b52dd"
     },
     {
       "id": "ORAL-P-F89",
@@ -13841,7 +13652,7 @@
               "explanation": "Le cours avertit que lorsque l'oral est partout sans cible précise, il risque de n'être travaillé nulle part : un objectif clair est nécessaire."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N89",
           "attenteId": "O1",
@@ -14003,7 +13814,7 @@
               "explanation": "Ces formes sont acceptables en oral standard, mais le cours ajoute que leur appréciation dépend de la situation et du but : elles ne sont pas valables dans toute situation."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N90",
           "attenteId": "O2",
@@ -14392,23 +14203,23 @@
           "choices": [
             {
               "id": "a",
-              "text": "Des compétences plus diversifiées, mais plus familières et relâchées que celles qu'il montre d'ordinaire.",
-              "explanation": "Le jeu de rôles fait apparaitre des capacités que sa parole habituelle ne montre pas (rôles énonciatifs, jeu avec la norme grammaticale, vocabulaire plus riche) ; la parole n'y devient ni plus familière ni plus relâchée."
+              "text": "Une parole plus libre, plus familière et plus relâchée qu’en classe.",
+              "explanation": "Le bloc dit l’inverse : la parodie révèle des compétences plus diversifiées et plus normatives que la parole habituelle, pas une parole plus relâchée."
             },
             {
               "id": "b",
-              "text": "Des capacités que sa parole habituelle ne montre pas : assumer des rôles énonciatifs, jouer avec la norme grammaticale, employer un vocabulaire plus riche.",
-              "explanation": "Dans ses prises de parole habituelles, l'élève peut sembler pauvre (brèves, syntaxe réduite, parataxe). Le jeu de rôles fait apparaitre des capacités que cette parole ne montre pas : l'élève assume des rôles énonciatifs, joue avec la norme grammaticale et emploie un vocabulaire plus riche (Blanche-Benveniste, 1998)."
+              "text": "Des compétences plus variées et plus proches de la norme que d’habitude.",
+              "explanation": "La parodie révèle des compétences plus diversifiées et plus normatives que la parole habituelle, souvent pauvre : l’élève assume des rôles énonciatifs, joue avec la norme grammaticale et enrichit son vocabulaire (Blanche-Benveniste, 1998)."
             },
             {
               "id": "c",
-              "text": "Une seule compétence nouvelle : assumer un rôle, avec les mots d'ordinaire.",
-              "explanation": "La parodie fait apparaitre trois capacités que la parole habituelle ne montre pas : assumer des rôles énonciatifs, jouer avec la norme grammaticale et employer un vocabulaire plus riche. Elle ne se limite pas à un rôle joué avec les mots d'habitude."
+              "text": "Une seule nouveauté : tenir un rôle, avec les mots de tous les jours.",
+              "explanation": "Tenir un rôle n’est qu’une des trois capacités révélées : l’élève joue aussi avec la norme grammaticale et enrichit son vocabulaire."
             },
             {
               "id": "d",
-              "text": "Une imitation comique d'un personnage, qui amuse la classe sans rien révéler de ses compétences.",
-              "explanation": "Le bloc le dit : la parodie ne désigne pas seulement une imitation comique. C'est une situation jouée où l'on parle à la manière d'une personne, et elle fait apparaitre des capacités que la parole habituelle ne montre pas."
+              "text": "Une imitation comique, qui n’apprend rien de plus sur son langage.",
+              "explanation": "La parodie ne se réduit pas à une imitation comique : c’est une situation jouée où l’on parle à la manière d’une personne, et elle fait apparaitre des capacités que la parole habituelle ne montre pas."
             }
           ],
           "level": "essentiel",
@@ -14450,7 +14261,8 @@
           "compatibleRevisions": [
             "26bc65d1c8223b6b",
             "5552575eb0bb9aff",
-            "6fa438c1564a55d4"
+            "6fa438c1564a55d4",
+            "59151d084a652699"
           ]
         },
         {
@@ -14487,7 +14299,8 @@
           "compatibleRevisions": [
             "26bc65d1c8223b6b",
             "5552575eb0bb9aff",
-            "6fa438c1564a55d4"
+            "6fa438c1564a55d4",
+            "59151d084a652699"
           ]
         },
         {
@@ -14523,11 +14336,12 @@
           "attenteId": "A3.3",
           "compatibleRevisions": [
             "5552575eb0bb9aff",
-            "6fa438c1564a55d4"
+            "6fa438c1564a55d4",
+            "59151d084a652699"
           ]
         }
       ],
-      "qcmRevision": "59151d084a652699"
+      "qcmRevision": "6e3233c0e0114eac"
     },
     {
       "id": "ORAL-P-F95",
@@ -14584,7 +14398,7 @@
               "explanation": "Chez Chomsky, l'acquisition repose sur des dispositions innées et un dispositif inné ; la formule met la pensée au premier plan, pas ce dispositif."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N95",
           "attenteId": "L2"
@@ -14616,7 +14430,7 @@
               "explanation": "Chez Bruner, le langage est à la fois objet et moyen d'apprentissage dans la relation : l'enfant apprend le langage, et apprend par le langage, soutenu par l'étayage."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N95",
           "attenteId": "L2"
@@ -14648,7 +14462,7 @@
               "explanation": "L'accent de Bruner, tel que le cours le présente, porte sur la relation, l'étayage et les formats d'interaction ; la formule du langage constitutif de la pensée est rattachée à Vygotsky."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N95",
           "attenteId": "L2"
@@ -14883,7 +14697,7 @@
               "explanation": "La conversation est une forme d'échange moins contrainte, ouverte aux imprévus. Les cinq choix ne suppriment pas le but de l'échange : ils changent la façon de le mener pour que les élèves aient le temps de parler et de s'écouter."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N157",
           "attenteId": "T4",
@@ -15048,65 +14862,6 @@
         }
       ],
       "qcmRevision": "b731f39314757718"
-    },
-    {
-      "id": "ORAL-P-F99",
-      "familyId": "ORAL-P-F99",
-      "module": "BP1-18FRA",
-      "collection": "fra-qcm-oral",
-      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
-      "course": "C04",
-      "referenceId": "C04",
-      "courseGroupKey": "4",
-      "hasWrittenExercise": false,
-      "title": "Cours 4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Pour chaque moment du schéma narratif, repère sa place dans la transformation : avant, pendant ou après.",
-        "Schéma narratif ; schéma quinaire (Larivaille, d’après Propp ; Frossard et al., 2017) : Outil de l’enseignant qui découpe un récit en cinq étapes : situation initiale, complication, actions, résolution, situation finale, soit un avant, une transformation et un après. La transformation, agie ou subie, fait passer d’un équilibre initial à un nouvel équilibre final. Place de chaque moment dans la transformation : situation initiale, avant (état initial, équilibre) ; complication, pendant (provocation, déclencheur) ; actions, pendant (action) ; résolution, pendant (sanction, conséquence) ; situation finale, après (état final, équilibre)."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18FRA_S1_COURS_04.docx",
-          "location": "5 Faire comprendre et produire des récits : Les composantes d'un genre de texte oral (tableau, diapositive 36)"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Dans la terminologie de Larivaille, quel terme correspond à la complication du schéma narratif ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La provocation, c'est-à-dire le déclencheur",
-              "explanation": "Dans la terminologie de Larivaille, la provocation est le déclencheur : elle correspond à la complication, qui introduit ce qui déclenche le changement ou le problème. Larivaille (d'après Propp) nomme les cinq moments du schéma narratif : état initial, provocation, action, sanction, état final."
-            },
-            {
-              "id": "b",
-              "text": "L'action",
-              "explanation": "L'action correspond au moment des actions, qui développent ce que les personnages font ou subissent, après le déclencheur."
-            },
-            {
-              "id": "c",
-              "text": "La sanction, c'est-à-dire la conséquence",
-              "explanation": "La sanction correspond à la résolution, qui dénoue le problème et montre la conséquence des actions."
-            },
-            {
-              "id": "d",
-              "text": "L'équilibre initial",
-              "explanation": "L'équilibre initial est l'état de départ de la situation initiale, avant tout changement."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "N99",
-          "attenteId": "A5"
-        }
-      ],
-      "qcmRevision": "86ef97468d4279ec"
     },
     {
       "id": "ORAL-P-F100",
@@ -15526,38 +15281,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Qu'est-ce que la théâtralisation ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La mise en voix d'un texte écrit appris par cœur, dont la langue suit les normes de l'écrit, devant un public.",
-              "explanation": "C'est l'oral récité. La théâtralisation ajoute des personnages, des actions et des gestes ; elle ne se réduit pas à dire un texte mémorisé."
-            },
-            {
-              "id": "b",
-              "text": "Un scénario écrit pour aider les élèves à développer leurs capacités orales de narrer ou de relater.",
-              "explanation": "C'est le script langagier, un outil qui prépare la scène. La théâtralisation désigne la mise en jeu elle-même."
-            },
-            {
-              "id": "c",
-              "text": "La mise en jeu d'un texte ou d'une situation par des personnages, des voix, des gestes et des actions.",
-              "explanation": "La théâtralisation, c'est rendre théâtral ; en particulier, adapter aux caractéristiques du théâtre (hors cours : TLFi, « théâtraliser »). Un texte ou une situation est alors mis en jeu par des personnages, des voix, des gestes et des actions. Après la lecture et la compréhension d'un album, le cours la propose en répartissant des tâches différentes entre les élèves."
-            },
-            {
-              "id": "d",
-              "text": "La place que prend celui qui parle quand il s'exprime comme un personnage, dans la situation jouée en classe.",
-              "explanation": "C'est le rôle énonciatif : la place de celui qui parle comme un personnage. La théâtralisation est plus large : elle met en jeu tout un texte ou une situation."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "N130",
-          "attenteId": "T5"
-        },
-        {
           "id": "Q3",
           "prompt": "Pourquoi utiliser des marionnettes avec des élèves allophones ou timides ?",
           "requiresContext": false,
@@ -15591,46 +15314,12 @@
           "compatibleRevisions": [
             "514d2b049fb99b97",
             "48aa8cd38f420129",
-            "bb6a1983e5a89a26"
-          ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "Pourquoi répartir des tâches différentes (jouer un personnage, assurer la narration, préparer les décors) quand une classe joue un album ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Pour faire parler les élèves timides à travers une marionnette, sans qu'ils aient à s'exposer.",
-              "explanation": "Les marionnettes sécurisent l'engagement des élèves allophones ou timides, mais ce n'est qu'une des tâches possibles. Répartir les tâches (jouer, narrer, préparer les décors) vise à faire participer chaque élève à partir de ce qu'il sait déjà faire."
-            },
-            {
-              "id": "b",
-              "text": "Pour permettre à chaque élève de participer à partir de ce qu'il sait déjà faire.",
-              "explanation": "C'est la différenciation par les tâches : jouer un personnage demande de mémoriser, assurer la narration peut demander de lire, préparer les décors sollicite une autre contribution. Chacun participe sans faire la même chose."
-            },
-            {
-              "id": "c",
-              "text": "Pour travailler l'oral comme objet d'enseignement chez tous les élèves de la même manière.",
-              "explanation": "Répartir des tâches différentes fait au contraire varier ce que chacun fait : on ne vise pas le même travail de l'oral pour tous, mais une contribution adaptée à ce que chaque élève sait déjà faire."
-            },
-            {
-              "id": "d",
-              "text": "Pour faire passer les élèves de l'écoute de l'adulte à celle de leurs camarades.",
-              "explanation": "Passer de l'écoute de l'adulte à l'écoute des camarades relève des niveaux d'écoute de la communication en classe (écoute en écho, écoute marquée). Répartir des tâches quand la classe joue un album vise à faire participer chacun à partir de ce qu'il sait déjà faire."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N154",
-          "attenteId": "T5",
-          "compatibleRevisions": [
-            "bb6a1983e5a89a26"
+            "bb6a1983e5a89a26",
+            "82e3bcfae9103ce7"
           ]
         }
       ],
-      "qcmRevision": "82e3bcfae9103ce7"
+      "qcmRevision": "b0843cb3ce894e55"
     },
     {
       "id": "ORAL-P-F104",
@@ -15782,12 +15471,13 @@
               "explanation": "Le genre textuel est une forme de texte reconnue socialement et culturellement, caractérisée par des contenus, une structure et des configurations d'unités langagières. Le conte ou l'anecdote en sont des exemples."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N135",
-          "attenteId": "T2",
+          "attenteId": "A6",
           "compatibleRevisions": [
-            "16a152290a711698"
+            "16a152290a711698",
+            "b3d2f7ed21a15259"
           ]
         },
         {
@@ -15798,32 +15488,32 @@
           "choices": [
             {
               "id": "a",
-              "text": "Le genre social se pratique dans la vie sociale, comme le débat politique ; le genre littéraire, des œuvres qui partagent contenus et structure.",
-              "explanation": "Le genre social se pratique dans la vie sociale, comme le débat politique qui cherche à convaincre les électeurs ; le genre littéraire relève des œuvres littéraires, comme la comédie classique de Molière. Tous deux désignent les spécificités du genre textuel avant sa transposition en objet d'enseignement."
+              "text": "Le social règle les rapports dans le monde réel ; le littéraire est une création artistique.",
+              "explanation": "Genre social : des textes qui règlent les rapports entre les personnes dans une société, ancrés dans le monde réel (l’anecdote, par exemple). Genre littéraire : le fruit d’une création artistique, qui vise à stimuler l’imaginaire, exprimer une sensibilité ou susciter des émotions (le conte de randonnée). Tous deux précèdent la transposition didactique."
             },
             {
               "id": "b",
-              "text": "Le genre social a déjà été transformé pour l'école ; le genre littéraire garde la forme des œuvres d'origine.",
-              "explanation": "Un genre transformé pour l'école est un genre didactisé. Le genre social et le genre littéraire sont tous deux des références, avant cette transformation."
+              "text": "Le social est déjà transformé pour l’école ; le littéraire garde la forme des œuvres.",
+              "explanation": "Un genre transformé pour l’école est un genre didactisé. Le genre social et le genre littéraire se situent tous deux avant cette transformation."
             },
             {
               "id": "c",
-              "text": "Le genre social se pratique à l'oral, dans les échanges ; le genre littéraire se pratique à l'écrit, dans les livres.",
-              "explanation": "Le critère n'est pas le canal : la définition commune ne parle ni d'oral ni d'écrit. Ce qui les distingue, c'est la pratique sociale d'un côté, les œuvres littéraires de l'autre."
+              "text": "Le social se pratique à l’oral, dans les échanges ; le littéraire, à l’écrit, dans les livres.",
+              "explanation": "Le critère n’est pas l’oral ou l’écrit : c’est l’ancrage dans les rapports sociaux et le monde réel d’un côté, la création artistique de l’autre."
             },
             {
               "id": "d",
-              "text": "Le genre social sert de référence avant la transposition ; le genre littéraire est déjà un objet d'enseignement.",
-              "explanation": "Les deux servent de référence avant la transposition didactique ; aucun n'est déjà un objet d'enseignement, ce qui serait un genre didactisé."
+              "text": "Le social sert de référence avant l’école ; le littéraire est déjà un objet d’enseignement.",
+              "explanation": "Les deux se situent avant la transposition du genre en objet d’enseignement ; après elle, on parle de genre didactisé."
             }
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N136",
-          "attenteId": "T2"
+          "attenteId": "A6"
         }
       ],
-      "qcmRevision": "b3d2f7ed21a15259"
+      "qcmRevision": "96c3b9a80846e80c"
     },
     {
       "id": "ORAL-P-F106",
@@ -16309,7 +15999,7 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Dans une classe de langue seconde, une enseignante dit à Lina : « Cet objet s'appelle une louche. » Plus tard, en racontant la recette, Lina dit : « Je prends la louche pour servir la soupe. » Dans le triangle didactique, sur quelle relation ce réemploi du mot « louche » renseigne-t-il ?",
+          "prompt": "En classe de langue seconde, l’enseignante a appris à Lina le mot « louche ». Plus tard, Lina dit : « Je prends la louche pour servir la soupe. »\nSur quelle relation du triangle didactique ce réemploi renseigne-t-il ?",
           "requiresContext": false,
           "correctId": "c",
           "choices": [
@@ -16340,7 +16030,7 @@
           "attenteId": "T2"
         }
       ],
-      "qcmRevision": "d57493eed3607509"
+      "qcmRevision": "1b11f91508c431dd"
     },
     {
       "id": "ORAL-P-F113",
@@ -16578,28 +16268,28 @@
       "steps": [
         {
           "id": "Q1",
-          "prompt": "Dans la progression de Boisseau, qu'est-ce qu'une phrase complexe, et quelle construction apparait en premier ?",
+          "prompt": "Dans la progression de Boisseau, qu’est-ce qu’une phrase complexe ?",
           "requiresContext": false,
           "correctId": "a",
           "choices": [
             {
               "id": "a",
-              "text": "Une phrase construite avec parce que, qui, pour + infinitif, quand… ; « parce que » apparait d'abord, dès 2–3 ans.",
-              "explanation": "Dans la progression de Boisseau, une phrase complexe se construit avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme ou une relative en que ou en où : une autre construction verbale s'ajoute au verbe principal. Le futur avec aller (« je vais faire ») n'en est pas une : aller y sert à former un temps. « Parce que » vient d'abord, dès 2–3 ans ; que, qui et pour + infinitif dès 4–5 ans ; pour que, quand, si et les relatives en que et en où dès 5–6 ans."
+              "text": "Une phrase construite avec qui, quand, pour + infinitif, parce que…",
+              "explanation": "Dans la progression de Boisseau, une phrase complexe se construit avec parce que, un que complétif, une infinitive, pour + infinitif, un qui relatif, pour que, en + participe présent, quand, si, comme ou une relative en que ou en où : une autre construction verbale s’ajoute au verbe principal. Le futur avec aller (« je vais faire ») n’en est pas une : aller y sert à former un temps."
             },
             {
               "id": "b",
-              "text": "Une phrase allongée, avec plus de mots et d'adjectifs ; l'allongement commence dès 18 mois, avec deux mots liés.",
-              "explanation": "L'allongement des phrases accompagne l'explosion syntaxique, mais une phrase longue n'est pas complexe pour autant. La complexité tient à la construction (parce que, qui, pour + infinitif…) ; deux mots liés vers 18 mois ne forment pas une phrase complexe."
+              "text": "Une phrase allongée, avec davantage de mots et d’adjectifs.",
+              "explanation": "L’allongement des phrases accompagne l’explosion syntaxique, mais une phrase longue n’est pas complexe pour autant. La complexité tient à la construction (parce que, qui, pour + infinitif…)."
             },
             {
               "id": "c",
-              "text": "Une dislocation, qui reprend le sujet par un pronom (« Le garçon, il grimpe ») ; elle apparait vers 2 ans et demi.",
-              "explanation": "La dislocation à gauche est un autre trait de l'explosion syntaxique, vers 2 ans et demi : elle reprend un groupe nominal par un pronom. Elle ne relie pas deux idées par une construction comme parce que ou qui."
+              "text": "Une phrase où un pronom reprend le sujet (« Le garçon, il grimpe »).",
+              "explanation": "C’est la dislocation à gauche, un autre trait de l’explosion syntaxique : elle reprend un groupe nominal par un pronom. Elle ne relie pas deux idées par une construction comme parce que ou qui."
             },
             {
               "id": "d",
-              "text": "Une phrase au passé, organisée autour d'un temps de référence ; le passé composé apparait dès 3–4 ans.",
+              "text": "Une phrase au passé, organisée autour d’un temps de référence.",
               "explanation": "Les temps et leur organisation autour d'un temps de référence relèvent de l'axe des temps (systèmes à trois temps). Les complexités sont un autre axe de la progression de Boisseau."
             }
           ],
@@ -16607,9 +16297,372 @@
           "sansChoix": true,
           "notionId": "N171",
           "attenteId": "L7"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans la progression de Boisseau, quelle construction complexe apparait en premier ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Parce que »",
+              "explanation": "« Parce que » apparait dès 2–3 ans ; que complétif, l’infinitive, pour + infinitif et qui relatif dès 4–5 ans ; pour que, en + participe présent, quand, si, comme et les relatives en que et en où dès 5–6 ans."
+            },
+            {
+              "id": "b",
+              "text": "« Qui » (pronom relatif)",
+              "explanation": "Le qui relatif vient dès 4–5 ans, après « parce que »."
+            },
+            {
+              "id": "c",
+              "text": "« Quand »",
+              "explanation": "« Quand » fait partie des constructions de 5–6 ans."
+            },
+            {
+              "id": "d",
+              "text": "« Pour que »",
+              "explanation": "« Pour que » vient dès 5–6 ans ; ne pas le confondre avec pour + infinitif, dès 4–5 ans."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N171",
+          "attenteId": "L7"
         }
       ],
-      "qcmRevision": "eb4614e00b3c5948"
+      "qcmRevision": "819899be74885a9e"
+    },
+    {
+      "id": "ORAL-P-F116",
+      "familyId": "ORAL-P-F116",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-oral",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Situe chaque notion : parle-t-elle de l’origine des contenus enseignés, ou de la façon dont l’élève est aidé à les apprendre ?",
+        "Pratique sociale de référence : Les liens entre les buts et les contenus de l’enseignement avec les situations et les tâches de pratiques existantes en dehors de l’école (Martinand, 1989). Médiation didactique externe : les aides proposées par l’enseignant·e pour soutenir l’apprentissage du savoir par l’élève ; médiation didactique intériorisée : ressources (aides) progressivement appropriées par l’élève. Transposition didactique : Passage du savoir savant et des pratiques sociales de référence aux contenus à enseigner, puis aux contenus d’enseignement, puis aux contenus appris."
+      ],
+      "sources": [
+        {
+          "file": "2026-12-17_BP1-18FRA_FORUM_Pratique_sociale_reference.md",
+          "location": "Réponses de R. Gagnon (pratique sociale de référence) et de C. Taisson (médiation didactique), 17.12.2026"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
+          "location": "A1. Éléments généraux de didactique : Transposition didactique, Médiation didactique"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que désigne la pratique sociale de référence ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le savoir des chercheurs, qui sert de référence aux contenus à enseigner.",
+              "explanation": "C’est le savoir savant, l’autre point de départ de la transposition didactique : il vient de la recherche, pas d’une pratique de la société."
+            },
+            {
+              "id": "b",
+              "text": "Le lien entre les buts et contenus enseignés et des pratiques hors de l’école.",
+              "explanation": "La pratique sociale de référence désigne les liens entre les buts et les contenus de l’enseignement et les situations et tâches de pratiques qui existent en dehors de l’école (Martinand, 1989, cité par R. Gagnon, forum du 17.12). Exemple : les genres tels qu’ils sont pratiqués dans la société. Le débat politique cherche à récolter des votes ; le débat scolaire vise l’écoute, la prise en compte de l’avis de l’autre, la reformulation."
+            },
+            {
+              "id": "c",
+              "text": "Les contenus que les élèves ont réellement appris, au terme de l’enseignement.",
+              "explanation": "Ce sont les contenus appris, dernier niveau de la transposition didactique, à l’opposé de son point de départ."
+            },
+            {
+              "id": "d",
+              "text": "Une pratique de classe répétée sous la même forme, avec un contenu de savoir.",
+              "explanation": "C’est l’activité ritualisée : elle se passe à l’école, pas en dehors."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N181",
+          "attenteId": "T2"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Qu’est-ce que la médiation didactique ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le passage d’un savoir de référence à un savoir enseigné, puis appris.",
+              "explanation": "C’est la transposition didactique : elle concerne le savoir qui se transforme, pas l’aide apportée à l’élève."
+            },
+            {
+              "id": "b",
+              "text": "La répartition de tâches différentes selon ce que chaque élève sait faire.",
+              "explanation": "C’est une façon de différencier les tâches. La médiation didactique désigne l’aide qui permet à un élève de s’approprier un savoir."
+            },
+            {
+              "id": "c",
+              "text": "La relation entre l’enseignant·e et l’élève, quelle que soit la matière.",
+              "explanation": "C’est l’objet de la pédagogie. La médiation didactique porte sur l’appropriation d’un savoir."
+            },
+            {
+              "id": "d",
+              "text": "Les aides et les outils de l’enseignant·e, que l’élève intériorise peu à peu.",
+              "explanation": "La médiation didactique réunit les interventions et les outils de l’enseignant·e (questions, supports, consignes, reformulations) qui permettent à l’élève de s’approprier un savoir. D’abord externe, l’aide est peu à peu intériorisée : l’élève passe de l’hétérorégulation à l’autorégulation, dans la zone proximale de développement. Exemple à l’oral : l’étayage."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N182",
+          "attenteId": "T2"
+        }
+      ],
+      "qcmRevision": "413b9d7bbb6af0e7"
+    },
+    {
+      "id": "ORAL-P-F117",
+      "familyId": "ORAL-P-F117",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-oral",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
+      "course": "S02",
+      "referenceId": "S02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce qu’on observe dans la parole de l’élève elle-même, pour repérer ce qu’il maitrise et ce qu’il est en train d’apprendre.",
+        "Quatre plans d’analyse : articulation (sons absents ou confondus), lexique (étendue et choix des mots), syntaxe (pronoms, temps, complexités, prépositions), construction du récit (cohérence, cohésion). Ne pas confondre avec les moyens de communication (verbal, paraverbal, non-verbal, co-verbal), les composantes d’un genre oral, ni les principes pour aider les élèves à parler."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
+          "location": "E1. Analyser une production d’élève : articulation, lexique, syntaxe, construction du récit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pour analyser la production orale d’un élève, sur quels plans l’observe-t-on ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’articulation, le lexique, la syntaxe et la construction du récit.",
+              "explanation": "Ce sont les quatre plans de l’analyse : les sons, les mots, les phrases (avec la méthode de Boisseau) et le récit (type, cohérence, cohésion). On relève ce que l’élève maitrise et ce qu’il apprend, puis on propose la suite."
+            },
+            {
+              "id": "b",
+              "text": "Le verbal, le paraverbal, le non-verbal et le co-verbal.",
+              "explanation": "Ce sont les moyens de communication : ils décrivent l’oralité, pas la grille d’analyse d’une production."
+            },
+            {
+              "id": "c",
+              "text": "Les contenus, la structuration, les unités linguistiques et l’oralité.",
+              "explanation": "Ce sont des composantes d’un genre de texte oral : elles décrivent le genre, pas les quatre plans d’analyse de la langue de l’élève."
+            },
+            {
+              "id": "d",
+              "text": "La prise de parole, les activités, l’étayage et l’évaluation.",
+              "explanation": "Ce sont les principes pour aider les élèves à parler : des leviers d’action, pas des plans d’observation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N183",
+          "attenteId": "P1"
+        }
+      ],
+      "qcmRevision": "3279b9085f95cdff"
+    },
+    {
+      "id": "ORAL-P-F118",
+      "familyId": "ORAL-P-F118",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-oral",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
+      "course": "S01",
+      "referenceId": "S01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "La grille de l’étayage suit les interventions de l’adulte ; demande-toi ce qu’un groupe oblige à observer en plus.",
+        "Analyser une interaction : on applique la grille de l’étayage (nommer chaque intervention de l’adulte, dire ce qu’elle travaille, regarder ce que l’élève en fait), puis on ajoute ce que la situation demande. L’écoute entre élèves a trois niveaux : écoute en écho, écoute marquée, travail collaboratif."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
+          "location": "E4. Analyser une interaction élèves-enseignant·e"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pour analyser une interaction avec toute la classe, qu’ajoute-t-on à la grille de l’étayage ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce que l’image apporte et le passage vers le langage d’évocation.",
+              "explanation": "C’est ce qu’on ajoute pour un récit à partir d’un album, pas pour le collectif en général."
+            },
+            {
+              "id": "b",
+              "text": "Le genre, le type d’oral, la disposition de la classe et les outils.",
+              "explanation": "Ce sont des étapes de la démarche d’analyse d’une production, pas ce qu’on observe dans les échanges du groupe."
+            },
+            {
+              "id": "c",
+              "text": "Qui parle, si les élèves s’écoutent, le temps laissé et les questions ouvertes.",
+              "explanation": "Dans un collectif, on regarde en plus qui parle, si les élèves s’écoutent (écho, marquée, travail collaboratif) et si l’enseignant·e laisse le temps et pose des questions ouvertes. Ces ajouts pour un collectif sont une proposition du bloc de révision (E4), pas une grille donnée au cours."
+            },
+            {
+              "id": "d",
+              "text": "Les sons, les mots, les phrases et le récit travaillés par l’adulte.",
+              "explanation": "Ces quatre plans font déjà partie de la grille de l’étayage : ce n’est pas un ajout."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N184",
+          "attenteId": "P4"
+        }
+      ],
+      "qcmRevision": "8a1733167f6e8580"
+    },
+    {
+      "id": "ORAL-P-F119",
+      "familyId": "ORAL-P-F119",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-oral",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à ce que l’entourage fait avec l’enfant dans la vie quotidienne pour qu’il ait envie et occasion de parler.",
+        "Ce qui favorise le langage (Abdelilah-Bauer, 2015) : un adulte qui s’adresse directement à l’enfant ; une langue adaptée et des rituels prévisibles ; des reprises qui répondent au message plutôt que de relever l’erreur ; l’envie de communiquer de l’enfant ; la lecture partagée de livres d’images."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
+          "location": "B3. Le rôle de l’adulte : l’étayage (ce qui favorise le langage)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Abdelilah-Bauer, qu’est-ce qui favorise le développement du langage de l’enfant ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des exercices répétés, où chaque bonne réponse de l’enfant est récompensée.",
+              "explanation": "C’est le conditionnement de l’approche behavioriste, pas ce que la lecture met en avant : une interaction adressée à l’enfant."
+            },
+            {
+              "id": "b",
+              "text": "Des corrections qui relèvent chaque erreur, pour que l’enfant répète la forme juste.",
+              "explanation": "Les reprises qui favorisent le langage répondent au message plutôt que de relever l’erreur."
+            },
+            {
+              "id": "c",
+              "text": "Des capacités innées, qui se développent d’elles-mêmes à mesure qu’il grandit.",
+              "explanation": "C’est l’idée de l’approche innéiste ; la question porte sur ce que l’entourage apporte."
+            },
+            {
+              "id": "d",
+              "text": "Un adulte qui lui parle, des rituels et des reprises qui répondent au message.",
+              "explanation": "Un adulte qui s’adresse directement à l’enfant, une langue adaptée et des rituels prévisibles, des reprises qui répondent au message, l’envie de communiquer et la lecture partagée de livres d’images."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N185",
+          "attenteId": "L3.1"
+        }
+      ],
+      "qcmRevision": "e411ce5001f27caa"
+    },
+    {
+      "id": "ORAL-P-F120",
+      "familyId": "ORAL-P-F120",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-oral",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ORAL_PILIERS",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si l’oral a ses propres objectifs dans le plan d’études, ou s’il n’existe que pour autre chose.",
+        "L’oral est un domaine du français à part entière, au même niveau que l’écrit. L’apprentissage de l’écrit donne à l’élève un nouveau rapport à l’oral, et l’oral prépare aussi l’écrit (dictée à l’adulte, conscience phonologique). L’oral est à la fois un outil pour apprendre et un objet d’enseignement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Oral.docx",
+          "location": "C3. L’oral, domaine du français, et son rôle pour la lecture et l’écriture"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelle place l’oral a-t-il dans la discipline français ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est une étape qui prépare l’élève à la lecture et à l’écriture.",
+              "explanation": "L’oral prépare bien l’écrit, mais il ne s’y réduit pas : il a ses propres objectifs (L1 13-14)."
+            },
+            {
+              "id": "b",
+              "text": "C’est un domaine à part entière, au même niveau que l’écrit.",
+              "explanation": "L’oral ne sert pas seulement à préparer l’écrit : c’est un domaine du français à part entière, considéré au même niveau que l’écrit, avec ses objectifs (L1 13-14)."
+            },
+            {
+              "id": "c",
+              "text": "C’est un outil qui sert à enseigner les autres parties du français.",
+              "explanation": "L’oral est un outil pour apprendre et aussi un objet d’enseignement, avec des objectifs clairs."
+            },
+            {
+              "id": "d",
+              "text": "C’est un acquis de la maison que l’école fait pratiquer.",
+              "explanation": "Les élèves parlent avant l’école, mais l’oral s’enseigne : l’enseigner réduit les inégalités entre la langue de la maison et celle de l’école."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N186",
+          "attenteId": "O3"
+        }
+      ],
+      "qcmRevision": "a9560b82c2a16a91"
     },
     {
       "id": "ORAL-L-F01",
@@ -17785,7 +17838,8 @@
           ],
           "level": "essentiel",
           "sansChoix": true,
-          "notionId": "L19"
+          "notionId": "L19",
+          "attenteId": "O3"
         }
       ],
       "qcmRevision": "d7a5930cb5101915"
@@ -17904,7 +17958,15 @@
     },
     {
       "exerciseId": "ORAL-P-F50",
-      "stepId": "Q7"
+      "stepId": "Q9"
+    },
+    {
+      "exerciseId": "ORAL-P-F116",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F116",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F82",
@@ -17919,8 +17981,12 @@
       "stepId": "Q5"
     },
     {
-      "exerciseId": "ORAL-P-F16",
+      "exerciseId": "ORAL-P-F52",
       "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F18",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "ORAL-P-F45",
@@ -17951,6 +18017,10 @@
       "stepId": "Q5"
     },
     {
+      "exerciseId": "ORAL-P-F119",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "ORAL-P-F58",
       "stepId": "Q2"
     },
@@ -17959,8 +18029,8 @@
       "stepId": "Q5"
     },
     {
-      "exerciseId": "ORAL-P-F62",
-      "stepId": "Q4"
+      "exerciseId": "ORAL-P-F117",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-P-F62",
@@ -17972,15 +18042,7 @@
     },
     {
       "exerciseId": "ORAL-P-F62",
-      "stepId": "Q6"
-    },
-    {
-      "exerciseId": "ORAL-P-F62",
       "stepId": "Q8"
-    },
-    {
-      "exerciseId": "ORAL-P-F96",
-      "stepId": "Q6"
     },
     {
       "exerciseId": "ORAL-P-F70",
@@ -18007,10 +18069,6 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "ORAL-P-F64",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "ORAL-P-F74",
       "stepId": "Q1"
     },
@@ -18025,10 +18083,6 @@
     {
       "exerciseId": "ORAL-P-F67",
       "stepId": "Q5"
-    },
-    {
-      "exerciseId": "ORAL-P-F67",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F55",
@@ -18063,16 +18117,8 @@
       "stepId": "Q7"
     },
     {
-      "exerciseId": "ORAL-P-F85",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "ORAL-P-F84",
       "stepId": "Q6"
-    },
-    {
-      "exerciseId": "ORAL-P-F84",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F63",
@@ -18087,7 +18133,7 @@
       "stepId": "Q6"
     },
     {
-      "exerciseId": "ORAL-P-F89",
+      "exerciseId": "ORAL-P-F120",
       "stepId": "Q1"
     },
     {
@@ -18101,10 +18147,6 @@
     {
       "exerciseId": "ORAL-P-F90",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F90",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "ORAL-P-F54",
@@ -18139,10 +18181,6 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "ORAL-P-F78",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "ORAL-P-F30",
       "stepId": "Q5"
     },
@@ -18167,12 +18205,12 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F56",
-      "stepId": "Q6"
-    },
-    {
       "exerciseId": "ORAL-P-F97",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F33",
+      "stepId": "Q5"
     },
     {
       "exerciseId": "ORAL-P-F111",
@@ -18185,10 +18223,6 @@
     {
       "exerciseId": "FRA-ORAL-F03-V1",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F101",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F101",
@@ -18215,10 +18249,6 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "ORAL-P-F61",
-      "stepId": "Q5"
-    },
-    {
       "exerciseId": "ORAL-P-F91",
       "stepId": "Q1"
     },
@@ -18233,6 +18263,10 @@
     {
       "exerciseId": "ORAL-P-F28",
       "stepId": "Q5"
+    },
+    {
+      "exerciseId": "ORAL-P-F105",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-L-F05",
@@ -18255,6 +18289,22 @@
       "stepId": "Q3"
     },
     {
+      "exerciseId": "FRA-ORAL-F08-V2",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F62",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F118",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F62",
+      "stepId": "Q6"
+    },
+    {
       "exerciseId": "ORAL-P-F62",
       "stepId": "Q1"
     },
@@ -18291,26 +18341,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F02",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F02",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F03",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F03",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F05",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "ORAL-P-F06",
       "stepId": "Q1"
     },
@@ -18327,18 +18357,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F07",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F08",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F52",
-      "stepId": "Q4"
-    },
-    {
       "exerciseId": "ORAL-P-F16",
       "stepId": "Q1"
     },
@@ -18348,14 +18366,6 @@
     },
     {
       "exerciseId": "ORAL-P-F16",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F17",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F18",
       "stepId": "Q3"
     },
     {
@@ -18391,18 +18401,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F95",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F95",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F95",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "ORAL-P-F58",
       "stepId": "Q1"
     },
@@ -18425,6 +18423,10 @@
     {
       "exerciseId": "ORAL-P-F50",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F50",
+      "stepId": "Q8"
     },
     {
       "exerciseId": "ORAL-P-F50",
@@ -18467,8 +18469,16 @@
       "stepId": "Q2"
     },
     {
+      "exerciseId": "ORAL-P-F96",
+      "stepId": "Q6"
+    },
+    {
       "exerciseId": "ORAL-P-F70",
       "stepId": "Q5"
+    },
+    {
+      "exerciseId": "ORAL-P-F64",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-P-F74",
@@ -18477,6 +18487,14 @@
     {
       "exerciseId": "ORAL-P-F74",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F67",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F115",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F55",
@@ -18489,6 +18507,14 @@
     {
       "exerciseId": "ORAL-P-F114",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F85",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F84",
+      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F11",
@@ -18513,14 +18539,6 @@
     {
       "exerciseId": "ORAL-P-F11",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F12",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F13",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F83",
@@ -18599,22 +18617,6 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "ORAL-P-F25",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F25",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F25",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F25",
-      "stepId": "Q4"
-    },
-    {
       "exerciseId": "ORAL-P-F108",
       "stepId": "Q1"
     },
@@ -18687,28 +18689,12 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F43",
+      "exerciseId": "ORAL-P-F89",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "ORAL-P-F43",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F43",
+      "exerciseId": "ORAL-P-F90",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F43",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F44",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F44",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F21",
@@ -18731,26 +18717,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F22",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F22",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F22",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F22",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F23",
-      "stepId": "Q2"
-    },
-    {
       "exerciseId": "ORAL-P-F26",
       "stepId": "Q5"
     },
@@ -18765,18 +18731,6 @@
     {
       "exerciseId": "ORAL-P-F26",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F27",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F27",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F27",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F89",
@@ -18839,14 +18793,6 @@
       "stepId": "Q7"
     },
     {
-      "exerciseId": "ORAL-P-F56",
-      "stepId": "Q8"
-    },
-    {
-      "exerciseId": "ORAL-P-F56",
-      "stepId": "Q9"
-    },
-    {
       "exerciseId": "ORAL-P-F30",
       "stepId": "Q1"
     },
@@ -18861,22 +18807,6 @@
     {
       "exerciseId": "ORAL-P-F30",
       "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F31",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F31",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F32",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F33",
-      "stepId": "Q5"
     },
     {
       "exerciseId": "ORAL-P-F33",
@@ -18895,6 +18825,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "ORAL-P-F61",
+      "stepId": "Q5"
+    },
+    {
       "exerciseId": "ORAL-P-F28",
       "stepId": "Q4"
     },
@@ -18909,18 +18843,6 @@
     {
       "exerciseId": "ORAL-P-F28",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F29",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F29",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F105",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-P-F105",
@@ -18995,30 +18917,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "ORAL-P-F40",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F40",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F40",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "ORAL-P-F41",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F41",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F41",
-      "stepId": "Q4"
-    },
-    {
       "exerciseId": "ORAL-P-F104",
       "stepId": "Q1"
     },
@@ -19040,10 +18938,6 @@
     },
     {
       "exerciseId": "FRA-ORAL-F07-V2",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "FRA-ORAL-F08-V2",
       "stepId": "Q1"
     },
     {
@@ -19187,15 +19081,95 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "ORAL-P-F02",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F02",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F03",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F03",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F05",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F07",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F08",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F95",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F95",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F95",
+      "stepId": "Q3"
+    },
+    {
       "exerciseId": "ORAL-P-F19",
       "stepId": "Q3"
     },
     {
-      "exerciseId": "ORAL-P-F59",
+      "exerciseId": "ORAL-P-F12",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F13",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F25",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "ORAL-P-F59",
+      "exerciseId": "ORAL-P-F25",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F25",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F25",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F43",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F43",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F43",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F43",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F44",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F44",
       "stepId": "Q2"
     },
     {
@@ -19215,10 +19189,6 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "ORAL-P-F65",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "ORAL-P-F63",
       "stepId": "Q5"
     },
@@ -19227,16 +19197,76 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "ORAL-P-F78",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "FRA-ORAL-F26-V1",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F56",
+      "stepId": "Q6"
+    },
+    {
+      "exerciseId": "ORAL-P-F22",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F22",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F22",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F22",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F23",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F27",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F27",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F27",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F56",
+      "stepId": "Q8"
+    },
+    {
+      "exerciseId": "ORAL-P-F56",
+      "stepId": "Q9"
+    },
+    {
+      "exerciseId": "ORAL-P-F31",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F31",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F32",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "ORAL-P-F23",
       "stepId": "Q3"
     },
     {
       "exerciseId": "ORAL-P-F88",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F88",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F89",
@@ -19267,16 +19297,44 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "ORAL-P-F29",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F29",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F40",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F40",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "ORAL-P-F40",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F41",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F41",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F41",
+      "stepId": "Q4"
+    },
+    {
       "exerciseId": "ORAL-P-F60",
       "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F92",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F99",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-P-F93",
@@ -19291,20 +19349,12 @@
       "stepId": "Q5"
     },
     {
-      "exerciseId": "ORAL-P-F101",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "FRA-ORAL-F09-V2",
       "stepId": "Q1"
     },
     {
       "exerciseId": "FRA-ORAL-F13-V1",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "FRA-ORAL-F26-V1",
-      "stepId": "Q1"
     }
   ],
   "attentes": [
@@ -19682,7 +19732,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
-    "version": "v20"
+    "version": "v21"
   },
-  "bankRevision": "3a66023a49df"
+  "bankRevision": "50f4b1ff46c6"
 }

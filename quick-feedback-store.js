@@ -130,6 +130,7 @@
       if (!i || validAck(i.ack, id)) return { kind: 'received' };
       const t = state.threads[i.key];
       if (!t || t.threadId !== i.payload.vote.threadId || t.version !== i.payload.vote.version) return { kind: 'superseded' };
+      if (i.lastError === 'http_400' && i.retryAt > now) return { kind: 'refused' };
       if (i.retryAt > now) return { kind: 'wait', retryAt: i.retryAt };
       if (i.lease && i.lease.until > now) return { kind: 'busy' };
       i.lease = { owner, until: now + 60000 };

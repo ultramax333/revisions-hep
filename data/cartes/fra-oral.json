@@ -1,0 +1,1175 @@
+{
+ "format": "hep-cartes/1",
+ "id": "fra-oral",
+ "titre": "Français : développement du langage et oral, cartes à réponse cachée",
+ "intro": [
+  "Ces cartes t’entraînent à **formuler** les réponses aux grandes questions ; les QCM du site servent à vérifier les notions une à une. Réponds d’abord avec tes mots, à l’écrit si possible.",
+  "À l’examen : écrit de 2 heures en trois parties (oral, lecture, écriture). Une feuille A4 recto verso écrite à la main et un dictionnaire sont autorisés."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation : retrouve la notion",
+   "menu": "Retrouver la notion"
+  },
+  "notion": {
+   "nom": "Une notion : explique-la",
+   "menu": "Expliquer une notion"
+  },
+  "paire": {
+   "nom": "Deux notions voisines",
+   "menu": "Départager deux notions"
+  },
+  "exercice": {
+   "nom": "Un petit exercice comme à l’épreuve",
+   "menu": "Faire un exercice"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Reconstruire un schéma"
+  },
+  "guidee": {
+   "nom": "Une réponse complète, étape par étape",
+   "menu": "Construire une réponse complète"
+  },
+  "copie": {
+   "nom": "Une copie à corriger",
+   "menu": "Corriger une copie"
+  }
+ },
+ "pied": [
+  "Les réponses viennent du bloc de révision, des lectures et des corrigés du cours. Une réponse dite « proposée » n’est pas un corrigé officiel. Les situations construites et la copie inventée sont signalées."
+ ],
+ "cartes": [
+  {
+   "id": "o01",
+   "type": "paire",
+   "notion": "Didactique et pédagogie",
+   "bloc": "thématiques filées",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Distingue la didactique de la pédagogie, puis dis de laquelle relève chaque préoccupation : (A) « Par quel genre de texte commencer pour apprendre à raconter ? » ; (B) « Comment gagner la confiance d’une élève qui n’ose pas parler à la maîtresse ? »",
+   "reponse": [
+    [
+     "Didactique",
+     "Elle met au cœur les **savoirs** à acquérir."
+    ],
+    [
+     "Pédagogie",
+     "Elle s’intéresse d’abord à la **relation** entre élève et enseignant·e, quelle que soit la matière."
+    ],
+    [
+     "Les deux cas",
+     "A : didactique (le savoir). B : pédagogie (la relation)."
+    ]
+   ],
+   "retenir": "Didactique : le savoir. Pédagogie : la relation.",
+   "source": "cours 01 ; cadre du module"
+  },
+  {
+   "id": "o02",
+   "type": "notion",
+   "notion": "Transposition didactique et pratique sociale de référence",
+   "bloc": "thématiques filées",
+   "question": "Comme dans l’exercice de l’équipe : définis en 3 à 4 lignes la **transposition didactique** et la **pratique sociale de référence**, avec un exemple à l’oral.",
+   "reponse": [
+    [
+     "Transposition",
+     "Passage du **savoir savant** et des pratiques sociales de référence aux contenus **à enseigner** (PER, MER), puis **enseignés**, puis **appris**."
+    ],
+    [
+     "Pratique sociale de référence",
+     "« Les liens entre les buts et les contenus de l’enseignement avec les situations et les tâches de pratiques existantes **en dehors de l’école** » (Martinand) : on relie ce qu’on enseigne à ce qui se fait ailleurs."
+    ],
+    [
+     "Exemple à l’oral",
+     "Le débat politique (pratique) devient à l’école un débat qui vise l’écoute, la prise en compte de l’autre et la reformulation."
+    ]
+   ],
+   "retenir": "Partir d’une pratique et de savoirs, les transformer pour la classe.",
+   "source": "cours 08, d. 65 ; forum du 17.12.2026 (R. Gagnon, d’après Martinand, 1989) ; corrigé « Éléments généraux de didactique »"
+  },
+  {
+   "id": "o03",
+   "type": "notion",
+   "notion": "Triangle didactique et médiation didactique",
+   "bloc": "thématiques filées",
+   "origine": "Exemple de l’équipe, mis en question.",
+   "question": "Définis le **triangle didactique** et la **médiation didactique**, puis illustre chacun à partir de cet échange : l’élève dit « lui parti maison », l’enseignante répond « Oui, le loup est parti vers la maison. Pourquoi y va-t-il ? »",
+   "reponse": [
+    [
+     "Triangle",
+     "Trois pôles, **savoir, enseignant·e, élève**, et leurs relations. Ici surtout la relation enseignant·e-élève : l’étayage."
+    ],
+    [
+     "Médiation",
+     "Les aides et outils de l’enseignante qui permettent à l’élève de s’approprier un savoir : **externe** d’abord, puis **intériorisée**."
+    ],
+    [
+     "Dans l’échange",
+     "Reformulation puis relance : médiation externe (pour le langage, l’**étayage**). L’élève dit plus qu’il ne dirait seul ; l’aide se retire quand il y arrive."
+    ]
+   ],
+   "retenir": "Le triangle dit entre qui cela se passe ; la médiation dit comment on aide.",
+   "source": "cours 01, d. 22 ; exemple à l’oral donné par l’équipe enseignante (bloc oral A1)"
+  },
+  {
+   "id": "o04",
+   "type": "notion",
+   "notion": "La langue de scolarisation et la classe hétérogène",
+   "bloc": "thématiques filées",
+   "question": "Qu’est-ce que la langue de scolarisation, quel est son **triple rôle**, et qu’en tirer pour un élève allophone ? Propose aussi une piste pour l’oral en classe hétérogène.",
+   "reponse": [
+    [
+     "La langue de scolarisation",
+     [
+      "la langue de tous ou de la plupart des enseignements, pas forcément celle de la maison ;",
+      "triple rôle : **discipline** enseignée ; **outil** pour apprendre partout ; **condition** de la réussite scolaire et sociale."
+     ]
+    ],
+    [
+     "Pour l’allophone",
+     "Ne pas sous-estimer ce qu’il sait à cause de la langue ; la **compréhension** est le point à surveiller."
+    ],
+    [
+     "Une piste pour l’oral",
+     "Des outils médiateurs (marionnettes, images, objets, gestes, mime), des comptines en plusieurs langues, des reformulations qui enrichissent."
+    ],
+    [
+     "L’idée",
+     "L’hétérogénéité et les langues de la classe sont un **levier**."
+    ]
+   ],
+   "retenir": "Objet, outil, condition de la réussite.",
+   "source": "cours 01, d. 30-34 ; notes du cours 02 ; corrigé « Enseigner en contexte hétérogène » (pistes non exhaustives)"
+  },
+  {
+   "id": "o05",
+   "type": "situation",
+   "notion": "Faire parler et s’écouter",
+   "bloc": "thématiques filées",
+   "situation": "« De quelle couleur est le loup ? » « Noir. » « Et toi ? » « Noir. » « Et où va-t-il ? » « Dans la forêt. » Aucun élève ne réagit à un autre.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel niveau d’écoute observes-tu ? Que changerais-tu pour que les élèves parlent davantage ?",
+   "reponse": [
+    [
+     "Le niveau",
+     "**Écoute en écho** : chacun écoute la question de l’enseignante, pas ses camarades. (Puis viennent l’écoute **marquée** et le **travail collaboratif**.)"
+    ],
+    [
+     "Changer",
+     "Poser des questions **ouvertes**, laisser le temps de réfléchir, faire **redire ou reformuler** ce qu’a dit un camarade, parler en demi-classe."
+    ],
+    [
+     "Les quatre principes",
+     "La **prise de parole**, les **activités** (album écho, comptines), l’**étayage**, une **évaluation** qui ne sous-estime pas les allophones."
+    ]
+   ],
+   "retenir": "Viser : parler, parler dans le thème, parler longtemps.",
+   "source": "cours 02, d. 60-67 (Peroz, 2018)"
+  },
+  {
+   "id": "o07",
+   "type": "paire",
+   "notion": "Langage, langue, parole",
+   "bloc": "rubrique B1",
+   "question": "Définis le **langage**, la **langue** et la **parole**. Qu’est-ce qui sépare la langue de la parole ?",
+   "reponse": [
+    [
+     "Langage",
+     "L’**activité** psychologique d’une personne qui se sert d’une langue pour signifier (Brigaudiot)."
+    ],
+    [
+     "Langue",
+     "Un système de signes **partagé par une communauté** (Saussure) : social."
+    ],
+    [
+     "Parole",
+     "L’**emploi concret** de la langue par une personne, dans une situation (Saussure) : individuel."
+    ]
+   ],
+   "retenir": "La langue est à tous ; la parole est à celui qui parle.",
+   "source": "cours 01, d. 36"
+  },
+  {
+   "id": "o08",
+   "type": "situation",
+   "notion": "Les cinq approches du développement du langage",
+   "bloc": "rubrique B2",
+   "situation": "1. L’enfant répète une comptine et on le félicite. 2. L’adulte raconte le même album, pose des questions et reprend les réponses. 3. Tous les enfants naissent capables d’apprendre à parler. 4. L’enfant doit d’abord pouvoir penser une chose pour la dire.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Pour chaque idée, donne l’approche et l’auteur. Laquelle n’est pas illustrée, et que dit-elle ?",
+   "reponse": [
+    [
+     "1 et 2",
+     "1 : **behavioriste** (Skinner) : imitation et renforcement. 2 : **interactionniste** (Bruner) : étayage, dans des formats prévisibles."
+    ],
+    [
+     "3 et 4",
+     "3 : **innéiste** (Chomsky) : dispositions innées, le LAD. 4 : **constructiviste** (Piaget) : la pensée détermine le langage."
+    ],
+    [
+     "La cinquième",
+     "**Historico-culturelle** (Vygotsky) : médiation de l’adulte dans la zone proximale de développement ; le langage construit la pensée."
+    ],
+    [
+     "En classe",
+     "Aucune ne suffit seule ; on s’appuie surtout sur les deux dernières : Vygotsky et Bruner."
+    ]
+   ],
+   "retenir": "Imitation, inné, pensée d’abord, médiation, étayage.",
+   "source": "cours 01, d. 45-53"
+  },
+  {
+   "id": "o09",
+   "type": "paire",
+   "notion": "ZPD, étayage et ce qui favorise le langage",
+   "bloc": "rubrique B3",
+   "question": "Quelle différence entre la **ZPD** et l’**étayage** ? Ajoute ce qu’est un **format d’interaction** et, d’après Abdelilah-Bauer, ce qui favorise le langage.",
+   "reponse": [
+    [
+     "ZPD",
+     "Un **écart** : entre ce que l’enfant fait seul et ce qu’il fait avec l’aide d’un adulte ou d’un pair plus avancé."
+    ],
+    [
+     "Étayage",
+     "L’**aide** de l’adulte dans cet écart : il prend en charge ce qui est encore trop difficile et montre ce que la tâche demande ; l’aide **diminue**."
+    ],
+    [
+     "Format",
+     "Un scénario d’échange **prévisible** qui se répète (bain, repas, album du soir) : l’enfant sait ce qui va venir."
+    ],
+    [
+     "Ce qui favorise",
+     "Un adulte qui parle **directement** à l’enfant, des rituels, des réponses qui visent le **message** plutôt que l’erreur, des livres d’images, l’envie de communiquer."
+    ]
+   ],
+   "retenir": "La ZPD est la distance ; l’étayage, ce que l’adulte fait pour la franchir.",
+   "source": "cours 01, d. 51-58 (de Weck, Bruner, Reuter) ; Abdelilah-Bauer (2015), p. 26-30"
+  },
+  {
+   "id": "o11",
+   "type": "exercice",
+   "notion": "Les quatre types de reprises",
+   "bloc": "rubrique B4",
+   "question": "Nomme chaque reprise de l’adulte et dis sur quoi tu t’appuies : (1) « Un bateau ! » → « Un bateau ! » ; (2) « Le bateau il part loin » → « Il part loin ! » ; (3) « Le loup est partu » → « Le loup est parti » ; (4) « Le loup est partu » → « Oui, le loup est parti chercher à manger ».",
+   "reponse": [
+    [
+     "Répétitions",
+     "1 : **totale**. 2 : **partielle**. Elles **attestent** l’énoncé."
+    ],
+    [
+     "Reformulations",
+     "3 : **sans extension** (forme corrigée, rien d’ajouté). 4 : **avec extension** (une information en plus). Elles **enrichissent** le langage."
+    ],
+    [
+     "Les reformulations",
+     "Des corrections **implicites** ; elles portent sur la phonologie, la syntaxe, le lexique ou la pragmatique."
+    ]
+   ],
+   "retenir": "Comparer ce que l’adulte garde, corrige ou ajoute.",
+   "source": "cours 01, d. 59-62 ; séminaire 01 ; de Weck"
+  },
+  {
+   "id": "o12",
+   "type": "situation",
+   "notion": "L’ordre d’acquisition des sons",
+   "bloc": "rubrique B5",
+   "situation": "Lou, 4 ans, dit « sapeau » pour « chapeau ».",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Est-ce inquiétant ? Situe ce son dans l’ordre d’acquisition et propose une aide.",
+   "reponse": [
+    [
+     "L’ordre",
+     [
+      "voyelles [a] et [i], puis [u], puis les autres ;",
+      "consonnes [p], [t], [m], [f] d’abord ; puis les oppositions ; puis les sonores ;",
+      "« **ch** » et « j » à partir de [s] et [z] ; [l] et [r] en dernier."
+     ]
+    ],
+    [
+     "Ici",
+     "Pas inquiétant en soi : « ch » se construit **à partir de [s]**, et tous les sons ne sont construits que vers **5-6 ans**."
+    ],
+    [
+     "L’aide",
+     "Des **comptines** et des **paires minimales** (deux mots qui se distinguent par un seul phonème, comme « toit / doigt »)."
+    ]
+   ],
+   "retenir": "Avant d’intervenir : où en est ce son dans l’ordre normal ?",
+   "source": "cours 02, d. 6-17"
+  },
+  {
+   "id": "o13",
+   "type": "situation",
+   "notion": "Le développement du lexique",
+   "bloc": "rubrique B6",
+   "situation": "Un enfant de 2 ans appelle « chien » le chat, la vache et le cheval.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Comment appelle-t-on cet emploi ? Ajoute ce que sont l’**explosion lexicale** et l’**effet Matthieu**.",
+   "reponse": [
+    [
+     "Ici",
+     "Une **sur-extension** : le mot est employé trop largement. L’inverse (« chien » pour son seul chien) est une **sous-extension**."
+    ],
+    [
+     "Explosion lexicale",
+     "Entre **18 et 36 mois**, le nombre de mots compris et produits s’accélère."
+    ],
+    [
+     "Effet Matthieu",
+     "Plus on lit, plus le lexique grandit et mieux on comprend : les écarts se **creusent**."
+    ],
+    [
+     "À surveiller",
+     "La **compréhension** plus que la production."
+    ]
+   ],
+   "retenir": "Sur-extension : trop large ; sous-extension : trop étroit.",
+   "source": "cours 02, d. 18-28 ; Florin (2016)"
+  },
+  {
+   "id": "o14",
+   "type": "situation",
+   "notion": "La syntaxe et les temps",
+   "bloc": "rubrique B7",
+   "situation": "Deux élèves de 5-6 ans. N : « Moi, j’veux dire que quand on va aller chez les correspondants, j’vais pouvoir faire du vélo parce qu’è m’a dit… » A : « Moi i faire du vélo. I dire ça. »",
+   "origine": "Cas du séminaire, abrégé.",
+   "question": "Compare la syntaxe de N et de A (pronoms, temps, phrases complexes). Quel est le prochain pas pour chacun ? Que vise la progression souple de Boisseau ?",
+   "reponse": [
+    [
+     "N",
+     "Pronoms variés (moi, on, je) ; les trois temps du **premier système** (j’veux, on va aller, m’a dit) ; complexités (que, quand, parce que). Pas suivant : le **futur simple**."
+    ],
+    [
+     "A",
+     "Verbes à l’**infinitif**, « moi i » : repère des petits (3-4 ans). Pas suivant : le **présent conjugué**, puis les autres temps et les pronoms."
+    ],
+    [
+     "Les trois systèmes",
+     "3-4 ans : présent, passé composé, futur avec aller. 4-5 : imparfait, plus-que-parfait, futur avec aller dans l’imparfait. 5-6 : futur simple, futur antérieur, futur avec aller dans le futur."
+    ],
+    [
+     "Progression souple",
+     "En parlant avec l’enfant : diversifier les **pronoms**, les **temps**, les **prépositions** et encourager les **phrases complexes**."
+    ]
+   ],
+   "retenir": "Situer l’élève par rapport à lui-même, puis viser le pas suivant.",
+   "source": "séminaire 02, d. 12-14 ; Boisseau (progression souple)"
+  },
+  {
+   "id": "o15",
+   "type": "paire",
+   "notion": "Récits, cohérence et cohésion",
+   "bloc": "rubrique B8",
+   "question": "Distingue le **récit du quotidien** et le **récit d’imagination**, puis la **cohérence** et la **cohésion**.",
+   "reponse": [
+    [
+     "Quotidien",
+     "Des événements vécus ; une complication vite résolue reste du quotidien."
+    ],
+    [
+     "Imagination",
+     "Une **complication** dont la résolution **se fait attendre**."
+    ],
+    [
+     "Cohérence",
+     "La **logique** : l’ordre et le sens des événements."
+    ],
+    [
+     "Cohésion",
+     "Les **marques** qui relient : connecteurs (« et après »), reprises (il, ses parents)."
+    ]
+   ],
+   "retenir": "Cohérence : ça se tient. Cohésion : ça s’enchaîne avec des mots.",
+   "source": "cours 02, d. 45-50 (Terwagne et Vanesse)"
+  },
+  {
+   "id": "o16",
+   "type": "paire",
+   "notion": "Langage en situation, langage d’évocation",
+   "bloc": "rubrique B9",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "De quel type de langage relève chaque phrase : « Regarde, je mets le rouge ! » et « Hier, chez mamie, on a vu un renard. » ? Puis dis à quoi sert l’**album écho**.",
+   "reponse": [
+    [
+     "En situation",
+     "La première : parler de ce qu’on **voit et vit maintenant**."
+    ],
+    [
+     "D’évocation",
+     "La seconde : parler de ce qu’on **n’est pas en train de vivre** (passé, futur, imaginaire)."
+    ],
+    [
+     "Album écho",
+     "Des photos de l’enfant en action, avec des textes qui reprennent ses paroles en les améliorant : il les raconte ensuite et **passe à l’évocation** (Boisseau)."
+    ]
+   ],
+   "retenir": "L’objectif de l’école : amener vers l’évocation.",
+   "source": "cours 02, d. 40-43 ; séminaire 02 ; Boisseau (albums échos)"
+  },
+  {
+   "id": "o17",
+   "type": "situation",
+   "notion": "Les situations de bilinguisme",
+   "bloc": "rubrique B10",
+   "situation": "Ana parle portugais à la maison. Elle entre en 1P à 4 ans ; depuis deux mois elle suit les consignes mais ne parle pas en classe.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "De quelle situation de bilinguisme s’agit-il, à quelle étape est cette élève, et qu’en tirer pour la classe ?",
+   "reponse": [
+    [
+     "La situation",
+     "Bilinguisme **précoce consécutif** (second contact entre 3 et 6 ans)."
+    ],
+    [
+     "L’étape",
+     "La **phase muette** : après la langue 1, avant le langage télégraphique, puis les phrases."
+    ],
+    [
+     "Pour la classe",
+     "Ne pas sous-estimer ce qu’elle sait ; la compréhension est le vrai point critique ; développer la langue de l’école."
+    ],
+    [
+     "Les deux autres",
+     "**Simultané** (0-3 ans) : pas de risque en soi. **Tardif** (après 6 ans) : développer aussi la langue de l’école, pas seulement la conversation."
+    ]
+   ],
+   "retenir": "Selon l’âge du premier contact : simultané, consécutif, tardif.",
+   "source": "cours 02, d. 55-58 ; Abdelilah-Bauer (2015)"
+  },
+  {
+   "id": "o18",
+   "type": "paire",
+   "notion": "Oral outil, oral objet, domaine du français",
+   "bloc": "rubriques C1 et C3",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Dans chaque activité, l’oral est-il outil ou objet : (A) le loto des syllabes, (B) apprendre à raconter un conte ? Nomme les **quatre missions** de l’enseignement de l’oral et dis pourquoi l’oral est un domaine du français.",
+   "reponse": [
+    [
+     "A et B",
+     "A : oral **outil**, on parle pour apprendre autre chose (ici la conscience phonologique). B : oral **objet**, la parole elle-même s’enseigne, avec des objectifs et une situation de communication explicites."
+    ],
+    [
+     "Les missions",
+     [
+      "favoriser l’apprentissage ; renforcer la cohésion sociale ; assurer l’égalité des chances (oral pour apprendre) ;",
+      "développer la compréhension et la production de l’oral, L1 13-14 (oral à apprendre)."
+     ]
+    ],
+    [
+     "Domaine du français",
+     "Parler, écouter, lire et écrire sont **interdépendants** : l’oral prépare l’écrit (dictée à l’adulte, rimes, loto des syllabes), mais il a aussi ses propres objectifs, au même niveau que l’écrit."
+    ]
+   ],
+   "retenir": "Enseigner l’oral comme objet réduit les inégalités.",
+   "source": "cours 03, d. 26-37 ; cours 01, d. 7 ; forum du 16.10.2026"
+  },
+  {
+   "id": "o19",
+   "type": "copie",
+   "notion": "La langue parlée",
+   "bloc": "rubrique C2",
+   "origine": "Copie inventée pour l’entraînement.",
+   "copie": "« L’élève dit « Mon papa, il est grand » : c’est une faute, il faut lui faire dire « Mon papa est grand ». »",
+   "question": "Corrige cette réponse, et dis ce qu’est la phrase noyau de l’oral de l’enfant.",
+   "reponse": [
+    [
+     "L’erreur",
+     "C’est une **dislocation** (sujet repris par un pronom), une marque normale du français parlé, pas une faute."
+    ],
+    [
+     "La langue parlée",
+     "Elle varie selon la situation : « on » pour nous, « moi, ma sœur… », mots passe-partout, négation sans « ne »."
+    ],
+    [
+     "La phrase noyau",
+     "**Pn GV** (pronom + groupe verbal). On différencie les pronoms, puis les temps, puis on additionne des Pn GV."
+    ]
+   ],
+   "retenir": "Ne pas juger l’oral avec la phrase de l’écrit.",
+   "source": "cours 03, d. 38-43 ; Surcouf et Gagnon (2022), p. 35-36"
+  },
+  {
+   "id": "o20",
+   "type": "situation",
+   "notion": "Verbal, paraverbal, non-verbal",
+   "bloc": "rubrique C5",
+   "situation": "Un élève raconte sa pêche : il parle très vite, regarde ses chaussures, dit « le truc » pour l’épuisette et montre avec ses mains la taille du poisson.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Classe chaque observation. Lesquelles relèvent de l’**oralité** ?",
+   "reponse": [
+    [
+     "Verbal",
+     "« truc » pour l’épuisette : le **mot** choisi."
+    ],
+    [
+     "Paraverbal (la voix)",
+     "Il parle très vite : le **débit**."
+    ],
+    [
+     "Non-verbal (le corps)",
+     "Il regarde ses chaussures : le **regard**. Il montre la taille avec les mains : un geste **co-verbal**."
+    ],
+    [
+     "Oralité",
+     "La voix et le corps (paraverbal et non-verbal)."
+    ]
+   ],
+   "retenir": "Les mots, la voix, le corps.",
+   "source": "cours 04, d. 24-27"
+  },
+  {
+   "id": "o21",
+   "type": "schema",
+   "notion": "La progression de l’oral",
+   "bloc": "rubrique D1",
+   "question": "Remets dans l’ordre les quatre grandes étapes de l’apprentissage de l’oral. Commence en haut. Puis définis la **progression spiralaire**.",
+   "schema": {
+    "nom": "Quatre étapes",
+    "h": 364,
+    "mots": [
+     "Regard sur sa façon de communiquer",
+     "Interactions oral-écrit",
+     "Nouveau rapport à l’oral",
+     "Des oraux familiers aux oraux de l’école"
+    ],
+    "boites": [
+     {
+      "x": 40,
+      "y": 8,
+      "w": 280,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Des oraux familiers",
+       "#aux oraux de l’école"
+      ],
+      "r": 9
+     },
+     {
+      "x": 40,
+      "y": 102,
+      "w": 280,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Nouveau rapport à l’oral",
+       "avec l’écrit"
+      ],
+      "r": 9
+     },
+     {
+      "x": 40,
+      "y": 196,
+      "w": 280,
+      "h": 66,
+      "c": "#fff0c9",
+      "l": [
+       "#Interactions oral-écrit",
+       "fin de primaire"
+      ],
+      "r": 9
+     },
+     {
+      "x": 40,
+      "y": 290,
+      "w": 280,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Regard sur sa façon",
+       "#de communiquer",
+       "au secondaire"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 74 V99"
+     },
+     {
+      "d": "M180 168 V193"
+     },
+     {
+      "d": "M180 262 V287"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Spiralaire",
+     "Voir plusieurs genres et les comparer ; travailler ensemble les genres oraux et écrits apparentés ; **reprendre un même genre plus en profondeur** (débat régulé, puis débat citoyen)."
+    ],
+    [
+     "Rôle de l’enseignante",
+     "Des situations de langage **variées** et des interactions avec l’élève, surtout au cycle 1."
+    ],
+    [
+     "Deux faces liées",
+     "Compréhension (réception) et production sont **interdépendantes**."
+    ]
+   ],
+   "retenir": "De la maison à l’école, puis avec l’écrit, puis un regard sur sa propre parole.",
+   "source": "cours 03, d. 20-25 (Dolz et de Pietro) ; cours 04, d. 23. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "o22",
+   "type": "situation",
+   "notion": "Les trois types d’oraux",
+   "bloc": "rubrique D1",
+   "situation": "A. Faire deviner un objet caché. B. Présenter un audioguide à l’aide de vignettes. C. Dire un poème devant la classe, sans le lire.",
+   "origine": "Exemples du cours.",
+   "question": "Classe les trois activités selon les types d’oraux des MER et donne le critère.",
+   "reponse": [
+    [
+     "A",
+     "Oral **spontané** : on parle sur le moment, librement."
+    ],
+    [
+     "B",
+     "Oral **planifié** : une parole préparée avec un support travaillé avant."
+    ],
+    [
+     "C",
+     "Oral **récité** (écrit oralisé) : un texte écrit mémorisé et mis en voix."
+    ],
+    [
+     "Critère",
+     "La parole se produit-elle **sur le moment** ou a-t-elle été **préparée** ? Récité : un **texte écrit mémorisé**."
+    ]
+   ],
+   "retenir": "Spontané, planifié, récité : à connaître et à distinguer.",
+   "source": "cours 04 ; précision de l’équipe enseignante"
+  },
+  {
+   "id": "o23",
+   "type": "paire",
+   "notion": "Raconter et relater ; le genre",
+   "bloc": "rubrique D5",
+   "question": "Distingue **raconter** et **relater** (conte de randonnée, anecdote). Puis nomme les trois dimensions d’un **genre** de texte.",
+   "reponse": [
+    [
+     "Raconter",
+     "Créer un monde de **fiction** : souvent à la 3e personne, imparfait et passé simple (ou présent, passé composé)."
+    ],
+    [
+     "Relater",
+     "Rapporter des **faits réels** : je, nous, vous ; présent, passé composé."
+    ],
+    [
+     "Le genre",
+     "Des **contenus**, une **structure** (planification), des **unités langagières** (textualisation)."
+    ],
+    [
+     "Trois places",
+     "Genre **social** (ancré dans le réel), **littéraire** (création artistique), **didactisé** (transformé pour l’école)."
+    ]
+   ],
+   "retenir": "On tranche d’abord par l’intention : fiction ou réel.",
+   "source": "cours 04, d. 31-35 ; séminaire 04"
+  },
+  {
+   "id": "o24",
+   "type": "guidee",
+   "notion": "Situer un parcours MER",
+   "bloc": "rubrique D1",
+   "situation": "Exercice de révision de l’équipe : situer un parcours MER.",
+   "origine": "Exercice de l’équipe ; réponses proposées.",
+   "etapes": [
+    [
+     "Qu’est-ce qui caractérise la structure d’un conte de randonnée ?",
+     "La répétition, puis une chute."
+    ],
+    [
+     "Social ou littéraire ? Pourquoi ?",
+     "Littéraire : une création qui stimule l’imaginaire."
+    ]
+   ],
+   "question": "Situe le parcours « conte de randonnée » : type d’oral, situation de communication, planification, textualisation, genre.",
+   "reponse": [
+    [
+     "Type d’oral",
+     "À vérifier : au séminaire, **écrit oralisé** pour Poussin Poussif, en 1-2P (le parcours est de 3-4P)."
+    ],
+    [
+     "Situation",
+     "Une ou plusieurs voix racontent, parfois en réalisation collective."
+    ],
+    [
+     "Planification",
+     "Une structure simple avec **répétition** : la tension monte, puis une chute."
+    ],
+    [
+     "Textualisation et genre",
+     "Des formules répétitives, des dialogues ; genre **littéraire**."
+    ]
+   ],
+   "retenir": "Réponse proposée : l’exercice de l’équipe n’a pas de corrigé.",
+   "source": "exercice de révision « Parcours MER » (cours 03-04), sans corrigé ; cours 04, d. 33 (modèle didactique CIIP) ; bloc oral D1"
+  },
+  {
+   "id": "o35",
+   "type": "notion",
+   "notion": "Les caractéristiques des récits oraux",
+   "bloc": "rubrique D5",
+   "question": "Qu’ont en commun les récits oraux, qu’ils racontent ou relatent ? Que faut-il pour que les élèves racontent ?",
+   "reponse": [
+    [
+     "Quatre points communs",
+     [
+      "des **personnages** ;",
+      "des actions et des événements reliés par un **lien logique** ;",
+      "une **clôture** (le récit est complet) ;",
+      "une **mise en forme** par la langue."
+     ]
+    ],
+    [
+     "La structure",
+     "Elle dépend du genre : conte merveilleux (état initial, complication, actions, état final), conte de randonnée (introduction, développement, chute), anecdote (exposition, nœud, dénouement). Outil pour l’enseignant, le **schéma narratif** : situation initiale, complication, actions, résolution, situation finale."
+    ],
+    [
+     "Six composantes du genre",
+     "Situation de communication, contenus, structure, unités linguistiques, oralité, supports."
+    ],
+    [
+     "Pour raconter",
+     "Les élèves doivent **écouter** des histoires, les **comprendre**, les **relier** entre elles et maîtriser des composantes **langagières** et linguistiques."
+    ]
+   ],
+   "retenir": "Personnages, lien logique, clôture, mise en forme.",
+   "source": "cours 04, d. 29-36 ; séminaire 04, d. 8"
+  },
+  {
+   "id": "o26",
+   "type": "schema",
+   "notion": "La discussion à visée philosophique",
+   "bloc": "rubrique D2",
+   "question": "Remets dans l’ordre le déroulement d’une discussion à visée philosophique. Commence en haut. Puis dis en quoi elle diffère d’un débat.",
+   "schema": {
+    "nom": "Déroulement",
+    "h": 388,
+    "mots": [
+     "Constat",
+     "Clôture",
+     "Discussion",
+     "Thème et questions",
+     "Supports inducteurs"
+    ],
+    "boites": [
+     {
+      "x": 70,
+      "y": 8,
+      "w": 220,
+      "h": 52,
+      "c": "#dbe7f4",
+      "l": [
+       "#Supports inducteurs"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 88,
+      "w": 220,
+      "h": 52,
+      "c": "#e0eedb",
+      "l": [
+       "#Thème et questions"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 168,
+      "w": 220,
+      "h": 52,
+      "c": "#fff0c9",
+      "l": [
+       "#Discussion"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 248,
+      "w": 220,
+      "h": 52,
+      "c": "#f8dade",
+      "l": [
+       "#Clôture"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 328,
+      "w": 220,
+      "h": 52,
+      "c": "#eeeeee",
+      "l": [
+       "#Constat",
+       "retour sur les thèmes"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 60 V85"
+     },
+     {
+      "d": "M180 140 V165"
+     },
+     {
+      "d": "M180 220 V245"
+     },
+     {
+      "d": "M180 300 V325"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Différence",
+     "Au débat, on veut **convaincre** ; dans la discussion, on **justifie** et on construit ensemble une réponse à une question sans réponse définitive."
+    ],
+    [
+     "Trois processus (Tozzi)",
+     "**Conceptualiser** (définir), **problématiser** (questionner), **argumenter** (justifier) : un oral réflexif."
+    ],
+    [
+     "Posture",
+     "Aiguiller, étayer, préciser, structurer, recentrer ; **impartial sans être neutre**."
+    ]
+   ],
+   "retenir": "Partir d’un support, choisir une question, discuter, clore, revenir sur ce qu’on a fait.",
+   "source": "cours 03, d. 45-66 ; Tozzi (2021). Dessin fait pour ces cartes."
+  },
+  {
+   "id": "o27",
+   "type": "situation",
+   "notion": "Les rôles langagiers et la parodie",
+   "bloc": "rubriques D2 et D3",
+   "situation": "A : « Léa dit qu’on peut changer quand on grandit. » B : « Timo n’a pas encore parlé, à toi. » C : « Je ne suis pas d’accord, parce que le géant change. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel rôle chaque élève tient-il, et à quoi sert de répartir des rôles ? Puis : que révèle la **parodie** (parler « comme Untel ») ?",
+   "reponse": [
+    [
+     "Les rôles",
+     "A : **reformulateur**. B : **président** de séance. C : **discutant**."
+    ],
+    [
+     "Les sept",
+     "Animer, présider, reformuler, synthétiser, observer, discuter, rendre compte."
+    ],
+    [
+     "À quoi cela sert",
+     "Dire à chacun quoi dire et comment, partager les responsabilités, exercer les capacités argumentatives ; au début, l’enseignante tient la plupart des rôles."
+    ],
+    [
+     "La parodie",
+     "L’élève **assume un rôle** (le médecin, la vendeuse), joue avec la **norme** grammaticale et emploie un **vocabulaire plus riche** que dans sa parole habituelle (Blanche-Benveniste)."
+    ]
+   ],
+   "retenir": "Un rôle donne à l’élève ce qu’il a à dire, comment le dire et comment se comporter.",
+   "source": "cours 03, d. 53-58 ; cours 04, d. 39 ; Tozzi (2021), p. 104-105"
+  },
+  {
+   "id": "o34",
+   "type": "paire",
+   "notion": "Dialogue, conversation, discussion",
+   "bloc": "rubrique C6",
+   "question": "Distingue le **dialogue**, la **conversation** et la **discussion**. Que dit la **situation de communication** à ceux qui parlent ?",
+   "reponse": [
+    [
+     "Dialogue",
+     "Un échange **guidé par un but** ; à l’école, souvent dirigé, limité dans le temps et évaluatif."
+    ],
+    [
+     "Conversation",
+     "Plus libre, moins formelle, ouverte à l’imprévu."
+    ],
+    [
+     "Discussion",
+     "On examine une question et l’on **justifie** : chercher à rendre raison, pas à avoir raison (Lalanne)."
+    ],
+    [
+     "La situation de communication",
+     "Comment prendre la parole : **qui** parle, **à qui**, de quelle manière, selon quel déroulement et quelles règles. Un dispositif d’oral la rend explicite."
+    ]
+   ],
+   "retenir": "Dialogue : un but. Conversation : libre. Discussion : justifier.",
+   "source": "cours 03, d. 29, 59 ; séminaire 03"
+  },
+  {
+   "id": "o36",
+   "type": "notion",
+   "notion": "Les défis des genres oraux",
+   "bloc": "rubrique D4",
+   "question": "Quels sont les trois défis de l’enseignement des genres oraux, et comment répondre à chacun ?",
+   "reponse": [
+    [
+     "Évaluer",
+     "Avec des **indices observables** (rebondir, rester dans le sujet, volume, débit, lexique, syntaxe), en situant l’élève **par rapport à lui-même**."
+    ],
+    [
+     "Le non-verbal",
+     "L’enseigner comme une dimension du genre : la voix et le corps."
+    ],
+    [
+     "Pas de traces",
+     "L’oral disparaît dès qu’il est dit : **enregistrer**, filmer, transcrire. La transcription garde les mots et quelques faits de voix, pas le corps."
+    ]
+   ],
+   "retenir": "Évaluer, le corps et la voix, garder une trace.",
+   "source": "cadre du module ; séminaire 03, d. 27 ; séminaire 04, d. 7, 14, 34"
+  },
+  {
+   "id": "o37",
+   "type": "situation",
+   "notion": "Activités rituelles, théâtre, conseil de classe",
+   "bloc": "rubrique E3",
+   "situation": "A. En binômes, chacun parle d’un thème puis rapporte les propos de son camarade (« faire la causette »). B. La classe joue un album avec des marionnettes. C. La classe discute d’un problème de la récréation avec des règles convenues.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Pour chaque dispositif, dis ce qu’il fait travailler. Qu’est-ce qu’une activité ritualisée ?",
+   "reponse": [
+    [
+     "A",
+     "Activité ritualisée des MER : **oral spontané**, parler au quotidien, écouter l’autre."
+    ],
+    [
+     "B",
+     "Outils du théâtre et marionnettes : des **rôles** à tenir, la **syntaxe**."
+    ],
+    [
+     "C",
+     "Conseil de classe : prendre la parole, écouter, **justifier** son opinion, respecter les désaccords selon des règles convenues."
+    ],
+    [
+     "Activité ritualisée",
+     "Un moment répété avec le même dispositif, qui a des **contenus de savoir** qui évoluent."
+    ]
+   ],
+   "retenir": "Dire ce que c’est, son but, ce qu’il fait travailler.",
+   "source": "cours 03, d. 23 ; cours 04 ; séminaire 02, d. 19-24 ; fiche MER « Faire la causette »"
+  },
+  {
+   "id": "o29",
+   "type": "schema",
+   "notion": "La démarche d’analyse d’une production",
+   "bloc": "rubrique E1",
+   "question": "Remets dans l’ordre les cinq étapes de l’analyse d’une production orale d’élève. Commence en haut.",
+   "schema": {
+    "nom": "Cinq étapes",
+    "h": 418,
+    "mots": [
+     "Difficultés",
+     "Capacités",
+     "Disposition et outils",
+     "PER, genre, type d’oral",
+     "Consigne"
+    ],
+    "boites": [
+     {
+      "x": 70,
+      "y": 8,
+      "w": 220,
+      "h": 58,
+      "c": "#eeeeee",
+      "l": [
+       "#Consigne"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 94,
+      "w": 220,
+      "h": 58,
+      "c": "#dbe7f4",
+      "l": [
+       "#PER, genre,",
+       "#type d’oral"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 180,
+      "w": 220,
+      "h": 58,
+      "c": "#dbe7f4",
+      "l": [
+       "#Disposition",
+       "#et outils"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 266,
+      "w": 220,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Capacités",
+       "ce qui est maîtrisé"
+      ],
+      "r": 9
+     },
+     {
+      "x": 70,
+      "y": 352,
+      "w": 220,
+      "h": 58,
+      "c": "#f8dade",
+      "l": [
+       "#Difficultés",
+       "et la suite"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 66 V91"
+     },
+     {
+      "d": "M180 152 V177"
+     },
+     {
+      "d": "M180 238 V263"
+     },
+     {
+      "d": "M180 324 V349"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Le regard",
+     "On situe l’élève **par rapport à lui-même**, pas aux autres, et on pense la suite."
+    ],
+    [
+     "Les étapes 4 et 5",
+     "On y relève les **quatre plans** : articulation, lexique, syntaxe, récit (type, cohérence, cohésion)."
+    ]
+   ],
+   "retenir": "La consigne, l’objectif et le genre, la classe, les capacités, les difficultés.",
+   "source": "séminaire 04, d. 10-11. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "o30",
+   "type": "guidee",
+   "notion": "Analyser une production d’élève",
+   "bloc": "rubrique E1",
+   "situation": "Razane, 6 ans, répond à la question « De quoi vous souvenez-vous dans l’histoire du Petit Poucet ? » : « je me souviens que quand les parents ils ont discuté le soir pour ban / bandonner le / les enfants dans la forêt / Petit poucet s’est pas endormi et il avait entendu la conversation de ses parents il avait ouvri la porte et il avait / il avait pris des cailloux et après dès / quand c’était le jour la maman elle a dit debout ! on va aller couper du bois et après Petit poucet il avait jeté les cailloux euh par terre après le soir ils se sont inquiétés pour plus retrouver ses parents et et après lil Petit poucet il a dit euh / il a dit t’inquiétez (sic) je sais que comment on va faire ! après euh le / ils ont suivi Petit poucet avec les cailloux »",
+   "etapes": [
+    [
+     "Le lexique est-il pauvre ou riche ? Cite un exemple.",
+     "Riche : abandonner, discuter, s’inquiéter."
+    ],
+    [
+     "Quels temps vois-tu ? À quels systèmes appartiennent-ils ?",
+     "Passé composé (1er) ; plus-que-parfait (2e)."
+    ],
+    [
+     "Quel type de récit, et qu’est-ce qui pose encore problème ?",
+     "Imagination ; les reprises à la fin."
+    ]
+   ],
+   "question": "Analyse la production de Razane : lexique, syntaxe, récit.",
+   "reponse": [
+    [
+     "Lexique",
+     "Correct et étendu : famille (parents, enfants, maman), verbes variés (discuter, abandonner, s’inquiéter)."
+    ],
+    [
+     "Syntaxe",
+     "Pronoms variés ; **premier** système (présent, passé composé, futur avec aller) et une partie du **deuxième** (imparfait, plus-que-parfait) ; plusieurs phrases complexes. « il avait ouvri » : erreur **normale** à 6 ans ; pas de « ne » : normal à l’oral."
+    ],
+    [
+     "Récit",
+     "Récit d’**imagination** (complication) ; cohérent (ordre respecté) ; nombreux connecteurs ; reprises floues à la fin (« ils », « ses »)."
+    ],
+    [
+     "La suite",
+     "Travailler les **reprises**, par exemple en reformulant ou en demandant « qui ? »."
+    ]
+   ],
+   "retenir": "Chaque constat avec un exemple cité ; d’abord ce qu’elle sait faire.",
+   "source": "TP Langage (cours 01-02), corrigé de l’équipe ; suite proposée"
+  },
+  {
+   "id": "o31",
+   "type": "guidee",
+   "notion": "Analyser un étayage",
+   "bloc": "rubrique E2",
+   "situation": "Classe d’allophones. L’enseignante dit « théière ». L’élève : « como /teter/ ? » L’enseignante : « théière ». L’élève : « théière », puis « la théière ».",
+   "etapes": [
+    [
+     "Que fait l’enseignante la deuxième fois : répétition de l’élève ou reformulation ?",
+     "Reformulation : elle redonne la forme juste."
+    ],
+    [
+     "Ajoute-t-elle une information ?",
+     "Non : sans extension."
+    ],
+    [
+     "Que fait ensuite l’élève ?",
+     "Il reprend la forme, puis ajoute « la »."
+    ]
+   ],
+   "question": "Analyse l’étayage de l’enseignante : nomme son intervention, le plan travaillé, et ce que l’élève en fait.",
+   "reponse": [
+    [
+     "Intervention",
+     "« théière » redit : **reformulation sans extension** (la forme juste, rien d’ajouté), correction implicite."
+    ],
+    [
+     "Plan",
+     "**Phonologie** (articulation)."
+    ],
+    [
+     "Effet",
+     "L’élève reprend « théière », puis « la théière » : il ajoute le **déterminant**."
+    ],
+    [
+     "Intéressant",
+     "Elle ne dit pas « c’est faux », répond au message et laisse l’élève réessayer : aide dans sa zone proximale de développement."
+    ]
+   ],
+   "retenir": "Nommer l’intervention, dire le plan, dire ce qui est intéressant.",
+   "source": "cours 01, d. 64 ; séminaire 01. L’analyse est celle que propose le bloc oral (E2)."
+  },
+  {
+   "id": "o32",
+   "type": "exercice",
+   "notion": "Analyser un dispositif : les cartes à raconter",
+   "bloc": "rubriques E3 et E5",
+   "question": "Avec les cartes à raconter (personnages, objet de quête, lieu), dis ce que l’activité travaille, la difficulté de celui qui parle et de celui qui écoute, et ce qu’il faudra enseigner.",
+   "reponse": [
+    [
+     "Travaillé",
+     "Construire la trame d’un récit de fiction cohérent."
+    ],
+    [
+     "Qui parle",
+     "Créer des **liens** entre les cartes (sinon il décrit les images)."
+    ],
+    [
+     "Qui écoute",
+     "Suivre qui est le héros, l’opposant et l’aide s’ils sont mal désignés."
+    ],
+    [
+     "À enseigner",
+     "Écouter des histoires, les relier, les composantes langagières et linguistiques ; relance : « Pourquoi ton héros veut-il cet objet ? »"
+    ]
+   ],
+   "retenir": "Après un essai : ce qui est travaillé, celui qui parle, celui qui écoute, ce qui reste à enseigner.",
+   "source": "cours 04 ; séminaire 04, d. 27-32"
+  }
+ ]
+}

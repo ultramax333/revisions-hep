@@ -1,0 +1,1256 @@
+{
+ "format": "hep-cartes/1",
+ "id": "fra-lecture",
+ "titre": "Français : didactique de la lecture, cartes à réponse cachée",
+ "intro": [
+  "Tu réponds d’abord avec tes mots, à l’écrit si possible. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen : écrit de 2 heures en trois parties (oral, lecture, écriture). Une feuille A4 recto verso écrite à la main et un dictionnaire sont autorisés. La lecture porte aussi sur les **lectures obligatoires**."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation : retrouve la notion",
+   "menu": "Retrouver la notion"
+  },
+  "notion": {
+   "nom": "Une notion : explique-la",
+   "menu": "Expliquer une notion"
+  },
+  "paire": {
+   "nom": "Deux notions voisines",
+   "menu": "Départager deux notions"
+  },
+  "exercice": {
+   "nom": "Un petit exercice comme à l’épreuve",
+   "menu": "Faire un exercice"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Reconstruire un schéma"
+  },
+  "guidee": {
+   "nom": "Une réponse complète, étape par étape",
+   "menu": "Construire une réponse complète"
+  },
+  "copie": {
+   "nom": "Une copie à corriger",
+   "menu": "Corriger une copie"
+  }
+ },
+ "pied": [
+  "Les réponses viennent du bloc de révision, des lectures et des corrigés du cours. Les situations construites et la copie inventée sont signalées. Ce ne sont pas des questions d’examen."
+ ],
+ "cartes": [
+  {
+   "id": "l01",
+   "type": "paire",
+   "notion": "Lettre et graphème",
+   "bloc": "rubrique 1.1",
+   "question": "Quelle différence y a-t-il entre une **lettre** et un **graphème** ? Montre-la avec le mot « cadeau ».",
+   "reponse": [
+    [
+     "La différence",
+     "Une **lettre** a un nom, un son et une forme. Un **graphème** est une lettre ou un groupe de lettres : la plus petite unité de l’écrit qui transcrit un phonème."
+    ],
+    [
+     "« cadeau »",
+     [
+      "**6 lettres** : c, a, d, e, a, u.",
+      "**4 graphèmes** : c, a, d, eau.",
+      "**4 phonèmes** : /kado/."
+     ]
+    ],
+    [
+     "« lettres »",
+     "4 phonèmes, 5 graphèmes : l-e-tt-re-s. La lettre doublée **tt** est un seul graphème ; le **s** du pluriel ne note aucun son, il code la grammaire."
+    ]
+   ],
+   "retenir": "On compte les lettres à l’œil ; les graphèmes en suivant les sons, sans oublier ceux qui sont muets.",
+   "source": "cours 05 et 06 ; forum du 15.12.2026 (« lettres »)"
+  },
+  {
+   "id": "l02",
+   "type": "exercice",
+   "notion": "Compter et manipuler les phonèmes",
+   "bloc": "rubrique 2.1",
+   "question": "Combien de phonèmes et de graphèmes compte « mouton » ? Puis, à partir de « chaton », trouve une paire minimale et nomme l’opération.",
+   "reponse": [
+    [
+     "« mouton »",
+     [
+      "/mutɔ̃/ : **4 phonèmes**.",
+      "m, ou, t, on : **4 graphèmes**."
+     ]
+    ],
+    [
+     "Paire minimale",
+     "Deux mots qui se distinguent par **un seul phonème** : « chaton » et « raton »."
+    ],
+    [
+     "L’opération",
+     "On **remplace** (on commute) un phonème à la même place."
+    ],
+    [
+     "La méthode",
+     "Transcrire, compter un phonème par signe, puis découper le mot écrit en graphèmes, un par phonème ; un graphème muet se compte et se signale."
+    ]
+   ],
+   "retenir": "Partir des sons transcrits, puis revenir à l’écrit.",
+   "source": "cours 06 ; séminaire 06 ; démarche construite d’après le cours 06"
+  },
+  {
+   "id": "l03",
+   "type": "schema",
+   "notion": "La structure d’une syllabe",
+   "bloc": "rubrique 2.1",
+   "question": "Reconstruis la structure d’une syllabe. Puis décompose « mur » et dis combien « passerelle » a de syllabes à l’oral et à l’écrit.",
+   "schema": {
+    "nom": "La syllabe",
+    "h": 262,
+    "mots": [
+     "Coda",
+     "Noyau",
+     "Rime",
+     "Attaque"
+    ],
+    "boites": [
+     {
+      "x": 110,
+      "y": 8,
+      "w": 140,
+      "h": 44,
+      "c": "#eeeeee",
+      "l": [
+       "#Syllabe"
+      ],
+      "r": 9,
+      "donne": 1
+     },
+     {
+      "x": 20,
+      "y": 90,
+      "w": 140,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Attaque",
+       "consonne(s)",
+       "avant la voyelle"
+      ],
+      "r": 9
+     },
+     {
+      "x": 200,
+      "y": 90,
+      "w": 140,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Rime",
+       "noyau + coda"
+      ],
+      "r": 9
+     },
+     {
+      "x": 124,
+      "y": 194,
+      "w": 108,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Noyau",
+       "la voyelle",
+       "(obligatoire)"
+      ],
+      "r": 9
+     },
+     {
+      "x": 244,
+      "y": 194,
+      "w": 108,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Coda",
+       "consonne(s)",
+       "après"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M150 52 L94 86"
+     },
+     {
+      "d": "M210 52 L266 86"
+     },
+     {
+      "d": "M240 152 L184 190"
+     },
+     {
+      "d": "M290 152 L298 190"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "« mur »",
+     "Attaque /m/, noyau /y/, coda /ʁ/ : la rime est /yʁ/."
+    ],
+    [
+     "« passerelle »",
+     "**2 syllabes orales** (/pas/, /ʁɛl/) mais **4 syllabes graphiques** (pas-se-rel-le)."
+    ],
+    [
+     "Pour apprendre à lire",
+     "On travaille la syllabe **orale** ; à l’examen, ne pas la confondre avec la syllabe écrite."
+    ]
+   ],
+   "retenir": "Syllabe = attaque + rime ; rime = noyau (voyelle, obligatoire) + coda.",
+   "source": "cours 05 ; forum du 29.10.2026. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l04",
+   "type": "exercice",
+   "notion": "Transcrire ; les mots ne s’entendent pas",
+   "bloc": "rubrique 2.1",
+   "question": "Transcris en API « Salut, ça va bien ? ». Puis écris de deux manières en français la suite [lepu]. Qu’est-ce que cela montre ?",
+   "reponse": [
+    [
+     "Transcription",
+     "/salysavabjɛ̃/"
+    ],
+    [
+     "[lepu]",
+     "« l’époux » ou « les poux »."
+    ],
+    [
+     "Ce que cela montre",
+     "À l’oral, la **frontière des mots ne s’entend pas** : le mot n’est pas une unité évidente pour un jeune élève, qui découpe plus facilement les syllabes. C’est le contexte qui départage."
+    ],
+    [
+     "La phrase, en 2P",
+     "On peut dire : « un ensemble de mots qui a du sens »."
+    ]
+   ],
+   "retenir": "Le mot est une unité de l’écrit avant d’être une unité entendue.",
+   "source": "cours 05 et 06 ; corrigé de l’exercice 2 du cours 05, rectifié (forum du 15.12.2026)"
+  },
+  {
+   "id": "l35",
+   "type": "exercice",
+   "notion": "Transcrire : voyelles nasales et semi-voyelle",
+   "bloc": "rubrique 2.1",
+   "question": "Transcris en API « jonquille ». Combien de lettres et de sons ? Repère la voyelle nasale et la semi-voyelle.",
+   "reponse": [
+    [
+     "Transcription",
+     "/ʒɔ̃kij/"
+    ],
+    [
+     "Compter",
+     "**9 lettres**, **5 sons** ; le e final ne se note pas."
+    ],
+    [
+     "Les deux pièges",
+     "**/ɔ̃/** est une voyelle **nasale** : un seul signe pour « on ». **/j/** est une **semi-voyelle** : elle reste dans la syllabe de sa voyelle."
+    ],
+    [
+     "La méthode",
+     "Dire à voix haute et oublier l’orthographe, découper en syllabes orales, un signe par son, puis relire."
+    ]
+   ],
+   "retenir": "Un son, un signe, même quand il s’écrit avec plusieurs lettres.",
+   "source": "cours 05 et 06 (exemple « jonquille »)"
+  },
+  {
+   "id": "l05",
+   "type": "notion",
+   "notion": "Une orthographe opaque",
+   "bloc": "rubrique 1.2",
+   "question": "Pourquoi dit-on que l’orthographe du français est **opaque**, et qu’est-ce que cela change pour l’apprentissage ?",
+   "reponse": [
+    [
+     "Le constat",
+     "**26 lettres** pour **36 phonèmes** : un phonème a souvent plusieurs graphèmes (/o/ : o, au, eau), un graphème plusieurs sons ou aucun (s dans « un as », « oiseaux », « tu as »)."
+    ],
+    [
+     "Ce que codent les graphèmes",
+     "Des **sons**, mais aussi la **grammaire** (s, x, -ent), l’**histoire** du mot (h de « bibliothèque »), parfois rien de tout cela (s de « jamais »)."
+    ],
+    [
+     "Conséquence",
+     "L’apprentissage doit être **long et systématique** ; lire est plus régulier qu’écrire."
+    ]
+   ],
+   "retenir": "Opaque : la correspondance entre sons et lettres n’est pas régulière.",
+   "source": "cours 05 et 06"
+  },
+  {
+   "id": "l06",
+   "type": "notion",
+   "notion": "La conscience phonologique",
+   "bloc": "rubrique 1.3",
+   "question": "Définis la conscience phonologique avec tes mots. Quelle différence entre **se représenter** les unités et les **manipuler** ?",
+   "reponse": [
+    [
+     "Définition (Giasson)",
+     "Se représenter la langue orale comme une suite d’unités : **syllabes, rimes, phonèmes**. On ajoute : et savoir les manipuler."
+    ],
+    [
+     "Se représenter / manipuler",
+     "Se représenter : savoir que l’unité est là. Manipuler : **agir dessus** exprès (localiser, segmenter, effacer, déplacer)."
+    ],
+    [
+     "Pourquoi la travailler",
+     "Elle n’est pas nécessaire pour comprendre à l’oral, mais elle prédit fortement la réussite en lecture. Elle est un **moyen** pour découvrir le principe alphabétique, pas une fin."
+    ]
+   ],
+   "retenir": "Des unités de l’oral : on les repère, puis on les manipule.",
+   "source": "cours 05 et 06 ; Giasson (2011), ch. 7"
+  },
+  {
+   "id": "l07",
+   "type": "situation",
+   "notion": "Phonique, phonologique, phonémique",
+   "bloc": "rubrique 1.3",
+   "situation": "En classe, les élèves (1) reconnaissent un bruit de la cour, (2) frappent les syllabes de « chaton », (3) isolent le premier son de « fil ».",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Pour chaque activité, quelle conscience l’élève mobilise-t-il ? Dans quel ordre se construisent-elles ?",
+   "reponse": [
+    [
+     "1",
+     "Reconnaître un bruit : conscience **phonique** (les sons en général), avant la conscience phonologique."
+    ],
+    [
+     "2",
+     "Frapper les syllabes : conscience **phonologique** (toutes les unités de l’oral)."
+    ],
+    [
+     "3",
+     "Isoler le /f/ : conscience **phonémique** (les seuls phonèmes), la plus abstraite."
+    ],
+    [
+     "Ordre",
+     "Phonique, puis phonologique, dont le niveau le plus fin, phonémique. La conscience phonémique se développe surtout **en apprenant à lire et à écrire** ; la conscience phonologique est à la fois cause et effet de la lecture."
+    ]
+   ],
+   "retenir": "Phonique : des bruits. Phonologique : des unités de la parole. Phonémique : des phonèmes.",
+   "source": "cours 05 et 06 ; Giasson (2011), ch. 7"
+  },
+  {
+   "id": "l08",
+   "type": "schema",
+   "notion": "La progression en conscience phonologique",
+   "bloc": "rubrique 1.4",
+   "question": "Dans quel ordre le module « Conscience phonologique » des MER fait-il travailler ? Commence en haut. Puis justifie pourquoi la syllabe vient avant le phonème.",
+   "schema": {
+    "nom": "Les quatre étapes du module",
+    "h": 320,
+    "mots": [
+     "Phonèmes",
+     "Attaques et rimes",
+     "Syllabes",
+     "Sons et bruits"
+    ],
+    "boites": [
+     {
+      "x": 80,
+      "y": 8,
+      "w": 200,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Sons et bruits"
+      ],
+      "r": 9
+     },
+     {
+      "x": 80,
+      "y": 92,
+      "w": 200,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Syllabes"
+      ],
+      "r": 9
+     },
+     {
+      "x": 80,
+      "y": 176,
+      "w": 200,
+      "h": 54,
+      "c": "#fff0c9",
+      "l": [
+       "#Attaques et rimes"
+      ],
+      "r": 9
+     },
+     {
+      "x": 80,
+      "y": 260,
+      "w": 200,
+      "h": 54,
+      "c": "#f8dade",
+      "l": [
+       "#Phonèmes"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 62 V89"
+     },
+     {
+      "d": "M180 146 V173"
+     },
+     {
+      "d": "M180 230 V257"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Pourquoi la syllabe d’abord",
+     [
+      "elle est plus facile à manipuler ;",
+      "ce qu’on apprend sur elle sert ensuite pour les unités plus petites, jusqu’au phonème ;",
+      "le lecteur expert s’appuie sur la syllabe orale."
+     ]
+    ],
+    [
+     "Dans chaque étape",
+     "Des mots courts avant les longs ; des syllabes simples (consonne-voyelle) avant les complexes."
+    ]
+   ],
+   "retenir": "Du plus grand et plus facile vers le plus petit et plus abstrait.",
+   "source": "cours 06 ; MER, module Conscience phonologique. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l09",
+   "type": "situation",
+   "notion": "Une activité sur les sons, sans écrit",
+   "bloc": "rubrique 1.4",
+   "situation": "Pour trouver les mots où l’on entend /o/, les élèves collent dans la « maison du o » des images qui portent leur nom écrit.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Qu’est-ce qui pose problème dans cette activité ? Comment la corriger ?",
+   "reponse": [
+    [
+     "Le problème",
+     "Le mot écrit attire l’élève vers la **lettre** o au lieu du **son** : il manquera « dauphin », où /o/ s’écrit « au »."
+    ],
+    [
+     "La règle",
+     "Une activité de conscience phonologique se fait **à l’oral, sans mots écrits**."
+    ],
+    [
+     "La correction",
+     "Des images ou des objets seuls ; l’élève dit le mot et écoute."
+    ]
+   ],
+   "retenir": "Travail sur les sons : pas d’écrit sous les yeux.",
+   "source": "cours 06"
+  },
+  {
+   "id": "l10",
+   "type": "situation",
+   "notion": "Une difficulté d’articulation",
+   "bloc": "rubrique 1.5",
+   "situation": "Un élève germanophone dit « Ponchour » au lieu de « Bonjour ».",
+   "origine": "Exemple du cours, mis en situation.",
+   "question": "Explique cette prononciation avec la manière dont les sons se forment. Que fait l’enseignante ?",
+   "reponse": [
+    [
+     "Les sons",
+     "/b/ devient /p/ et /ʒ/ devient /ʃ/ : même endroit dans la bouche, mais les **cordes vocales** ne vibrent plus (sonore devient sourde)."
+    ],
+    [
+     "Pourquoi lui",
+     "Ce sont des sons difficiles pour un germanophone : une « **zone de turbulence** » liée à sa langue première."
+    ],
+    [
+     "Que faire",
+     "Situer d’abord le son dans **sa propre bouche**, vérifier à l’oreille avec une paire minimale, tenir compte de la langue et de l’âge."
+    ],
+    [
+     "Ne pas confondre",
+     "Un **trouble de l’articulation** est une erreur permanente sur un phonème, dans toutes les positions."
+    ]
+   ],
+   "retenir": "Avant de corriger : quel son, formé comment, et pourquoi pour cet élève.",
+   "source": "cours 05 et 06 (d’après le schéma de Straka et les zones de turbulence)"
+  },
+  {
+   "id": "l11",
+   "type": "paire",
+   "notion": "Principe, correspondance, code",
+   "bloc": "rubrique 1.6",
+   "question": "Distingue le **principe alphabétique**, une **correspondance phonème-graphème** et le **code alphabétique**. Puis donne les trois conditions, selon Giasson, pour découvrir le principe.",
+   "reponse": [
+    [
+     "Principe",
+     "Comprendre que les lettres ou groupes de lettres notent les sons de la parole, selon un code. On le découvre surtout en **essayant d’écrire**, avec un adulte."
+    ],
+    [
+     "Correspondance et code",
+     "Correspondance : un cas précis, quel graphème pour quel phonème. Code : **toutes** les correspondances d’une langue, avec leurs règles de combinaison."
+    ],
+    [
+     "Trois conditions",
+     [
+      "avoir découvert que les mots sont composés de **phonèmes** ;",
+      "connaître **quelques lettres** (pas toutes) ;",
+      "un **adulte** qui attire l’attention sur ce principe."
+     ]
+    ]
+   ],
+   "retenir": "Le principe est l’idée ; les correspondances sont les cas ; le code est l’ensemble.",
+   "source": "cours 06 et 07 ; Giasson (2011), ch. 8"
+  },
+  {
+   "id": "l13",
+   "type": "notion",
+   "notion": "La connaissance des lettres",
+   "bloc": "rubrique 1.6",
+   "question": "Que veut dire « connaître les lettres » ? Faut-il enseigner d’abord leur nom ou leur son ?",
+   "reponse": [
+    [
+     "Au cours",
+     "Reconnaître la **forme** de chaque lettre et connaître son **nom** et son **son**."
+    ],
+    [
+     "Selon Giasson, aussi",
+     "Réciter l’alphabet et **écrire** les lettres."
+    ],
+    [
+     "Nom ou son",
+     "À la maternelle, commencer par le **nom** ; le son se travaille dans les activités de conscience phonologique et d’écriture."
+    ],
+    [
+     "Pourquoi",
+     "C’est une des trois compétences pour lire son premier mot, avec la conscience phonologique et le principe alphabétique."
+    ]
+   ],
+   "retenir": "Forme, nom, son ; et savoir l’écrire.",
+   "source": "cours 06 ; Giasson (2011), ch. 6"
+  },
+  {
+   "id": "l14",
+   "type": "exercice",
+   "notion": "Déchiffrer, décoder, encoder",
+   "bloc": "rubrique 1.6",
+   "question": "« vopi » et « vélo » : lequel l’élève peut-il seulement déchiffrer, lequel peut-il décoder ? Puis : sans modèle, un élève écrit « SIRC » pour « cirque ». Que fait-il ?",
+   "reponse": [
+    [
+     "Déchiffrer",
+     "Appliquer les correspondances et **fusionner** les sons (m + a = ma) : possible pour « vopi » comme pour « vélo »."
+    ],
+    [
+     "Décoder",
+     "Déchiffrer **et reconnaître le sens** : seulement pour un mot réel, ici « vélo »."
+    ],
+    [
+     "Encoder",
+     "« SIRC » : découper le mot en phonèmes et choisir un graphème pour chacun. Il a compris le **principe alphabétique** ; il lui reste l’orthographe. Ce n’est pas le geste d’écrire."
+    ]
+   ],
+   "retenir": "Décoder : des lettres vers le sens. Encoder : des sons vers les lettres.",
+   "source": "cours 07 et séminaire 07 ; Giasson (2011), ch. 11"
+  },
+  {
+   "id": "l16",
+   "type": "schema",
+   "notion": "Les deux voies d’identification",
+   "bloc": "rubrique 1.6",
+   "question": "Reconstruis le schéma des deux voies (Goigoux et Cèbe) : à gauche la voie indirecte, à droite la voie directe. Puis explique la différence avec tes mots.",
+   "schema": {
+    "nom": "Deux chemins vers le sens",
+    "h": 372,
+    "mots": [
+     "Signification",
+     "Image auditive",
+     "Image orthographique",
+     "Mot oralisé"
+    ],
+    "boites": [
+     {
+      "x": 105,
+      "y": 30,
+      "w": 150,
+      "h": 44,
+      "c": "#eeeeee",
+      "l": [
+       "#Mot écrit"
+      ],
+      "r": 9,
+      "donne": 1
+     },
+     {
+      "x": 10,
+      "y": 128,
+      "w": 150,
+      "h": 50,
+      "c": "#dbe7f4",
+      "l": [
+       "#Mot oralisé"
+      ],
+      "r": 9
+     },
+     {
+      "x": 200,
+      "y": 128,
+      "w": 150,
+      "h": 50,
+      "c": "#e0eedb",
+      "l": [
+       "#Image",
+       "#orthographique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 10,
+      "y": 224,
+      "w": 150,
+      "h": 50,
+      "c": "#dbe7f4",
+      "l": [
+       "#Image auditive"
+      ],
+      "r": 9
+     },
+     {
+      "x": 105,
+      "y": 316,
+      "w": 150,
+      "h": 48,
+      "c": "#fff0c9",
+      "l": [
+       "#Signification"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M105 52 H85 V125",
+      "t": [
+       "déchiffrage"
+      ],
+      "x": 79,
+      "y": 104,
+      "a": "end"
+     },
+     {
+      "d": "M255 52 H275 V125"
+     },
+     {
+      "d": "M85 178 V221"
+     },
+     {
+      "d": "M85 274 V340 H102"
+     },
+     {
+      "d": "M275 178 V340 H258"
+     }
+    ],
+    "textes": [
+     {
+      "x": 8,
+      "y": 20,
+      "t": "voie indirecte",
+      "a": "start",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 352,
+      "y": 20,
+      "t": "voie directe",
+      "a": "end",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Voie indirecte (assemblage)",
+     "Repérer les graphèmes (ch-a-m-eau), les convertir en sons, **fusionner**, prononcer, puis reconnaître le mot connu à l’oral. Lente."
+    ],
+    [
+     "Voie directe (adressage)",
+     "Le mot écrit est reconnu dans le **lexique orthographique** : le sens vient **avant** la prononciation. Rapide, elle libère l’attention."
+    ],
+    [
+     "Lien, et contexte",
+     "Les deux voies ne s’opposent pas : l’indirecte **construit** la directe. S’y ajoute le **contexte** (syntaxe, sens, images) : une hypothèse qu’on vérifie, pas une devinette."
+    ]
+   ],
+   "retenir": "Indirecte : par les sons. Directe : le mot est reconnu d’un coup.",
+   "source": "Goigoux et Cèbe (2006), p. 19-26 ; cours 07. Schéma du cours redessiné de haut en bas."
+  },
+  {
+   "id": "l17",
+   "type": "situation",
+   "notion": "Le lexique orthographique",
+   "bloc": "rubrique 1.6",
+   "situation": "Un élève de 3P lit « maman » d’un coup, mais lit « chameau » morceau par morceau.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quelle voie utilise-t-il pour chaque mot ? Comment « chameau » passera-t-il dans l’autre voie ?",
+   "reponse": [
+    [
+     "Les voies",
+     "« maman » : voie **directe**, le mot est dans son lexique orthographique. « chameau » : voie **indirecte**."
+    ],
+    [
+     "Auto-apprentissage (Giasson)",
+     [
+      "le mot a été **décodé correctement** ;",
+      "relu **avec exactitude plusieurs fois** ;",
+      "son **sens** est connu."
+     ]
+    ],
+    [
+     "Pour l’aider",
+     "Lire souvent le mot dans des textes différents ; en écriture, faire analyser la suite des lettres avant de copier ou d’écrire de mémoire."
+    ]
+   ],
+   "retenir": "On mémorise la suite des lettres, pas la silhouette du mot.",
+   "source": "cours 07 ; Giasson (2011), ch. 12"
+  },
+  {
+   "id": "l19",
+   "type": "schema",
+   "notion": "L’apprentissage initial du code",
+   "bloc": "rubrique 1.7",
+   "question": "Remets dans l’ordre les quatre étapes de l’apprentissage initial du code (synthèse du cours 07). Commence en haut.",
+   "schema": {
+    "nom": "Les quatre étapes du code",
+    "h": 348,
+    "mots": [
+     "Décoder",
+     "Déchiffrer",
+     "Découvrir le principe alphabétique",
+     "Connaître les lettres"
+    ],
+    "boites": [
+     {
+      "x": 50,
+      "y": 8,
+      "w": 260,
+      "h": 58,
+      "c": "#dbe7f4",
+      "l": [
+       "#Connaître les lettres",
+       "forme, nom, son"
+      ],
+      "r": 9
+     },
+     {
+      "x": 50,
+      "y": 96,
+      "w": 260,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Découvrir le principe",
+       "#alphabétique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 50,
+      "y": 184,
+      "w": 260,
+      "h": 58,
+      "c": "#fff0c9",
+      "l": [
+       "#Déchiffrer",
+       "des graphèmes aux phonèmes"
+      ],
+      "r": 9
+     },
+     {
+      "x": 50,
+      "y": 272,
+      "w": 260,
+      "h": 68,
+      "c": "#f8dade",
+      "l": [
+       "#Décoder",
+       "fusionner, oraliser,",
+       "reconnaître le sens"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 66 V93"
+     },
+     {
+      "d": "M180 154 V181"
+     },
+     {
+      "d": "M180 242 V269"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "De la 1P à la 4P",
+     [
+      "1P-2P : syllabes puis phonèmes à l’oral, mot et lettre, découverte du principe ;",
+      "3P-4P : étude systématique, décodage et encodage, puis automatisation ; en 4P, correspondances complexes et premières règles d’orthographe."
+     ]
+    ],
+    [
+     "Pour lire son premier mot",
+     "Trois compétences : **conscience phonologique**, **principe alphabétique**, **connaissance des lettres**."
+    ]
+   ],
+   "retenir": "Les lettres, le principe, déchiffrer, puis décoder.",
+   "source": "cours 07, d. 69-72 ; séminaire 07 (les trois compétences). Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l20",
+   "type": "notion",
+   "notion": "La démarche d’enseignement du code (MER)",
+   "bloc": "rubrique 2.4",
+   "question": "Quelles sont les quatre étapes de la démarche répétée à chaque temps de la 3P, et qu’est-ce que l’enseignante peut faire varier ?",
+   "reponse": [
+    [
+     "Les quatre étapes",
+     [
+      "**introduction** : collective et courte ;",
+      "**mise en œuvre** : en petits groupes, repérer, décoder, tracer, encoder ;",
+      "**entraînement** : exercer, mémoriser, restituer ;",
+      "**consolidation** : à la fin de chaque temps, sur toutes les correspondances."
+     ]
+    ],
+    [
+     "Ce qui varie",
+     "L’**ordre** (fréquence, régularité, voyelles et consonnes alternées pour fusionner tôt), le **rythme** (rapide au début, environ deux par semaine) et l’entrée par le phonème ou par le graphème."
+    ],
+    [
+     "Rythme et fluidité",
+     "Le **rythme** pèse sur la réussite ; le type d’entrée, non. Dès le 3e temps, lecture fluide à voix haute : **fluidité** = fluence (vitesse, exactitude) + expressivité."
+    ]
+   ],
+   "retenir": "La démarche reste, l’ordre et le rythme se choisissent.",
+   "source": "cours 07 ; MER, Décodage-encodage"
+  },
+  {
+   "id": "l21",
+   "type": "guidee",
+   "notion": "Analyser une fiche de code",
+   "bloc": "rubrique 2.3",
+   "situation": "Une fiche de 3P sur « ou » : 1. entoure les images où tu entends /u/ ; 2. colorie un rond par son sous chaque image ; 3. entoure le groupe de lettres « ou » dans les mots ; 4. dessine le mot lu (« roue ») ; 5. écris le mot de l’image.",
+   "etapes": [
+    [
+     "Refais la tâche comme l’élève. Pour les consignes 1 et 2, sur quoi agit-il : des sons, des lettres ou le passage de l’un à l’autre ?",
+     "Sur des sons, à l’oral : des phonèmes."
+    ],
+    [
+     "Et pour la consigne 3 ?",
+     "Sur des lettres : la forme écrite « ou », reconnue à l’œil."
+    ],
+    [
+     "Qu’est-ce qui oppose les consignes 4 et 5 ?",
+     "4 : de l’écrit au sens. 5 : des sons à l’écrit."
+    ]
+   ],
+   "question": "Pour chacune des cinq consignes, dis ce que l’élève travaille et justifie par son geste.",
+   "reponse": [
+    [
+     "1 et 2",
+     "Entourer les images où l’on entend /u/ ; colorier un rond par phonème : **conscience phonémique** (il agit sur des phonèmes, sans écrit)."
+    ],
+    [
+     "3",
+     "Entourer « ou » dans les mots : reconnaître le **graphème** « ou » ; il repère sa forme écrite, sans passer par le son."
+    ],
+    [
+     "4",
+     "Dessiner à partir du mot écrit « roue » : **décodage**, identification (il va des lettres au sens)."
+    ],
+    [
+     "5",
+     "Écrire le mot à partir de l’image : **encodage** (il va des sons aux lettres)."
+    ]
+   ],
+   "retenir": "Dire sur quoi l’élève agit, ce qu’il fait, puis nommer le concept.",
+   "source": "séminaire 07, d. 26 et notes (page « ou » du fascicule Code, MER 3P)"
+  },
+  {
+   "id": "l22",
+   "type": "notion",
+   "notion": "Comprendre un texte",
+   "bloc": "rubrique 3.1",
+   "question": "Qu’est-ce que comprendre un texte ? Pourquoi dit-on que lire est une **activité sémiotique** ?",
+   "reponse": [
+    [
+     "Comprendre",
+     "Construire une **représentation mentale cohérente** de la situation à partir du texte **et de ses connaissances**."
+    ],
+    [
+     "Activité sémiotique",
+     "Tirer du sens de signes sans lien évident avec ce qu’ils désignent : le mot écrit « train » représente le mot oral, pas le train."
+    ],
+    [
+     "Deux conséquences",
+     "Décoder ne suffit pas ; comprendre **s’apprend**."
+    ],
+    [
+     "Quand commencer",
+     "Période sensible vers **5-6 ans**, là où la zone proximale de développement est la plus large pour la lecture."
+    ]
+   ],
+   "retenir": "Décoder donne les mots ; comprendre construit l’image de la situation.",
+   "source": "cours 08 ; Barth d’après Vygotski ; Cèbe et Goigoux (2009)"
+  },
+  {
+   "id": "l23",
+   "type": "situation",
+   "notion": "Le modèle cognitif de Goigoux",
+   "bloc": "rubrique 3.1",
+   "situation": "Un élève lit une phrase en butant sur presque chaque mot. On lui demande ce qu’elle raconte : « Ben… RIEN. »",
+   "origine": "Exemple du cours, mis en situation.",
+   "question": "Avec le modèle cognitif de Goigoux, explique pourquoi il n’a rien compris. Que faut-il travailler ?",
+   "reponse": [
+    [
+     "Le modèle",
+     "Lecture = **D × Co × Cé** : identifier les mots (D), comprendre la langue orale (Co), traiter le texte écrit (Cé). Les facteurs se **multiplient**."
+    ],
+    [
+     "Ici",
+     "**D** est trop faible : toute son attention passe dans les mots, il n’en reste rien pour le sens."
+    ],
+    [
+     "Que travailler",
+     "L’identification des mots jusqu’à l’automatiser, sans abandonner la compréhension (texte lu par l’enseignante)."
+    ],
+    [
+     "Co et Cé",
+     "**Co** : vocabulaire courant, phrases, consignes, histoire entendue. **Cé** : reprises, implicite, mots rares, connecteurs, stratégies."
+    ]
+   ],
+   "retenir": "Si un facteur est nul ou presque, la compréhension l’est aussi.",
+   "source": "cours 08 (Goigoux, 2008)"
+  },
+  {
+   "id": "l24",
+   "type": "paire",
+   "notion": "Trois facteurs, quatre composantes",
+   "bloc": "rubrique 3.1",
+   "question": "Quelle différence entre le modèle des **trois facteurs** et celui des **quatre composantes** ? Que veut dire enseigner « en parallèle » ?",
+   "reponse": [
+    [
+     "Trois facteurs",
+     "Ce dont dépend la performance, **du côté de l’élève** : on s’en sert pour trouver ce qui bloque."
+    ],
+    [
+     "Quatre composantes",
+     [
+      "ce que l’école travaille, **du côté de l’enseignante** :",
+      "acculturation à l’écrit ; identification et production des mots ; compréhension ; **production** de textes."
+     ]
+    ],
+    [
+     "En parallèle",
+     "Les quatre **chaque jour**, dès le début, sans attendre qu’une soit maîtrisée (approche holistique) : clarté cognitive et équité."
+    ]
+   ],
+   "retenir": "Facteurs : diagnostiquer l’élève. Composantes : planifier l’enseignement.",
+   "source": "cours 08 (Goigoux, 2004 et 2008)"
+  },
+  {
+   "id": "l25",
+   "type": "situation",
+   "notion": "Reconnaître et proposer : les composantes",
+   "bloc": "rubrique 4.1",
+   "situation": "A. Au coin « coup de cœur », un élève écrit un mot. B. La classe découvre la bibliothèque. C. Les élèves écrivent des phrases sur l’automne. D. La classe observe la couverture d’un album.",
+   "origine": "Activités du séminaire 08, résumées.",
+   "question": "Quelle composante de la lecture est surtout travaillée dans chaque activité ? Puis propose toi-même une activité pour chacune des quatre composantes.",
+   "reponse": [
+    [
+     "A et B",
+     "A : **identification et production de mots** (il cherche comment écrire un mot). B : **acculturation à l’écrit** (le lieu, les livres, leurs usages)."
+    ],
+    [
+     "C et D",
+     "C : **production de textes** (avec la compréhension). D : **compréhension** (anticiper ce que raconte l’histoire)."
+    ],
+    [
+     "Tes propositions, par exemple",
+     [
+      "acculturation : emprunter un livre ; mots : écrire un mot avec des lettres ;",
+      "compréhension : remettre des images dans l’ordre ; production : dicter une histoire à l’adulte."
+     ]
+    ],
+    [
+     "La justification",
+     "Partir de ce que l’élève **fait** et du but principal : un mot, un texte à comprendre ou à produire, des livres et leurs usages."
+    ]
+   ],
+   "retenir": "Une activité, sa composante dominante, le geste qui la montre.",
+   "source": "cours 08 et séminaire 08 (activités des corrigés)"
+  },
+  {
+   "id": "l26",
+   "type": "exercice",
+   "notion": "Poser des questions qui enseignent des stratégies",
+   "bloc": "rubrique 4.2",
+   "origine": "Exercice de révision du cours, redit sans l’image.",
+   "question": "Devant la couverture d’un album (un loup, tête baissée), formule trois questions pour des 1-2P et dis quelle stratégie chacune travaille.",
+   "reponse": [
+    [
+     "Décrire",
+     "« Que vois-tu ? Qui est le personnage ? » : **je repère les informations importantes**."
+    ],
+    [
+     "Les pensées",
+     "« Que ressent-il ? Comment le sais-tu ? » : **je m’interroge sur les pensées des personnages** (et je combine les éléments)."
+    ],
+    [
+     "Anticiper",
+     "« Qu’est-ce qui va se passer ? » : **je comble les blancs**."
+    ],
+    [
+     "Au cycle 1",
+     "1P-2P : sensibiliser avec des images et des textes lus ; 3P-4P : nommer les stratégies. **Piège** : répondre par la tâche (observer, dessiner) au lieu de la stratégie."
+    ]
+   ],
+   "retenir": "Une question, une stratégie nommée, justifiée par ce que l’élève doit faire.",
+   "source": "exercice de révision 2 du cours 08 et son corrigé (couverture « Jean-Loup » d’A. Krings)"
+  },
+  {
+   "id": "l27",
+   "type": "copie",
+   "notion": "Enseigner la compréhension au cycle 1",
+   "bloc": "rubrique 3.2",
+   "origine": "Copie inventée pour l’entraînement.",
+   "copie": "« Pour apprendre à comprendre, je donne en 1-2P un questionnaire sur l’histoire : en répondant, les élèves apprennent à comprendre. »",
+   "question": "Corrige cette réponse.",
+   "reponse": [
+    [
+     "L’erreur",
+     "Au cycle 1, le questionnaire papier-crayon **évalue**, il n’enseigne pas, et c’est trop tôt : les élèves ne maîtrisent pas l’écrit."
+    ],
+    [
+     "À la place",
+     "Apprendre à répondre **à l’oral et en collectif** : verbaliser, confronter, justifier."
+    ],
+    [
+     "Les trois principes",
+     [
+      "**enseigner explicitement** (lexique, décodage, stratégies, textes complexes lus à voix haute) ;",
+      "**modelage** : montrer comment on raisonne ;",
+      "**échanges oraux** autour des textes."
+     ]
+    ]
+   ],
+   "retenir": "La compréhension s’enseigne ; un questionnaire seul la mesure.",
+   "source": "cours 08 et cours 09"
+  },
+  {
+   "id": "l28",
+   "type": "notion",
+   "notion": "Lire à voix haute aux élèves",
+   "bloc": "rubrique 3.2",
+   "question": "Pourquoi l’enseignante doit-elle lire elle-même les textes au cycle 1 ?",
+   "reponse": [
+    [
+     "La contrainte",
+     "Les élèves ne lisent pas encore de façon fluide : elle **décode à leur place** pour qu’ils travaillent la compréhension."
+    ],
+    [
+     "Ce que cela permet",
+     "Des textes **plus complexes** que ceux qu’ils liraient seuls (zone proximale de développement)."
+    ],
+    [
+     "Ce que la voix apporte",
+     "Elle dit ce que le texte ne dit pas (les pensées) et montre comment l’enseignante comprend."
+    ],
+    [
+     "Cèbe et Goigoux",
+     "Lire beaucoup ne suffit pas : il faut des discussions guidées, des tâches exigeantes (inférer, raconter) et un travail constant du vocabulaire."
+    ]
+   ],
+   "retenir": "Elle porte le code pour qu’ils puissent travailler le sens.",
+   "source": "cours 08 ; Cèbe et Goigoux (2019)"
+  },
+  {
+   "id": "l29",
+   "type": "notion",
+   "notion": "La lecture par effraction",
+   "bloc": "rubrique 3.2",
+   "question": "Qu’est-ce que la lecture par effraction ? Comment la mène-t-on et que fait-elle apprendre ?",
+   "reponse": [
+    [
+     "Définition",
+     "Faire entrer les élèves dans un récit **par un passage choisi**, pas par le début, sans qu’ils connaissent le reste ni la couverture."
+    ],
+    [
+     "La conduite",
+     [
+      "distinguer la **description** de l’**interprétation** ;",
+      "prendre le temps de construire des scénarios ;",
+      "comparer avec celui des auteurs, sans jouer à la devinette ; discuter leur vraisemblance."
+     ]
+    ],
+    [
+     "Ce qu’elle travaille",
+     "Surtout combler les blancs, activer ses connaissances, penser aux pensées des personnages ; les stratégies deviennent visibles."
+    ]
+   ],
+   "retenir": "Un fragment, des hypothèses justifiées par des indices.",
+   "source": "cours 08 ; C. Taisson, forum du 16.12.2026"
+  },
+  {
+   "id": "l30",
+   "type": "notion",
+   "notion": "Narramus : quatre cibles",
+   "bloc": "rubrique 3.2",
+   "question": "Quelles sont les quatre cibles de Narramus (Cèbe et Goigoux) ? Pourquoi montre-t-on le **texte avant l’illustration** ?",
+   "reponse": [
+    [
+     "Quatre cibles",
+     [
+      "comprendre un récit entendu (**réception**) ;",
+      "le raconter (**production**) ;",
+      "**lexique et syntaxe** ;",
+      "**inférences**."
+     ]
+    ],
+    [
+     "Texte avant image",
+     "Ensemble, l’image capte l’attention au détriment du texte. L’élève imagine, puis découvre l’image pour confirmer ou corriger."
+    ],
+    [
+     "Vocabulaire avant l’épisode",
+     "Des mots inconnus font décrocher et empêchent d’inférer."
+    ]
+   ],
+   "retenir": "Narramus : un album, épisode par épisode, pour apprendre à comprendre et à raconter.",
+   "source": "Cèbe et Goigoux (2019), p. 9-20 ; séminaire 08"
+  },
+  {
+   "id": "l31",
+   "type": "situation",
+   "notion": "Le rappel de récit",
+   "bloc": "rubrique 3.2",
+   "situation": "Après un épisode, l’enseignante demande à la classe : « Qui se souvient ? » Chaque élève ajoute une petite phrase.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Qu’est-ce que ce rappel ne permet pas ? Comment l’organiser, et à quoi sert-il ?",
+   "reponse": [
+    [
+     "Le problème",
+     "Chacun ne dit qu’une bribe : peu d’élèves apprennent à raconter l’histoire entière, et on ne voit pas ce que chacun a compris."
+    ],
+    [
+     "L’organiser",
+     "**Un seul élève** raconte sans être interrompu, puis les autres valident, complètent ou corrigent."
+    ],
+    [
+     "Le rappel de récit",
+     "Dire **avec ses mots, à l’oral**, ce qu’on a compris : organiser ses idées, soigner lexique et syntaxe, parler de ce qu’on ne vit pas (**langage d’évocation**) ; l’enseignante voit ce qui est compris."
+    ]
+   ],
+   "retenir": "Raconter seul oblige à réunir et organiser toutes les idées.",
+   "source": "cours 08 ; Cèbe et Goigoux (2019)"
+  },
+  {
+   "id": "l32",
+   "type": "situation",
+   "notion": "La médiation didactique : expliquer et proposer",
+   "bloc": "rubriques 3.3 et 4.3",
+   "situation": "L’enseignante lit « Gruffalo » en changeant de voix et en agitant des marottes. Le lendemain, des élèves rejouent l’histoire avec les marottes.",
+   "origine": "Exemple du cours, mis en situation.",
+   "question": "Quelle notion décrit ce passage du premier au deuxième jour ? Puis propose une médiation pour un autre album, « La sieste de Moussa » (une souris dérange la sieste de Moussa).",
+   "reponse": [
+    [
+     "La notion",
+     "La **médiation didactique** : les interventions et outils de l’enseignante (voix, objets, questions) qui permettent à l’élève de s’approprier un savoir. Ici, une **lecture incarnée** (théâtralisée)."
+    ],
+    [
+     "Les deux jours",
+     "Jour 1 : médiation **externe**, l’aide vient de l’adulte. Jour 2 : médiation **intériorisée** en cours, l’élève reprend l’aide à son compte (zone proximale de développement)."
+    ],
+    [
+     "Proposer",
+     [
+      "**voix** : lasse pour Moussa, vive pour la souris, une pause avant le bruit (qui parle, ce qu’il ressent) ;",
+      "**objets** : marottes ou figurines ; **corps** : mimer l’épisode."
+     ]
+    ],
+    [
+     "Choisir une aide",
+     "Dire ce que l’élève doit comprendre, le rendre audible ou visible, et prévoir comment il **reprendra** l’aide."
+    ]
+   ],
+   "retenir": "D’abord l’adulte fait avec, ensuite l’élève fait seul.",
+   "source": "cours 08 ; C. Taisson, forum du 17.12.2026 ; bloc lecture 4.3 (cas « La sieste de Moussa », proposé)"
+  },
+  {
+   "id": "l33",
+   "type": "notion",
+   "notion": "Rapport à la lecture et projet de lecteur-scripteur",
+   "bloc": "rubrique 3.1",
+   "question": "Pourquoi l’école vise-t-elle un projet de lecteur-scripteur, et quels sont les trois rôles de l’enseignante ?",
+   "reponse": [
+    [
+     "Le constat",
+     "Les élèves arrivent avec des rapports à la lecture très différents, selon les pratiques des familles."
+    ],
+    [
+     "La visée",
+     "Un rapport **positif et durable** à la lecture : s’appuyer sur les différences et réduire les inégalités."
+    ],
+    [
+     "Trois rôles",
+     [
+      "**modèle** de lecteur et de scripteur, qui verbalise ses stratégies ;",
+      "**créateur d’une communauté** qui discute les textes ;",
+      "**organisateur de l’espace** (coin lecture, livres variés, aussi en d’autres langues)."
+     ]
+    ]
+   ],
+   "retenir": "Donner envie et du sens, pas seulement enseigner le code.",
+   "source": "cours 08"
+  },
+  {
+   "id": "l34",
+   "type": "exercice",
+   "notion": "Lecture en classe hétérogène",
+   "bloc": "thématiques filées",
+   "question": "Propose pour la lecture une piste didactique qui tient compte d’une classe plurilingue.",
+   "reponse": [
+    [
+     "Acculturation",
+     "Un **coin bibliothèque multilingue** avec des albums plurilingues."
+    ],
+    [
+     "Code",
+     "Comparer des phonèmes ou des correspondances entre les langues des élèves."
+    ],
+    [
+     "Compréhension",
+     "Lire une **histoire dans plusieurs langues** : le français déjà compris sert d’appui."
+    ],
+    [
+     "L’idée",
+     "Les langues de la classe sont un **levier**, pas seulement une difficulté."
+    ]
+   ],
+   "retenir": "Une piste, la composante visée, et pourquoi elle aide tous les élèves.",
+   "source": "corrigé « Enseigner en contexte hétérogène » (pistes non exhaustives) ; séminaire 08"
+  }
+ ]
+}

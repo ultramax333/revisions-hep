@@ -157,14 +157,14 @@
   const saveSession = () => writeJSON(SESSION_KEY, session);
 
   // ---------- Accueil des cartes ----------
-  const TYPE_SHORT = { situation: 'Situations', auteur: 'Idée → nom', notion: 'Notions', definition: 'Définitions', paire: 'Notions voisines', guidee: 'Réponses complètes', copie: 'Copies à corriger', schema: 'Schémas' };
+  const TYPE_SHORT = { situation: 'Situations', auteur: 'Idée → nom', notion: 'Notions', definition: 'Définitions', paire: 'Notions voisines', guidee: 'Réponses complètes', copie: 'Copies à corriger', schema: 'Schémas', exercice: 'Exercices', geste: 'À la main' };
   function typesOf(m) {
     const out = new Map();
     for (const deck of m.decks) for (const c of deck.cartes) {
       if (!out.has(c.type)) out.set(c.type, { label: TYPE_SHORT[c.type] || deck.types[c.type].menu, n: 0 });
       out.get(c.type).n++;
     }
-    const order = ['situation', 'auteur', 'notion', 'definition', 'paire', 'copie', 'guidee', 'schema'];
+    const order = ['situation', 'auteur', 'notion', 'definition', 'paire', 'exercice', 'copie', 'guidee', 'geste', 'schema'];
     return [...out].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
   }
   function resumeBlock() {

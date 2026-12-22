@@ -57,10 +57,6 @@
     "S03": {
       "label": "Séminaire 3",
       "date": ""
-    },
-    "S04": {
-      "label": "Séminaire 4",
-      "date": ""
     }
   },
   "families": [
@@ -77,11 +73,6 @@
     {
       "id": "CLA-C-F03",
       "title": "Reconnaître la caractéristique de la complexité dans une situation",
-      "course": "C01"
-    },
-    {
-      "id": "CLA-C-F04",
-      "title": "Dimensions préactive, interactive et postactive",
       "course": "C01"
     },
     {
@@ -110,23 +101,8 @@
       "course": "C01"
     },
     {
-      "id": "CLA-C-F100",
-      "title": "Définition de la gestion de classe de Doyle (1999)",
-      "course": "C01"
-    },
-    {
       "id": "CLA-C-F101",
       "title": "Les caractéristiques de la complexité de la classe : la notion et sa raison d'être",
-      "course": "C01"
-    },
-    {
-      "id": "CLA-C-F102",
-      "title": "Composantes et caractéristiques : les distinguer",
-      "course": "C01"
-    },
-    {
-      "id": "CLA-C-F103",
-      "title": "Relations positives : la composante la plus importante",
       "course": "C01"
     },
     {
@@ -165,11 +141,6 @@
       "course": "C01"
     },
     {
-      "id": "CLA-C-F15",
-      "title": "Distinguer deux besoins voisins",
-      "course": "C01"
-    },
-    {
       "id": "CLA-C-F17",
       "title": "Non-considération, adaptation ou CUA : reconnaître l'approche",
       "course": "C01"
@@ -177,16 +148,6 @@
     {
       "id": "CLA-C-F19",
       "title": "Prévention et interventions correctives",
-      "course": "C01"
-    },
-    {
-      "id": "CLA-C-F24",
-      "title": "Besoins prioritaires et secondaires (diapositive 9)",
-      "course": "C01"
-    },
-    {
-      "id": "CLA-C-F50",
-      "title": "Adapter le cadre aux moments de la scolarité",
       "course": "C01"
     },
     {
@@ -440,23 +401,8 @@
       "course": "C04"
     },
     {
-      "id": "CLA-C-F183",
-      "title": "Charte et règlement : niveaux emboîtés des règles",
-      "course": "C04"
-    },
-    {
-      "id": "CLA-C-F184",
-      "title": "Apprentissages ciblés par le PER sur les règles",
-      "course": "C04"
-    },
-    {
       "id": "CLA-C-F185",
       "title": "Enseigner explicitement les comportements attendus : trois temps, matrice, lien avec les attentes claires",
-      "course": "C04"
-    },
-    {
-      "id": "CLA-C-F186",
-      "title": "Lien : besoin de sécurité et objectif « sécuriser » du cadre",
       "course": "C04"
     },
     {
@@ -563,11 +509,6 @@
       "id": "CLA-S-F141",
       "title": "Modalités de travail : choisir selon la fonction, conditions du groupe, coût d'un changement",
       "course": "S03"
-    },
-    {
-      "id": "CLA-S-F170",
-      "title": "Roue des couleurs et élève mystère (séminaire 04)",
-      "course": "S04"
     }
   ],
   "assessmentConditions": {
@@ -662,7 +603,7 @@
               "explanation": "C'est la gestion de classe (Gaudreau, 2024) : elle regroupe l'organisation et les décisions de l'enseignant, alors que la relation pédagogique porte sur le lien contractuel avec les élèves."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N02",
           "attenteId": "CL18",
@@ -710,7 +651,7 @@
             {
               "id": "a",
               "text": "L'historicité",
-              "explanation": "Les six caractéristiques sont la multiplicité, la simultanéité, l'immédiateté, l'imprévisibilité, le caractère public et l'inscription dans une histoire (l'historicité) : le groupe accumule des expériences, des habitudes et des normes."
+              "explanation": "Les six caractéristiques sont la multiplicité, la simultanéité, l'immédiateté, l'imprévisibilité, la notoriété et l'inscription dans une histoire (l'historicité) : le groupe accumule des expériences, des habitudes et des normes."
             },
             {
               "id": "b",
@@ -731,77 +672,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "S1-N05",
-          "attenteId": "CL11",
-          "compatibleRevisions": [
-            "025242bb49ef0d18"
-          ]
-        },
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce qui distingue la multiplicité de la simultanéité ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La multiplicité porte sur le nombre et la diversité des événements et des personnes ; la simultanéité, sur les témoins qui observent ce que fait l'enseignant.",
-              "explanation": "Les témoins qui observent l'enseignant relèvent du caractère public, non de la simultanéité. La première moitié est juste."
-            },
-            {
-              "id": "b",
-              "text": "La multiplicité porte sur ce que le groupe garde de son vécu commun ; la simultanéité, sur les témoins qui observent ce que fait l'enseignant.",
-              "explanation": "Ce que le groupe garde de son vécu commun est l'historicité, non la multiplicité. Les témoins qui observent l'enseignant relèvent du caractère public, non de la simultanéité. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "c",
-              "text": "La multiplicité porte sur le nombre et la diversité des événements et des personnes ; la simultanéité, sur ce qui arrive en même temps.",
-              "explanation": "La multiplicité compte et diversifie : beaucoup d'événements, des élèves aux buts et aux intérêts distincts. La simultanéité concerne la coexistence dans le temps : aider un élève tout en gardant le fil de l'activité en est un exemple."
-            },
-            {
-              "id": "d",
-              "text": "La multiplicité porte sur ce que le groupe garde de son vécu commun ; la simultanéité, sur ce qui arrive en même temps.",
-              "explanation": "Ce que le groupe garde de son vécu commun est l'historicité, non la multiplicité. La seconde moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N05",
-          "attenteId": "CL11"
-        },
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce qui distingue le caractère public de l'historicité ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le caractère public concerne la rapidité de la réponse attendue de l'enseignant ; l'historicité, la tournure inattendue que prend une activité.",
-              "explanation": "La rapidité de la réponse attendue est l'immédiateté, non le caractère public. La tournure inattendue d'une activité relève de l'imprévisibilité, non de l'historicité. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "b",
-              "text": "Le caractère public concerne les témoins de l'événement dans le groupe ; l'historicité, ce que le groupe a accumulé : habitudes et normes.",
-              "explanation": "Le caractère public tient aux élèves témoins : le dérangement d'un élève peut gagner la classe et chacun repère la manière de gérer de l'enseignant. L'historicité tient au passé commun du groupe : ses habitudes et ses normes."
-            },
-            {
-              "id": "c",
-              "text": "Le caractère public concerne les témoins de l'événement dans le groupe ; l'historicité, la tournure inattendue que prend une activité.",
-              "explanation": "La tournure inattendue d'une activité relève de l'imprévisibilité, non de l'historicité. La première moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "Le caractère public concerne la rapidité de la réponse attendue de l'enseignant ; l'historicité, ce que le groupe a accumulé : habitudes et normes.",
-              "explanation": "La rapidité de la réponse attendue est l'immédiateté, non le caractère public. La seconde moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N05",
           "attenteId": "CL11"
         }
       ],
-      "qcmRevision": "589fe563f4320193"
+      "qcmRevision": "a88b52af2777611f"
     },
     {
       "id": "CLA-C-F03",
@@ -818,7 +692,7 @@
       "prompt": "",
       "hints": [
         "Cherchez, dans la situation, ce qui fait la difficulté de l'enseignant : le nombre, le moment, la rapidité, l'inattendu, les témoins ou le passé du groupe.",
-        "Pour décider, demandez-vous ce qui est décisif dans le fait décrit : plusieurs personnes ou enjeux distincts (multiplicité) ; plusieurs choses au même moment (simultanéité) ; une réponse sans attendre (immédiateté) ; un déroulement qui s'écarte du prévu (imprévisibilité) ; des élèves qui observent (caractère public) ; des habitudes et un passé communs (historicité)."
+        "Pour décider, demandez-vous ce qui est décisif dans le fait décrit : plusieurs personnes ou enjeux distincts (multiplicité) ; plusieurs choses au même moment (simultanéité) ; une réponse sans attendre (immédiateté) ; un déroulement qui s'écarte du prévu (imprévisibilité) ; des élèves qui observent (notoriété) ; des habitudes et un passé communs (historicité)."
       ],
       "sources": [
         {
@@ -844,8 +718,8 @@
             },
             {
               "id": "b",
-              "text": "Le caractère public",
-              "explanation": "Le caractère public concerne les élèves témoins de ce que fait l'enseignant. Rien dans la situation ne parle de témoins."
+              "text": "La notoriété",
+              "explanation": "La notoriété concerne les élèves témoins de ce que fait l'enseignant. Rien dans la situation ne parle de témoins."
             },
             {
               "id": "c",
@@ -858,13 +732,10 @@
               "explanation": "La simultanéité : plusieurs événements se déroulent au même moment, ici l'aide individuelle, la supervision du groupe et l'activité en cours. C'est la conséquence décrite pour l'enseignant : tout mener de front."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N06",
-          "attenteId": "CL11",
-          "compatibleRevisions": [
-            "0d81d33cfa58c3c4"
-          ]
+          "attenteId": "CL11"
         },
         {
           "id": "Q2",
@@ -879,8 +750,8 @@
             },
             {
               "id": "b",
-              "text": "Le caractère public",
-              "explanation": "Le caractère public concerne les élèves témoins de ce que fait l'enseignant. Ici, l'enjeu est l'écart avec le prévu, pas le regard du groupe."
+              "text": "La notoriété",
+              "explanation": "La notoriété concerne les élèves témoins de ce que fait l'enseignant. Ici, l'enjeu est l'écart avec le prévu, pas le regard du groupe."
             },
             {
               "id": "c",
@@ -906,8 +777,8 @@
           "choices": [
             {
               "id": "a",
-              "text": "Le caractère public",
-              "explanation": "Le caractère public : les événements sont connus de tout le groupe, en particulier ceux qui concernent l'enseignant, dont les faits et gestes sont observés. Les élèves témoins repèrent vite sa manière de gérer."
+              "text": "La notoriété",
+              "explanation": "La notoriété : les événements sont connus de tout le groupe, en particulier ceux qui concernent l'enseignant, dont les faits et gestes sont observés. Les élèves témoins repèrent vite sa manière de gérer."
             },
             {
               "id": "b",
@@ -938,8 +809,8 @@
           "choices": [
             {
               "id": "a",
-              "text": "Le caractère public",
-              "explanation": "Le caractère public concerne les témoins d'un événement. La situation décrit un déroulement installé depuis septembre, pas qui observe."
+              "text": "La notoriété",
+              "explanation": "La notoriété concerne les témoins d'un événement. La situation décrit un déroulement installé depuis septembre, pas qui observe."
             },
             {
               "id": "b",
@@ -957,7 +828,7 @@
               "explanation": "L'imprévisibilité concerne une tournure inattendue. Ici, Mme Roy planifie le changement : c'est le passé commun du groupe qui explique son avertissement."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N06",
           "attenteId": "CL11"
@@ -975,8 +846,8 @@
             },
             {
               "id": "b",
-              "text": "Le caractère public",
-              "explanation": "Le caractère public concerne les élèves témoins de ce que l'enseignant fait. La situation insiste sur le délai de la réponse, pas sur les témoins."
+              "text": "La notoriété",
+              "explanation": "La notoriété concerne les élèves témoins de ce que l'enseignant fait. La situation insiste sur le délai de la réponse, pas sur les témoins."
             },
             {
               "id": "c",
@@ -989,7 +860,7 @@
               "explanation": "L'immédiateté : des événements demandent une réponse très rapide, ce qui oblige à décider dans l'action. Répondre à un enfant qui pleure est l'exemple donné par le cours."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N06",
           "attenteId": "CL11"
@@ -1021,82 +892,17 @@
               "explanation": "La simultanéité désigne plusieurs événements au même moment. Ici, un seul geste produit des effets différents selon l'élève."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N06",
           "attenteId": "CL11",
           "compatibleRevisions": [
-            "0d81d33cfa58c3c4"
+            "0d81d33cfa58c3c4",
+            "97e8cbeae46366ac"
           ]
         }
       ],
-      "qcmRevision": "97e8cbeae46366ac"
-    },
-    {
-      "id": "CLA-C-F04",
-      "familyId": "CLA-C-F04",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Les trois dimensions situent un geste de l'enseignant par rapport à l'activité : avant, pendant ou après.",
-        "Acte d'enseignement : préactive = avant, réflexion et décision ; interactive = pendant, réflexion et intervention en situation ; postactive = après, évaluation et ajustement, le bilan nourrissant les décisions suivantes. Situez l'exemple par rapport à l'activité, puis cherchez ce que fait l'enseignant : décider, intervenir ou évaluer."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes"
-        },
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_01.docx",
-          "location": "1 Comprendre ce que l'on gère dans une classe ; Notions à savoir"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Quel exemple illustre la dimension postactive de l'acte d'enseignement ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Pendant le regroupement, déplacer un élève pour qu'il voie mieux le support affiché.",
-              "explanation": "Intervenir pendant l'activité en fonction de la situation relève de la dimension interactive."
-            },
-            {
-              "id": "b",
-              "text": "Une fois la leçon terminée, revoir l'aménagement du regroupement pour le lendemain.",
-              "explanation": "La dimension postactive suit l'activité : l'enseignant évalue et ajuste, et ce bilan prépare les décisions suivantes. Revoir l'aménagement pour le lendemain est un ajustement après coup."
-            },
-            {
-              "id": "c",
-              "text": "Avant le cours, choisir le matériel que les élèves utiliseront pendant l'activité.",
-              "explanation": "Choisir le matériel avant le cours est une décision préactive, prise avant l'activité."
-            },
-            {
-              "id": "d",
-              "text": "Avant la leçon, décider comment réunir les élèves pour le regroupement du matin.",
-              "explanation": "Décider avant l'activité relève de la dimension préactive : l'enseignant réfléchit et décide avant d'agir."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": false,
-          "notionId": "S1-N08",
-          "attenteId": "CL12",
-          "compatibleRevisions": [
-            "4dedcdd247525b9b"
-          ]
-        }
-      ],
-      "qcmRevision": "49bc4fa47348f4c3"
+      "qcmRevision": "3ba3e9750a9bb845"
     },
     {
       "id": "CLA-C-F06",
@@ -1251,7 +1057,7 @@
               "explanation": "Gérer les ressources organise le temps, l'espace et le matériel. Ici, le temps passé avec les élèves sert à connaître chacun et à communiquer avec les familles : ce sont deux plans des relations positives."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N16",
           "attenteId": "CL13"
@@ -1347,7 +1153,7 @@
               "explanation": "La personne enseignante engage ses attitudes, ses compétences socio-émotionnelles, son sentiment d'efficacité personnelle (croire en sa capacité de gérer la classe) et son style d'autorité (décider seule ou avec les élèves) : les deux questions de l'enseignante portent sur elle-même."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N16",
           "attenteId": "CL13"
@@ -1410,7 +1216,7 @@
               "explanation": "Les moyens et les compétences effectivement mobilisés sont ce que l'enseignant fait ; le sentiment d'efficacité personnelle est ce qu'il croit pouvoir faire."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N15",
           "attenteId": "CL13"
@@ -1442,7 +1248,7 @@
               "explanation": "Le style permissif est un laisser-faire : l'enseignant fixe peu de limites, ce qui est le contraire de la scène décrite."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N15",
           "attenteId": "CL13"
@@ -1537,7 +1343,7 @@
               "explanation": "La rétroaction positive renseigne l'élève sur ce qu'il réussit dans le comportement attendu. Ici, elle confirme que le rangement correspond à l'attente."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N12",
           "attenteId": "CL13",
@@ -1603,7 +1409,7 @@
               "explanation": "Prendre du temps pour connaître les élèves aide à reconnaître les forces de chacun : c'est le plan du temps consacré à la relation avec chaque élève."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N14",
           "attenteId": "CL13"
@@ -1635,7 +1441,7 @@
               "explanation": "Ce plan concerne la relation avec les parents. Rien ne les implique ici."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N14",
           "attenteId": "CL13",
@@ -1645,65 +1451,6 @@
         }
       ],
       "qcmRevision": "a95d263f002e671e"
-    },
-    {
-      "id": "CLA-C-F100",
-      "familyId": "CLA-C-F100",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Une même notion, la gestion de classe, a plusieurs définitions : celle de Doyle éclaire la définition commune de Gaudreau (2024).",
-        "Gestion de classe (Gaudreau, 2024) : L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences. Pour Doyle (1999), la gestion de classe réunit les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage. La discipline, la relation pédagogique et la CUA sont d'autres notions."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes, rubrique « Les 6 composantes de la gestion de classe »"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Pour Doyle (1999), que réunit la gestion de classe ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les interventions par lesquelles l'enseignant rétablit l'ordre face aux écarts de conduite et maintient la discipline dans la classe au quotidien.",
-              "explanation": "C'est la discipline, c'est-à-dire la composante « intervenir face à l'indiscipline » : une partie de la gestion de classe, que ni Doyle ni Gaudreau ne réduisent à cela."
-            },
-            {
-              "id": "b",
-              "text": "Les pratiques éducatives par lesquelles l'enseignant établit et maintient les conditions de l'enseignement et de l'apprentissage.",
-              "explanation": "Pour Doyle (1999), la gestion de classe réunit les pratiques éducatives qui établissent et maintiennent les conditions de l'enseignement et de l'apprentissage. Cette définition éclaire celle de Gaudreau (2024), plus large que la gestion des écarts de conduite."
-            },
-            {
-              "id": "c",
-              "text": "Les échanges par lesquels l'enseignant construit avec les élèves une relation de confiance orientée vers l'apprentissage.",
-              "explanation": "C'est la relation pédagogique (Marsollier, 2012) : un lien contractuel orienté vers l'apprentissage, qui fait partie du travail de l'enseignant sans en être la définition par Doyle."
-            },
-            {
-              "id": "d",
-              "text": "Les stratégies par lesquelles l'enseignant prévoit plusieurs chemins d'accès pour que chaque élève puisse apprendre.",
-              "explanation": "C'est la conception universelle des apprentissages (CUA) : une approche qui anticipe les besoins des divers apprenants. Elle s'appuie sur la gestion de classe sans se confondre avec elle."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "S1-N03",
-          "attenteId": "CL10.1"
-        }
-      ],
-      "qcmRevision": "34c1212eee743c90"
     },
     {
       "id": "CLA-C-F101",
@@ -1720,7 +1467,7 @@
       "prompt": "",
       "hints": [
         "Six propriétés de la vie de classe, communes à toutes les classes, décrivent la situation que l'enseignant doit gérer.",
-        "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003) : Six propriétés de la vie de classe : multiplicité des événements, des activités et des personnes ; simultanéité de ce qui arrive ; immédiateté des réponses nécessaires ; imprévisibilité du déroulement ; caractère public des événements ; inscription dans une histoire commune. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence. Les composantes sont ses domaines d'action ; les dimensions préactive, interactive et postactive sont trois moments de l'acte d'enseignement ; les besoins psychologiques concernent l'élève. Pour la raison d'être d'un fonctionnement installé tôt, demandez-vous ce que ces caractéristiques imposent à l'enseignant."
+        "Caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003) : Six propriétés de la vie de classe : multiplicité des événements, des activités et des personnes ; simultanéité de ce qui arrive ; immédiateté des réponses nécessaires ; imprévisibilité du déroulement ; notoriété des événements ; inscription dans une histoire commune. Présentes dans toutes les classes, elles expliquent pourquoi l'enseignant doit organiser, observer et ajuster en permanence. Les composantes sont ses domaines d'action ; les dimensions préactive, interactive et postactive sont trois moments de l'acte d'enseignement ; les besoins psychologiques concernent l'élève. Pour la raison d'être d'un fonctionnement installé tôt, demandez-vous ce que ces caractéristiques imposent à l'enseignant."
       ],
       "sources": [
         {
@@ -1747,7 +1494,7 @@
             },
             {
               "id": "c",
-              "text": "Multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public et historicité de la vie de classe.",
+              "text": "Multiplicité, simultanéité, immédiateté, imprévisibilité, notoriété et historicité de la vie de classe.",
               "explanation": "Ce sont les six propriétés de la vie de classe, présentes dans toutes les classes : elles obligent l'enseignant à organiser, observer et ajuster en permanence (Archambault et Chouinard, 2003)."
             },
             {
@@ -1756,7 +1503,7 @@
               "explanation": "Ce sont six stratégies de gestion du temps (Gaudreau, 2024) : des actions de l'enseignant, non des propriétés de la classe."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N04",
           "attenteId": "CL11"
@@ -1791,128 +1538,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N07",
-          "attenteId": "CL11"
+          "attenteId": "CL11",
+          "compatibleRevisions": [
+            "e95d014d16136050"
+          ]
         }
       ],
-      "qcmRevision": "e95d014d16136050"
-    },
-    {
-      "id": "CLA-C-F102",
-      "familyId": "CLA-C-F102",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Les composantes et les caractéristiques ne décrivent pas la même chose : l'une renvoie à ce que fait l'enseignant, l'autre à ce qu'il doit gérer.",
-        "Composantes (Gaudreau) : six domaines d'action de l'enseignant (la personne enseignante, gérer les ressources, établir des attentes claires, développer des relations positives, capter et maintenir l'attention et l'engagement, intervenir face à l'indiscipline). Caractéristiques (Archambault et Chouinard) : six propriétés de la vie de classe qui décrivent la situation à gérer. Les dimensions préactive, interactive et postactive sont trois moments de l'acte d'enseignement ; les besoins psychologiques sont ceux de l'élève."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes, paragraphe « Devant un cas… »"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce qui distingue les composantes de la gestion de classe des caractéristiques de la complexité de la classe ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les composantes sont des besoins fondamentaux de l'élève, que l'enseignant doit satisfaire ; les caractéristiques décrivent la situation que l'enseignant doit gérer.",
-              "explanation": "Les besoins de l'élève sont un autre apport (Marsollier, 2012) : les composantes sont des domaines d'action de l'enseignant. La seconde moitié est juste."
-            },
-            {
-              "id": "b",
-              "text": "Les composantes sont des besoins fondamentaux de l'élève, que l'enseignant doit satisfaire ; les caractéristiques sont des moments de l'acte d'enseignement.",
-              "explanation": "Les besoins de l'élève sont un autre apport (Marsollier, 2012) : les composantes sont des domaines d'action de l'enseignant. Les moments de l'acte d'enseignement sont les dimensions préactive, interactive et postactive, non les caractéristiques de la complexité. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "c",
-              "text": "Les composantes sont des domaines d'action de l'enseignant ; les caractéristiques décrivent la situation que l'enseignant doit gérer.",
-              "explanation": "Les composantes (Gaudreau) situent ce que fait l'enseignant : la personne enseignante, les ressources, les attentes, les relations, l'attention et l'engagement, l'indiscipline. Les caractéristiques (Archambault et Chouinard) décrivent la situation de classe : multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public, historicité."
-            },
-            {
-              "id": "d",
-              "text": "Les composantes sont des domaines d'action de l'enseignant ; les caractéristiques sont des moments de l'acte d'enseignement.",
-              "explanation": "Les moments de l'acte d'enseignement sont les dimensions préactive, interactive et postactive, non les caractéristiques de la complexité. La première moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N11",
-          "attenteId": "CL13"
-        }
-      ],
-      "qcmRevision": "e8d4c4144edac1f9"
-    },
-    {
-      "id": "CLA-C-F103",
-      "familyId": "CLA-C-F103",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Le modèle de Gaudreau ne met pas les six composantes sur le même plan : l'une d'elles est désignée comme la plus importante.",
-        "Ce que recouvrent les composantes proposées. Établir des attentes claires : Établir des règles de conduite ; enseigner de manière explicite des comportements attendus ; transmettre des consignes claires ; mettre en place des routines et des procédures ; utiliser de la rétroaction positive. Développer des relations positives : Composante de la gestion de classe qui porte sur la qualité des liens : communiquer efficacement en verbal et en non verbal, prendre le temps de la relation avec les élèves, favoriser les relations positives entre élèves et entretenir une relation harmonieuse avec les familles. Capter et maintenir l'attention et l'engagement : Composante de la gestion de classe qui vise l’entrée et le maintien des élèves dans la tâche : capter leur attention, leur faire percevoir l’activité comme intéressante, signifiante ou utile, maximiser leur participation active, superviser la progression des apprentissages et différencier. Intervenir face à l'indiscipline : Composante de la gestion de classe qui porte sur la prévention des comportements d’indiscipline et la réaction à ces comportements, selon des principes de base : rester calme et respectueux en préservant la relation, agir dans l’intérêt de l’élève, demeurer impliqué, enseigner les comportements attendus, faire preuve de cohérence et de constance."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes, tableau 5, ligne « ▲ Développer des relations positives »"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Quelle composante du modèle de Gaudreau est présentée comme la plus importante, et que recouvre-t-elle ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Établir des attentes claires : poser des règles, donner des consignes compréhensibles, mettre en place des routines et enseigner les comportements attendus.",
-              "explanation": "C'est la composante « établir des attentes claires » : elle rend compréhensible ce que les élèves doivent faire, mais le modèle ne la désigne pas comme la plus importante."
-            },
-            {
-              "id": "b",
-              "text": "Développer des relations positives : communiquer efficacement, prendre le temps de la relation, soutenir les relations entre élèves et entretenir un lien avec les familles.",
-              "explanation": "Le modèle désigne les relations positives comme la composante la plus importante. Elle recouvre quatre plans : la communication verbale et non verbale, le temps pris pour la relation avec les élèves, les relations entre élèves et la relation avec les familles."
-            },
-            {
-              "id": "c",
-              "text": "Capter et maintenir l'attention et l'engagement : faire percevoir l'utilité de l'activité, maximiser la participation, morceler la tâche et varier les modalités et les supports.",
-              "explanation": "C'est la composante « capter et maintenir l'attention et l'engagement » : elle fait percevoir l'intérêt et le sens de l'activité, mais le modèle ne la désigne pas comme la plus importante."
-            },
-            {
-              "id": "d",
-              "text": "Intervenir face à l'indiscipline : rester calme, enseigner le comportement attendu et intervenir avec cohérence et constance.",
-              "explanation": "C'est la composante « intervenir face à l'indiscipline » : elle répond aux écarts de conduite, qui ne sont qu'une partie de la gestion de classe ; le modèle ne la désigne pas comme la plus importante."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "S1-N13",
-          "attenteId": "CL13"
-        }
-      ],
-      "qcmRevision": "d63d40a9afeacb40"
+      "qcmRevision": "6b4cc4b71cb32bcf"
     },
     {
       "id": "CLA-C-F104",
@@ -2024,7 +1656,7 @@
               "explanation": "Les rappels périodiques des règles font partie de la prévention : ils agissent avant tout écart, contrairement à un rappel fait après un comportement."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "S1-N21",
           "attenteId": "CL16"
@@ -2088,7 +1720,7 @@
               "explanation": "Pour les comportements qui dépassent la gestion de classe, la cohérence et la collaboration entre acteurs scolaires, familles et communauté sont une condition essentielle (Gaudreau et al., 2016)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N23",
           "attenteId": "CL16"
@@ -2150,7 +1782,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N27",
-          "attenteId": "CL18"
+          "attenteId": "CL18",
+          "compatibleRevisions": [
+            "55139e5864fdbd54"
+          ]
         },
         {
           "id": "Q2",
@@ -2179,45 +1814,16 @@
               "explanation": "C'est la pratique associée au droit à l'erreur : elle donne le droit d'essayer sans savoir encore, pas un cadre rassurant."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N28",
-          "attenteId": "CL18"
-        },
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce qui distingue le besoin d'éprouver des sentiments de justice et de respect du besoin de se sentir reconnu, intégré, considéré ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La justice et le respect concernent l'aide que l'élève reçoit ; se sentir reconnu, intégré, considéré concerne la stabilité de la relation avec l'adulte.",
-              "explanation": "L'accompagnement et le temps reçus relèvent du besoin d'être aidé, guidé. La stabilité de la relation avec l'adulte relève du besoin de sécurité. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "b",
-              "text": "La justice et le respect concernent l'aide que l'élève reçoit ; se sentir reconnu, intégré, considéré concerne la place de l'élève parmi ses pairs.",
-              "explanation": "L'accompagnement et le temps reçus relèvent du besoin d'être aidé, guidé. La seconde moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "La justice et le respect concernent ce que fait l'adulte envers l'élève ; se sentir reconnu, intégré, considéré concerne la stabilité de la relation avec l'adulte.",
-              "explanation": "La stabilité de la relation avec l'adulte relève du besoin de sécurité. La première moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "La justice et le respect concernent ce que fait l'adulte envers l'élève ; se sentir reconnu, intégré, considéré concerne la place de l'élève parmi ses pairs.",
-              "explanation": "Justice et respect concernent ce que fait l'adulte envers l'élève : il juge un comportement ou un travail, jamais la personne. Se sentir reconnu, intégré et considéré concerne la place de l'élève parmi ses pairs."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N29",
-          "attenteId": "CL18"
+          "attenteId": "CL18",
+          "compatibleRevisions": [
+            "55139e5864fdbd54"
+          ]
         }
       ],
-      "qcmRevision": "55139e5864fdbd54"
+      "qcmRevision": "58cce4e54b55e605"
     },
     {
       "id": "CLA-C-F11",
@@ -2337,7 +1943,7 @@
               "explanation": "Il s'agit des caractéristiques de la complexité de la classe (Archambault et Chouinard, 2003), qui décrivent la classe et non les besoins de l'élève."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N24",
           "attenteId": "CL18"
@@ -2463,108 +2069,13 @@
               "explanation": "C'est le besoin d'être motivé, stimulé : il porte sur l'intérêt de l'activité, pas sur la confiance de l'élève en lui."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "S1-N25",
           "attenteId": "CL18"
         }
       ],
       "qcmRevision": "beac9403a1155da7"
-    },
-    {
-      "id": "CLA-C-F15",
-      "familyId": "CLA-C-F15",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Certains besoins se ressemblent : on les distingue par ce que chacun signifie pour l'élève.",
-        "Les neuf besoins (Marsollier, 2012) et ce qu'ils signifient pour l'élève. Besoin de se sentir en sécurité en présence de l’enseignant : bénéficier d’une relation stable avec lui et d’un cadre de confiance structurant, rassurant et bien délimité en termes de droits, de devoirs et d’interdits. Se sentir motivé, stimulé : trouver de l'intérêt, du sens ou du plaisir dans les activités. Besoin d’éprouver des sentiments de justice et de respect dans les actions, les décisions, les paroles et les évaluations de l’enseignant : qu’elles semblent légitimes et acceptables. Se sentir aidé, guidé et donc respecté dans ses rythmes d’apprentissage : disposer de temps suffisant pour comprendre et apprendre. Ressentir l'estime de soi : pouvoir travailler avec confiance dans ses aptitudes. Se sentir reconnu, intégré, considéré : avoir une place dans le groupe et être accepté pour ce que l'on est. Besoin de disposer d’un droit à l’erreur et de la possibilité de pouvoir tâtonner, et de connaître le sens et l’origine de ses difficultés et de ses compétences. Se sentir libre d'exprimer ses opinions : pouvoir partager ses idées, sentiments ou hypothèses. Pouvoir conquérir son autonomie : apprendre progressivement à penser et à agir par soi-même. Comparez les significations, pas les pratiques, et écartez les propositions dont un critère appartient à un autre besoin."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes"
-        },
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_01.docx",
-          "location": "3 Ajuster le fonctionnement aux élèves des deux cycles"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce qui distingue le besoin de sécurité du besoin de justice et de respect ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La sécurité repose sur la confiance de l'élève dans ses aptitudes de travail ; la justice et le respect, sur le droit d'essayer sans savoir encore.",
-              "explanation": "La confiance dans ses aptitudes de travail relève de l'estime de soi, non de la sécurité. Le droit d'essayer sans savoir encore est le droit à l'erreur, non la justice et le respect. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "b",
-              "text": "La sécurité repose sur une relation stable et un cadre rassurant ; la justice et le respect, sur des décisions de l'adulte jugées légitimes.",
-              "explanation": "La sécurité porte sur la stabilité de la relation et du cadre. La justice et le respect portent sur la légitimité perçue des actions, décisions, paroles et évaluations de l'adulte. Une même pratique peut soutenir les deux."
-            },
-            {
-              "id": "c",
-              "text": "La sécurité repose sur une relation stable et un cadre rassurant ; la justice et le respect, sur le droit d'essayer sans savoir encore.",
-              "explanation": "Le droit d'essayer sans savoir encore est le droit à l'erreur, non la justice et le respect. La première moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "La sécurité repose sur la confiance de l'élève dans ses aptitudes de travail ; la justice et le respect, sur des décisions de l'adulte jugées légitimes.",
-              "explanation": "La confiance dans ses aptitudes de travail relève de l'estime de soi, non de la sécurité. La seconde moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N26",
-          "attenteId": "CL18"
-        },
-        {
-          "id": "Q2",
-          "prompt": "Qu'est-ce qui distingue le besoin d'être aidé, guidé du besoin d'un droit à l'erreur ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Être aidé, c'est recevoir l'accompagnement et le temps nécessaires ; le droit à l'erreur, c'est avoir une place dans le groupe et y être accepté.",
-              "explanation": "Avoir une place dans le groupe et y être accepté est le besoin de se sentir reconnu, intégré, considéré. La première moitié est juste."
-            },
-            {
-              "id": "b",
-              "text": "Être aidé, c'est trouver de l'intérêt, du sens ou du plaisir ; le droit à l'erreur, c'est pouvoir essayer sans savoir encore.",
-              "explanation": "Trouver de l'intérêt, du sens ou du plaisir est le besoin de se sentir motivé, stimulé. La seconde moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "Être aidé, c'est trouver de l'intérêt, du sens ou du plaisir ; le droit à l'erreur, c'est avoir une place dans le groupe et y être accepté.",
-              "explanation": "Trouver de l'intérêt, du sens ou du plaisir est le besoin de se sentir motivé, stimulé. Avoir une place dans le groupe et y être accepté est le besoin de se sentir reconnu, intégré, considéré. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "d",
-              "text": "Être aidé, c'est recevoir l'accompagnement et le temps nécessaires ; le droit à l'erreur, c'est pouvoir essayer sans savoir encore.",
-              "explanation": "Se sentir aidé, guidé porte sur l'accompagnement et le temps reçus. Le droit à l'erreur porte sur la possibilité d'essayer, de ne pas savoir encore et de comprendre ses difficultés. Une pratique peut soutenir les deux."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N26",
-          "attenteId": "CL18"
-        }
-      ],
-      "qcmRevision": "1a1a172b3dbc4bce"
     },
     {
       "id": "CLA-C-F17",
@@ -2658,38 +2169,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Qu'est-ce qui distingue l'intervention préventive de l'intervention corrective ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les interventions préventives préparent le fonctionnement de la classe pour réduire le besoin de réagir ; les interventions correctives répondent à un écart déjà survenu.",
-              "explanation": "Organiser, clarifier, soutenir les relations et l'engagement réduit le besoin de réagir : c'est la prévention (Gaudreau, 2024). La correction répond à un écart survenu. La prévention et la correction vont ensemble, la prévention prenant la plus grande place."
-            },
-            {
-              "id": "b",
-              "text": "Les interventions préventives consistent à rappeler la consigne ou à réprimander l'élève ; les interventions correctives encouragent les comportements désirés en les félicitant ou en les enseignant.",
-              "explanation": "Rappeler la consigne ou réprimander sont des moyens réactifs : ils répondent à un comportement déjà survenu. Féliciter ou enseigner un comportement sont des moyens proactifs : ils agissent avant le problème. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "c",
-              "text": "Les interventions préventives préparent le fonctionnement de la classe pour réduire le besoin de réagir ; les interventions correctives encouragent les comportements désirés en les félicitant ou en les enseignant.",
-              "explanation": "Féliciter ou enseigner un comportement sont des moyens proactifs : ils agissent avant le problème. La première moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "Les interventions préventives consistent à rappeler la consigne ou à réprimander l'élève ; les interventions correctives répondent à un écart déjà survenu.",
-              "explanation": "Rappeler la consigne ou réprimander sont des moyens réactifs : ils répondent à un comportement déjà survenu. La seconde moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "S1-N18",
-          "attenteId": "CL16"
-        },
-        {
           "id": "Q2",
           "prompt": "Selon Gaudreau (2024), quelle place les interventions préventives doivent-elles occuper face aux interventions correctives, et pourquoi ?",
           "requiresContext": false,
@@ -2719,7 +2198,10 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N18",
-          "attenteId": "CL16"
+          "attenteId": "CL16",
+          "compatibleRevisions": [
+            "1faca71c675c9866"
+          ]
         },
         {
           "id": "Q3",
@@ -2751,136 +2233,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "S1-N19",
-          "attenteId": "CL16"
+          "attenteId": "CL16",
+          "compatibleRevisions": [
+            "1faca71c675c9866"
+          ]
         }
       ],
-      "qcmRevision": "1faca71c675c9866"
-    },
-    {
-      "id": "CLA-C-F24",
-      "familyId": "CLA-C-F24",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Un classement range les besoins de l'élève en besoins prioritaires et en besoins secondaires.",
-        "Classement des besoins d'après Marsollier (2012), repris au cours 02. Prioritaires : respect et justice ; sécurité (être respecté par l'enseignant, se sentir en confiance, bénéficier d'un cadre structurant) ; sens et compréhension, motivation interne et plaisir d'apprendre ; droit à l'erreur et au tâtonnement. Secondaires : appartenance à un groupe ; aide et respect du rythme d'apprentissage ; valorisation, estime de soi, écoute, reconnaissance, stimulation et motivation externe ; liberté, autonomie, pensée personnelle et réalisation de soi. Un besoin secondaire reste à prendre en considération."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes"
-        },
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_02.docx",
-          "location": "2 Assurer la sécurité physique et affective"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Dans le classement des besoins en prioritaires et secondaires que le cours reprend de Marsollier (2012), lequel de ces besoins est secondaire ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La sécurité",
-              "explanation": "La sécurité figure parmi les besoins prioritaires de ce classement : être respecté par l'enseignant, se sentir en confiance, bénéficier d'un cadre structurant."
-            },
-            {
-              "id": "b",
-              "text": "Le droit à l'erreur et au tâtonnement",
-              "explanation": "Le droit à l'erreur et au tâtonnement figure parmi les besoins prioritaires de ce classement."
-            },
-            {
-              "id": "c",
-              "text": "Le sens et la compréhension",
-              "explanation": "Ils figurent parmi les besoins prioritaires, avec la motivation interne et le plaisir d'apprendre."
-            },
-            {
-              "id": "d",
-              "text": "L'appartenance à un groupe",
-              "explanation": "L'appartenance à un groupe est rangée avec les besoins secondaires de ce classement (comme la valorisation, l'estime de soi ou l'autonomie). Un besoin secondaire reste à prendre en considération."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": false,
-          "notionId": "S1-N30",
-          "attenteId": "CL18"
-        }
-      ],
-      "qcmRevision": "1ef5eb3e9fd0ba0e"
-    },
-    {
-      "id": "CLA-C-F50",
-      "familyId": "CLA-C-F50",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C01",
-      "referenceId": "C01",
-      "courseGroupKey": "1",
-      "hasWrittenExercise": false,
-      "title": "Cours 1 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Le cadre de la gestion de classe s'adapte aux enjeux de chaque moment de la scolarité.",
-        "En 1–2P, l'entrée à l'école est une transition entre la famille et l'école : l'enfant apprend à vivre avec ses pairs, à accepter une autorité extérieure à la famille et à suivre des règles. En 7–8P, l'entrée dans l'adolescence, une baisse possible de la motivation et le poids du programme demandent des attentes compréhensibles, un travail qui a du sens et des relations qui soutiennent l'engagement."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.2 Séance 1 : la gestion de classe et ses composantes"
-        },
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_01.docx",
-          "location": "3 Ajuster le fonctionnement aux élèves des deux cycles ; Du passage à l'école aux années 7–8P"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q2",
-          "prompt": "Quel enjeu caractérise surtout les années 7–8P ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Un temps surtout vécu, pas encore pensé : l'enfant ne comprend pas qu'une durée annoncée soit lue de la même manière par les élèves.",
-              "explanation": "C'est un repère sur la notion de temps chez l'enfant (jusque vers 4–5 ans, il vit le temps sans le penser) : il ne décrit pas un enjeu propre aux années 7–8P."
-            },
-            {
-              "id": "b",
-              "text": "Une transition entre la famille et le contexte scolaire, où l'enfant apprend à interagir avec ses pairs et à suivre des règles.",
-              "explanation": "C'est l'enjeu de l'entrée à l'école en 1–2P : une transition entre la famille et l'école, avec les pairs et les règles."
-            },
-            {
-              "id": "c",
-              "text": "Un choix de place, de station et d'assise selon l'activité, les besoins et la tâche.",
-              "explanation": "C'est le principe « choix » de la classe flexible : il guide un aménagement, il ne décrit pas un moment de la scolarité."
-            },
-            {
-              "id": "d",
-              "text": "L'entrée dans l'adolescence, avec une motivation qui peut baisser et le poids du programme à tenir.",
-              "explanation": "En 7–8P, l'entrée dans l'adolescence, une baisse possible de la motivation et le poids du programme demandent des attentes compréhensibles, un travail qui a du sens et des relations qui soutiennent l'engagement."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "S1-N31",
-          "attenteId": "CL18.2"
-        }
-      ],
-      "qcmRevision": "92e16f2e1f62f0a4"
+      "qcmRevision": "e3db9b75cc51b5fb"
     },
     {
       "id": "CLA-C-F53",
@@ -3039,7 +2398,7 @@
               "explanation": "Ce critère demande une forme écrite correcte. La copie le remplit (texte clair et sans faute) ; de plus, il ne peut pas entraîner un échec à lui seul."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N301",
           "attenteId": "CL58"
@@ -3072,70 +2431,6 @@
       ],
       "steps": [
         {
-          "id": "Q1",
-          "prompt": "Un étudiant analyse un cas où aucune pratique efficace n'est décrite : « En 4P, M. Aebi a installé les tables en îlots de six ; en circulant entre les îlots, les élèves se heurtent aux chaises. Je propose de passer à des îlots de quatre et d'élargir le passage. Cela devrait fluidifier les déplacements, mais cela demande de refaire le plan de classe ; on observera si les élèves circulent sans se heurter. » Quelle étape de la grille d'analyse en quatre étapes cet étudiant a-t-il laissée de côté ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Relever les faits et leurs conséquences",
-              "explanation": "Cette étape est faite : la première phrase cite le fait (îlots de six) et ce qu'il entraîne (les élèves se heurtent aux chaises). Le cas ne montre pourtant aucune pratique efficace : cela n'enlève rien à cette étape."
-            },
-            {
-              "id": "b",
-              "text": "Proposer une piste d'action concrète",
-              "explanation": "Cette étape est faite : l'étudiant dit ce qu'il changerait (îlots de quatre, passage élargi)."
-            },
-            {
-              "id": "c",
-              "text": "Expliquer le fait avec un apport du module",
-              "explanation": "L'étudiant passe du constat à la proposition sans dire pourquoi ce fait pose problème : aucune notion du module (par exemple la densité, un stresseur, ou une fonction du local) n'est nommée ni appliquée. L'étape 2 relie le fait à l'apport qui l'explique ; sans elle, la piste n'est pas justifiée."
-            },
-            {
-              "id": "d",
-              "text": "Dire ce qu'on observera pour juger l'effet",
-              "explanation": "Cette étape est faite : l'étudiant annonce un effet attendu, un coût et ce qu'il observera."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N302",
-          "attenteId": "CL58"
-        },
-        {
-          "id": "Q2",
-          "prompt": "La grille d'analyse comporte quatre étapes : relever les faits, analyser avec un apport du module, proposer une piste d'action, anticiper les effets. Deux étudiantes ont relevé qu'en 5P, après 20 minutes, la moitié des élèves n'a pas terminé les 15 minutes de lecture annoncées. Elles ont déjà analysé ce fait avec un apport. Pour choisir une piste, qu'apporte cette étape d'analyse ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Elle dit sur quoi la piste doit agir : la cause que l'apport met en évidence.",
-              "explanation": "Expliquer le fait avec un apport désigne ce qui produit le problème (ici, une durée annoncée qui ne compte pas ce que les élèves ont à faire). La piste d'action se relie ensuite à cette cause : on agit sur ce qu'on a expliqué, pas sur le seul constat."
-            },
-            {
-              "id": "b",
-              "text": "Elle dit de combien de minutes il faut allonger la lecture pour que les élèves terminent.",
-              "explanation": "Allonger la durée ne découle pas de l'explication : agir sur la cause plutôt qu'ajouter des minutes. De plus, 20 minutes n'ont pas suffi à la moitié des élèves."
-            },
-            {
-              "id": "c",
-              "text": "Elle dit quels effets la piste aura sur les élèves et ce qu'on observera.",
-              "explanation": "Annoncer les effets attendus est l'étape suivante, qui suppose que la piste soit choisie."
-            },
-            {
-              "id": "d",
-              "text": "Elle dit combien d'élèves ont terminé et combien n'ont pas terminé la lecture.",
-              "explanation": "Compter les élèves qui ont terminé est un fait à relever, au début de la démarche. L'apport vient l'expliquer."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N302",
-          "attenteId": "CL58"
-        },
-        {
           "id": "Q3",
           "prompt": "Voici le relevé d'un étudiant sur la classe de Mme Jaquier (6P) : « Pendant l'exercice, les élèves se déplacent pour chercher leur dictionnaire sur l'étagère du fond ; le bruit monte. » Au début de l'année, Mme Jaquier a fait lister par les élèves les trois règles de fonctionnement de la classe, affichées sur la porte. Que manque-t-il à ce relevé ?",
           "requiresContext": false,
@@ -3162,13 +2457,16 @@
               "explanation": "Le coût d'une action se dit à l'étape qui anticipe les effets, après avoir choisi la piste ; il ne se relève pas dans le cas de départ."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N302",
-          "attenteId": "CL58"
+          "attenteId": "CL58",
+          "compatibleRevisions": [
+            "9468a0bb5209f801"
+          ]
         }
       ],
-      "qcmRevision": "9468a0bb5209f801"
+      "qcmRevision": "fac0b8298c7b4ffa"
     },
     {
       "id": "CLA-A-F03",
@@ -3221,7 +2519,7 @@
               "explanation": "Cette phrase relève le problème du rangement, puis le généralise à toute la classe ; elle ne retient aucune pratique efficace."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N303",
           "attenteId": "CL58"
@@ -3467,7 +2765,7 @@
               "explanation": "Cette piste supprime une activité au lieu d'agir sur les passages où le temps se perd ; l'apprentissage visé disparaît avec elle."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N305",
           "attenteId": "CL05"
@@ -3617,7 +2915,7 @@
               "explanation": "Un aménagement se juge à ce qu'il rend possible aux élèves : ici, une circulation difficile touche la sécurité et l'accès à leurs affaires. Les six fonctions du local servent de grille pour un fait d'aménagement (rapprochement proposé par le bloc)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07"
@@ -3649,7 +2947,7 @@
               "explanation": "L'enseignement explicite concerne la manière de faire apprendre une règle (modelage, pratique guidée, pratique autonome) ; il ne dit pas combien de règles garder ni comment les écrire."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07"
@@ -3740,7 +3038,7 @@
               "explanation": "Exiger le silence tout le temps n'est pas une piste réaliste : une enseignante distingue les moments d'attention silencieuse de ceux où l'on peut échanger doucement (Guérin, 2023)."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N305",
           "attenteId": "CL05"
@@ -3799,7 +3097,7 @@
               "explanation": "Un élément qui provoque du stress est un stresseur de l'environnement, non une fonction du local. La seconde moitié est juste."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N313",
           "attenteId": "CL21"
@@ -3863,43 +3161,12 @@
           "notionId": "N312",
           "attenteId": "CL21",
           "compatibleRevisions": [
-            "b4009caadd494716"
+            "b4009caadd494716",
+            "be77706846abbe07"
           ]
-        },
-        {
-          "id": "Q5",
-          "prompt": "Qu'est-ce qui distingue la socialisation du sentiment d'appartenance, comme fonctions du local ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La socialisation concerne les interactions entre personnes et l'intégration de chacun ; l'appartenance, l'identité de la classe, reconnue comme la sienne, et la place qu'on y a.",
-              "explanation": "La socialisation favorise les échanges entre élèves et avec l'enseignant ainsi que l'intégration de chacun. Le sentiment d'appartenance exprime le lien au groupe et au lieu : se reconnaître dans « ma classe ». Les deux se complètent."
-            },
-            {
-              "id": "b",
-              "text": "La socialisation concerne les interactions entre personnes et l'intégration de chacun ; l'appartenance, la protection et le confort des élèves, leurs déplacements et leur espace personnel.",
-              "explanation": "La protection et le confort relèvent de la sécurité physique et affective, non de l'appartenance. La première moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "La socialisation concerne l'ambiance sensorielle et l'attractivité du lieu, son cadre agréable ; l'appartenance, l'identité de la classe, reconnue comme la sienne, et la place qu'on y a.",
-              "explanation": "L'ambiance sensorielle du lieu relève du plaisir, non de la socialisation. La seconde moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "La socialisation concerne l'ambiance sensorielle et l'attractivité du lieu, son cadre agréable ; l'appartenance, la protection et le confort des élèves, leurs déplacements et leur espace personnel.",
-              "explanation": "L'ambiance sensorielle du lieu relève du plaisir, non de la socialisation. La protection et le confort relèvent de la sécurité physique et affective, non de l'appartenance. Les deux moitiés sont fausses."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N312",
-          "attenteId": "CL21"
         }
       ],
-      "qcmRevision": "be77706846abbe07"
+      "qcmRevision": "175ffc4e831f4e17"
     },
     {
       "id": "CLA-C-F23",
@@ -3952,7 +3219,7 @@
               "explanation": "Il concerne l'identité commune du lieu. Le fait décrit ne parle pas du lien au groupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N314",
           "attenteId": "CL21",
@@ -4411,7 +3678,7 @@
               "explanation": "C'est un des moyens de l'instrumentation : des emplacements et des repères stables."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N325",
           "attenteId": "CL29",
@@ -4473,7 +3740,7 @@
               "explanation": "Les repères visuels indiquent où agir et où ranger. La situation décrit un changement d'emplacement."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N315",
           "attenteId": "CL21",
@@ -4535,7 +3802,7 @@
               "explanation": "Un cercle favorise les échanges mais convient mal à un travail à quatre sur un problème : le critère est l'objectif de chaque activité, pas une disposition valable pour toutes."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N321",
           "attenteId": "CL27"
@@ -4712,7 +3979,7 @@
               "explanation": "Le temps d'engagement est une composante du temps scolaire, non une durée ressentie."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N511",
           "attenteId": "CL40"
@@ -4835,7 +4102,7 @@
               "explanation": "Le temps alloué est cette durée prévue, celle dont on ôte ces pertes ; la question demande ce qui en reste."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N503",
           "attenteId": "CL33"
@@ -4926,7 +4193,7 @@
               "explanation": "C'est le temps subjectif : ce que l'enfant ressent d'une durée, non l'étude de rythmes."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N504",
           "attenteId": "CL34"
@@ -4988,7 +4255,10 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N506",
-          "attenteId": "CL36"
+          "attenteId": "CL36",
+          "compatibleRevisions": [
+            "98a1287bf4516ebc"
+          ]
         },
         {
           "id": "Q2",
@@ -5017,45 +4287,14 @@
               "explanation": "Une routine est une suite organisée de consignes. Elle peut faciliter une transition, mais ne désigne pas le moment lui-même."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N506",
           "attenteId": "CL36",
           "compatibleRevisions": [
-            "4ed34ee1cbecb8ef"
+            "4ed34ee1cbecb8ef",
+            "98a1287bf4516ebc"
           ]
-        },
-        {
-          "id": "Q3",
-          "prompt": "Qu'est-ce qui distingue une transition d'une routine ?",
-          "requiresContext": false,
-          "correctId": "a",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Une transition désigne un passage entre deux activités ; une routine organise une manière de faire.",
-              "explanation": "On peut enseigner une routine pour faciliter une transition, mais aussi pour une tâche qui se déroule pendant une activité. La transition est un moment, la routine une manière de faire."
-            },
-            {
-              "id": "b",
-              "text": "Une transition désigne un passage entre deux activités ; une routine est une brève interruption où les élèves bougent.",
-              "explanation": "Une brève interruption où les élèves bougent est la pause active, non la routine. La première moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "Une transition donne un sens particulier aux actions d'un groupe ; une routine est une brève interruption où les élèves bougent.",
-              "explanation": "Donner un sens particulier aux actions d'un groupe est le propre du rituel, non de la transition. Une brève interruption où les élèves bougent est la pause active, non la routine. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "d",
-              "text": "Une transition donne un sens particulier aux actions d'un groupe ; une routine organise une manière de faire.",
-              "explanation": "Donner un sens particulier aux actions d'un groupe est le propre du rituel, non de la transition. La seconde moitié est juste."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N506",
-          "attenteId": "CL36"
         },
         {
           "id": "Q4",
@@ -5087,10 +4326,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N506",
-          "attenteId": "CL36"
+          "attenteId": "CL36",
+          "compatibleRevisions": [
+            "98a1287bf4516ebc"
+          ]
         }
       ],
-      "qcmRevision": "98a1287bf4516ebc"
+      "qcmRevision": "06c22c810e00b1e7"
     },
     {
       "id": "CLA-C-F41",
@@ -5625,7 +4867,7 @@
               "explanation": "Institutionnaliser revient à formuler le savoir élaboré avec la classe et à lui donner sa forme et son nom de référence. C'est l'un des usages du collectif, avec les consignes, la mise au travail et les présentations."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N509",
           "attenteId": "CL38",
@@ -5908,7 +5150,7 @@
               "explanation": "Après le repas, la vigilance baisse : moment peu propice aux tâches complexes (arts, chant, lecture, jeux). Le lundi reste de plus un jour où l'on évite les évaluations."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N505",
           "attenteId": "CL34"
@@ -6034,7 +5276,7 @@
               "explanation": "Chaque moitié décrit des règles de vie : ni les fonctions de la loi, ni les objectifs du cadre ne se réduisent aux règles que l'école impose ou que l'élève doit respecter."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N402",
           "attenteId": "CL43"
@@ -6160,7 +5402,7 @@
               "explanation": "Agir avec moins d'interventions de l'adulte est une autre idée de l'autonomie ; Sofia, elle, n'agit que sous le regard de l'enseignante."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N404",
           "attenteId": "CL45"
@@ -6223,7 +5465,7 @@
               "explanation": "La décentration est la capacité à prendre de la distance, à se mettre à la place d'autrui et à comprendre son point de vue ; elle s'oppose à l'égocentrisme. L'adulte accompagne ce passage : échanges en groupe, cadre social verbalisé en situation."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N405",
           "attenteId": "CL45"
@@ -6282,11 +5524,11 @@
             },
             {
               "id": "d",
-              "text": "Un masquage",
-              "explanation": "Le masquage présente une règle déjà fixée sous l'apparence d'une négociation, par des questions resserrées vers la réponse attendue. Faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
+              "text": "Un simulacre de négociation",
+              "explanation": "Le simulacre de négociation présente une règle déjà fixée sous l'apparence d'une négociation, par des questions resserrées vers la réponse attendue. Faire répondre les élèves ne suffit pas à faire une négociation : la différence tient à l'ouverture réelle de la décision."
             }
           ],
-          "level": "essentiel",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N406",
           "attenteId": "CL46"
@@ -6318,10 +5560,13 @@
               "explanation": "L'enseignement explicite montre et fait pratiquer le comportement attendu ; il ne dit rien de la manière dont la règle est annoncée."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N406",
-          "attenteId": "CL46"
+          "attenteId": "CL46",
+          "compatibleRevisions": [
+            "4c8d3909edb3d14f"
+          ]
         },
         {
           "id": "Q3",
@@ -6341,8 +5586,8 @@
             },
             {
               "id": "c",
-              "text": "Un masquage",
-              "explanation": "Le masquage fait chercher une règle déjà fixée par des questions resserrées ; ici, l'enseignant n'interroge pas les élèves."
+              "text": "Un simulacre de négociation",
+              "explanation": "Le simulacre de négociation fait chercher une règle déjà fixée par des questions resserrées ; ici, l'enseignant n'interroge pas les élèves."
             },
             {
               "id": "d",
@@ -6350,7 +5595,7 @@
               "explanation": "La négociation laisse les élèves chercher et formuler la règle et accepte leurs propositions ; ici, la règle est donnée avec ses raisons."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N406",
           "attenteId": "CL46"
@@ -6385,7 +5630,10 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N406",
-          "attenteId": "CL46"
+          "attenteId": "CL46",
+          "compatibleRevisions": [
+            "4c8d3909edb3d14f"
+          ]
         },
         {
           "id": "Q5",
@@ -6417,10 +5665,13 @@
           "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N406",
-          "attenteId": "CL46"
+          "attenteId": "CL46",
+          "compatibleRevisions": [
+            "4c8d3909edb3d14f"
+          ]
         }
       ],
-      "qcmRevision": "4c8d3909edb3d14f"
+      "qcmRevision": "90530943cc0ad14b"
     },
     {
       "id": "CLA-C-F176",
@@ -6677,7 +5928,7 @@
               "explanation": "Annoncer une conséquence est le quatrième élément de la réaction ; elle ne remplace pas les trois premiers."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N408",
           "attenteId": "CL47"
@@ -6930,7 +6181,7 @@
               "explanation": "Les routines et les procédures sont les règles pratiques ; se moquer d'un camarade touche à la protection des élèves, une règle fondamentale que les élèves ne peuvent pas décider."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N411",
           "attenteId": "CL50"
@@ -7185,7 +6436,7 @@
               "explanation": "Une ou deux règles de plus sont envisageables au cycle 2 ; en 2P, au cycle 1, le repère est de quatre à six."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N412",
           "attenteId": "CL51"
@@ -7248,139 +6499,13 @@
               "explanation": "Annoncer une sanction relève de la réaction à une infraction ; ce n'est pas l'une des huit pistes pour établir les règles."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": false,
           "notionId": "N413",
           "attenteId": "CL52"
         }
       ],
       "qcmRevision": "a5cd9339e3f9f0fa"
-    },
-    {
-      "id": "CLA-C-F183",
-      "familyId": "CLA-C-F183",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C04",
-      "referenceId": "C04",
-      "courseGroupKey": "4",
-      "hasWrittenExercise": false,
-      "title": "Cours 4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Une charte et un règlement n'écrivent pas la même chose : l'un dit ce qui compte, l'autre fixe des règles concrètes.",
-        "Charte : Petit écrit qui résume ce qui est important pour un groupe à un moment donné. Règlement : Ensemble de règles concrètes qui précisent les comportements attendus dans des situations précises et définissent des droits et des devoirs. Les règles s'inscrivent dans des niveaux emboîtés : société (droits de l'homme et de l'enfant, législation), canton de Vaud (LEO, RLEO, PER), école ou établissement (charte, règlement, conseils), classe (règles de vie, conseil de classe), élève (contrat)."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_04.docx",
-          "location": "2 Relier valeurs, règles et autorité de l'adulte (d18)"
-        },
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.5, tableau 16 et définitions de charte et de règlement ; 4, paire « Charte ≠ règlement »"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce qui distingue une charte d'un règlement ?",
-          "requiresContext": false,
-          "correctId": "d",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La charte est un contrat signé par chaque élève ; le règlement est rédigé par l'enseignant sans les élèves et ne parle pas des droits des élèves.",
-              "explanation": "La charte est un bref écrit qui résume ce qui est important pour le groupe, non un contrat signé par chaque élève. Un règlement est un ensemble de règles concrètes qui définissent des droits et des devoirs, pour tous. Les deux moitiés sont fausses."
-            },
-            {
-              "id": "b",
-              "text": "La charte dit ce qui est important pour le groupe ; le règlement est rédigé par l'enseignant sans les élèves et ne parle pas des droits des élèves.",
-              "explanation": "Un règlement est un ensemble de règles concrètes qui définissent des droits et des devoirs, pour tous. La première moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "La charte est un contrat signé par chaque élève ; le règlement fixe des règles concrètes sur les droits et les devoirs.",
-              "explanation": "La charte est un bref écrit qui résume ce qui est important pour le groupe, non un contrat signé par chaque élève. La seconde moitié est juste."
-            },
-            {
-              "id": "d",
-              "text": "La charte dit ce qui est important pour le groupe ; le règlement fixe des règles concrètes sur les droits et les devoirs.",
-              "explanation": "Une charte est un bref écrit qui résume ce qui est important pour un groupe à un moment donné ; un règlement est un ensemble de règles concrètes définissant des droits et des devoirs."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": true,
-          "notionId": "N414",
-          "attenteId": "CL50"
-        }
-      ],
-      "qcmRevision": "be169e01423c9933"
-    },
-    {
-      "id": "CLA-C-F184",
-      "familyId": "CLA-C-F184",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C04",
-      "referenceId": "C04",
-      "courseGroupKey": "4",
-      "hasWrittenExercise": false,
-      "title": "Cours 4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Le PER ne vise pas les mêmes apprentissages sur les règles au cycle 1 et au cycle 2.",
-        "Au cycle 1, le PER cible l'élaboration, l'adaptation et l'enrichissement des règles avec l'évolution de la vie de classe, dans le respect des différences, et l'identification des conséquences de leur observation ou de leur transgression. Au cycle 2, il cible la participation à une démocratie active, la prise de conscience des droits et devoirs, la prise de responsabilité de rôles et de tâches dans la classe ou l'école, l'explicitation des règles et des sanctions associées, la description des différents rôles et la mise en évidence des attentes de l'établissement."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_04.docx",
-          "location": "3 Rendre les règles explicites (d16)"
-        },
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.5, paragraphe ▲ « Au cycle 1, les apprentissages ciblés par le PER… »"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Lequel de ces apprentissages le PER cible-t-il au cycle 1 à propos des règles de la classe ?",
-          "requiresContext": false,
-          "correctId": "b",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Prendre conscience de ses droits et de ses devoirs dans la classe et dans l'école.",
-              "explanation": "C'est un apprentissage ciblé au cycle 2 (participation à une démocratie active, droits et devoirs)."
-            },
-            {
-              "id": "b",
-              "text": "Élaborer, adapter et enrichir les règles avec l'évolution de la vie de classe.",
-              "explanation": "Au cycle 1, le PER cible l'élaboration, l'adaptation et l'enrichissement des règles avec l'évolution de la vie de classe, dans le respect des différences, et l'identification des conséquences de leur observation ou de leur transgression."
-            },
-            {
-              "id": "c",
-              "text": "Prendre la responsabilité de rôles et de tâches dans la classe ou l'école.",
-              "explanation": "C'est un apprentissage ciblé au cycle 2."
-            },
-            {
-              "id": "d",
-              "text": "Décrire les différents rôles : l'élève, l'enfant distinct de l'adulte, le fils ou la fille.",
-              "explanation": "C'est un apprentissage ciblé au cycle 2 (description des différents rôles)."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": false,
-          "notionId": "N415",
-          "attenteId": "CL52"
-        }
-      ],
-      "qcmRevision": "948a610dbbfc0fe6"
     },
     {
       "id": "CLA-C-F185",
@@ -7437,7 +6562,7 @@
               "explanation": "La rétroaction positive soutient ensuite des comportements déjà enseignés ; ce n'est pas l'un des trois temps de l'enseignement explicite."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N416",
           "attenteId": "CL55"
@@ -7508,69 +6633,6 @@
         }
       ],
       "qcmRevision": "37f90a491f6f472d"
-    },
-    {
-      "id": "CLA-C-F186",
-      "familyId": "CLA-C-F186",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
-      "course": "C04",
-      "referenceId": "C04",
-      "courseGroupKey": "4",
-      "hasWrittenExercise": false,
-      "title": "Cours 4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Un besoin de l'élève et un objectif du cadre peuvent se répondre l'un à l'autre.",
-        "Besoins psychologiques pour apprendre : les besoins de l'élève servent à argumenter la sécurité affective d'un local. Objectifs de l'établissement d'un cadre : sécuriser pour apprendre, structurer, socialiser. L'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre."
-      ],
-      "sources": [
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "4, « Liens entre les rubriques », ligne « Besoins psychologiques ; sécurité physique et affective ; objectifs du cadre » : « Les besoins de l'élève servent à argumenter la sécurité affective d'un local ; l'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre. »"
-        },
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_COURS_04.docx",
-          "location": "1 Pourquoi poser un cadre"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Quel rapport y a-t-il entre le besoin de se sentir en sécurité pour apprendre et l'objectif « sécuriser » du cadre ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Le besoin de sécurité est un moyen d'atteindre l'objectif « sécuriser » du cadre.",
-              "explanation": "C'est l'inverse : l'objectif « sécuriser » répond au besoin, il n'en est pas le but."
-            },
-            {
-              "id": "b",
-              "text": "L'objectif « sécuriser » s'oppose au besoin de sécurité, qui pousse à contester le cadre.",
-              "explanation": "Rien dans le module ne les oppose : l'objectif « sécuriser » répond au besoin de se sentir en sécurité pour apprendre."
-            },
-            {
-              "id": "c",
-              "text": "L'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre.",
-              "explanation": "Les besoins de l'élève servent à argumenter la sécurité affective d'un local ; de même, l'objectif « sécuriser » du cadre répond au besoin de se sentir en sécurité pour apprendre : le cadre est un moyen de satisfaire ce besoin."
-            },
-            {
-              "id": "d",
-              "text": "L'objectif « sécuriser » porte sur la sécurité physique ; le besoin, sur la sécurité affective.",
-              "explanation": "La sécurité d'un local est physique et affective, et les besoins servent à argumenter la sécurité affective : les deux ne se partagent pas ainsi."
-            }
-          ],
-          "level": "essentiel",
-          "sansChoix": false,
-          "notionId": "N417",
-          "attenteId": "CL56"
-        }
-      ],
-      "qcmRevision": "6d13d4c281eb613f"
     },
     {
       "id": "CLA-S-F02",
@@ -8217,7 +7279,10 @@
           "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
-          "attenteId": "CL07"
+          "attenteId": "CL07",
+          "compatibleRevisions": [
+            "7a9fa0a65551fc43"
+          ]
         },
         {
           "id": "Q2",
@@ -8246,12 +7311,13 @@
               "explanation": "Elles concernent le moment de passage entre deux activités."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N307",
           "attenteId": "CL07",
           "compatibleRevisions": [
-            "2bba5b2c36c5df64"
+            "2bba5b2c36c5df64",
+            "7a9fa0a65551fc43"
           ]
         },
         {
@@ -8286,43 +7352,12 @@
           "notionId": "N307",
           "attenteId": "CL07",
           "compatibleRevisions": [
-            "2bba5b2c36c5df64"
+            "2bba5b2c36c5df64",
+            "7a9fa0a65551fc43"
           ]
-        },
-        {
-          "id": "Q4",
-          "prompt": "Une lecture prévue pour 15 minutes en demande 20, et la moitié de la classe n'a pas terminé. Quel apport du module éclaire d'abord ce problème ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "Les transitions de la journée",
-              "explanation": "Elles concernent les passages entre activités, non la durée d'une tâche."
-            },
-            {
-              "id": "b",
-              "text": "La chronobiologie des élèves",
-              "explanation": "Elle concerne les rythmes du corps au fil du jour. Le fait décrit une durée mal estimée, pas un moment de la journée."
-            },
-            {
-              "id": "c",
-              "text": "La gestion du temps",
-              "explanation": "Une durée mal estimée par rapport à ce que les élèves ont à faire relève de la gestion du temps : on prépare en comptant le fonctionnement réel de la classe (rapprochement proposé par le bloc)."
-            },
-            {
-              "id": "d",
-              "text": "Les médiateurs externes",
-              "explanation": "Ils soutiennent la mémorisation et l'action de l'élève (minuteur, calendrier). Le fait décrit une durée prévue qui ne tient pas, pas un élève qui ne se repère pas."
-            }
-          ],
-          "level": "essentiel-approfondi",
-          "sansChoix": true,
-          "notionId": "N307",
-          "attenteId": "CL07"
         }
       ],
-      "qcmRevision": "7a9fa0a65551fc43"
+      "qcmRevision": "28e0f27bb5d18520"
     },
     {
       "id": "CLA-S-F10",
@@ -8365,7 +7400,7 @@
             },
             {
               "id": "b",
-              "text": "Multiplicité, simultanéité, immédiateté, imprévisibilité, caractère public et historicité de la vie de classe.",
+              "text": "Multiplicité, simultanéité, immédiateté, imprévisibilité, notoriété et historicité de la vie de classe.",
               "explanation": "Ce sont les six caractéristiques de la complexité de la classe : elles décrivent la situation à gérer, non l'aménagement d'un local."
             },
             {
@@ -8411,13 +7446,16 @@
               "explanation": "Cette composante porte sur la façon de s'adresser aux élèves et sur l'attention accordée à chacun, pas sur le local ni le temps."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N316",
-          "attenteId": "CL16"
+          "attenteId": "CL16",
+          "compatibleRevisions": [
+            "d2682aabc9bab7db"
+          ]
         }
       ],
-      "qcmRevision": "d2682aabc9bab7db"
+      "qcmRevision": "14b3144967f7e179"
     },
     {
       "id": "CLA-S-F14",
@@ -8886,7 +7924,7 @@
               "explanation": "Cette question contrôle l'identité de la classe (appartenance). Le rangement des pinceaux ne porte pas là-dessus."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N314",
           "attenteId": "CL21"
@@ -8945,7 +7983,7 @@
               "explanation": "Selon Gaudreau (2024), la gestion du temps relie le temps disponible aux priorités et aux objectifs des programmes. L'enseignant ne gère pas le temps lui-même mais l'usage qu'il en fait : il planifie les apprentissages, mais aussi l'accueil, le rangement et les transitions."
             }
           ],
-          "level": "essentiel",
+          "level": "essentiel-approfondi",
           "sansChoix": true,
           "notionId": "N501",
           "attenteId": "CL32"
@@ -9190,7 +8228,7 @@
               "explanation": "Enseigner l'agenda et les listes de vérification est une autre stratégie de Gaudreau ; annoncer et rappeler les durées sert à informer, non à enseigner un outil."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N501",
           "attenteId": "CL32"
@@ -9222,7 +8260,7 @@
               "explanation": "Elle répond à des comportements inappropriés déjà survenus ; un accueil chaleureux agit en amont, par la relation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "approfondissement",
           "sansChoix": true,
           "notionId": "N501",
           "attenteId": "CL32"
@@ -9356,69 +8394,6 @@
         }
       ],
       "qcmRevision": "e4bda1d463661604"
-    },
-    {
-      "id": "CLA-S-F170",
-      "familyId": "CLA-S-F170",
-      "module": "BP1-18CLA",
-      "collection": "cla-qcm-s1",
-      "sourceBankId": "QCM_BP1-18CLA_S1_SEMINAIRES",
-      "course": "S04",
-      "referenceId": "S04",
-      "courseGroupKey": "4",
-      "hasWrittenExercise": false,
-      "title": "Cours 4 · QCM",
-      "context": "",
-      "prompt": "",
-      "hints": [
-        "Deux alternatives pour faire travailler les comportements attendus par toute la classe.",
-        "Roue des couleurs : repère visuel qui montre à toute la classe les comportements attendus selon le moment, au lieu de laisser les élèves les deviner. Élève mystère : défi ponctuel lancé à toute la classe sur un comportement attendu, dont l'élève désigné n'est connu qu'à la fin ; toute la classe travaille ainsi le comportement."
-      ],
-      "sources": [
-        {
-          "file": "SYNTHESE_BP1-18CLA_S1_SEMINAIRE_04.docx",
-          "location": "4 Faire vivre les règles au quotidien : La roue des couleurs ; L'élève mystère"
-        },
-        {
-          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v05)",
-          "location": "3.1, rubrique « Pistes d'alternatives (proposé) », deux derniers paragraphes"
-        }
-      ],
-      "steps": [
-        {
-          "id": "Q1",
-          "prompt": "Qu'est-ce qui distingue la roue des couleurs de l'élève mystère, deux alternatives proposées au séminaire 04 ?",
-          "requiresContext": false,
-          "correctId": "c",
-          "choices": [
-            {
-              "id": "a",
-              "text": "La roue affiche les règles une fois pour toute l'année ; l'élève mystère est un défi relevé par l'élève désigné dès le début.",
-              "explanation": "La roue rend visibles les comportements attendus selon le moment, et pas seulement les règles. L'élève mystère est un défi lancé à toute la classe, dont l'élève désigné n'est connu qu'à la fin."
-            },
-            {
-              "id": "b",
-              "text": "La roue montre les comportements attendus selon le moment ; l'élève mystère est un défi relevé par l'élève désigné dès le début.",
-              "explanation": "L'élève mystère est un défi lancé à toute la classe : l'élève désigné n'est connu qu'à la fin, donc toute la classe travaille le comportement attendu. La première moitié est juste."
-            },
-            {
-              "id": "c",
-              "text": "La roue rend visibles les comportements attendus selon le moment ; l'élève mystère fait travailler un comportement par toute la classe.",
-              "explanation": "La roue des couleurs est un repère visuel qui montre à toute la classe les comportements attendus selon le moment, au lieu de laisser les élèves les deviner. L'élève mystère est un défi ponctuel lancé à toute la classe sur un comportement attendu, dont l'élève désigné n'est connu qu'à la fin : toute la classe travaille ainsi le comportement."
-            },
-            {
-              "id": "d",
-              "text": "La roue affiche les règles une fois pour toute l'année ; l'élève mystère fait travailler un comportement par toute la classe.",
-              "explanation": "La seconde moitié est juste. La roue n'est pas un affichage fixe : elle montre quels comportements sont attendus selon le moment."
-            }
-          ],
-          "level": "approfondissement",
-          "sansChoix": true,
-          "notionId": "N418",
-          "attenteId": "CL09"
-        }
-      ],
-      "qcmRevision": "7b49c7046ac717b4"
     }
   ],
   "navigationOrder": [
@@ -9427,16 +8402,8 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F101",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-S-F02",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F103",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F07",
@@ -9451,12 +8418,12 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-C-F01",
-      "stepId": "Q2"
+      "exerciseId": "CLA-C-F105",
+      "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F12",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F106",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F17",
@@ -9467,15 +8434,11 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-A-F01",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-A-F02",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-S-F29",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-A-F03",
       "stepId": "Q1"
     },
     {
@@ -9483,8 +8446,8 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F34",
-      "stepId": "Q3"
+      "exerciseId": "CLA-A-F05",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F34",
@@ -9495,6 +8458,18 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-S-F30",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-A-F07",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-A-F07",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-S-F10",
       "stepId": "Q1"
     },
@@ -9503,8 +8478,8 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-S-F10",
-      "stepId": "Q2"
+      "exerciseId": "CLA-C-F23",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F25",
@@ -9519,19 +8494,7 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F120",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-C-F29",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F30",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-S-F22",
       "stepId": "Q1"
     },
     {
@@ -9543,16 +8506,16 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F38",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F142",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F37",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-C-F40",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F40",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F41",
@@ -9567,10 +8530,6 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F36",
-      "stepId": "Q2"
-    },
-    {
       "exerciseId": "CLA-C-F48",
       "stepId": "Q1"
     },
@@ -9579,28 +8538,24 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F171",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-C-F172",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F173",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F174",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F175",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F175",
-      "stepId": "Q1"
+      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-C-F176",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F177",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F178",
@@ -9611,19 +8566,7 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F180",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-C-F181",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F182",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F183",
       "stepId": "Q1"
     },
     {
@@ -9631,23 +8574,19 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-C-F186",
+      "exerciseId": "CLA-C-F185",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F02",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F02",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F02",
+      "exerciseId": "CLA-C-F19",
       "stepId": "Q3"
     },
     {
-      "exerciseId": "CLA-C-F03",
+      "exerciseId": "CLA-C-F101",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F02",
       "stepId": "Q1"
     },
     {
@@ -9657,18 +8596,6 @@
     {
       "exerciseId": "CLA-C-F03",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-C-F03",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "CLA-C-F03",
-      "stepId": "Q5"
-    },
-    {
-      "exerciseId": "CLA-C-F03",
-      "stepId": "Q6"
     },
     {
       "exerciseId": "CLA-C-F101",
@@ -9679,44 +8606,12 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F102",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F09",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-C-F10",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F10",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-C-F08",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F08",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F07",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "CLA-C-F07",
       "stepId": "Q4"
     },
     {
       "exerciseId": "CLA-C-F07",
       "stepId": "Q5"
-    },
-    {
-      "exerciseId": "CLA-C-F07",
-      "stepId": "Q6"
     },
     {
       "exerciseId": "CLA-C-F53",
@@ -9727,19 +8622,7 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F19",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F19",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "CLA-C-F11",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F105",
       "stepId": "Q1"
     },
     {
@@ -9747,36 +8630,20 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-C-F105",
-      "stepId": "Q3"
+      "exerciseId": "CLA-C-F01",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F12",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F13",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F14",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F15",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F15",
-      "stepId": "Q2"
-    },
-    {
       "exerciseId": "CLA-C-F106",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F106",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F106",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-S-F05",
@@ -9803,20 +8670,8 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "CLA-A-F02",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-A-F02",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "CLA-S-F29",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-A-F03",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-A-F03",
@@ -9837,10 +8692,6 @@
     {
       "exerciseId": "CLA-S-F29",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-A-F05",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-A-F05",
@@ -9856,23 +8707,7 @@
     },
     {
       "exerciseId": "CLA-S-F30",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-S-F30",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-S-F30",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "CLA-A-F07",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-A-F07",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F21",
@@ -9887,19 +8722,7 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F21",
-      "stepId": "Q5"
-    },
-    {
-      "exerciseId": "CLA-C-F20",
-      "stepId": "Q2"
-    },
-    {
       "exerciseId": "CLA-C-F22",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F32",
       "stepId": "Q2"
     },
     {
@@ -9915,28 +8738,28 @@
       "stepId": "Q6"
     },
     {
-      "exerciseId": "CLA-C-F23",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-S-F13",
       "stepId": "Q3"
     },
     {
-      "exerciseId": "CLA-S-F121",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-S-F140",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-S-F140",
+      "exerciseId": "CLA-S-F10",
       "stepId": "Q2"
     },
     {
+      "exerciseId": "CLA-C-F120",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F30",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-S-F22",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-S-F140",
-      "stepId": "Q3"
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F37",
@@ -9945,22 +8768,14 @@
     {
       "exerciseId": "CLA-C-F37",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F37",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-C-F37",
       "stepId": "Q5"
     },
     {
-      "exerciseId": "CLA-C-F40",
+      "exerciseId": "CLA-C-F38",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "CLA-C-F40",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-C-F40",
@@ -10015,20 +8830,24 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F47",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "CLA-S-F141",
       "stepId": "Q3"
     },
     {
-      "exerciseId": "CLA-C-F175",
+      "exerciseId": "CLA-C-F36",
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-C-F175",
-      "stepId": "Q3"
+      "exerciseId": "CLA-C-F171",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F173",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F174",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F175",
@@ -10055,16 +8874,16 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F177",
-      "stepId": "Q2"
-    },
-    {
       "exerciseId": "CLA-C-F179",
       "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F179",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F180",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F180",
@@ -10087,11 +8906,7 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "CLA-C-F181",
-      "stepId": "Q4"
-    },
-    {
-      "exerciseId": "CLA-C-F185",
+      "exerciseId": "CLA-C-F182",
       "stepId": "Q1"
     },
     {
@@ -10103,20 +8918,80 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "CLA-C-F100",
+      "exerciseId": "CLA-C-F03",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-C-F04",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F03",
+      "stepId": "Q4"
     },
     {
-      "exerciseId": "CLA-C-F24",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F03",
+      "stepId": "Q5"
     },
     {
-      "exerciseId": "CLA-C-F50",
+      "exerciseId": "CLA-C-F03",
+      "stepId": "Q6"
+    },
+    {
+      "exerciseId": "CLA-C-F09",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F10",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F10",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F08",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F08",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F07",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F07",
+      "stepId": "Q6"
+    },
+    {
+      "exerciseId": "CLA-C-F105",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F14",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-A-F01",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-A-F02",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F34",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F20",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F32",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-S-F121",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-S-F21",
@@ -10139,16 +9014,32 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-S-F140",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-S-F140",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F142",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F47",
+      "stepId": "Q3"
+    },
+    {
       "exerciseId": "CLA-C-F48",
       "stepId": "Q2"
     },
     {
-      "exerciseId": "CLA-C-F184",
+      "exerciseId": "CLA-C-F175",
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-S-F170",
-      "stepId": "Q1"
+      "exerciseId": "CLA-C-F181",
+      "stepId": "Q4"
     }
   ],
   "attentes": [
@@ -10756,7 +9647,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
-    "version": "v11"
+    "version": "v12"
   },
-  "bankRevision": "e8e35fde2084c7d3"
+  "bankRevision": "b4ddc4557aad95bf"
 }

@@ -7,6 +7,8 @@ window.QCM_COLLECTION = {
   "subject": "Français",
   "block": "Lecture (essai)",
   "subtitle": "Français · Lecture (essai)",
+  "cards": "cartes.html#fra-lecture",
+  "allTiered": true,
   "hasWriting": false,
   "exportPrefix": "LECTURE-QCM",
   "searchPlaceholder": "Cours ou notion…"

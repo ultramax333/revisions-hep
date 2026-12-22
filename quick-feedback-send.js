@@ -52,7 +52,7 @@
     clearTimeout(timer);
     const task = async () => {
       const url = endpoint(), plan = await S.prepare(firstName, window.HEPClient ? window.HEPClient.version('candidate') : String(window.CONFIG?.APP_VERSION || 'candidate'));
-      let received = 0, stopped = '', waitUntil = 0;
+      let received = 0, stopped = '', waitUntil = 0, refused = 0;
       const owner = crypto.randomUUID();
       // Freeze the group once, then send bounded individual messages under the
       // existing service contract. Every retry reuses its durable UUID and body.
@@ -60,6 +60,7 @@
         if (navigator.onLine === false) { stopped = 'Hors ligne : les avis restent ici et repartiront à la reconnexion.'; break; }
         const claim = await S.claim(id, owner);
         if (claim.kind === 'received' || claim.kind === 'superseded') continue;
+        if (claim.kind === 'refused') { refused++; continue; }
         if (claim.kind === 'wait') { waitUntil = claim.retryAt; stopped = 'Envoi différé, avis conservés.'; break; }
         if (claim.kind === 'busy') { waitUntil = Date.now() + 60000; stopped = 'Un autre onglet envoie ces avis.'; break; }
         let slot;
@@ -72,6 +73,8 @@
         const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 15000);
         try {
           const response = await fetch(url, { method: 'POST', mode: 'cors', credentials: 'omit', redirect: 'error', headers: { 'Content-Type': 'application/json' }, signal: controller.signal, keepalive: exiting, body: claim.body });
+          // 400 : le service refuse cet avis précis ; il reste ici (nouvel essai dans 24 h) sans bloquer les suivants.
+          if (response.status === 400) { await S.complete(id, owner, null, Date.now() + 86400000, 'http_400'); refused++; if (exiting) break; continue; }
           if (response.status !== 200) {
             waitUntil = Date.now() + ([429, 503].includes(response.status) ? retryDelay(response) : 300000);
             await rate(false, waitUntil);
@@ -96,6 +99,10 @@
       }
       const counts = S.counts(await S.read());
       if (!stopped && plan.blocked.length) stopped = plan.blocked.length + ' avis trop volumineux ou incomplet(s), conservé(s). Télécharge une sauvegarde.';
+      if (refused) {
+        if (!stopped) stopped = refused + ' avis pas encore accepté(s) par le service, conservé(s) ici.';
+        if (!waitUntil && counts.pending <= refused) waitUntil = Date.now() + 3600000;
+      }
       return { received, counts, stopped, waitUntil };
     };
     running = task().then(result => {

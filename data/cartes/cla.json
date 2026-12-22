@@ -1,0 +1,1158 @@
+{
+ "format": "hep-cartes/1",
+ "id": "cla-v1",
+ "titre": "CLA : analyser un cas, cartes à réponse cachée",
+ "intro": [
+  "Tu réponds d’abord avec tes mots. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen, tu analyses un cas pendant deux heures, avec la feuille des **apports et des noms**. Le plus utile est de savoir **ce que dit l’apport** et de le **relier à un fait**."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation : retrouve l’apport et son auteur",
+   "menu": "Une situation : retrouver l’apport"
+  },
+  "auteur": {
+   "nom": "Une idée et une situation : retrouve le nom",
+   "menu": "Une idée : retrouver le nom"
+  },
+  "notion": {
+   "nom": "Un apport : explique-le",
+   "menu": "Un apport : l’expliquer"
+  },
+  "paire": {
+   "nom": "Deux voisines : départage-les",
+   "menu": "Des notions voisines"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Un schéma à reconstruire"
+  },
+  "copie": {
+   "nom": "Une copie à corriger",
+   "menu": "Une copie à corriger"
+  },
+  "guidee": {
+   "nom": "Une réponse entière, étape par étape",
+   "menu": "Une réponse entière"
+  }
+ },
+ "pied": [
+  "Aucun corrigé n’est officiel ; une situation construite est signalée."
+ ],
+ "cartes": [
+  {
+   "id": "m1",
+   "type": "notion",
+   "notion": "Les notions du modèle d’analyse",
+   "bloc": "modèle d’analyse",
+   "question": "Que veut dire **pratique efficace**, **pratique problématique** et **piste d’action** ? De qui viennent les deux premières ?",
+   "reponse": [
+    [
+     "Pratique efficace (Pulido et Allaire, 2023)",
+     "Une manière de faire de l’enseignant·e qui **soutient la réussite éducative** des élèves et qui est **éprouvée par la recherche**."
+    ],
+    [
+     "Pratique problématique (Joinel Alvarez et Siné, 2024)",
+     "Des comportements observables ou des stratégies qui **entravent les apprentissages et le bien-être**, et limitent le **plein potentiel** des élèves. En cours (tes notes) : il suffit qu’elle entrave **un des trois** : les apprentissages, le bien-être ou le plein potentiel."
+    ],
+    [
+     "Piste d’action",
+     [
+      "une action proposée en réponse à la pratique problématique",
+      "**alternative** : à la place de cette pratique",
+      "**régulation** : à la suite de cette pratique",
+      "concrète, précise, réaliste"
+     ]
+    ]
+   ],
+   "retenir": "Ces deux couples d’auteur·es ne sont pas sur la feuille : il faut les connaître.",
+   "source": "questions CL60, CL61 et CL05 ; cours 06, d. 6, 7 et 9"
+  },
+  {
+   "id": "k2",
+   "type": "situation",
+   "notion": "Pratique efficace (Pulido et Allaire)",
+   "bloc": "modèle d’analyse",
+   "question": "Formule une pratique efficace et explique-la avec un apport de la feuille.",
+   "retenir": "Un fait, une pratique, un apport et son auteur·e.",
+   "source": "question CL60 ; séminaire 06",
+   "reponse": [
+    [
+     "La pratique (à partir d’un fait)",
+     "Saluer chaque élève à son entrée : « elle les salue un à un »."
+    ],
+    [
+     "Un apport possible",
+     "L’**accueil** (Staquet) : il marque la transition vers le travail et soigne la relation. L’élève se sent attendu et entre plus vite dans la tâche."
+    ],
+    [
+     "Autre réponse possible",
+     "Faire refaire le trajet : une **sanction éducative** (Prairat), qui porte sur l’acte et permet de réparer (mise en commun du séminaire, d’après tes notes)."
+    ],
+    [
+     "La définition à garder en tête",
+     "Une manière de faire qui **soutient la réussite éducative** et qui est **éprouvée par la recherche** (Pulido et Allaire)."
+    ]
+   ],
+   "situation": "Pauline attend ses élèves devant la porte. Ceux qui n’arrivent pas en marchant refont le trajet depuis l’entrée du bâtiment. Puis elle les salue un à un.",
+   "origine": "Situation du séminaire 06, résumée. Aucun corrigé officiel : corrigé proposé."
+  },
+  {
+   "id": "k3",
+   "type": "situation",
+   "notion": "Pratique problématique (Joinel Alvarez et Siné)",
+   "bloc": "modèle d’analyse",
+   "question": "Formule une pratique problématique, sans juger la personne, et explique-la avec un apport. Comment trancher entre punition et sanction éducative ?",
+   "retenir": "On critique ce qui est fait, pas la personne.",
+   "source": "questions CL61 et CL65 ; séminaire 06 ; séminaire 05, d. 22 ; lecture de Galand",
+   "reponse": [
+    [
+     "La pratique",
+     "Punir une prise de parole par une **copie des règles**."
+    ],
+    [
+     "Pourquoi elle est problématique",
+     "C’est une **punition**, pas une sanction éducative (Prairat) : copier n’apprend pas à demander la parole, et rien n’est expliqué sur ce qu’il fallait faire. **Galand** : la punition n’apprend pas à faire autrement."
+    ],
+    [
+     "Pour trancher : quatre questions",
+     [
+      "le geste ou la personne ?",
+      "l’élève a-t-il pu parler, lui ai-je expliqué ?",
+      "y a-t-il un lien avec l’acte et une fin annoncée ?",
+      "qu’est-ce que cela apprend à long terme ?"
+     ]
+    ],
+    [
+     "La définition à garder en tête",
+     "Des comportements observables ou des stratégies qui **entravent les apprentissages et le bien-être** des élèves (Joinel Alvarez et Siné)."
+    ]
+   ],
+   "situation": "Christophe demande, sans lever la main, s’il peut raconter la naissance de sa petite sœur. Antoine le gronde, met un mot dans l’agenda et lui fait copier les règles de la classe.",
+   "origine": "Situation du séminaire 06, résumée. Aucun corrigé officiel : corrigé proposé."
+  },
+  {
+   "id": "k9",
+   "type": "situation",
+   "notion": "Une pratique selon le contexte (Prairat)",
+   "bloc": "modèle d’analyse",
+   "question": "Cette pratique est-elle efficace ? Réponds en nuançant, avec un apport.",
+   "retenir": "La même pratique peut être efficace ici et problématique là.",
+   "source": "question CL62 ; cours 06, d. 8 ; exemple donné à l’oral (tes notes)",
+   "reponse": [
+    [
+     "La réponse",
+     "Cela dépend du **contexte** : l’âge, les besoins des élèves, la situation."
+    ],
+    [
+     "L’appui du cours",
+     "Une même pratique peut être efficace et problématique : tout travail en éducation a une **dimension contradictoire** (Prairat, 2020)."
+    ],
+    [
+     "L’exemple du cours",
+     "Tenir la main peut être efficace en 2P et problématique en 7P. La **proxémie** (Moles et Rohmer) aide à l’expliquer : c’est une question de distance entre les personnes."
+    ]
+   ],
+   "situation": "Pendant un déplacement, une enseignante fait tenir la main à tous ses élèves.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "m3",
+   "type": "copie",
+   "notion": "L’inconvénient d’une piste",
+   "bloc": "modèle d’analyse",
+   "question": "Cette réponse inventée a **un** défaut. Lequel ? Écris la phrase juste.",
+   "copie": "Piste : négocier les règles avec la classe au conseil de classe, pour que les élèves en comprennent le sens (Moner, 2010). Avantage : ils les font plus facilement leurs. Inconvénient : cela demande du temps de préparation à l’enseignante.",
+   "reponse": [
+    [
+     "Le défaut",
+     "L’inconvénient ne dit aucun effet de la piste sur la classe : préparer, c’est le travail de l’enseignante."
+    ],
+    [
+     "La phrase juste",
+     "Inconvénient : ces moments sont pris sur le **temps scolaire**."
+    ]
+   ],
+   "retenir": "Un avantage et un inconvénient, tous deux liés à la piste choisie.",
+   "source": "question CL06 ; séminaire 06, d. 11 ; précision orale du cours 06 (tes notes)"
+  },
+  {
+   "id": "c1",
+   "type": "situation",
+   "notion": "La complexité de la classe",
+   "bloc": "séance 1",
+   "question": "Quel apport explique pourquoi ce moment est difficile à gérer ? Quelles caractéristiques vois-tu, et dans quels faits ?",
+   "situation": "Pendant que M. Favre aide un groupe, un élève tombe de sa chaise et deux autres reprennent leur dispute de lundi. Il doit intervenir tout de suite, sous les yeux de toute la classe.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **caractéristiques de la complexité de la classe** (Archambault et Chouinard, 2003)."
+    ],
+    [
+     "Les faits",
+     [
+      "**simultanéité** : une chute et une dispute en même temps qu’il aide un groupe",
+      "**imprévisibilité** : la chute n’était pas prévisible",
+      "**immédiateté** : il doit réagir tout de suite",
+      "**notoriété** : toute la classe voit ce qui se passe",
+      "**historicité** : la dispute a une histoire, depuis lundi"
+     ]
+    ],
+    [
+     "Autre réponse visible",
+     "La **multiplicité** : il se passe beaucoup de choses. La simultanéité, c’est **en même temps**."
+    ]
+   ],
+   "retenir": "La classe est complexe : on anticipe ce qu’on peut.",
+   "source": "question CL11 ; cours 01 ; feuille, ligne 1.1"
+  },
+  {
+   "id": "c2",
+   "type": "notion",
+   "notion": "Anticiper et corriger",
+   "bloc": "séance 1",
+   "question": "La synthèse de Gaudreau donnée au dernier cours : quelle part pour anticiper, quelle part pour corriger ? Que met-on de chaque côté ?",
+   "reponse": [
+    [
+     "Anticiper : environ 80 %",
+     [
+      "**gérer les ressources** : l’espace et le temps",
+      "les règles de vie : **attentes claires** et **relations positives**"
+     ]
+    ],
+    [
+     "Corriger : environ 20 %",
+     [
+      "**intervenir face à l’indiscipline** : sanctionner les comportements perturbateurs"
+     ]
+    ]
+   ],
+   "retenir": "Surtout anticiper, ensuite corriger.",
+   "source": "question CL16 ; cours 06, d. 13 ; feuille, ligne 1.2"
+  },
+  {
+   "id": "c3",
+   "type": "situation",
+   "notion": "Les six composantes",
+   "bloc": "séance 1",
+   "question": "Quel apport range ces cinq gestes ? Dans quelle composante va chacun ?",
+   "situation": "a) L’enseignante montre comment se ranger à la porte, puis le fait répéter. b) Avant l’atelier, elle prépare le matériel et règle la minuterie. c) Elle prend un moment pour écouter un élève qui raconte son week-end. d) En mathématiques, elle fait mesurer la cour que les élèves rêvent de réaménager. e) Elle s’approche d’un élève qui bavarde et lui fait un signe.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **six composantes de la gestion de classe** (Gaudreau, 2016 ; 2024)."
+    ],
+    [
+     "Les cinq gestes",
+     [
+      "a) **établir des attentes claires** (enseigner le comportement attendu)",
+      "b) **gérer les ressources** (le temps, le matériel)",
+      "c) **développer des relations positives**",
+      "d) **capter et maintenir l’attention et l’engagement** (une activité qui a du sens)",
+      "e) **intervenir face à l’indiscipline**"
+     ]
+    ],
+    [
+     "La composante restante",
+     "**La personne enseignante** : sa posture, son sentiment d’efficacité, ses compétences socio-émotionnelles."
+    ]
+   ],
+   "retenir": "On nomme la composante, puis le geste qui la montre.",
+   "source": "question CL13 ; cours 01 ; feuille, ligne 1.2"
+  },
+  {
+   "id": "s4",
+   "type": "situation",
+   "notion": "Les besoins psychologiques (Marsollier)",
+   "bloc": "séance 1",
+   "question": "À quel apport de quel auteur ou autrice peux-tu te rapporter ? Cite le fait qui le montre.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **besoins psychologiques pour apprendre** (Marsollier, 2012)."
+    ],
+    [
+     "Le fait",
+     "L’enseignante a lu ses erreurs devant tous, et l’élève n’ose plus parler."
+    ],
+    [
+     "Des besoins touchés",
+     [
+      "la **sécurité**",
+      "le **droit à l’erreur**",
+      "l’**estime de soi**",
+      "le **respect**"
+     ]
+    ],
+    [
+     "Les besoins prioritaires",
+     [
+      "À écrire : **respect et justice**, **sécurité**, **sens et motivation**, **droit à l’erreur**.",
+      "L’aide est secondaire. Une phrase de Marsollier (p. 20) la met pourtant avec les prioritaires."
+     ]
+    ]
+   ],
+   "retenir": "Si ces besoins ne sont pas satisfaits, la relation favorable aux apprentissages est abîmée.",
+   "source": "question CL18 ; support du cours 02 (besoins prioritaires) ; Marsollier, p. 65-67 ; feuille, ligne 1.3. Le choix des besoins touchés est une proposition.",
+   "situation": "L’enseignante a lu à voix haute les erreurs d’un élève. Depuis, il n’ose plus répondre.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "a4",
+   "type": "auteur",
+   "notion": "La conception universelle (Bergeron)",
+   "bloc": "séance 1",
+   "question": "**L’idée :** prévoir dès la planification plusieurs chemins pour tous, plutôt que rattraper les difficultés une à une. Quel nom de la feuille va avec cette idée ? En quoi est-ce différent d’une adaptation ?",
+   "situation": "Pour une même tâche, l’enseignante prévoit d’emblée la consigne à l’oral, par écrit et avec des pictogrammes, pour toute la classe.",
+   "origine": "Situation construite pour l’entraînement (exemple du bloc).",
+   "reponse": [
+    [
+     "Le nom",
+     "**Bergeron** et al. (2011), la conception universelle des apprentissages."
+    ],
+    [
+     "Le lien avec la situation",
+     "La consigne existe sous plusieurs formes pour tous, dès le départ."
+    ],
+    [
+     "La différence",
+     "Une **adaptation** est prévue pour un élève qui a des besoins particuliers."
+    ]
+   ],
+   "retenir": "Pour tous et dès la planification.",
+   "source": "question CL19 ; cours 01 ; feuille, ligne 1.4"
+  },
+  {
+   "id": "p1",
+   "type": "paire",
+   "notion": "L’accueil : Staquet et Papillon",
+   "bloc": "séance 1",
+   "question": "Sur l’accueil, qu’apporte **Staquet** et qu’apporte **Papillon** ? Pour quoi d’autre cite-t-on Papillon ?",
+   "reponse": [
+    [
+     "Staquet (1999) : à quoi il sert",
+     [
+      "fonctions **relationnelles et affectives** : appartenance, confiance, sécurité",
+      "fonctions **pédagogiques** : transition claire, entrée dans les apprentissages"
+     ]
+    ],
+    [
+     "Un exemple en classe",
+     "Paul fait entrer ses élèves, puis lance un « quoi de neuf » : il crée du lien et marque le début de la journée (situation du séminaire 06 ; le lien est une proposition)."
+    ],
+    [
+     "Papillon (2003) : comment le penser",
+     "Quatre qualités : la **relation**, la **communication**, la **présentation** (tenue, postures), l’**environnement matériel**."
+    ],
+    [
+     "Papillon ailleurs",
+     "La gradation des interventions en **cinq niveaux** (avec Bissonnette et Gauthier)."
+    ]
+   ],
+   "retenir": "Sur la feuille, l’accueil est rangé sous Staquet ; Papillon y figure pour les cinq niveaux.",
+   "source": "question CL20 ; supports des séminaires 01 et 06 ; feuille, lignes 1.5 et 5.3"
+  },
+  {
+   "id": "s2",
+   "type": "situation",
+   "notion": "Les fonctions d’un local (Steele)",
+   "bloc": "séance 2",
+   "question": "À quel apport de quel auteur ou autrice peux-tu te rapporter ? Cite le fait qui le montre.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **six fonctions d’un local d’enseignement** (Steele, 1973)."
+    ],
+    [
+     "Le fait et la fonction",
+     "Les dessins des élèves partent des murs : c’est l’**appartenance** qui est en jeu, la classe vue comme « ma classe »."
+    ],
+    [
+     "Les six fonctions",
+     [
+      "sécurité physique et affective",
+      "développement intellectuel",
+      "socialisation",
+      "instrumentation",
+      "appartenance",
+      "plaisir"
+     ]
+    ]
+   ],
+   "retenir": "On nomme la fonction, puis on dit quel fait la montre.",
+   "source": "question CL21 ; cours 02 ; feuille, séance 2",
+   "situation": "Le jour de la rentrée, Antoine fait enlever des murs les dessins de l’an passé.",
+   "origine": "Situation du séminaire 06, résumée. Le lien avec l’apport est une proposition, pas un corrigé."
+  },
+  {
+   "id": "e2",
+   "type": "situation",
+   "notion": "Stresseurs, types d’espace, proxémie",
+   "bloc": "séance 2",
+   "question": "Un apport différent sur l’espace pour chaque fait : lequel, et de qui ?",
+   "situation": "a) Les murs sont couverts d’affiches : plus personne ne trouve la consigne du jour. b) Un élève voudrait travailler seul au calme ; la classe n’a aucun coin pour cela. c) Pour expliquer, un enseignant approche son visage tout près de celui d’une élève de 8P, qui recule.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "a) Les murs couverts",
+     "Les **stresseurs de l’environnement** (Morval, 2007) : ici les affichages. Les autres : surcharge, désordre, densité, bruit."
+    ],
+    [
+     "b) Pas de coin calme",
+     "Les **types d’espace** (April et Vayer, 1997) : il manque l’espace **intime**. Les deux autres : de groupe, collectif."
+    ],
+    [
+     "c) Le visage tout près",
+     "La **proxémie** (Moles et Rohmer, 1977) : la distance entre les personnes (intime, personnelle, sociale, publique). Elle varie avec l’âge, le rôle, la culture."
+    ],
+    [
+     "Se défend aussi",
+     "Pour b), la fonction de **sécurité** du local (Steele)."
+    ]
+   ],
+   "retenir": "Ce qui gêne : Morval. Où se mettre : April et Vayer. À quelle distance : Moles et Rohmer.",
+   "source": "questions CL24, CL25 et CL26 ; cours 02 ; feuille, lignes 2.2 à 2.4"
+  },
+  {
+   "id": "e4",
+   "type": "situation",
+   "notion": "Les tables et les coins",
+   "bloc": "séance 2",
+   "question": "Un apport différent pour chaque fait : lequel, et de qui ? Propose chaque fois une piste.",
+   "situation": "a) Juste avant un travail de groupe à quatre, un enseignant aligne les tables en rangées, une par élève. b) En 1P, le matériel du coin construction est rangé trop haut : les enfants demandent sans cesse de l’aide.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "a) Les rangées avant le groupe",
+     "**La disposition des tables** (Gaudreau, 2024) : on la choisit selon l’activité. Les rangées aident à se concentrer, mais rendent le travail coopératif difficile. Piste : des îlots de quatre pour ce moment. Inconvénient : déplacer les tables prend du temps et fait du bruit."
+    ],
+    [
+     "b) Le matériel trop haut",
+     "**Les coins d’activités** (Dupuis Brouillette et Saint-Jean, 2020) : il manque l’**accessibilité**. Piste : un rangement à hauteur d’enfant, du matériel visible. Avantage : les enfants gagnent en autonomie."
+    ],
+    [
+     "Se défend aussi",
+     "Pour l’un des deux faits, une **fonction du local** (Steele, 1973) : la **socialisation** en a), l’**instrumentation** ou la **sécurité physique** en b)."
+    ],
+    [
+     "Ce que soigne un coin",
+     "Variété, emplacement, accessibilité, durabilité du matériel ; et un adulte qui observe, accompagne et questionne."
+    ]
+   ],
+   "retenir": "Une table ou un coin se juge d’après ce que les élèves doivent y faire.",
+   "source": "questions CL27 et CL30 ; cours 02, d. 17 et 20 ; lecture de Gaudreau (p. 68-69) ; lecture de Dupuis Brouillette et Saint-Jean (p. 32-34) ; Steele, les six fonctions du local."
+  },
+  {
+   "id": "e3",
+   "type": "situation",
+   "notion": "La classe flexible",
+   "bloc": "séance 2",
+   "question": "Est-ce une classe flexible ? Justifie avec les apports, et dis ce qu’il faut préparer avant.",
+   "situation": "Une enseignante installe des poufs et des tables hautes, mais impose à chaque élève la même place toute la journée.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "La **classe flexible** : un aménagement centré sur l’élève et son confort, sans modèle unique (Connac, 2022)."
+    ],
+    [
+     "Les cinq principes",
+     [
+      "(Laquerre, dans Gaudreau)",
+      "le choix",
+      "le mouvement",
+      "le confort",
+      "la vie en communauté",
+      "la coopération"
+     ]
+    ],
+    [
+     "Le jugement",
+     "Pas vraiment : le **choix** de la place manque. Changer les meubles ne suffit pas."
+    ],
+    [
+     "À préparer avant",
+     "Selon Gaudreau : savoir gérer la classe traditionnelle ; des règles claires ; des élèves formés à coopérer ; l’usage des assises enseigné."
+    ]
+   ],
+   "retenir": "La classe flexible n’est pas un déterminant essentiel des apprentissages (Gaudreau).",
+   "source": "questions CL28 et CL29 ; cours 02 ; feuille, lignes 2.5 et 2.6"
+  },
+  {
+   "id": "t1",
+   "type": "schema",
+   "notion": "Les composantes du temps scolaire",
+   "bloc": "séance 3",
+   "question": "Du temps accordé au temps où l’élève apprend : quels sont les quatre temps ? Commence en haut.",
+   "schema": {
+    "nom": "Les composantes du temps scolaire",
+    "h": 414,
+    "mots": [],
+    "boites": [
+     {
+      "x": 12,
+      "y": 8,
+      "w": 336,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Temps alloué",
+       "accordé au départ"
+      ]
+     },
+     {
+      "x": 42,
+      "y": 118,
+      "w": 276,
+      "h": 54,
+      "c": "#fff0c9",
+      "l": [
+       "#Temps",
+       "#d’enseignement"
+      ]
+     },
+     {
+      "x": 64,
+      "y": 228,
+      "w": 232,
+      "h": 54,
+      "c": "#fbe2cf",
+      "l": [
+       "#Temps",
+       "#d’engagement"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 338,
+      "w": 200,
+      "h": 68,
+      "c": "#f8dade",
+      "l": [
+       "#Temps",
+       "#d’apprentissage",
+       "#scolaire"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M94 62 V115",
+      "t": [
+       "moins : interruptions,",
+       "transitions, départs lents"
+      ],
+      "x": 104,
+      "y": 87,
+      "a": "start"
+     },
+     {
+      "d": "M94 172 V225",
+      "t": [
+       "moins : dérangements",
+       "et inattention"
+      ],
+      "x": 104,
+      "y": 197,
+      "a": "start"
+     },
+     {
+      "d": "M94 282 V335",
+      "t": [
+       "moins : tâche qui ne",
+       "convient pas aux élèves"
+      ],
+      "x": 104,
+      "y": 307,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Elliott et al. (1996), cités par Gauthier et al. (2003) : à chaque étage, du temps se perd. On agit en planifiant.",
+   "source": "question CL33 ; cours 03, d. 14 ; feuille, ligne 3.1. Schéma du cours redessiné, sans les minutes ni les pourcentages."
+  },
+  {
+   "id": "t2",
+   "type": "situation",
+   "notion": "Chronobiologie et chronopsychologie",
+   "bloc": "séance 3",
+   "question": "Que reprocher à ce choix ? Avec quel apport, de qui ? Propose un meilleur moment.",
+   "situation": "Le lundi à 13 h 30, M. Pittet introduit une notion de mathématiques nouvelle et difficile.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "**Chronobiologie et chronopsychologie** (Revaz, 2003) : la disponibilité pour apprendre n’est pas la même à tous les moments."
+    ],
+    [
+     "Les deux mots",
+     [
+      "**chronobiologie** : les rythmes biologiques des êtres vivants",
+      "**chronopsychologie** : les variations périodiques du comportement"
+     ]
+    ],
+    [
+     "Le fait",
+     "Lundi : la rupture du week-end, on évite les notions nouvelles complexes. Après le repas : la vigilance baisse."
+    ],
+    [
+     "Une piste",
+     "La notion nouvelle un mardi ou un jeudi, entre 9 h et 11 h 30. Entre 15 h et 17 h : revoir et fixer."
+    ]
+   ],
+   "retenir": "Le nouveau et le difficile quand l’attention est haute.",
+   "source": "question CL34 ; cours 03, d. 15 à 18 (les horaires viennent d’un tableau « inspiré de Margot et al. ») ; feuille, ligne 3.2"
+  },
+  {
+   "id": "t6",
+   "type": "situation",
+   "notion": "La gestion du temps (Gaudreau)",
+   "bloc": "séance 3",
+   "question": "Cette planification est-elle réaliste ? Avec quel apport, de qui ? Propose deux stratégies.",
+   "situation": "M. Aubert prévoit trois activités qui remplissent exactement les 45 minutes. Les élèves rapides finissent tôt et se promènent ; chaque changement d’activité s’éternise.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "La **gestion du temps** (Gaudreau, 2024) : utiliser le temps disponible selon les priorités et les objectifs."
+    ],
+    [
+     "Le jugement",
+     "Non : il faut aussi planifier les **transitions** et la gestion des relations, et prévoir ce que font les élèves rapides."
+    ],
+    [
+     "Deux stratégies ici",
+     "**Planifier les transitions** ; prévoir une **activité d’enrichissement** annoncée d’avance."
+    ],
+    [
+     "Les six stratégies",
+     [
+      "varier les repères temporels",
+      "rappeler souvent les échéances",
+      "enseigner des outils (agenda, liste de vérification)",
+      "planifier les transitions",
+      "prévoir des activités pour ceux qui finissent tôt",
+      "nommer un responsable du temps en travail coopératif"
+     ]
+    ]
+   ],
+   "retenir": "Une planification compte aussi ce qui n’est pas une activité.",
+   "source": "question CL32 ; cours 03, d. 47 et 48 ; lecture de Gaudreau (temps)"
+  },
+  {
+   "id": "s1",
+   "type": "situation",
+   "notion": "Les transitions (Gauthier et al.)",
+   "bloc": "séance 3",
+   "question": "À quel apport de quel auteur ou autrice peux-tu te rapporter ? Cite le fait qui le montre. Propose aussi une piste.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **transitions** (Gauthier et al., 2003)."
+    ],
+    [
+     "Ce qu’il dit",
+     [
+      "Les comportements inacceptables sont presque **deux fois plus fréquents** pendant les transitions (Nault, 1994, cité au cours).",
+      "Des délais trop longs ou des changements brusques en sont des causes."
+     ]
+    ],
+    [
+     "Le fait",
+     "Cinq minutes d’attente sans consigne, puis l’agitation monte."
+    ],
+    [
+     "Une piste",
+     "Une transition **courte**, avec un signal clair de départ et d’arrêt."
+    ]
+   ],
+   "retenir": "Une bonne transition est courte, flexible, facile à discerner, avec des signaux sans équivoque.",
+   "source": "question CL36 ; cours 03 ; feuille, séance 3",
+   "situation": "Après la récréation, les élèves de M. Blanc attendent cinq minutes sans consigne. L’agitation monte.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "t3",
+   "type": "situation",
+   "notion": "Les routines",
+   "bloc": "séance 3",
+   "question": "Quel apport mobiliser ? Que gagne-t-on à installer cela, et comment ?",
+   "situation": "Chaque semaine, Mme Oberson change la manière de distribuer le matériel. Les élèves demandent sans cesse quoi faire.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **routines** (Harper et al., 2017) : une suite de consignes établie pour effectuer une tâche."
+    ],
+    [
+     "Ce qu’on gagne",
+     [
+      "**stabilité** : chacun sait à quoi s’attendre",
+      "**cohérence** : on peut s’organiser",
+      "**autonomie** et responsabilité"
+     ]
+    ],
+    [
+     "Comment",
+     "La présenter, la modeler (la montrer), la faire exercer jusqu’à la maîtrise, puis la bonifier (l’améliorer). On peut aussi la construire avec la classe."
+    ],
+    [
+     "La limite",
+     "Il faut du temps : environ 30 jours (tes notes)."
+    ]
+   ],
+   "retenir": "Une routine sert une tâche ; un rituel porte en plus une signification.",
+   "source": "question CL37 ; cours 03, d. 24 à 28 ; feuille, ligne 3.4"
+  },
+  {
+   "id": "t4",
+   "type": "situation",
+   "notion": "Le travail de groupe (Rey)",
+   "bloc": "séance 3",
+   "question": "Analyse ce travail de groupe avec un apport, puis propose une piste.",
+   "situation": "En 5P, des groupes de six doivent recopier une poésie. Dans chacun, un élève écrit et les autres bavardent.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **modalités de travail** : collectif, individuel, groupe (Rey, 2016)."
+    ],
+    [
+     "Ce qui ne va pas",
+     "Recopier ne pose aucun **problème** à résoudre ; six, c’est trop ; personne n’a cherché seul et les élèves n’ont pas de rôle. Un seul travaille."
+    ],
+    [
+     "Les conditions du groupe",
+     [
+      "une tâche qui est un problème pour tous",
+      "une recherche individuelle avant",
+      "trois à cinq élèves",
+      "des groupes composés avec soin",
+      "un rapporteur, à tour de rôle",
+      "une pratique régulière"
+     ]
+    ],
+    [
+     "Une piste",
+     "Recopier seul, et garder le groupe pour une tâche qui fait discuter. Avantage : confronter les idées (conflit sociocognitif). Inconvénient : du désordre aux premiers essais."
+    ]
+   ],
+   "retenir": "On choisit la modalité selon le but de la tâche.",
+   "source": "question CL38 ; cours 03, d. 34 à 38 ; lecture de Rey ; feuille, ligne 3.5"
+  },
+  {
+   "id": "t5",
+   "type": "situation",
+   "notion": "Pause active et médiateur externe",
+   "bloc": "séance 3",
+   "question": "Un apport pour chaque fait : lequel, de qui, et avec quelle limite ?",
+   "situation": "a) Après 40 minutes d’exercices, les élèves de 4P décrochent. b) En 2P, l’enseignante veut que les élèves voient combien de temps il reste à l’atelier.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "a) Les élèves décrochent",
+     "La **pause active** (Dubé ; Chesnais et al. ; Ruhland et Lang) : un bref exercice physique et ludique, qui aide ensuite à être attentif. Limite : l’effet dépend de sa longueur et du contexte."
+    ],
+    [
+     "b) Voir le temps qui reste",
+     "Un **médiateur externe** (Bodrova et Leong) : sablier, minuterie, qui soutient pour un temps la mémoire et l’action. Limite : il peut lasser, et il ne dit rien de l’apprentissage."
+    ]
+   ],
+   "retenir": "Une pause relance l’attention ; un médiateur rend visible ce que l’élève ne tient pas encore seul.",
+   "source": "questions CL39 et CL41 ; cours 03 ; feuille, lignes 3.6 et 3.8"
+  },
+  {
+   "id": "a2",
+   "type": "auteur",
+   "notion": "La notion de temps chez l’enfant (Droit-Volet)",
+   "bloc": "séance 3",
+   "question": "**L’idée :** le temps vécu par l’enfant n’est pas le temps mesuré par l’horloge, qu’il acquiert peu à peu. Quel nom de la feuille va avec cette idée ? Relie ensuite l’idée à la situation.",
+   "reponse": [
+    [
+     "Le nom",
+     "**Droit-Volet** (2001), la notion de temps chez l’enfant."
+    ],
+    [
+     "Le lien avec la situation",
+     "« Un quart d’heure » est du temps **conventionnel** (mesuré, partagé). Les élèves sont encore surtout dans le temps **subjectif** (vécu)."
+    ],
+    [
+     "Une piste",
+     "Un repère concret, par exemple un sablier : c’est un médiateur externe (Bodrova et Leong)."
+    ]
+   ],
+   "retenir": "Temps subjectif : vécu. Temps conventionnel : mesuré et partagé.",
+   "source": "questions CL40 et CL41 ; cours 03 ; feuille, séance 3",
+   "situation": "En 1P, l’enseignante annonce : « On sort dans un quart d’heure. » Les élèves demandent sans cesse si c’est l’heure.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "r1",
+   "type": "paire",
+   "notion": "Fonctions de la loi, objectifs du cadre",
+   "bloc": "séance 4",
+   "question": "Les trois **fonctions de la loi** et les trois **objectifs d’un cadre** : lesquels, et de qui ?",
+   "reponse": [
+    [
+     "Les fonctions de la loi (Maheu, 2018)",
+     [
+      "**sociale** : sécurité, responsabilités, statuts",
+      "**psychologique** : se séparer de la fusion avec l’adulte",
+      "**politique** : protéger de la loi du plus fort"
+     ]
+    ],
+    [
+     "Les objectifs du cadre (Blin et Gallais, 2001)",
+     [
+      "**sécuriser** : pour pouvoir apprendre",
+      "**structurer** : maîtriser des règles",
+      "**socialiser** : les faire siennes"
+     ]
+    ]
+   ],
+   "retenir": "Maheu : à quoi sert la loi. Blin et Gallais : pourquoi poser un cadre à l’école.",
+   "source": "questions CL42 et CL43 ; cours 04, d. 9 et 10 (détail des fonctions d’après tes notes) ; feuille, lignes 4.1 et 4.2"
+  },
+  {
+   "id": "a1",
+   "type": "auteur",
+   "notion": "Le cadre stable (Robbes)",
+   "bloc": "séance 4",
+   "question": "**L’idée :** un cadre doit être à la fois ferme et souple, constant dans l’exigence, rigoureux sans être rigide. Quel nom de la feuille va avec cette idée ? Relie ensuite l’idée à la situation.",
+   "reponse": [
+    [
+     "Le nom",
+     "**Robbes** (2022), le cadre stable."
+    ],
+    [
+     "Le lien avec la situation",
+     "L’exigence change d’un jour à l’autre : le cadre n’est ni constant ni fiable. Les élèves ne savent pas à quoi s’attendre."
+    ]
+   ],
+   "retenir": "Ferme et souple : l’enseignant·e apprend à poser le cadre et à le tenir.",
+   "source": "question CL44 ; cours 04 ; feuille, séance 4",
+   "situation": "Un enseignant tolère les bavardages le lundi. Le mardi, il les punit sévèrement.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "r2",
+   "type": "situation",
+   "notion": "Les types d’actions (Moner)",
+   "bloc": "séance 4",
+   "question": "Quel apport permet de les distinguer ? Nomme chaque manière de présenter la règle, puis son effet.",
+   "situation": "a) « On ne court pas, sinon pas de récréation. » b) « On marche dans le couloir, parce qu’on peut se blesser. » c) « Que peut-il arriver si on court ici ? Quelle règle proposez-vous ? » d) Un enseignant pose des questions jusqu’à obtenir la règle qu’il avait déjà écrite.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’apport",
+     "Les **types d’actions de l’enseignant·e** (Moner, 2010)."
+    ],
+    [
+     "Les quatre",
+     [
+      "a) **imposer** : sans motif, avec une menace",
+      "b) **argumenter** : le motif est donné",
+      "c) **négocier** : les élèves trouvent la règle, on accepte leurs propositions",
+      "d) **masquer** : un simulacre de négociation, la réponse est fixée d’avance"
+     ]
+    ],
+    [
+     "Les effets",
+     "Imposer va souvent avec des résistances ou des refus ; argumenter, avec l’engagement ; les initiatives des élèves, surtout avec la négociation."
+    ]
+   ],
+   "retenir": "Donner le motif aide l’élève à faire sienne la règle.",
+   "source": "question CL46 ; lecture de Moner ; feuille, ligne 4.4"
+  },
+  {
+   "id": "a3",
+   "type": "auteur",
+   "notion": "Les repères clairs (Guérin)",
+   "bloc": "séance 4",
+   "question": "**L’idée :** la règle est un repère. Avant de sanctionner, on dit son désaccord, on vérifie que l’enfant connaît la règle et qu’il est capable de la respecter. Quel nom de la feuille va avec cette idée ? Relie ensuite l’idée à la situation.",
+   "reponse": [
+    [
+     "Le nom",
+     "**Guérin** (2023), les repères clairs."
+    ],
+    [
+     "Le lien avec la situation",
+     "L’enseignant punit tout de suite. Il n’a pas vérifié si l’élève, arrivé la veille, connaît la règle."
+    ]
+   ],
+   "retenir": "Désaccord, règle connue, élève capable, puis sanction ou conséquence.",
+   "source": "question CL47 ; lecture de Guérin ; cours 04 ; feuille, séance 4",
+   "situation": "Un élève arrivé la veille parle sans lever la main. L’enseignant le punit aussitôt.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "r3",
+   "type": "paire",
+   "notion": "Potestas, auctoritas, autorité éducative",
+   "bloc": "séance 4",
+   "question": "Nomme ces deux sources d’autorité, puis situe l’**autorité éducative**.",
+   "situation": "a) « J’obéis parce que c’est la maîtresse. » b) Les élèves l’écoutent parce que cette personne a de l’influence sur eux.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "Les deux sources",
+     [
+      "a) **potestas** : le pouvoir du statut",
+      "b) **auctoritas** : l’ascendant de la personne"
+     ]
+    ],
+    [
+     "L’autorité éducative",
+     "Entre l’**autoritarisme** et la **permissivité**. Sur le schéma du cours, elle a plus d’auctoritas que les deux."
+    ]
+   ],
+   "retenir": "Guérin : des repères clairs, portés par une autorité éducative.",
+   "source": "question CL47 ; cours 04, d. 17 ; feuille, ligne 4.5"
+  },
+  {
+   "id": "r4",
+   "type": "situation",
+   "notion": "Rédiger et enseigner une règle",
+   "bloc": "séance 4",
+   "question": "Réécris les deux règles, puis dis comment les faire apprendre. Avec quels auteurs ?",
+   "situation": "Une enseignante affiche « Il ne faut pas crier » et « Travaille proprement ». Elle lit les règles une fois, puis attend qu’elles soient respectées.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "La réécriture (une possible)",
+     [
+      "« Je parle à voix basse. »",
+      "« J’écris sur les lignes. »"
+     ]
+    ],
+    [
+     "Les critères d’écriture",
+     "Guérin et Moner : au « je », au positif, au présent, courte, sans adverbe vague, observable ; 4 à 6 règles."
+    ],
+    [
+     "Pour les faire apprendre",
+     "Gaudreau : l’enseignement explicite des comportements : **démonstration**, **pratique guidée**, **pratique autonome**."
+    ],
+    [
+     "Les établir avec la classe",
+     "Faire expérimenter et expliciter, débattre si c’est possible, hiérarchiser, afficher, faire évoluer. Les règles légales et essentielles ne se négocient pas."
+    ]
+   ],
+   "retenir": "Dire la règle ne suffit pas : on la montre et on la fait pratiquer.",
+   "source": "questions CL51, CL52 et CL55 ; cours 04, d. 24, 25 et 27 ; lecture de Gaudreau (attentes claires) ; feuille, ligne 4.6"
+  },
+  {
+   "id": "k10",
+   "type": "paire",
+   "notion": "Les quatre catégories de règles",
+   "bloc": "séance 4",
+   "question": "Range ces quatre règles dans les quatre catégories de la classe. Qu’est-ce qui distingue une règle légale d’une règle essentielle ?",
+   "retenir": "Essentielles, légales, normatives, pratiques (Guérin, 2023).",
+   "source": "questions CL50 et CL71 ; cours 04, d. 24 ; forum du 01.12.2026 ; feuille, ligne 4.6",
+   "reponse": [
+    [
+     "Les quatre catégories",
+     [
+      "a) **essentielle** : fondamentale, non négociable",
+      "b) **légale** : elle vient de la loi",
+      "c) **normative** : elle organise le vivre-ensemble",
+      "d) **pratique** : une routine de la classe"
+     ]
+    ],
+    [
+     "Légale ou essentielle",
+     "La règle **légale** change selon le lieu (pays, canton). La règle **essentielle** est presque **universelle**. Aucune des deux ne se négocie."
+    ]
+   ],
+   "situation": "a) « On ne frappe pas. » b) Les notes vont de 1 à 6 (article 109 de la LEO). c) « J’écoute quand un camarade parle. » d) « Je mets ma chaise sur ma table avant de partir. »",
+   "origine": "Exemples du forum, du bloc et construits."
+  },
+  {
+   "id": "n1",
+   "type": "notion",
+   "notion": "Les stratégies réactives (Gaudreau)",
+   "bloc": "séance 5",
+   "question": "**Les stratégies réactives (Gaudreau, 2024) :** cites-en au moins trois. Invente ensuite une situation où tu en utilises une.",
+   "reponse": [
+    [
+     "Les cinq stratégies du cours 05",
+     [
+      "une intervention non verbale",
+      "un appel direct",
+      "l’ignorance intentionnelle",
+      "le renforcement des comportements attendus",
+      "l’application de conséquences (la sanction)"
+     ]
+    ],
+    [
+     "Une situation possible (construite)",
+     "Un élève tapote son crayon pendant la leçon. L’enseignante s’approche et croise son regard : c’est une intervention non verbale."
+    ]
+   ],
+   "retenir": "On choisit la stratégie selon ce que l’élève a fait. Pour un petit écart, on commence par le plus discret.",
+   "source": "question CL64 ; cours 05, d. 6 ; feuille, séance 5"
+  },
+  {
+   "id": "s3",
+   "type": "situation",
+   "notion": "La sanction éducative (Prairat)",
+   "bloc": "séance 5",
+   "question": "À quel apport de quel auteur ou autrice peux-tu te rapporter ? Cite le fait qui le montre. La sanction est-elle éducative ?",
+   "reponse": [
+    [
+     "L’apport",
+     "La **sanction éducative** (Prairat, 2003, 2020)."
+    ],
+    [
+     "Le fait",
+     "Deux élèves ont abîmé le livre, et **toute la classe** est punie."
+    ],
+    [
+     "Le jugement",
+     [
+      "Non : une sanction éducative est **individuelle**, pas collective.",
+      "Rien n’est prévu pour **réparer** le livre."
+     ]
+    ],
+    [
+     "Une piste",
+     "Les deux élèves réparent le livre et expliquent ce qui s’est passé."
+    ]
+   ],
+   "retenir": "Elle porte sur un acte, elle est individuelle, elle prive d’un droit ou d’un usage, et elle va avec une réparation.",
+   "source": "question CL67 ; cours 05, d. 21 ; feuille, séance 5",
+   "situation": "Deux élèves ont abîmé un livre de la bibliothèque. L’enseignante prive toute la classe de récréation.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "k7",
+   "type": "notion",
+   "notion": "Les trois fins de la sanction (Prairat)",
+   "bloc": "séance 5",
+   "question": "À quoi sert une sanction éducative, et comment la donner ? Les trois fins et les trois règles de Prairat.",
+   "retenir": "La loi, la responsabilité, le lien. Avec mesure, par étapes, dans le calme.",
+   "source": "question CL66 ; cours 05, d. 19 et 20 ; feuille, ligne 5.2",
+   "reponse": [
+    [
+     "Les trois fins",
+     [
+      "**Politique** : rappeler la loi, pour garder le groupe uni.",
+      "**Éthique** : rendre l’élève responsable.",
+      "**Sociale** : refaire le lien et réparer."
+     ]
+    ],
+    [
+     "Les trois règles",
+     [
+      "**Proportionnalité** : à la mesure de la faute.",
+      "**Gradation** : par étapes.",
+      "**Sérénité** : dans le calme."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "k6",
+   "type": "situation",
+   "notion": "La gradation (Papillon ; Bissonnette et Gauthier)",
+   "bloc": "séance 5",
+   "question": "À quel niveau commencer dans chaque cas ? Justifie.",
+   "retenir": "C’est la gravité de l’écart qui décide, pas l’agacement.",
+   "source": "question CL68 ; séminaire 05",
+   "reponse": [
+    [
+     "La réponse",
+     [
+      "a) écart **mineur** : niveaux 1 ou 2",
+      "entre les deux, un écart **majeur** (il persiste ou gêne la classe) : niveaux 3 ou 4",
+      "b) geste **dangereux** : directement au niveau 5"
+     ]
+    ],
+    [
+     "Les cinq niveaux",
+     [
+      "1. ne pas intervenir (ignorer exprès)",
+      "2. intervenir sans troubler l’activité",
+      "3. intervenir devant la classe",
+      "4. intervenir après la classe",
+      "5. poser des conséquences"
+     ]
+    ]
+   ],
+   "situation": "a) Un élève parle sans y être invité. b) Un élève lance une chaise.",
+   "origine": "Cas de la question de référence CL68."
+  },
+  {
+   "id": "k8",
+   "type": "notion",
+   "notion": "Le modèle RAI",
+   "bloc": "séance 5",
+   "question": "Les trois niveaux du modèle RAI : lesquels, pour qui, et quand passe-t-on au suivant ?",
+   "retenir": "Fuchs et Fuchs ; Bissonnette. Plus l’aide est intense, moins elle concerne d’élèves. Et on ne reste pas seul·e : on demande de l’aide.",
+   "source": "question CL69 ; cours 05, d. 33 ; feuille, ligne 5.4",
+   "reponse": [
+    [
+     "1. Efficace pour tous",
+     "Pour toute la classe ; il suffit à environ **80 %** des élèves."
+    ],
+    [
+     "2. Intensive",
+     "En sous-groupe : environ **15 %**, si cela ne suffit pas."
+    ],
+    [
+     "3. Spécialisée",
+     "Individuelle : environ **5 %**, si la difficulté persiste."
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "type": "guidee",
+   "notion": "Analyser un cas en entier",
+   "bloc": "modèle d’analyse",
+   "question": "Analyse comme à l’examen : une pratique efficace et son apport, une pratique problématique et son apport, puis une piste avec un avantage et un inconvénient.",
+   "situation": "En 3P, Mme Roy a préparé pendant la récréation le matériel de trois ateliers et affiché les groupes. Au retour, les élèves se mettent vite au travail. Plus tard, Léo laisse du matériel par terre. Mme Roy crie devant tous : « Tu es vraiment désordonné ! » Puis elle supprime la récréation à toute la classe.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
+   "etapes": [
+    [
+     "Une pratique efficace",
+     "Préparer le matériel et les groupes **avant** les ateliers."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "La **transition** reste courte et claire (Gauthier et al., 2003) : peu d’attente, les élèves entrent vite dans la tâche, avec moins d’agitation."
+    ],
+    [
+     "Une pratique problématique",
+     "Juger un élève devant tous et punir toute la classe pour son geste."
+    ],
+    [
+     "Pourquoi elle est problématique",
+     "La sanction éducative est **individuelle** et porte sur un **acte** (Prairat). Ici la classe subit une injustice et Léo est visé comme personne : la relation et le bien-être en souffrent."
+    ],
+    [
+     "La piste, son avantage, son inconvénient",
+     "Lui dire en privé ce qui ne va pas et lui faire ranger le matériel : une **conséquence logique** (Gaudreau). Avantage : il répare, et la classe garde sa pause. Inconvénient : pendant qu’il range, il perd du temps d’apprentissage."
+    ]
+   ],
+   "coche": [
+    "J’ai cité le fait du texte.",
+    "J’ai nommé l’apport **et** son auteur·e.",
+    "J’ai dit l’effet sur les élèves.",
+    "Ma piste a un avantage et un inconvénient liés à elle.",
+    "J’ai jugé la pratique, pas la personne."
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "La préparation : plus de **temps d’enseignement** (Elliott et al., 1996). La punition : le besoin de **justice** (Marsollier). Ne prends pas deux fois le même auteur."
+    ]
+   ],
+   "retenir": "Le fait, l’effet sur les élèves, l’apport avec son auteur, puis la piste critiquée.",
+   "source": "question CL58 ; séminaire 06, d. 3 à 11. Les étapes viennent du séminaire ; ce n’est pas un barème."
+  }
+ ]
+}

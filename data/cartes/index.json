@@ -3,6 +3,13 @@
     { "id": "shs", "titre": "Sciences humaines et sociales", "paquets": ["shs-histoire", "shs-geographie", "shs-ecr"],
       "qcm": { "id": "shs-qcm-s1", "banque": "data/qcm-shs.json", "page": "qcm-shs.html" } },
     { "id": "dev", "titre": "Développement", "paquets": ["dev-uf2"],
-      "qcm": { "id": "dev-qcm-uf1", "banque": "data/qcm-dev.json", "page": "qcm-dev.html", "nom": "QCM de l’UF1" } }
+      "qcm": { "id": "dev-qcm-uf1", "banque": "data/qcm-dev.json", "page": "qcm-dev.html", "nom": "QCM de l’UF1" } },
+    { "id": "cla", "titre": "Organisation de la classe", "paquets": ["cla"],
+      "qcm": { "id": "cla-qcm-s1", "banque": "data/qcm-cla.json", "page": "qcm-cla.html" } },
+    { "id": "fra-oral", "titre": "Français · Oral", "paquets": ["fra-oral"],
+      "qcm": { "id": "fra-qcm-oral", "banque": "data/qcm-oral.json", "page": "qcm-oral.html" } },
+    { "id": "fra-lecture", "titre": "Français · Lecture", "paquets": ["fra-lecture"],
+      "qcm": { "id": "fra-lecture-pilote", "banque": "data/qcm-lecture.json", "page": "qcm-lecture.html" } },
+    { "id": "fra-ecriture", "titre": "Français · Écriture", "paquets": ["fra-ecriture"] }
   ]
 }
