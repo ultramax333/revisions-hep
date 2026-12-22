@@ -851,3 +851,15 @@ body:has(.qcm-oral-home, .qcm-focus) .app-version-bar { max-width: 800px; }
 .retain-kicker:first-child { margin-top: 0 !important; }
 .retain-label { margin-top: 2px !important; font-size: 1rem; font-weight: 800; }
 .retain-text { margin-top: 2px !important; font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+
+/* ---------- v2 (proposition du 22.12.2026) ---------- */
+.resume-link { margin-top: 14px; }
+.exam-line { margin: 0; color: var(--tint-text); font-weight: 750; }
+/* Sans les choix : après « Voir la réponse », l'autoévaluation reste sous le pouce ; « Question suivante » encore
+   désactivé ne masque plus la réponse. Une fois le choix fait, la barre redevient celle de « suivante ». */
+.sc-step:has(.sc-expected):not(:has(.self-eval[aria-pressed="true"])) .sc-self-evaluation {
+  position: sticky; bottom: 0; z-index: 11; margin-inline: -16px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg); border-top: 1px solid var(--border);
+}
+.question-card:has(.sc-expected):not(:has(.self-eval[aria-pressed="true"])) > .question-navigation { position: static; border-top: 0; }
+.qcm-oral-home .cartes-link { display: flex; margin-top: 4px; }

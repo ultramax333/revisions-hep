@@ -1,0 +1,89 @@
+/* Cartes à réponse cachée : complète style.css (mêmes couleurs, même thème sombre). */
+.cartes-page { max-width: 760px; margin: 0 auto; }
+.cartes-top { padding-bottom: 4px; }
+.cartes-page > .hero-title { margin: 4px 0 4px; }
+.cartes-page > .exercise-grid { margin-top: 14px; }
+.resume { margin-top: 14px; }
+.exam-line { margin: 0; font-weight: 750; color: var(--tint-text); }
+.carte-matiere { gap: 8px; scroll-margin-top: 12px; }
+.carte-matiere .help-text { margin: 0; }
+.carte-matiere .course-progress > span { display: block; height: 100%; border-radius: inherit; background: var(--selected); }
+.carte-chips .chip { min-height: 46px; border: 1px solid var(--border-strong); }
+.carte-chips .chip:disabled { opacity: 0.45; cursor: default; }
+.carte-reglages { margin-top: 16px; }
+.carte-reglages .switch-row:first-child { border-top: 0; padding-top: 0; }
+.carte-consignes { margin-top: 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); }
+.carte-consignes > :not(summary) { margin: 0; padding: 0 16px 10px; }
+.carte-consignes h3 { padding-top: 8px; font-size: 1rem; }
+
+.cartes-page .carte { flex: 1 0 auto; padding-bottom: 12px; }
+.carte-type { margin: 0 0 10px; color: var(--tint-text); font-size: 0.875rem; font-weight: 750; line-height: 1.35; }
+.carte-situation { margin-bottom: 6px; }
+.carte-origine { margin: 0 0 8px; font-size: 0.8125rem; }
+.carte-copie { margin: 4px 0 8px; padding: 12px 14px; border-left: 5px solid var(--bad-line); border-radius: 0 12px 12px 0; background: var(--bg-card); font-size: 1.0625rem; }
+.coche label { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; padding: 8px 0; }
+.coche input { width: 24px; height: 24px; flex: none; margin: 0; }
+.carte-question { margin: 10px 0 14px; font-size: 1.1875rem; line-height: 1.4; }
+.carte-question.de-schema { font-size: 1.0625rem; margin-bottom: 8px; }
+.carte-reponse { margin-top: 14px; padding-top: 4px; border-top: 3px solid var(--good-line); scroll-margin-top: 90px; }
+.carte-reponse:focus, .guide-step:focus { outline: none; }
+.carte-reponse h3 { margin: 14px 0 4px; font-size: 0.9375rem; color: var(--good); text-transform: uppercase; letter-spacing: 0.03em; }
+.carte-reponse p, .carte-reponse li { font-size: 1.0625rem; line-height: 1.5; }
+.carte-reponse ul, .carte-reponse ol { margin: 4px 0; padding-left: 1.25em; }
+.carte-source { font-size: 0.8125rem; }
+.carte-lien { margin-top: 12px; font-size: 0.9375rem; }
+.carte-lien a { display: inline-block; padding: 10px 0; }
+
+/* Barre d'action sous le pouce, toujours visible. */
+.carte-bar {
+  position: sticky; bottom: 0; z-index: 11; display: flex; gap: 10px;
+  margin: 0 -16px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg); border-top: 1px solid var(--border);
+}
+.carte-bar .btn { flex: 1 1 0; min-height: 56px; font-size: 1.0625rem; }
+.btn.non { background: var(--bg-bad); color: var(--bad); border: 2px solid var(--bad-line); }
+.btn.oui { background: var(--bg-good); color: var(--good); border: 2px solid var(--good-line); }
+.btn.suggere { box-shadow: 0 0 0 3px var(--focus); }
+
+.guide-step { margin-top: 12px; scroll-margin-top: 90px; }
+.guide-count { margin: 0 0 4px; color: var(--text-dim); font-size: 0.875rem; font-weight: 700; }
+.guide-prompt { display: block; margin-bottom: 8px; font-size: 1.125rem; font-weight: 800; }
+.guide-step textarea.feedback-textarea { min-height: 72px; }
+.mark { font-size: 0.8125rem; text-transform: none; letter-spacing: 0; margin-left: 6px; }
+.mark.ko { color: var(--bad); }
+.cartes-page textarea.feedback-textarea { min-height: 90px; margin-top: 8px; }
+
+/* Schémas : pleine largeur, fond blanc dans les deux thèmes, agrandissable. */
+.schema-modes { margin: 10px 0 6px; }
+.schema-status { margin: 6px 0; font-size: 0.9375rem; font-weight: 700; }
+.schema-paper { margin: 0 -16px; padding: 6px 0; background: #fff; border-block: 1px solid var(--border); overflow: auto; -webkit-overflow-scrolling: touch; }
+.schema-paper svg { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; touch-action: manipulation; }
+.schema-paper text { fill: #1c2430; }
+.schema-paper.zoom { max-height: 70vh; }
+.schema-paper.zoom svg { width: 190%; max-width: none; margin: 0; }
+.schema-paper .boite { cursor: pointer; scroll-margin: 90px 8px 100px; }
+.schema-paper .boite.fixe { cursor: default; }
+.schema-paper .boite:focus { outline: none; }
+.schema-paper .boite:focus-visible rect { stroke: #e0a100; stroke-width: 4; }
+.schema-tools { display: flex; gap: 10px; margin-top: 10px; }
+.schema-tools .btn { flex: 1 1 0; min-height: 44px; }
+.schema-texte { margin-top: 12px; border: 1px solid var(--border); border-radius: 12px; }
+.schema-texte ol { padding: 0 16px 10px 36px; }
+.mots-banque {
+  position: sticky; bottom: calc(81px + env(safe-area-inset-bottom, 0px)); z-index: 10;
+  display: flex; flex-wrap: wrap; gap: 6px; margin: 0 -16px; padding: 6px 12px;
+  background: var(--bg); border-top: 1px solid var(--border);
+}
+.mots-banque .btn { flex: 0 1 auto; min-height: 40px; width: auto; padding: 4px 10px; font-size: 0.875rem; line-height: 1.25; touch-action: none; user-select: none; -webkit-user-select: none; }
+.mots-banque .btn[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--focus); }
+.mot-glisse {
+  position: fixed; z-index: 20; pointer-events: none; transform: translate(-50%, -130%);
+  padding: 8px 14px; border-radius: 10px; background: #22375a; color: #fff; box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+}
+
+.carte-fin { margin-top: 18px; }
+.cartes-page .review-summary { margin: 8px auto; padding: 18px; }
+
+@media (min-width: 620px) {
+  .carte-bar, .schema-paper { margin-left: 0; margin-right: 0; }
+}

@@ -7,6 +7,7 @@ window.QCM_COLLECTION = {
   "subject": "Développement",
   "block": "UF1",
   "subtitle": "Développement · UF1",
+  "cards": "cartes.html#dev",
   "hasWriting": false,
   "exportPrefix": "DEV-QCM",
   "searchPlaceholder": "Cours ou notion…"

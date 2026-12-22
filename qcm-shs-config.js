@@ -7,6 +7,8 @@ window.QCM_COLLECTION = {
   "subject": "Sciences humaines et sociales",
   "block": "Semestre 1",
   "subtitle": "Sciences humaines et sociales · Cours",
+  "cards": "cartes.html#shs",
+  "allTiered": true,
   "hasWriting": false,
   "exportPrefix": "SHS-QCM",
   "searchPlaceholder": "Discipline, cours ou notion…"

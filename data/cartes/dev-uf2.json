@@ -1,0 +1,2094 @@
+{
+ "format": "hep-cartes/1",
+ "id": "dev-uf2-v2",
+ "titre": "DEV UF2 : enseignement et apprentissage",
+ "intro": [
+  "Tu réponds d’abord avec tes mots. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen : trois questions à réponse ouverte, dont une sur une situation d’analyse, sans document. Il faut **mobiliser des concepts** et **justifier**, parfois aussi les **définir brièvement** et **donner des exemples**. Il n’est pas nécessaire de retenir tous les noms d’auteurs."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation : retrouve la notion",
+   "menu": "Retrouver la notion"
+  },
+  "notion": {
+   "nom": "Une notion : explique-la",
+   "menu": "Expliquer une notion"
+  },
+  "paire": {
+   "nom": "Deux notions voisines",
+   "menu": "Départager deux notions"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Reconstruire un schéma"
+  },
+  "guidee": {
+   "nom": "Une réponse complète, étape par étape",
+   "menu": "Construire une réponse complète"
+  },
+  "copie": {
+   "nom": "Une copie à corriger",
+   "menu": "Corriger une copie"
+  }
+ },
+ "pied": [
+  "Les réponses viennent de ton bloc et de sa liste de questions. L’équipe enseignante n’a donné que deux modèles, Lina et les pictogrammes, comme propositions ; les autres réponses sont construites."
+ ],
+ "cartes": [
+  {
+   "id": "s1",
+   "type": "situation",
+   "notion": "ZPD",
+   "bloc": "rubrique 7",
+   "situation": "En 4P, Sami lit seul des mots simples. Quand l’enseignante lit avec lui et lui montre comment découper les mots longs, il lit une courte phrase.",
+   "question": "Quelle notion du cours explique cette situation ? Définis-la en une phrase, puis cite le fait qui la montre.",
+   "reponse": [
+    [
+     "La notion",
+     "La **ZPD** (zone de potentiel développement)."
+    ],
+    [
+     "La définition",
+     "C’est la différence entre ce que l’élève résout **seul** (niveau actuel) et ce qu’il résout **guidé** par un adulte ou avec des pairs plus experts (niveau potentiel)."
+    ],
+    [
+     "Le fait qui le montre",
+     "Seul, il lit des mots simples. Avec l’enseignante, il lit une phrase."
+    ],
+    [
+     "Se défend aussi",
+     "La **médiation** ou l’**étayage**, si tu pars de ce que fait l’enseignante. Pour Lina, l’équipe enseignante admet deux réponses : la médiation et la ZPD."
+    ]
+   ],
+   "retenir": "On ne simplifie pas la tâche : on adapte l’aide, puis on la diminue.",
+   "source": "question EN21 ; cours UF2 04, p. 5-6 ; séminaire 05 (Lina)",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "p1",
+   "type": "paire",
+   "notion": "ZPD inter-psychique et intra-psychique",
+   "bloc": "rubrique 7.2",
+   "question": "ZPD inter-psychique ou ZPD intra-psychique : qu’est-ce qui les distingue, en une phrase ?",
+   "retenir": "Avec quelqu’un, puis avec l’outil.",
+   "source": "question EN22 ; cours UF2 04, p. 5 et 7",
+   "reponse": [
+    [
+     "La phrase",
+     "Dans la première, l’enfant fait **avec** une personne ; la seconde commence quand il fait **seul** et dure jusqu’à ce qu’il ait résolu les **tensions** entre les nouveaux outils et ceux qu’il avait déjà."
+    ],
+    [
+     "Un exemple",
+     [
+      "Inter : Sami découpe les mots longs avec l’enseignante.",
+      "Intra : il les découpe seul, mais il hésite encore à deviner, comme avant."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "copie",
+   "notion": "ZPD",
+   "bloc": "rubrique 7",
+   "question": "Qu’est-ce qui est faux dans cette copie ? Récris la phrase fausse.",
+   "retenir": "La ZPD est un écart. L’aide, elle, s’appelle médiation ou étayage.",
+   "source": "définition de la ZPD : question EN21 ; cours UF2 04, p. 5",
+   "situation": "En 2P, Inès compte seule jusqu’à 12. Avec un camarade plus expert, elle compte jusqu’à 20.",
+   "origine": "Situation construite pour l’entraînement : elle n’est ni dans ton bloc ni dans sa liste de questions.",
+   "copie": "Cette situation montre la ZPD. La ZPD est l’aide que le camarade donne à Inès. Grâce à lui, elle compte jusqu’à 20.",
+   "reponse": [
+    [
+     "L’erreur",
+     "La copie prend la ZPD pour l’**aide**."
+    ],
+    [
+     "La phrase juste",
+     "La ZPD est la **différence** entre ce qu’Inès réussit seule (compter jusqu’à 12) et ce qu’elle réussit guidée (compter jusqu’à 20)."
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "type": "schema",
+   "notion": "ZPD",
+   "bloc": "rubrique 7.1",
+   "question": "Entre ce que l’élève fait seul et ce qu’il fait avec de l’aide : que met-on dans les quatre cases ? Commence en haut.",
+   "schema": {
+    "nom": "Schéma de la ZPD",
+    "h": 372,
+    "mots": [
+     "ZPD",
+     "niveau actuel",
+     "médiation",
+     "niveau potentiel"
+    ],
+    "boites": [
+     {
+      "x": 10,
+      "y": 10,
+      "w": 200,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Niveau actuel",
+       "ce que l’élève",
+       "résout seul"
+      ]
+     },
+     {
+      "x": 10,
+      "y": 140,
+      "w": 200,
+      "h": 88,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "la différence entre",
+       "les deux niveaux ;",
+       "l’enseignement la génère"
+      ]
+     },
+     {
+      "x": 10,
+      "y": 292,
+      "w": 200,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Niveau potentiel",
+       "ce que l’élève résout",
+       "guidé par un expert"
+      ]
+     },
+     {
+      "x": 262,
+      "y": 140,
+      "w": 94,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Médiation",
+       "par autrui,",
+       "étayage :",
+       "faire avec"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M110 76 V137"
+     },
+     {
+      "d": "M110 228 V289"
+     },
+     {
+      "d": "M262 184 H213"
+     }
+    ],
+    "textes": [
+     {
+      "x": 218,
+      "y": 48,
+      "t": "sans aide",
+      "a": "start",
+      "s": 13
+     },
+     {
+      "x": 218,
+      "y": 330,
+      "t": "avec de l’aide",
+      "a": "start",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "« Ce que l’enfant peut faire aujourd’hui avec l’assistance d’adultes, il pourra l’accomplir seul demain » (Vygotski). C’est le développement qui est potentiel, pas la zone.",
+   "source": "cours UF2 03, p. 11 ; cours UF2 04, p. 5. Dessin fait à partir de la définition : ce n’est pas un schéma du cours."
+  },
+  {
+   "id": "n1",
+   "type": "notion",
+   "notion": "Étayage",
+   "bloc": "rubrique 8.3",
+   "question": "Qu’est-ce que l’étayage ? Donne ensuite un geste d’enseignante qui en est un, et dis ce qui vient après.",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "L’expert **prend en charge ce qui dépasse encore** l’élève. L’élève peut ainsi se concentrer sur ce qui est à sa portée, et le mener à terme."
+    ],
+    [
+     "Un geste (exemple du cours, test de maths en 4P)",
+     "L’enseignante affiche **un exercice à la fois** et lit la consigne : elle réduit les degrés de liberté."
+    ],
+    [
+     "Les six fonctions",
+     [
+      "l’enrôlement",
+      "la réduction des degrés de liberté",
+      "le maintien de l’orientation",
+      "la signalisation des caractéristiques déterminantes",
+      "le contrôle de la frustration",
+      "la démonstration"
+     ]
+    ],
+    [
+     "Ce qui vient après",
+     "Le **désétayage** : on retire l’aide peu à peu, pour que l’élève fasse seul."
+    ]
+   ],
+   "retenir": "Étayer, puis désétayer : l’aide est faite pour disparaître.",
+   "source": "cours UF2 05, p. 28-31 (test de mathématiques en 4P) ; bloc, rubrique 8.3"
+  },
+  {
+   "id": "s2",
+   "type": "situation",
+   "notion": "Fonctions psychiques élémentaires et supérieures",
+   "bloc": "rubrique 2.1",
+   "situation": "Pendant une dictée en 4P, une moto passe bruyamment. Plusieurs élèves tournent la tête. D’autres continuent d’écrire sans lever les yeux.",
+   "question": "Quelles notions du cours expliquent cette différence ? Définis-les, puis relie chacune à un groupe d’élèves.",
+   "reponse": [
+    [
+     "Les notions",
+     "Les **fonctions psychiques élémentaires** et les **fonctions psychiques supérieures**."
+    ],
+    [
+     "Les définitions",
+     [
+      "Élémentaires : **innées**, elles mûrissent d’elles-mêmes.",
+      "Supérieures : **conscientes et volontaires**, médiatisées (elles passent par des outils) et intériorisées."
+     ]
+    ],
+    [
+     "Les faits qui le montrent",
+     [
+      "Tourner la tête : **attention réactive**, élémentaire.",
+      "Continuer d’écrire : **attention sélective**, supérieure."
+     ]
+    ],
+    [
+     "Le lien avec l’école",
+     "Les fonctions élémentaires se transforment en supérieures grâce aux apprentissages et aux outils."
+    ]
+   ],
+   "retenir": "L’attention réactive subit ce qui arrive ; l’attention sélective choisit ce qui sert à la tâche.",
+   "source": "question EN05 ; cours UF2 04, p. 8",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "n2",
+   "type": "paire",
+   "notion": "Outil matériel et outil sémiotique",
+   "bloc": "rubrique 5.1",
+   "question": "Qu’est-ce qui distingue un outil matériel d’un outil sémiotique ? Donne un exemple de chacun, en classe.",
+   "reponse": [
+    [
+     "La différence",
+     "C’est **l’orientation**, pas le support."
+    ],
+    [
+     "Les deux outils",
+     [
+      "Outil **matériel** : il agit sur le monde physique.",
+      "Outil **sémiotique** : il agit sur soi (se souvenir, anticiper) ou sur les autres (communiquer)."
+     ]
+    ],
+    [
+     "Des exemples",
+     [
+      "Matériel : des ciseaux.",
+      "Sémiotique : une règle graduée, une carte, une liste d’étapes."
+     ]
+    ],
+    [
+     "Le piège",
+     "Une carte est en papier, mais elle ne change rien au monde physique : elle change notre façon de le penser."
+    ]
+   ],
+   "retenir": "On se demande sur quoi l’outil agit, pas en quoi il est fait.",
+   "source": "question EN12 ; cours UF2 03, p. 9-10 ; forum du 30.11.2026"
+  },
+  {
+   "id": "s3",
+   "type": "situation",
+   "notion": "Outil de la pensée et intériorisation",
+   "bloc": "rubriques 5.2 et 5.3",
+   "situation": "En 3P, l’enseignante affiche un tableau des sons. Au début, elle le regarde avec les élèves. Plus tard, ils le consultent seuls. En fin d’année, la plupart n’en ont plus besoin.",
+   "question": "Quelle notion du cours explique cette situation ? Définis-la en une phrase, puis cite le fait qui la montre.",
+   "reponse": [
+    [
+     "La notion",
+     "L’**outil de la pensée**, qui passe par les **quatre phases d’intériorisation**."
+    ],
+    [
+     "La définition",
+     "C’est un outil sémiotique vu comme un **intermédiaire entre l’homme et sa pensée** : il augmente ses capacités de pensée."
+    ],
+    [
+     "Les faits, phase par phase",
+     [
+      "1. Présenté, il ne fait pas encore sens : la situation ne le raconte pas.",
+      "2. Utilisé **avec l’aide** de l’adulte : elle le regarde avec eux.",
+      "3. Employé **seul** : ils le consultent seuls.",
+      "4. **Plus nécessaire** : en fin d’année, la plupart n’en ont plus besoin."
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "L’**intériorisation**, ou le **désétayage** si tu pars de l’aide qui diminue."
+    ],
+    [
+     "Les liens à faire",
+     "De l’inter-psychique à l’intra-psychique ; à long terme, les fonctions psychiques supérieures."
+    ]
+   ],
+   "retenir": "Un outil sémiotique devient un outil de la pensée quand l’élève l’a intériorisé.",
+   "source": "question EN13 ; séminaire 04, p. 4-5 ; cours UF2 05, p. 15",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc), complétée pour l’entraînement."
+  },
+  {
+   "id": "d2",
+   "type": "schema",
+   "notion": "Étapes du processus d’apprentissage",
+   "bloc": "rubrique 4.2",
+   "question": "Retrouve les cinq étapes de l’apprentissage, de haut en bas. Les mots de droite, qui viennent des sciences cognitives, t’aident.",
+   "schema": {
+    "nom": "Schéma des étapes du processus d’apprentissage",
+    "h": 482,
+    "mots": [
+     "faire seul",
+     "faire sien",
+     "imitation intellectuelle",
+     "faire avec",
+     "se défaire de l’aide"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 44,
+      "w": 196,
+      "h": 66,
+      "c": "#eeeeee",
+      "l": [
+       "#Imitation intellectuelle",
+       "interaction avec",
+       "la forme finale"
+      ],
+      "r": 9
+     },
+     {
+      "x": 8,
+      "y": 132,
+      "w": 196,
+      "h": 60,
+      "c": "#d3e4e6",
+      "l": [
+       "#Faire avec",
+       "inter-psychique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 8,
+      "y": 214,
+      "w": 196,
+      "h": 82,
+      "c": "#eef5ff",
+      "l": [
+       "#Se défaire de l’aide",
+       "peu à peu, s’exercer à",
+       "faire seul (appropriation)"
+      ],
+      "r": 9
+     },
+     {
+      "x": 8,
+      "y": 318,
+      "w": 196,
+      "h": 60,
+      "c": "#b0cdd1",
+      "l": [
+       "#Faire seul",
+       "intra-psychique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 8,
+      "y": 400,
+      "w": 196,
+      "h": 60,
+      "c": "#93bcc4",
+      "l": [
+       "#Faire sien",
+       "subjectivation"
+      ],
+      "r": 9
+     },
+     {
+      "x": 230,
+      "y": 132,
+      "w": 126,
+      "h": 60,
+      "c": "#c4e8b2",
+      "l": [
+       "Hétéro-régulation,",
+       "étayage"
+      ],
+      "r": 28,
+      "donne": 1
+     },
+     {
+      "x": 230,
+      "y": 222,
+      "w": 126,
+      "h": 66,
+      "c": "#c4e8b2",
+      "l": [
+       "Autorégulation",
+       "en devenir,",
+       "désétayage"
+      ],
+      "r": 30,
+      "donne": 1
+     },
+     {
+      "x": 230,
+      "y": 318,
+      "w": 126,
+      "h": 60,
+      "c": "#c4e8b2",
+      "l": [
+       "Autorégulation"
+      ],
+      "r": 28,
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M106 110 V129"
+     },
+     {
+      "d": "M106 192 V211"
+     },
+     {
+      "d": "M106 296 V315"
+     },
+     {
+      "d": "M106 378 V397"
+     },
+     {
+      "d": "M207 162 H227",
+      "sans": 1
+     },
+     {
+      "d": "M207 255 H227",
+      "sans": 1
+     },
+     {
+      "d": "M207 348 H227",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 106,
+      "y": 16,
+      "t": "Approche",
+      "b": 1
+     },
+     {
+      "x": 106,
+      "y": 32,
+      "t": "historico-culturelle",
+      "b": 1
+     },
+     {
+      "x": 293,
+      "y": 16,
+      "t": "Sciences",
+      "b": 1
+     },
+     {
+      "x": 293,
+      "y": 32,
+      "t": "cognitives",
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "L’aide est forte au début, puis elle diminue. « Faire sien » vient après « faire seul ». Les mots des deux colonnes se rapprochent, sans être identiques.",
+   "source": "cours UF2 04, p. 13 ; cours UF2 05, p. 14 (schéma du cours, remis en colonne pour le téléphone)"
+  },
+  {
+   "id": "n3",
+   "type": "notion",
+   "notion": "Hétéro-régulation et autorégulation",
+   "bloc": "rubriques 8.1 et 8.2",
+   "question": "Explique la différence entre hétéro-régulation et autorégulation, puis comment on passe de l’une à l’autre. Prends un exemple inventé : un exposé à préparer.",
+   "reponse": [
+    [
+     "Ce qui est pareil",
+     "Les mêmes actions : garder l’objectif, planifier, contrôler, évaluer, ajuster."
+    ],
+    [
+     "Ce qui change",
+     [
+      "Hétéro-régulation : **autrui** les prend en charge.",
+      "Autorégulation : **l’élève** les prend en charge lui-même."
+     ]
+    ],
+    [
+     "Dans l’exemple",
+     "D’abord, l’enseignante planifie l’exposé avec les élèves et surveille l’avancée. Plus tard, l’élève se fixe un but, planifie, vérifie et corrige seul."
+    ],
+    [
+     "Le passage",
+     "L’élève **intériorise** les médiations et les hétéro-régulations ; l’enseignant étaye, puis désétaye."
+    ]
+   ],
+   "retenir": "« L’autorégulation est toujours la conséquence d’une hétéro-régulation. »",
+   "source": "question EN24 ; cours UF2 05, p. 10-17"
+  },
+  {
+   "id": "s4",
+   "type": "situation",
+   "notion": "Double formation",
+   "bloc": "rubrique 2.2",
+   "situation": "En début de 3P, la classe planifie ensemble, à voix haute, les étapes d’un bricolage. En fin d’année, un élève se dit à lui-même ce qu’il va faire d’abord, puis ensuite.",
+   "question": "Quelle notion du cours explique cette situation ? Définis-la en une phrase, puis cite le fait qui la montre.",
+   "reponse": [
+    [
+     "La notion",
+     "La **double formation** (de l’inter-psychique à l’intra-psychique)."
+    ],
+    [
+     "La définition",
+     "Chaque fonction psychique supérieure apparaît **deux fois** : d’abord entre les personnes, puis dans la pensée de l’enfant."
+    ],
+    [
+     "Les faits qui le montrent",
+     [
+      "Entre les personnes (**inter-psychique**) : la classe planifie ensemble.",
+      "Dans sa pensée (**intra-psychique**) : l’élève se le dit à lui-même."
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "L’**intériorisation**, ou le passage de l’hétéro-régulation à l’autorégulation. Ces deux derniers mots viennent des sciences cognitives, pas de l’approche historico-culturelle."
+    ]
+   ],
+   "retenir": "D’abord avec les autres, ensuite en soi.",
+   "source": "question EN06 ; cours UF2 04, p. 11 ; cours UF2 05, p. 14",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "g1",
+   "type": "guidee",
+   "notion": "Médiation",
+   "bloc": "rubrique 6",
+   "question": "« Quel concept de la théorie de Vygotski permet d’expliquer le mieux cette situation ? Définissez le concept et justifiez votre réponse en regard de cette situation. »",
+   "retenir": "L’équipe propose deux réponses possibles. Dans les deux, on nomme le concept, on le définit et on justifie avec la situation.",
+   "source": "séminaire 05, d. 4-8 (question EN37) ; réponses de l’équipe enseignante, résumées",
+   "situation": "« Lina, 5 ans, ne parvient pas à découper seule une forme complexe. Son enseignante lui montre comment tourner la feuille tout en suivant le contour. Lina réussit ensuite à découper la forme. »",
+   "origine": "Exemple donné par l’équipe enseignante, avec ses deux réponses possibles.",
+   "etapes": [
+    [
+     "Choisis un concept.",
+     "La **médiation**. La **ZPD** est l’autre réponse possible donnée par l’équipe."
+    ],
+    [
+     "Définis-le brièvement.",
+     "La médiation : pour les élèves, **nous sommes les modèles**. Nous donnons accès à l’outil par nos **gestes et notre parole**, et à son sens en **dépliant notre pensée**."
+    ],
+    [
+     "Pour t’entraîner (la question de Lina ne le demande pas) : donne un autre exemple de ce concept.",
+     "Une enseignante lit un mot long et dit à voix haute comment elle le découpe. (Exemple proposé.)"
+    ],
+    [
+     "Justifie avec la situation.",
+     "Lina n’y arrive pas seule. L’enseignante lui **montre** comment tourner la feuille en suivant le contour. Lina l’imite, puis réussit."
+    ]
+   ],
+   "reponse": [
+    [
+     "Si tu as choisi la ZPD",
+     "C’est l’écart entre ce que l’enfant réussit **seul** et ce qu’il réussit **avec l’aide** d’une personne plus experte. Seule, Lina ne découpe pas la forme ; avec les indications, elle y arrive."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** le concept.",
+    "Je l’ai **défini** en une phrase.",
+    "J’ai donné un **exemple**, si on le demande.",
+    "J’ai cité un **fait de la situation**."
+   ]
+  },
+  {
+   "id": "d3",
+   "type": "schema",
+   "notion": "Comment l’élève apprend",
+   "bloc": "rubrique 0.4",
+   "question": "Quelles notions vont dans les cinq cases ? Les verbes sur les flèches t’aident. Commence en haut.",
+   "schema": {
+    "nom": "Comment l’élève apprend",
+    "h": 494,
+    "mots": [
+     "apprentissage",
+     "ZPD",
+     "outils sémiotiques",
+     "expert",
+     "médiation"
+    ],
+    "boites": [
+     {
+      "x": 75,
+      "y": 8,
+      "w": 210,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "parent, enseignant,",
+       "pair plus expert"
+      ]
+     },
+     {
+      "x": 75,
+      "y": 112,
+      "w": 210,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par les gestes",
+       "et la parole"
+      ]
+     },
+     {
+      "x": 75,
+      "y": 216,
+      "w": 210,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils sémiotiques",
+       "langage, liste…"
+      ]
+     },
+     {
+      "x": 75,
+      "y": 320,
+      "w": 210,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "entre faire seul",
+       "et faire guidé"
+      ]
+     },
+     {
+      "x": 75,
+      "y": 424,
+      "w": 210,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "faire siens les outils",
+       "de la culture"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 70 V109",
+      "t": [
+       "assure"
+      ],
+      "x": 188,
+      "y": 94,
+      "a": "start"
+     },
+     {
+      "d": "M180 174 V213",
+      "t": [
+       "donne accès aux"
+      ],
+      "x": 188,
+      "y": 198,
+      "a": "start"
+     },
+     {
+      "d": "M180 278 V317",
+      "t": [
+       "étayent"
+      ],
+      "x": 188,
+      "y": 302,
+      "a": "start"
+     },
+     {
+      "d": "M180 382 V421",
+      "t": [
+       "rend possible"
+      ],
+      "x": 188,
+      "y": 406,
+      "a": "start"
+     },
+     {
+      "d": "M75 39 H62 V351 H72",
+      "t": [
+       "provoque",
+       "et étaye"
+      ],
+      "x": 56,
+      "y": 188,
+      "a": "end"
+     },
+     {
+      "d": "M285 455 H298 V365 H288",
+      "t": [
+       "engendre"
+      ],
+      "x": 304,
+      "y": 414,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "L’expert assure la médiation, qui donne accès aux outils. Dans la ZPD, avec cette aide, l’apprentissage devient possible. Redis ensuite chaque flèche en une phrase.",
+   "source": "schéma de synthèse du bloc (rubrique 0.4), première moitié, simplifiée"
+  },
+  {
+   "id": "d5",
+   "type": "schema",
+   "notion": "De l’apprentissage au développement",
+   "bloc": "rubrique 0.4",
+   "question": "Seconde partie du schéma des liens (rubrique 0.4) : quelles notions vont dans les quatre cases ? Commence en haut.",
+   "schema": {
+    "nom": "De l’apprentissage au développement",
+    "h": 366,
+    "mots": [
+     "fonctions psychiques supérieures",
+     "apprentissage",
+     "fonctions psychiques élémentaires",
+     "développement"
+    ],
+    "boites": [
+     {
+      "x": 95,
+      "y": 8,
+      "w": 170,
+      "h": 78,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "faire siens les outils",
+       "de la culture"
+      ]
+     },
+     {
+      "x": 95,
+      "y": 132,
+      "w": 170,
+      "h": 78,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "nouvelles fonctions",
+       "psychiques"
+      ]
+     },
+     {
+      "x": 2,
+      "y": 262,
+      "w": 132,
+      "h": 96,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#élémentaires",
+       "innées"
+      ]
+     },
+     {
+      "x": 226,
+      "y": 262,
+      "w": 132,
+      "h": 96,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "volontaires"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 86 V129",
+      "t": [
+       "précède et provoque"
+      ],
+      "x": 188,
+      "y": 112,
+      "a": "start"
+     },
+     {
+      "d": "M250 210 V259",
+      "t": [
+       "engendre"
+      ],
+      "x": 258,
+      "y": 240,
+      "a": "start"
+     },
+     {
+      "d": "M134 320 H223",
+      "t": [
+       "se transforment",
+       "en"
+      ],
+      "x": 180,
+      "y": 296
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "L’apprentissage précède et provoque le développement. Les fonctions élémentaires se transforment en fonctions supérieures.",
+   "source": "schéma de synthèse du bloc (rubrique 0.4), seconde moitié, simplifiée"
+  },
+  {
+   "id": "n4",
+   "type": "notion",
+   "notion": "Métacognition",
+   "bloc": "rubrique 9",
+   "question": "Qu’est-ce que la métacognition ? Pour une recherche dans le dictionnaire, donne une question métacognitive au début, une pendant et une à la fin.",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Le **regard qu’une personne porte sur sa démarche mentale**, pour planifier, évaluer, ajuster et vérifier son apprentissage."
+    ],
+    [
+     "Des questions possibles",
+     [
+      "Début (planifier) : « Comment vas-tu t’y prendre ? »",
+      "Pendant (contrôler) : « Quelle stratégie utilises-tu ? Est-ce la bonne ? »",
+      "Fin (réguler) : « Comment as-tu fait pour trouver ? »"
+     ]
+    ],
+    [
+     "Le piège",
+     "« À quoi sert un dictionnaire ? » n’est pas métacognitive : elle porte sur le contenu, pas sur la démarche."
+    ]
+   ],
+   "retenir": "Cognition : penser à la tâche. Métacognition : penser à sa façon de faire la tâche.",
+   "source": "questions EN29 et EN31 ; cours UF2 06, p. 10 et 17-22"
+  },
+  {
+   "id": "p2",
+   "type": "paire",
+   "notion": "Connaissances et habiletés métacognitives",
+   "bloc": "rubrique 9",
+   "question": "Connaissance métacognitive ou habileté métacognitive : qu’est-ce qui les distingue, en une phrase ?",
+   "retenir": "Savoir comment je pense ; m’en servir pour agir.",
+   "source": "question EN30 ; cours UF2 06, p. 12-13",
+   "reponse": [
+    [
+     "La phrase",
+     "La connaissance est ce que je **sais** de la manière de penser et d’apprendre ; l’habileté est ce que je **fais** pour piloter ma tâche."
+    ],
+    [
+     "Un exemple",
+     [
+      "Connaissance : « Je me trompe souvent quand l’énoncé est long. »",
+      "Habileté : je souligne les données, puis je vérifie mon résultat."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "type": "schema",
+   "notion": "Cycle de l’activité métacognitive",
+   "bloc": "rubrique 9",
+   "question": "Reconstruis le cycle : que met-on dans les trois cases ? Où ramène la flèche de droite ?",
+   "schema": {
+    "nom": "Cycle de l’activité métacognitive",
+    "h": 316,
+    "mots": [
+     "prise de conscience",
+     "connaissances métacognitives",
+     "habiletés métacognitives"
+    ],
+    "boites": [
+     {
+      "x": 10,
+      "y": 10,
+      "w": 262,
+      "h": 76,
+      "c": "#dbe7f4",
+      "l": [
+       "#Connaissances métacognitives",
+       "ce que je sais de moi,",
+       "de la tâche, des stratégies"
+      ]
+     },
+     {
+      "x": 10,
+      "y": 120,
+      "w": 262,
+      "h": 76,
+      "c": "#e0eedb",
+      "l": [
+       "#Habiletés métacognitives",
+       "je pilote ma tâche :",
+       "planifier, contrôler, réguler"
+      ]
+     },
+     {
+      "x": 10,
+      "y": 230,
+      "w": 262,
+      "h": 76,
+      "c": "#fff0c9",
+      "l": [
+       "#Prise de conscience",
+       "je juge ma démarche",
+       "et son résultat"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M141 86 V117"
+     },
+     {
+      "d": "M141 196 V227"
+     },
+     {
+      "d": "M272 268 H308 V48 H275",
+      "t": [
+       "ajuste"
+      ],
+      "x": 332,
+      "y": 162
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On sait, on pilote, on fait le point. Ce qu’on a compris change ce qu’on sait pour la prochaine tâche.",
+   "source": "question EN30 ; cours UF2 06, p. 12-15 (schéma du bloc, simplifié pour le téléphone)"
+  },
+  {
+   "id": "s5",
+   "type": "situation",
+   "notion": "Volition",
+   "bloc": "rubrique 8.4",
+   "situation": "Noé, en 7P, est très motivé par la bande dessinée de la classe. Mais il n’arrive pas à se mettre au travail, et il abandonne dès que c’est difficile.",
+   "question": "Quelle notion du cours explique cette situation ? Définis-la en une phrase, puis cite le fait qui la montre. Donne aussi une aide possible.",
+   "reponse": [
+    [
+     "La notion",
+     "La **volition**."
+    ],
+    [
+     "La définition",
+     "Se mettre au travail et **maintenir l’effort** jusqu’au but fixé."
+    ],
+    [
+     "Le fait qui le montre",
+     "Il est motivé, donc ce n’est pas l’envie qui manque : il ne commence pas et il abandonne."
+    ],
+    [
+     "Une aide possible",
+     "Enseigner le goût de l’effort : lister avec la classe ce que veut dire « fournir des efforts », puis le réutiliser le lendemain (exemple du cours, en 7P). Encourager la persévérance."
+    ]
+   ],
+   "retenir": "Motivation : vouloir. Volition : s’y mettre et tenir.",
+   "source": "question EN27 ; cours UF2 06, p. 31-33 ; bloc, rubrique 8.4",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
+  },
+  {
+   "id": "n5",
+   "type": "paire",
+   "notion": "Concept quotidien et concept scientifique",
+   "bloc": "rubrique 4.3",
+   "question": "Qu’est-ce qui distingue un concept quotidien d’un concept scientifique ? Quel lien l’enseignant fait-il entre les deux ?",
+   "reponse": [
+    [
+     "La différence",
+     [
+      "**Quotidien** : né de l’**expérience**, du concret vers l’abstrait ; l’enfant s’en sert sans pouvoir le définir.",
+      "**Scientifique** : né de l’**apprentissage systématique**, de l’abstrait vers le concret ; l’enfant peut le définir et s’en sert volontairement."
+     ]
+    ],
+    [
+     "Un exemple du cours",
+     "Écouter une histoire pour le plaisir (quotidien) ; écouter en cherchant les éléments qui permettront de la raconter (plus scientifique)."
+    ],
+    [
+     "Le lien",
+     "Le concept scientifique **prend appui** sur le quotidien, puis il le **transforme**. L’enseignant part donc de ce que les élèves connaissent."
+    ]
+   ],
+   "retenir": "Le concept quotidien est le terreau du concept scientifique.",
+   "source": "question EN11 ; cours UF2 04, p. 15-17 ; cours UF2 05, p. 24"
+  },
+  {
+   "id": "n6",
+   "type": "notion",
+   "notion": "Apprentissage et développement",
+   "bloc": "rubrique 4.1",
+   "question": "Pour Vygotski, qu’est-ce qui vient d’abord : l’apprentissage ou le développement ? Réponds à un parent (cas inventé) qui veut attendre que son enfant soit « prêt » pour les tables de multiplication.",
+   "reponse": [
+    [
+     "Ce qui vient d’abord",
+     "L’**apprentissage** précède et provoque le **développement**."
+    ],
+    [
+     "Les deux définitions",
+     [
+      "Apprentissage : l’**appropriation** des outils de la culture.",
+      "Développement : la **transformation** des fonctions psychiques et l’apparition de nouvelles."
+     ]
+    ],
+    [
+     "La réponse au parent",
+     "Attendre ne suffit pas : c’est en apprenant, avec de l’aide, que l’enfant se développe. On lui propose donc la tâche en le soutenant."
+    ],
+    [
+     "À ne pas confondre",
+     "Pour Piaget, c’est l’inverse : l’apprentissage est subordonné au développement."
+    ]
+   ],
+   "retenir": "« Le seul bon enseignement est celui qui précède le développement » (Vygotski).",
+   "source": "question EN09 ; cours UF2 02, p. 21-28 ; cours UF2 03, p. 11"
+  },
+  {
+   "id": "g2",
+   "type": "guidee",
+   "notion": "Relier plusieurs concepts",
+   "bloc": "rubriques 5, 6 et 2.2",
+   "question": "Analyse cette situation avec trois concepts de l’approche historico-culturelle, et justifie.",
+   "retenir": "Un concept, sa définition, son fait. Puis on montre comment les concepts s’enchaînent.",
+   "source": "question EN38 ; cours UF2 03 et 04 ; modèle : corrigé des pictogrammes, séminaire 05",
+   "situation": "En 6P, Malik perd le fil quand il résume un texte. Son enseignante résume d’abord avec lui, à voix haute, avec une fiche-guide (qui ? quoi ? où ?). Ensuite, il utilise la fiche seul. À la fin du trimestre, il résume sans la fiche.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "etapes": [
+    [
+     "Relève trois faits.",
+     [
+      "L’enseignante résume avec lui, à voix haute.",
+      "La fiche le guide.",
+      "Il passe de « avec elle » à « seul », puis « sans la fiche »."
+     ]
+    ],
+    [
+     "Relie un concept à chaque fait.",
+     [
+      "Elle résume avec lui : la **médiation**.",
+      "La fiche : l’**outil sémiotique**.",
+      "De « avec elle » à « seul » : la **double formation**."
+     ]
+    ],
+    [
+     "Définis chaque concept en une phrase.",
+     [
+      "Médiation : l’adulte donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée.",
+      "Outil sémiotique : il agit sur nous et sur les autres, et change notre façon de penser.",
+      "Double formation : une fonction psychique supérieure apparaît d’abord entre les personnes, puis dans l’enfant."
+     ]
+    ],
+    [
+     "Justifie : comment s’enchaînent-ils ici ?",
+     "En résumant à voix haute, l’enseignante montre à quoi sert la fiche. La fiche guide ensuite la pensée de Malik. Ce qu’ils faisaient à deux, il finit par le faire dans sa tête."
+    ]
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "La ZPD et les quatre phases d’intériorisation de l’outil. Tu peux ajouter le passage de l’hétéro-régulation à l’autorégulation, en plus de tes trois concepts : ces mots viennent des sciences cognitives."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** trois concepts.",
+    "J’ai **défini** chacun en une phrase.",
+    "J’ai relié **chacun à un fait**.",
+    "J’ai montré **comment ils s’enchaînent**."
+   ]
+  },
+  {
+   "id": "n7",
+   "type": "notion",
+   "notion": "Approche historico-culturelle",
+   "bloc": "rubrique 0.1",
+   "question": "Dans l’approche historico-culturelle, que veut dire apprendre ? Quel rôle a l’enseignant ?",
+   "reponse": [
+    [
+     "Apprendre",
+     "C’est **s’approprier l’usage d’outils** matériels ou symboliques construits par les générations précédentes."
+    ],
+    [
+     "Pourquoi il faut quelqu’un",
+     "Ces outils viennent d’une culture : on ne les maîtrise qu’avec l’aide de **quelqu’un de plus expert**."
+    ],
+    [
+     "Le rôle de l’enseignant",
+     "Organiser un **milieu d’étude** pour un collectif d’élèves (médiation) et guider l’appropriation des outils et de leurs usages."
+    ],
+    [
+     "Un exemple",
+     "Apprendre aux élèves à se servir de l’agenda."
+    ]
+   ],
+   "retenir": "L’enseignement transmet une culture, et il engendre le développement.",
+   "source": "question EN01 ; cours UF2 02, p. 28-29 ; cours UF2 03, p. 9"
+  },
+  {
+   "id": "d8",
+   "type": "schema",
+   "notion": "Carte de synthèse des cours",
+   "bloc": "rubrique 0.3",
+   "question": "La carte de synthèse des cours : que met-on dans les cinq cases ? Commence en haut.",
+   "schema": {
+    "nom": "Carte de synthèse des cours",
+    "h": 476,
+    "mots": [
+     "démarche clinique",
+     "approche historico-culturelle",
+     "sciences cognitives",
+     "médiation",
+     "enseignement-apprentissage"
+    ],
+    "boites": [
+     {
+      "x": 70,
+      "y": 8,
+      "w": 220,
+      "h": 58,
+      "c": "#eeeeee",
+      "l": [
+       "#Démarche clinique",
+       "englobe tout"
+      ]
+     },
+     {
+      "x": 14,
+      "y": 92,
+      "w": 168,
+      "h": 112,
+      "c": "#e0eedb",
+      "l": [
+       "#Approche",
+       "#historico-culturelle",
+       "outils sémiotiques,",
+       "fonctions psychiques,",
+       "développement"
+      ]
+     },
+     {
+      "x": 194,
+      "y": 92,
+      "w": 152,
+      "h": 112,
+      "c": "#e9e0f4",
+      "l": [
+       "#Sciences",
+       "#cognitives",
+       "métacognition,",
+       "processus",
+       "cognitifs"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 248,
+      "w": 300,
+      "h": 84,
+      "c": "#dbe7f4",
+      "l": [
+       "#Médiation",
+       "langage, interactions, inter ↔ intra,",
+       "ZPD, étayage, faire avec, seul, sien"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 376,
+      "w": 240,
+      "h": 84,
+      "c": "#fff0c9",
+      "l": [
+       "#Enseignement-",
+       "#apprentissage",
+       "pour tous les élèves"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M70 37 H6 V470 H354 V37 H290",
+      "sans": 1
+     },
+     {
+      "d": "M98 204 V245",
+      "t": [
+       "outils",
+       "sémiotiques"
+      ],
+      "x": 106,
+      "y": 222,
+      "a": "start"
+     },
+     {
+      "d": "M270 204 V245",
+      "t": [
+       "métacognition"
+      ],
+      "x": 262,
+      "y": 230,
+      "a": "end"
+     },
+     {
+      "d": "M180 332 V373",
+      "t": [
+       "mène à"
+      ],
+      "x": 188,
+      "y": 357,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "La démarche clinique englobe tout. Les deux approches nourrissent la médiation, qui mène à l’enseignement-apprentissage. Redis ensuite chaque flèche en une phrase.",
+   "source": "cours UF2 06, p. 37 (carte du cours, remise de haut en bas et simplifiée pour le téléphone : l’original place aussi une flèche « différentes approches » vers le centre)"
+  },
+  {
+   "id": "n8",
+   "type": "notion",
+   "notion": "Langage",
+   "bloc": "rubrique 1.1",
+   "question": "En quoi le langage est-il un outil pour apprendre ? Donne un geste d’enseignante.",
+   "reponse": [
+    [
+     "Ce qu’il permet",
+     "C’est l’outil **fondamental** : construire des connaissances, agir sur soi et sur autrui, construire d’autres outils."
+    ],
+    [
+     "Le lien",
+     "Ce qui se dit d’abord avec les autres (inter-psychique) devient pensée de l’élève (intra-psychique)."
+    ],
+    [
+     "Des gestes",
+     [
+      "**Déplier sa pensée** : dire à voix haute comment on raisonne.",
+      "Employer le lexique de la discipline et s’y tenir.",
+      "Donner une consigne claire."
+     ]
+    ]
+   ],
+   "retenir": "Le langage est l’outil culturel de premier plan.",
+   "source": "question EN03 ; cours UF2 03, p. 14 ; cours UF2 05, p. 38 ; bloc, rubrique 1"
+  },
+  {
+   "id": "s6",
+   "type": "situation",
+   "notion": "Langage pour apprendre",
+   "bloc": "rubrique 1.2",
+   "question": "Quelle notion du cours explique cette situation ? Définis-la, cite le fait qui la montre et donne une aide.",
+   "situation": "Une élève de 5P parle couramment avec ses camarades, mais ne comprend pas des consignes comme « justifie ta réponse » ou « compare les deux textes ».",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "La notion",
+     "Le **langage pour apprendre**, ou langage de l’école."
+    ],
+    [
+     "La définition",
+     "Distinct de l’apprentissage de la langue (s’exprimer, communiquer), il privilégie un **rapport scriptural** au langage, proche de l’écrit : ce qu’on vit devient un objet de pensée."
+    ],
+    [
+     "Le fait qui le montre",
+     "Elle communique bien, mais ne comprend pas ce que l’école demande de faire avec le langage : justifier, comparer."
+    ],
+    [
+     "Une aide",
+     "Expliciter la pensée : dire à voix haute comment on justifie, puis faire expliquer les élèves."
+    ]
+   ],
+   "retenir": "Parler couramment n’est pas encore parler pour apprendre.",
+   "source": "question EN04 ; lecture de Clerc-Georgy (2018), p. 24 ; bloc, rubrique 1.2"
+  },
+  {
+   "id": "n10",
+   "type": "notion",
+   "notion": "Agentivité et âges",
+   "bloc": "rubriques 2.2 et 2.3",
+   "question": "Qu’est-ce que l’agentivité, et pourquoi compte-t-elle ? Quelle nouvelle fonction vient ensuite entre 3 et 7 ans, puis entre 8 et 12 ans ?",
+   "reponse": [
+    [
+     "L’agentivité",
+     "« La conscience d’avoir un pouvoir d’agir sur le monde qui nous entoure ». Elle apparaît avant 3 ans."
+    ],
+    [
+     "Pourquoi elle compte",
+     "Sans elle, l’élève ne peut pas s’engager consciemment et volontairement dans un apprentissage. On la soutient dès les premiers degrés."
+    ],
+    [
+     "Ensuite",
+     [
+      "De 3 à 7 ans : l’**imagination** (jouer à faire semblant) et la mémoire volontaire.",
+      "De 8 à 12 ans : le **raisonnement théorique** (apprentissages systématiques, systèmes de concepts)."
+     ]
+    ]
+   ],
+   "retenir": "Jouer à faire semblant d’abord ; les apprentissages systématiques ensuite.",
+   "source": "question EN07 ; cours UF2 04, p. 9 ; forum du 30.11.2026"
+  },
+  {
+   "id": "n9",
+   "type": "notion",
+   "notion": "Imagination",
+   "bloc": "rubriques 3 et 1.3",
+   "question": "Une collègue dit que l’imagination est spontanée et ne s’enseigne pas. Que lui réponds-tu ?",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Une **fonction psychique supérieure** : se rappeler, combiner et transformer nos expériences en quelque chose de nouveau. Ce processus est filtré par la **perezhivanie** : l’expérience vécue et la manière de la vivre."
+    ],
+    [
+     "Pourquoi elle s’enseigne",
+     "Elle est très pauvre chez les enfants et part du concret : l’expérience vécue, ou vécue à travers d’autres."
+    ],
+    [
+     "Des gestes (proposés)",
+     [
+      "Donner du temps au **jeu de faire semblant**, où elle se développe : les enfants « font comme si », jouent des rôles et en suivent les règles.",
+      "Nourrir l’expérience des élèves : récits, observations."
+     ]
+    ]
+   ],
+   "retenir": "L’imagination est une fonction psychique supérieure : elle doit être enseignée tout au long de l’école.",
+   "source": "question EN08 ; cours UF2 04, p. 9-10 ; bloc, rubriques 1.3 et 3"
+  },
+  {
+   "id": "d6",
+   "type": "schema",
+   "notion": "Quatre phases d’intériorisation",
+   "bloc": "rubrique 5.3",
+   "question": "Retrouve les quatre phases d’intériorisation de l’outil de la pensée. Commence en haut.",
+   "schema": {
+    "nom": "Les quatre phases d’intériorisation",
+    "h": 368,
+    "mots": [
+     "présenté",
+     "utilisé avec aide",
+     "employé seul",
+     "plus nécessaire"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 214,
+      "h": 68,
+      "c": "#dbe7f4",
+      "l": [
+       "#Présenté",
+       "il ne fait pas encore",
+       "sens pour l’enfant"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 104,
+      "w": 214,
+      "h": 68,
+      "c": "#dbe7f4",
+      "l": [
+       "#Utilisé avec aide",
+       "avec l’aide de l’adulte"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 200,
+      "w": 214,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Employé seul",
+       "sans l’aide de l’adulte"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 296,
+      "w": 214,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Plus nécessaire",
+       "intégré à sa pensée :",
+       "retiré ou transformé"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M115 76 V101"
+     },
+     {
+      "d": "M115 172 V197"
+     },
+     {
+      "d": "M115 268 V293"
+     },
+     {
+      "d": "M290 52 V308"
+     }
+    ],
+    "textes": [
+     {
+      "x": 290,
+      "y": 22,
+      "t": "inter-psychique"
+     },
+     {
+      "x": 290,
+      "y": 38,
+      "t": "(hétéro-régulation)"
+     },
+     {
+      "x": 290,
+      "y": 328,
+      "t": "intra-psychique"
+     },
+     {
+      "x": 290,
+      "y": 344,
+      "t": "(vers l’auto-"
+     },
+     {
+      "x": 290,
+      "y": 360,
+      "t": "régulation)"
+     }
+    ]
+   },
+   "retenir": "Un outil sémiotique devient un outil de la pensée quand on l’a intériorisé. Le semainier devient un agenda ; le tableau de l’alphabet est retiré.",
+   "source": "séminaire 04, p. 5 ; cours UF2 05, p. 15 (mis en colonne pour le téléphone ; le support place les phases le long d’une flèche de l’inter- à l’intra-psychique, sans les répartir une à une)"
+  },
+  {
+   "id": "g4",
+   "type": "guidee",
+   "notion": "Outil de la pensée",
+   "bloc": "rubriques 5.2 et 5.3",
+   "question": "« En quoi un outil de la pensée permet de faire un apprentissage ? » Réponds avec un exemple et fais des liens avec d’autres concepts.",
+   "origine": "Question donnée en exemple par l’équipe enseignante, sans corrigé : la réponse ci-dessous est proposée.",
+   "etapes": [
+    [
+     "Définis l’outil de la pensée.",
+     "Un outil sémiotique vu comme un **intermédiaire entre l’homme et sa pensée** : il augmente ses capacités de pensée."
+    ],
+    [
+     "Dis à quelles conditions il le devient.",
+     [
+      "Il fait sens pour l’élève.",
+      "L’élève l’utilise.",
+      "Il l’intériorise, progressivement."
+     ]
+    ],
+    [
+     "Explique comment l’apprentissage se fait, avec un exemple.",
+     "Une liste de relecture : d’abord utilisée avec l’enseignante (**inter-psychique**), puis seul, puis plus nécessaire (**intra-psychique**). Apprendre, c’est s’approprier un outil."
+    ],
+    [
+     "Dis ce que cela change, et relie.",
+     [
+      "À court terme : l’**autonomie**.",
+      "À long terme : les **fonctions psychiques supérieures**.",
+      "Le lien : la **médiation** de l’adulte donne accès à l’outil."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai **défini** l’outil de la pensée.",
+    "J’ai donné un **exemple**.",
+    "J’ai dit **comment** l’élève se l’approprie.",
+    "J’ai relié à **d’autres concepts**."
+   ],
+   "reponse": [
+    [
+     "Se défendent aussi",
+     "La double formation, la ZPD, la double médiation."
+    ]
+   ],
+   "retenir": "Présenté, utilisé avec aide, employé seul, plus nécessaire : c’est ce chemin qui fait l’apprentissage.",
+   "source": "question EN13 ; séminaire 05 (question donnée en exemple) ; séminaire 04, p. 4-5 ; cours UF2 03, p. 15"
+  },
+  {
+   "id": "g3",
+   "type": "guidee",
+   "notion": "Pictogrammes : trois concepts",
+   "bloc": "rubrique 5.4",
+   "question": "« Comment cette situation illustre-t-elle le rôle des médiations dans le développement des fonctions psychiques supérieures selon Vygotski ? Mobilisez au moins 3 concepts issus de l’approche historico-culturelle et justifiez votre réponse. »",
+   "situation": "« Un élève a tendance à oublier les différentes étapes nécessaires pour réaliser une tâche. Son enseignante lui propose alors d’utiliser une liste des étapes illustrée avec des pictogrammes qu’il peut consulter au fur et à mesure de l’activité. Progressivement, l’enfant parvient à organiser et à réaliser la tâche de manière autonome. »",
+   "origine": "Exemple de question d’examen donné par l’équipe enseignante ; son corrigé est « une proposition ».",
+   "etapes": [
+    [
+     "Relève les faits utiles.",
+     [
+      "Il oublie les étapes.",
+      "Il consulte une liste avec des pictogrammes.",
+      "Peu à peu, il réalise la tâche seul."
+     ]
+    ],
+    [
+     "Choisis au moins trois concepts et relie chacun à un fait.",
+     [
+      "La liste illustrée : un **outil sémiotique**.",
+      "D’abord appuyé sur elle, puis autonome : l’**intériorisation** (quatre phases).",
+      "Retenir les étapes et rester sur la tâche : les **fonctions psychiques supérieures**."
+     ]
+    ],
+    [
+     "Définis chaque concept en une phrase.",
+     [
+      "Outil sémiotique : il agit sur nous et sur les autres et modifie notre manière de penser.",
+      "Intériorisation : ce qui se faisait à l’extérieur est reconstruit à l’intérieur de soi.",
+      "Fonctions supérieures : conscientes et volontaires, médiatisées et intériorisées."
+     ]
+    ],
+    [
+     "Conclus en revenant à la question.",
+     "Les médiations ne facilitent pas seulement une activité : elles **transforment les processus psychiques** et développent l’autonomie."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** trois concepts.",
+    "J’ai **défini** chacun en une phrase.",
+    "J’ai relié **chacun à un fait**.",
+    "J’ai **conclu** en répondant à la question."
+   ],
+   "reponse": [
+    [
+     "Une ouverture possible",
+     "« Cette situation illustre l’approche historico-culturelle de Vygotski, selon laquelle le développement des fonctions psychiques supérieures est médiatisé par des outils culturels et symboliques. »"
+    ],
+    [
+     "Se défendent aussi",
+     "La ZPD, la double formation."
+    ],
+    [
+     "Le piège",
+     "Le corrigé dit « attention **volontaire** » ; le cours nomme cette fonction « attention **sélective** »."
+    ]
+   ],
+   "retenir": "Une phrase qui répond, un concept par fait, puis une conclusion qui revient à la question.",
+   "source": "question EN15 ; séminaire 05, d. 9-11 (corrigé)"
+  },
+  {
+   "id": "n11",
+   "type": "notion",
+   "notion": "Médiation",
+   "bloc": "rubrique 6.1",
+   "question": "Qu’est-ce que la médiation ? Que fait le médiateur pour que l’élève arrive à faire seul ? Prends l’exemple du dictionnaire.",
+   "reponse": [
+    [
+     "La définition",
+     "Pour les élèves, **nous sommes les modèles** : nous donnons accès à l’outil par nos **gestes et notre parole**, et à son sens en **dépliant notre pensée**."
+    ],
+    [
+     "Ce qu’il fait",
+     [
+      "Prendre en charge ce que l’élève ne peut pas encore faire seul et qui est pertinent.",
+      "L’aider à construire le sens et l’usage de l’outil.",
+      "Diminuer l’aide à mesure qu’il se l’approprie."
+     ]
+    ],
+    [
+     "Un exemple (proposé)",
+     "Chercher un mot devant la classe en disant comment on fait, puis chercher avec les élèves, puis les laisser chercher seuls."
+    ]
+   ],
+   "retenir": "Écrire le texte à la place de l’élève n’est pas lui enseigner à l’écrire seul.",
+   "source": "question EN16 ; séminaire 05, d. 7 ; cours UF2 03, p. 14"
+  },
+  {
+   "id": "s7",
+   "type": "situation",
+   "notion": "Double médiation",
+   "bloc": "rubrique 6.1",
+   "question": "Explique cette situation avec la notion de double médiation.",
+   "situation": "Un élève de 7P a appris avec son enseignant à faire un plan avant d’écrire. Aujourd’hui, il fait seul son plan avant chaque rédaction.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "L’expert",
+     "Il est médiateur de l’**apprentissage** : l’enseignant aide l’élève à s’approprier le plan."
+    ],
+    [
+     "L’outil",
+     "Une fois intériorisé, il est médiateur de la **pensée** : le plan aide l’élève à penser plus efficacement."
+    ],
+    [
+     "Le fait qui le montre",
+     "Appris avec l’enseignant, le plan sert maintenant à l’élève seul."
+    ]
+   ],
+   "retenir": "D’abord médiation par autrui, puis médiation par l’outil.",
+   "source": "question EN17 ; cours UF2 03, p. 15"
+  },
+  {
+   "id": "s8",
+   "type": "situation",
+   "notion": "Qualités et conditions de la médiation",
+   "bloc": "rubrique 6.2",
+   "question": "Est-ce une médiation au sens du cours ? Justifie avec ses qualités et ses conditions, puis propose mieux.",
+   "situation": "Pour aider un élève de 6P, une enseignante réécrit elle-même ses phrases, sans rien expliquer, puis le félicite du résultat.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "La réponse",
+     "**Non** : elle fait à la place de l’élève. Le sens n’est pas montré, rien n’est transférable, il ne s’approprie rien."
+    ],
+    [
+     "Les quatre qualités",
+     [
+      "intention réciproque",
+      "transcendance (transférable)",
+      "attention focalisée sur le sens",
+      "sentiment de compétence"
+     ]
+    ],
+    [
+     "Les quatre conditions",
+     [
+      "doublement sociale",
+      "passage de l’inter- à l’intra-psychique",
+      "asymétrie entre les parties",
+      "lien avec l’imitation"
+     ]
+    ],
+    [
+     "Mieux",
+     "Changer une phrase en disant pourquoi, faire la suivante avec lui, puis diminuer l’aide."
+    ]
+   ],
+   "retenir": "La médiation vise l’appropriation de l’outil, pas la réussite à la place de l’élève.",
+   "source": "question EN18 ; cours UF2 03, p. 14 et 16"
+  },
+  {
+   "id": "s9",
+   "type": "situation",
+   "notion": "Les six médiations",
+   "bloc": "rubrique 6.4",
+   "question": "Nomme les six médiations du cours, puis repères-en trois dans la situation.",
+   "situation": "Avant que les élèves restituent une histoire qu’elle a lue, l’enseignante rappelle la dernière lecture, dit « On va noter ce qui est important » et demande : « Comment tu vas faire pour bien la raconter ? »",
+   "origine": "Exemple analysé au cours UF2 05, résumé.",
+   "reponse": [
+    [
+     "Les six médiations",
+     [
+      "hétéro-régulations (régulations inter-psychiques)",
+      "guidage",
+      "pointage",
+      "questionnement",
+      "questionnement métacognitif",
+      "étayage"
+     ]
+    ],
+    [
+     "Dans la situation",
+     [
+      "Rappeler et organiser l’activité : **guidage** (elle prend en charge la planification).",
+      "« On va noter ce qui est important » : **pointage**.",
+      "« Comment tu vas faire… ? » : **questionnement métacognitif**."
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "L’**hétéro-régulation** : dans tous ces gestes, c’est elle qui régule."
+    ]
+   ],
+   "retenir": "Les six médiations sont des gestes professionnels : ce sont de bons exemples à donner.",
+   "source": "question EN19 ; cours UF2 05, p. 19 et 23 ; forum du 17.12.2026"
+  },
+  {
+   "id": "n12",
+   "type": "notion",
+   "notion": "Enseignant médiateur",
+   "bloc": "rubrique 6.3",
+   "question": "Que vise un enseignant médiateur ? Cite ses six caractéristiques et deux gestes.",
+   "reponse": [
+    [
+     "Ce qu’il vise",
+     "Un changement dans la façon de penser de l’enfant, qui dépasse la situation et se **transfère**."
+    ],
+    [
+     "Ses six caractéristiques",
+     [
+      "intentionnalité",
+      "transcendance",
+      "communication du sens et du but",
+      "médiation d’un sentiment de compétence",
+      "régulation du comportement",
+      "entreprise partagée"
+     ]
+    ],
+    [
+     "Des gestes",
+     [
+      "Demander « Comment tu as fait ? Comment tu sais ? » et provoquer les justifications.",
+      "Ne pas donner la réponse : guider pour la construire.",
+      "Faire jouer le rôle de médiateur aux élèves."
+     ]
+    ],
+    [
+     "Le piège",
+     "Les quatre **qualités** disent ce que doit être la médiation ; les six **caractéristiques** décrivent l’enseignant."
+    ]
+   ],
+   "retenir": "Il vise un progrès dans la façon de penser, pas seulement la réussite du jour.",
+   "source": "questions EN20 et EN40 ; cours UF2 05, p. 32-35 et 39"
+  },
+  {
+   "id": "n13",
+   "type": "notion",
+   "notion": "Exemplifier par des gestes",
+   "bloc": "rubriques 1, 5 et 7",
+   "question": "Donne un geste professionnel pour générer une ZPD, un pour un outil de la pensée, un pour le langage. Dis chaque fois le lien.",
+   "reponse": [
+    [
+     "ZPD",
+     "Entamer la tâche et observer comment les élèves continuent ; ne pas la simplifier, **adapter le soutien**. Le lien : on vise ce qu’ils réussissent avec de l’aide, pas encore seuls."
+    ],
+    [
+     "Outil de la pensée",
+     "Construire avec eux une liste des étapes et leur apprendre à s’en servir. Le lien : utilisée à deux puis seul, elle devient un outil de leur pensée."
+    ],
+    [
+     "Langage",
+     "Penser à voix haute devant la classe. Le lien : les élèves voient comment on raisonne et peuvent le faire à leur tour."
+    ],
+    [
+     "Autre réponse possible",
+     "Favoriser le tutorat, faire reformuler, mettre un tableau des sons à disposition."
+    ]
+   ],
+   "retenir": "Pour chaque concept : sa définition, ce qu’il change pour apprendre et enseigner, un geste de classe.",
+   "source": "question EN39 ; forum du 14.12.2026 ; cours UF2 04, p. 6 ; cours UF2 03, p. 14 ; séminaire 05, d. 4"
+  },
+  {
+   "id": "n14",
+   "type": "notion",
+   "notion": "Évaluation dynamique",
+   "bloc": "rubrique 7.3",
+   "question": "Tu veux savoir où en sont tes élèves, pas seulement s’ils ont juste. Qu’est-ce que l’évaluation dynamique, et quel lien avec la ZPD ?",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Évaluer ce que l’élève réalise **seul** et ce qu’il réalise **avec de l’aide**, dans des situations de défi."
+    ],
+    [
+     "Le lien avec la ZPD",
+     "Seul : niveau actuel. Avec aide : niveau potentiel. L’enseignant voit les modes de pensée en construction."
+    ],
+    [
+     "Des gestes",
+     [
+      "Observer les stratégies, pas seulement le résultat.",
+      "Donner des retours sur les réussites, les erreurs et la démarche."
+     ]
+    ]
+   ],
+   "retenir": "Seul et avec aide : on évalue les deux.",
+   "source": "question EN23 ; cours UF2 05, p. 40"
+  },
+  {
+   "id": "p3",
+   "type": "paire",
+   "notion": "Inter-psychique et hétéro-régulation",
+   "bloc": "rubriques 6.4 et 8.2",
+   "question": "Régulation inter-psychique et hétéro-régulation : qu’est-ce qui les rapproche, qu’est-ce qui les distingue ?",
+   "reponse": [
+    [
+     "Ce qui les rapproche",
+     "Dans les deux, **autrui** prend en charge la régulation."
+    ],
+    [
+     "Ce qui les distingue",
+     [
+      "**Inter-psychique** (avec intra-psychique) : approche historico-culturelle.",
+      "**Hétéro-régulation** (avec autorégulation) : sciences cognitives."
+     ]
+    ],
+    [
+     "Le piège",
+     "Si on demande des concepts de l’approche historico-culturelle, l’hétéro-régulation n’en est pas un."
+    ]
+   ],
+   "retenir": "Des concepts qui se rapprochent, sans être identiques.",
+   "source": "cours UF2 05, p. 14 et 19 ; forum du 17.12.2026 ; bloc, rubriques 6.4 et 8.2"
+  },
+  {
+   "id": "s10",
+   "type": "situation",
+   "notion": "Étayer puis désétayer",
+   "bloc": "rubriques 8.2 et 8.3",
+   "question": "Comment organises-tu l’aide au fil des semaines ? Nomme les notions.",
+   "situation": "En 6P, tu veux que tes élèves deviennent capables de relire et de corriger seuls leur texte.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "Les notions",
+     "**Étayage** puis **désétayage** : de l’hétéro-régulation à l’**autorégulation**. La régulation, c’est guider, contrôler, ajuster et réorienter son activité."
+    ],
+    [
+     "D’abord",
+     "Relire un texte devant eux en disant comment je cherche les erreurs."
+    ],
+    [
+     "Ensuite",
+     "Relire avec eux, les questionner, construire une liste de relecture."
+    ],
+    [
+     "Enfin",
+     "Retirer l’aide peu à peu : ils relisent seuls avec la liste, puis sans elle."
+    ]
+   ],
+   "retenir": "« L’autorégulation est l’intériorisation des médiations/hétéro-régulations. »",
+   "source": "question EN25 ; cours UF2 05, p. 14 et 16-17 ; cours UF2 06, p. 4"
+  },
+  {
+   "id": "s11",
+   "type": "situation",
+   "notion": "Clarté cognitive",
+   "bloc": "rubrique 8.4",
+   "question": "Quelle notion du cours éclaire ce décalage ? Définis-la en une phrase et propose un geste.",
+   "situation": "À la fin d’une leçon de 3P qui visait à reconnaître les formes, un élève dit à ses parents qu’il a fait du coloriage.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "La notion",
+     "La **clarté cognitive**."
+    ],
+    [
+     "La définition",
+     "Savoir **qu’on** apprend, **ce qu’on** apprend, **pourquoi** et **comment**."
+    ],
+    [
+     "Le fait qui le montre",
+     "Il a retenu l’activité (colorier), pas ce qu’il devait apprendre."
+    ],
+    [
+     "Un geste",
+     [
+      "Dire le but et le sens avant de commencer.",
+      "Demander à la fin : « Qu’avez-vous compris ? »"
+     ]
+    ]
+   ],
+   "retenir": "Faire une activité n’est pas savoir ce qu’on y apprend.",
+   "source": "question EN28 ; cours UF2 06, p. 20 et 30 ; cours UF2 05, p. 33"
+  },
+  {
+   "id": "p4",
+   "type": "paire",
+   "notion": "Cognition et métacognition",
+   "bloc": "rubrique 9.1",
+   "question": "Qu’est-ce qui manque à Elio ? Réponds en distinguant cognition et métacognition.",
+   "situation": "En 7P, Elio réussit ses calculs en colonnes, mais il ne sait pas dire comment il s’y prend. Quand le problème change de forme, il échoue.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "La différence",
+     [
+      "**Cognition** : une opération mentale sur des contenus (calculer).",
+      "**Métacognition** : une opération mentale sur une autre opération mentale (regarder comment on s’y prend)."
+     ]
+    ],
+    [
+     "Ce qui lui manque",
+     "La métacognition : sans regard sur sa démarche, il ne peut ni la contrôler ni l’ajuster quand la tâche change."
+    ]
+   ],
+   "retenir": "Calculer est une chose ; regarder comment on calcule en est une autre.",
+   "source": "question EN29 ; cours UF2 06, p. 10-11"
+  },
+  {
+   "id": "n15",
+   "type": "notion",
+   "notion": "Favoriser la métacognition",
+   "bloc": "rubrique 9.3",
+   "question": "Comment l’enseignant peut-il favoriser la métacognition des élèves ? Donne trois gestes et dis ce qu’il vise.",
+   "reponse": [
+    [
+     "Des gestes",
+     [
+      "Verbaliser sa propre démarche.",
+      "Faire expliquer les démarches des élèves, en collectif, pour les comparer.",
+      "Questionner au début, pendant et à la fin de la tâche.",
+      "Construire avec eux des outils et leur apprendre à s’en servir."
+     ]
+    ],
+    [
+     "Ce qu’il vise",
+     "La prise de conscience, puis l’**autorégulation** : planifier, contrôler et réguler soi-même. C’est **apprendre à apprendre** : mettre en œuvre volontairement ses processus d’apprentissage."
+    ]
+   ],
+   "retenir": "« Les enseignant-e-s médiateurs verbalisent leurs propres processus métacognitifs ! »",
+   "source": "question EN32 ; cours UF2 06, p. 23"
+  },
+  {
+   "id": "n16",
+   "type": "notion",
+   "notion": "Se former à l’enseignement",
+   "bloc": "rubrique 10.1",
+   "question": "Un ami te dit qu’enseigner ne s’apprend pas. Que lui réponds-tu à partir du cours ?",
+   "reponse": [
+    [
+     "L’idée",
+     "Ce que fait l’enseignant compte : la relation avec l’élève, la qualité des retours et l’enseignement de stratégies ont un impact fort (notes de cours)."
+    ],
+    [
+     "Trois sortes de savoirs",
+     [
+      "**théoriques** : prendre de la distance, analyser, décider",
+      "**pratiques** : agir (stage, séminaire)",
+      "**issus de l’expérience** : comprendre et agir"
+     ]
+    ],
+    [
+     "Leur lien",
+     "Ils dialoguent autour de l’observation des élèves qui apprennent."
+    ]
+   ],
+   "retenir": "L’enseignant peut faire une différence : d’où l’importance de se former.",
+   "source": "question EN33 ; cours UF2 01, p. 8, 11 et 28 ; notes du cours UF2 01"
+  },
+  {
+   "id": "s12",
+   "type": "situation",
+   "notion": "Démarche clinique",
+   "bloc": "rubrique 10.2",
+   "question": "Quelle notion du cours te fait aborder la situation autrement ? Définis-la et dis ce que tu fais.",
+   "situation": "Après une leçon sur les fractions en 5P, six élèves sur dix-huit échouent à l’exercice. Ta collègue conclut qu’ils n’ont pas travaillé.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "La notion",
+     "La **démarche clinique** : chercher à comprendre les réactions des élèves pour adapter son action à leurs besoins."
+    ],
+    [
+     "Le fait qui l’appelle",
+     "La collègue juge vite et ne garde qu’une explication."
+    ],
+    [
+     "Ce que je fais",
+     [
+      "Recueillir les productions et les erreurs.",
+      "Faire plusieurs hypothèses, aussi sur ma consigne ou mon explication.",
+      "Planifier une reprise, la mettre en œuvre, observer et ajuster : chaque événement relance un cycle."
+     ]
+    ]
+   ],
+   "retenir": "« Le problème ne vient pas toujours du côté de l’élève. »",
+   "source": "question EN34 ; cours UF2 01, p. 14-16 ; séminaire 01, p. 12 ; forum du 30.11.2026"
+  },
+  {
+   "id": "n17",
+   "type": "notion",
+   "notion": "Familles de processus",
+   "bloc": "rubrique 10.3",
+   "question": "Des élèves de 4P apprennent à jongler. Montre que cela mobilise au moins quatre familles de processus, et dis ce que cela implique pour toi.",
+   "reponse": [
+    [
+     "Les six familles",
+     "cognitifs, affectifs, métacognitifs, moteurs, sociaux, gestion des ressources"
+    ],
+    [
+     "Ici (exemples proposés)",
+     [
+      "moteurs : coordonner ses gestes",
+      "cognitifs : comprendre la consigne, mémoriser l’ordre des gestes",
+      "affectifs : se motiver, persévérer quand les balles tombent",
+      "métacognitifs : contrôler et corriger son lancer"
+     ]
+    ],
+    [
+     "Pour l’enseignant",
+     "Anticiper, guider et réguler **l’ensemble** de ces processus, pas seulement les cognitifs."
+    ]
+   ],
+   "retenir": "Apprendre mobilise tous ces processus ; enseigner, c’est les anticiper, les guider et les réguler.",
+   "source": "question EN35 ; cours UF2 01, p. 19-28 ; cours UF2 02, p. 11"
+  },
+  {
+   "id": "n18",
+   "type": "notion",
+   "notion": "Processus cognitifs",
+   "bloc": "rubrique 10.3",
+   "question": "Cite les six niveaux des processus cognitifs, puis donne le niveau de chaque tâche de la situation.",
+   "situation": "En 6P, sur un texte documentaire : retrouver une date vue la veille ; résumer le texte en trois phrases ; distinguer l’important du secondaire ; concevoir une affiche originale, avec ce qu’ils ont appris, pour convaincre une autre classe.",
+   "origine": "Situation construite pour l’entraînement (liste de questions du bloc).",
+   "reponse": [
+    [
+     "Les six niveaux",
+     "restituer, comprendre, appliquer, analyser, évaluer, créer"
+    ],
+    [
+     "Les quatre tâches",
+     [
+      "la date : **restituer**",
+      "le résumé : **comprendre**",
+      "le tri : **analyser**",
+      "l’affiche : **créer**"
+     ]
+    ],
+    [
+     "Le piège",
+     "Ces processus portent sur des contenus. Planifier, contrôler et réguler sont des processus métacognitifs."
+    ]
+   ],
+   "retenir": "La taxonomie aide à formuler des objectifs d’apprentissage.",
+   "source": "question EN41 ; cours UF2 05, p. 19 ; document du module sur la taxonomie d’Anderson et Krathwohl, p. 1"
+  },
+  {
+   "id": "n19",
+   "type": "notion",
+   "notion": "Théories de l’apprentissage",
+   "bloc": "rubrique 10.4",
+   "question": "Pour chacune des six théories de l’apprentissage, dis en quelques mots comment on apprend. Que conclut le cours ?",
+   "reponse": [
+    [
+     "Les six théories",
+     [
+      "**béhaviorisme** : modifier son comportement, par répétition et renforcement",
+      "**sciences cognitives** : intégrer des informations nouvelles ; l’erreur montre comment l’élève pense",
+      "**constructivisme** : construire à partir de ce qu’on sait, en agissant ; l’apprentissage dépend du développement",
+      "**socio-constructivisme** : aussi par les conflits socio-cognitifs entre pairs",
+      "**historico-culturelle** : s’approprier des outils avec un expert",
+      "**socio-cognitive** : observer les autres, se sentir capable"
+     ]
+    ],
+    [
+     "La conclusion",
+     "Elles se complètent : selon la tâche et l’objectif, une même activité peut en mobiliser plusieurs."
+    ]
+   ],
+   "retenir": "Comprendre ce que chacune apporte, sans les réciter.",
+   "source": "question EN36 ; cours UF2 02, p. 12-37"
+  }
+ ]
+}

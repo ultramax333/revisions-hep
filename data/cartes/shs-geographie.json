@@ -1,0 +1,2112 @@
+{
+ "id": "shs-geo-v1",
+ "titre": "SHS Géographie : cartes à réponse cachée",
+ "intro": [
+  "Tu réponds d’abord avec tes mots, comme à l’écrit. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen, tu réponds **sur le document**. Une feuille A4 recto verso, écrite à la main, est autorisée pour les trois disciplines. La présence de QCM n’est pas annoncée."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation à analyser",
+   "menu": "Une situation à analyser"
+  },
+  "notion": {
+   "nom": "Une idée : explique-la",
+   "menu": "Une idée à expliquer"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Un schéma à reconstruire"
+  },
+  "guidee": {
+   "nom": "Une réponse entière, étape par étape",
+   "menu": "Réponses complètes"
+  }
+ },
+ "pied": [
+  "Les réponses viennent du bloc de révision et des supports du cours. Un corrigé « proposé » n’est pas un corrigé officiel ; un schéma redessiné n’est pas celui du cours à l’identique."
+ ],
+ "cartes": [
+  {
+   "id": "g13",
+   "type": "notion",
+   "notion": "La géographie",
+   "bloc": "rubrique 1.1",
+   "question": "Qu’est-ce que la géographie ? Quel mot de la définition compte le plus, et pourquoi ?",
+   "reponse": [
+    [
+     "La définition",
+     "L’étude des **relations** des êtres humains avec l’espace, et entre eux à travers cet espace."
+    ],
+    [
+     "Le mot clé",
+     "**Relations** : on ne fait pas que décrire un lieu. On cherche comment les êtres humains agissent sur un espace, et comment il les influence en retour."
+    ]
+   ],
+   "retenir": "Pas le lieu seul : les relations entre des personnes et un espace.",
+   "source": "cours d’introduction, d. 16 (PER)"
+  },
+  {
+   "id": "g14",
+   "type": "situation",
+   "notion": "Finalité de la géographie",
+   "bloc": "rubrique 1.1",
+   "situation": "Un parent te dit : « La vraie géographie, c’est apprendre par cœur les capitales et les rivières. »",
+   "origine": "Question traitée au cours, reformulée.",
+   "question": "Que lui réponds-tu ? Commence par la finalité selon le PER.",
+   "reponse": [
+    [
+     "La finalité",
+     "Faire prendre conscience de la manière dont les sociétés **se représentent** l’espace, l’**organisent** et **résolvent les problèmes** liés à son exploitation et à son aménagement."
+    ],
+    [
+     "Les repères",
+     "Selon le PER, les construire n’est qu’un enjeu parmi d’autres."
+    ],
+    [
+     "Ce qu’on fait aussi",
+     [
+      "partir de problématiques actuelles et de situations locales",
+      "développer des compétences (pensée complexe, critique, prospective), pas des savoirs inertes",
+      "trois visées : intellectuelles ou critiques, civiques ou patrimoniales, pratiques"
+     ]
+    ]
+   ],
+   "retenir": "Des repères, oui, pour comprendre comment les sociétés se représentent, organisent et aménagent l’espace.",
+   "source": "cours 01, d. 22-23 ; diapositive de correction projetée au cours 02 (photo)"
+  },
+  {
+   "id": "g15",
+   "type": "situation",
+   "notion": "Les quatre concepts intégrateurs",
+   "bloc": "rubrique 1.2",
+   "situation": "Après une enquête de 6H : a) « Les personnes qui travaillent hors de leur domicile sont des pendulaires. » b) « Les régions périphériques sont peu ou pas desservies par les transports publics. » c) « Les routes forment des réseaux : plusieurs trajets mènent au même endroit. » d) « Franchir une frontière cantonale ne veut pas forcément dire travailler loin. »",
+   "origine": "Exemple du cours, constats raccourcis.",
+   "question": "Quel concept intégrateur chaque constat travaille-t-il ? Quelle question fait-il poser ?",
+   "reponse": [
+    [
+     "Les concepts",
+     [
+      "a) les **acteurs**",
+      "b) la **localisation**",
+      "c) l’**organisation de l’espace**",
+      "d) l’**échelle**"
+     ]
+    ],
+    [
+     "Les questions",
+     [
+      "acteurs : qui ? pour quoi ?",
+      "localisation : où ? pourquoi là ? pourquoi pas ailleurs ?",
+      "organisation : pour quoi ? comment l’espace est-il organisé selon les buts recherchés ?",
+      "échelle : quels espaces ? avec quelles limites ?"
+     ]
+    ]
+   ],
+   "retenir": "Un concept intégrateur est un outil de pensée qui porte les questions centrales du géographe.",
+   "source": "cours d’introduction, d. 17 ; cours 03, d. 32"
+  },
+  {
+   "id": "g1",
+   "type": "situation",
+   "notion": "Ce qui rend une activité géographique",
+   "bloc": "rubrique 1.3",
+   "situation": "Une enseignante emmène sa classe dans la cour. Elle dit : « Faites la liste de tout ce que vous voyez. »",
+   "question": "Est-ce déjà de la géographie ? Propose une meilleure consigne et nomme les concepts qu’elle travaille.",
+   "reponse": [
+    [
+     "Le verdict",
+     "Pas encore : la consigne fait seulement **nommer** des objets. Elle ne fait chercher aucune **relation** entre des personnes et un espace."
+    ],
+    [
+     "Une meilleure consigne",
+     "« Qui utilise ce coin de la cour, pour y faire quoi, et pourquoi là ? »"
+    ],
+    [
+     "Les concepts",
+     [
+      "« qui ? pour y faire quoi ? » : les **acteurs**",
+      "« pourquoi là ? » : la **localisation**"
+     ]
+    ]
+   ],
+   "retenir": "Une activité se relie à la définition et aux concepts centraux : pas seulement où, mais qui, pourquoi là et pour quoi.",
+   "source": "cours d’introduction, d. 17 et 20-21. Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "g16",
+   "type": "notion",
+   "notion": "Géographie, histoire, ECR",
+   "bloc": "rubrique 1.4",
+   "question": "Qu’est-ce que la géographie partage avec l’histoire et l’ECR, et qu’est-ce qui lui est propre ?",
+   "reponse": [
+    [
+     "En commun",
+     [
+      "chacune est une manière de penser des sciences humaines et sociales",
+      "des questions communes : où ? quand ? qui ? quoi ? comment ? pourquoi ?",
+      "avec l’histoire surtout : une enquête à partir d’une problématique"
+     ]
+    ],
+    [
+     "Propre à la géographie",
+     [
+      "les relations entre les êtres humains et l’espace",
+      "localisation, échelle, acteurs, organisation de l’espace"
+     ]
+    ]
+   ],
+   "retenir": "Des questions communes ; en géographie, un regard sur les relations avec l’espace.",
+   "source": "cours d’introduction, d. 14, 21, 27 et 40 ; cours 03, d. 10. Corrigé proposé : le cours pose la question sans y répondre."
+  },
+  {
+   "id": "g17",
+   "type": "notion",
+   "notion": "Les cinq paradigmes",
+   "bloc": "rubrique 2.1",
+   "question": "Les cinq paradigmes de la géographie (Mérenne-Schoumaker) : pour chacun, de quoi part-il, avec quelle méthode, sur quels thèmes ?",
+   "reponse": [
+    [
+     "Départ ; méthode ; thèmes",
+     [
+      "**vidalien** : un paysage, un territoire ; inductive, idiographique ; localisation, relations hommes-milieux",
+      "**structuraliste** : la structure d’un espace ; hypothético-déductive, nomothétique ; structures et processus spatiaux",
+      "**sociopolitique** : les conflits spatiaux ; inductive ; facteurs socioéconomiques, enjeux spatiaux",
+      "**culturel** : les représentations de groupes ; inductive ; représentations mentales, structures culturelles",
+      "**environnementaliste** : société et nature ; inductive ou hypothético-déductive, systémique ; interrelations, rétroactions"
+     ]
+    ]
+   ],
+   "retenir": "D’abord le point de départ ; la méthode et les thèmes confirment.",
+   "source": "cours 01, d. 7"
+  },
+  {
+   "id": "g18",
+   "type": "situation",
+   "notion": "Reconnaître un paradigme",
+   "bloc": "rubrique 2.1",
+   "situation": "a) La carte des régions naturelles suisses. b) La carte des revenus moyens par quartier de Lausanne. c) Le schéma d’un réseau d’échanges, avec nœuds, liaisons et flux. d) La filière de l’eau potable, du captage au bâtiment.",
+   "origine": "Exemples du cours.",
+   "question": "À quel paradigme rattaches-tu chaque document, et sur quel indice ?",
+   "reponse": [
+    [
+     "Le paradigme",
+     [
+      "a) **vidalien**",
+      "b) **sociopolitique**",
+      "c) **structuraliste**",
+      "d) **environnementaliste**"
+     ]
+    ],
+    [
+     "L’indice",
+     [
+      "a) on décrit un territoire : région, milieu naturel",
+      "b) des facteurs socioéconomiques liés à l’espace, même sans conflit visible",
+      "c) la structure d’un espace : réseau, nœuds, flux",
+      "d) des relations entre composantes sociales et naturelles"
+     ]
+    ],
+    [
+     "Le piège",
+     "« Ressource » renvoie au vidalien **et** à l’environnementaliste. Interactions, risques ou durabilité : environnementaliste."
+    ]
+   ],
+   "retenir": "D’abord d’où part le document, puis les mots-clés pour confirmer.",
+   "source": "cours 01, d. 11 et 13-15 ; forum, 13.10"
+  },
+  {
+   "id": "s1",
+   "type": "schema",
+   "notion": "Trois manières de faire de la géographie",
+   "bloc": "rubrique 2.2",
+   "question": "Trois manières de faire de la géographie à l’école, emboîtées : que met-on dans les cinq cases ? Commence en haut.",
+   "schema": {
+    "nom": "Trois manières",
+    "h": 460,
+    "boites": [
+     {
+      "x": 12,
+      "y": 8,
+      "w": 226,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Manière descriptive",
+       "décrit un territoire",
+       "particulier"
+      ]
+     },
+     {
+      "x": 12,
+      "y": 106,
+      "w": 226,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Manière analytique",
+       "compare : régularités",
+       "et différences"
+      ]
+     },
+     {
+      "x": 12,
+      "y": 204,
+      "w": 226,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Géographie des produits",
+       "l’espace tel qu’il",
+       "se présente"
+      ]
+     },
+     {
+      "x": 248,
+      "y": 288,
+      "w": 108,
+      "h": 82,
+      "c": "#fbe2cf",
+      "l": [
+       "#Manière",
+       "#actorielle",
+       "acteurs,",
+       "enquête"
+      ]
+     },
+     {
+      "x": 12,
+      "y": 386,
+      "w": 226,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Géographie des processus",
+       "comment des acteurs",
+       "transforment l’espace"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M125 74 V103",
+      "t": [
+       "comprise dans"
+      ],
+      "x": 133,
+      "y": 93,
+      "a": "start"
+     },
+     {
+      "d": "M125 172 V201",
+      "t": [
+       "à elles deux"
+      ],
+      "x": 133,
+      "y": 191,
+      "a": "start"
+     },
+     {
+      "d": "M125 270 V383",
+      "t": [
+       "on passe à"
+      ],
+      "x": 115,
+      "y": 333,
+      "a": "end"
+     },
+     {
+      "d": "M248 329 H131",
+      "t": [
+       "grâce à"
+      ],
+      "x": 188,
+      "y": 322,
+      "a": "middle"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Descriptive = idiographique, analytique = nomothétique, actorielle = herméneutique. L’actorielle reprend les deux et fait passer de la géographie des produits à celle des processus.",
+   "source": "cours 01, d. 18 (Retaillé, 2000 ; Varcher, 2008), redessiné : au cours, ce sont des cadres emboîtés"
+  },
+  {
+   "id": "g19",
+   "type": "notion",
+   "notion": "Espaces des cycles 1 et 2",
+   "bloc": "rubrique 2.3",
+   "question": "Comment les espaces étudiés s’élargissent-ils du cycle 1 au cycle 2 (Hertig) ?",
+   "reponse": [
+    [
+     "Cycle 1",
+     [
+      "espace **familier** (classe, maison) et **vécu** (cour, jardin)",
+      "en 3-4H, aussi des lieux du quartier ou du village fréquentés parfois"
+     ]
+    ],
+    [
+     "Cycle 2",
+     [
+      "espace vécu, fréquenté ou **documenté** : la région proche, des liens avec le lointain",
+      "en 7-8H, les régions suisses et voisines, les relations entre région et pays"
+     ]
+    ],
+    [
+     "Les verbes",
+     [
+      "cycle 1 : percevoir, décrire et classer, se repérer, se questionner et analyser",
+      "cycle 2 : se questionner et analyser, s’informer, se repérer"
+     ]
+    ]
+   ],
+   "retenir": "Du familier vécu au lointain documenté, à plusieurs échelles.",
+   "source": "cours 01, d. 24-25"
+  },
+  {
+   "id": "s2",
+   "type": "schema",
+   "notion": "Les registres de savoirs",
+   "bloc": "rubrique 2.4",
+   "question": "Les registres de savoirs autour d’une question sociale (Charpentier et al.) : nomme les six cases, à l’aide des indices.",
+   "schema": {
+    "nom": "Registres de savoirs",
+    "h": 510,
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 168,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Savoirs académiques",
+       "(géographie savante)"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 8,
+      "w": 168,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Savoirs des experts",
+       "(géographie appliquée)"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 100,
+      "w": 168,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Savoirs d’expérience",
+       "(géographie spontanée)"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 100,
+      "w": 168,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#À enseigner",
+       "#et enseignés",
+       "(géographie raisonnée)"
+      ]
+     },
+     {
+      "x": 105,
+      "y": 222,
+      "w": 150,
+      "h": 56,
+      "c": "#fff0c9",
+      "l": [
+       "#Question",
+       "#sociale"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 306,
+      "w": 162,
+      "h": 92,
+      "c": "#eef0f3",
+      "l": [
+       "#L’enseignant",
+       "identifie les registres",
+       "et les rend",
+       "mobilisables"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 306,
+      "w": 162,
+      "h": 92,
+      "c": "#eef0f3",
+      "l": [
+       "#Les élèves",
+       "se les approprient",
+       "et les hybrident",
+       "pour juger et agir"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 80,
+      "y": 434,
+      "w": 200,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Savoirs",
+       "#émancipateurs",
+       "autonomie, action"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 184 V219",
+      "t": [
+       "reliés autour de"
+      ],
+      "x": 188,
+      "y": 207,
+      "a": "start"
+     },
+     {
+      "d": "M105 250 H89 V303",
+      "sans": 1
+     },
+     {
+      "d": "M255 250 H271 V303",
+      "sans": 1
+     },
+     {
+      "d": "M180 280 V431"
+     }
+    ],
+    "textes": [
+     {
+      "x": 92,
+      "y": 90,
+      "t": "la recherche",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 90,
+      "t": "agir sur un cas réel",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 92,
+      "y": 182,
+      "t": "le vécu des gens",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 182,
+      "t": "choisis pour l’école",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 188,
+      "y": 420,
+      "t": "contribue à",
+      "a": "start",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Registres mis en relation autour d’une question sociale : des savoirs émancipateurs. Les savoirs d’expérience : aussi dits « vernaculaires », « savoirs des lieux ».",
+   "source": "cours 01, d. 29 (Charpentier et al., 2023), redessiné et simplifié ; la dernière case vient de la d. 28 (la figure finit par « Société et vie sociale des élèves »)"
+  },
+  {
+   "id": "g20",
+   "type": "situation",
+   "notion": "Ranger un savoir dans son registre",
+   "bloc": "rubrique 2.4",
+   "situation": "Sur les fortes chaleurs : a) le rapport d’un institut fédéral de recherche sur les paysages face au climat ; b) les mesures qu’un bureau d’aménagement propose à une commune ; c) les récits d’habitants sur leurs canicules ; d) le dossier que l’enseignante a choisi et organisé pour sa classe.",
+   "origine": "a) à c) : exemples du cours ; d) : construit.",
+   "question": "À quel registre de savoirs appartient chaque apport ?",
+   "reponse": [
+    [
+     "Les registres",
+     [
+      "a) **académique**",
+      "b) **des experts**",
+      "c) **d’expérience**",
+      "d) **à enseigner et enseigné**"
+     ]
+    ],
+    [
+     "Comment trancher",
+     "Où le savoir est produit et à quoi il sert : chercher, agir sur un cas réel, vivre, enseigner."
+    ]
+   ],
+   "retenir": "Académique : la recherche. Experts : agir sur une situation concrète.",
+   "source": "cours 01, d. 28-29. Corrigé proposé."
+  },
+  {
+   "id": "g21",
+   "type": "situation",
+   "notion": "Le document, une construction sociale",
+   "bloc": "rubrique 2.5-2.6",
+   "situation": "Pour parler du métier de géographe, un enseignant demande à une IA l’image d’un géographe au travail, et ajoute deux vidéos vues sur ses réseaux.",
+   "origine": "Situation construite à partir d’un exemple du cours.",
+   "question": "Quels constats du cours doivent l’alerter, et que fait-il ? Devant un texte publicitaire sur la Suisse, que ferait-il faire aux élèves ?",
+   "reponse": [
+    [
+     "Les cinq constats",
+     [
+      "le document **n’est pas le réel**",
+      "tout document est une construction sociale, avec un **point de vue**",
+      "les réseaux sociaux enferment dans des **bulles de filtre**",
+      "l’IA générative est remplie de **stéréotypes**",
+      "l’enseignant ne diffuse ni stéréotypes ni idées reçues"
+     ]
+    ],
+    [
+     "Ce qu’il fait",
+     [
+      "chercher des **sources multiples** (académiques, experts) et les **croiser**",
+      "faire repérer le point de vue de chaque document"
+     ]
+    ],
+    [
+     "Devant la publicité (proposé)",
+     [
+      "chercher qui l’a écrite, et pourquoi",
+      "repérer les stéréotypes",
+      "croiser avec une autre source"
+     ]
+    ]
+   ],
+   "retenir": "Qui parle, avec quel point de vue et quels stéréotypes ?",
+   "source": "cours 01, d. 30-34. Corrigé proposé."
+  },
+  {
+   "id": "g22",
+   "type": "situation",
+   "notion": "Ethnocentrisme",
+   "bloc": "rubrique 2.7",
+   "situation": "Devant une carte du monde avec le Sud en haut, un élève dit : « Elle est fausse, elle est à l’envers. »",
+   "origine": "Situation construite à partir de l’exemple du cours.",
+   "question": "Quel écueil reconnais-tu ? Que réponds-tu ?",
+   "reponse": [
+    [
+     "L’écueil",
+     "L’**ethnocentrisme** : prendre sa propre représentation du monde pour la norme, la seule « correcte »."
+    ],
+    [
+     "La réponse",
+     "Le nord en haut est une **convention**. Même les continents sont des constructions : leur nombre et leurs limites dépendent de choix."
+    ]
+   ],
+   "retenir": "Une carte est un choix de représentation.",
+   "source": "cours 01, d. 35-40. Corrigé proposé."
+  },
+  {
+   "id": "g23",
+   "type": "notion",
+   "notion": "Épistémologie",
+   "bloc": "rubrique 2.8",
+   "question": "Qu’est-ce que l’épistémologie, et pourquoi un·e enseignant·e de géographie s’y intéresse ?",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "L’étude **critique** des principes, des hypothèses et des résultats des sciences."
+    ],
+    [
+     "Pourquoi",
+     [
+      "la discipline évolue avec les besoins de la société",
+      "pour traiter des thèmes d’actualité",
+      "pour proposer une géographie scolaire renouvelée : durabilité, inclusion, numérique"
+     ]
+    ],
+    [
+     "Les quatre enjeux",
+     [
+      "connaître les pratiques de référence des géographes",
+      "faire preuve de vigilance épistémologique",
+      "connaître les régimes de savoirs",
+      "déconstruire les discours, avec distance critique"
+     ]
+    ]
+   ],
+   "retenir": "Regarder d’un œil critique comment la géographie produit ses savoirs.",
+   "source": "cours 01, d. 4-5 et 43"
+  },
+  {
+   "id": "g24",
+   "type": "situation",
+   "notion": "Enseignement spiralaire",
+   "bloc": "rubrique 2.9",
+   "situation": "Un collègue dit : « Les échelles, c’est trop difficile en 3H. On verra ça en 8H, une fois pour toutes. »",
+   "origine": "Situation construite.",
+   "question": "Que lui réponds-tu ?",
+   "reponse": [
+    [
+     "L’idée à rappeler",
+     "Bruner : toute matière peut être enseignée à tout âge, **si on la présente de façon appropriée** : c’est le travail didactique qui la rend accessible."
+    ],
+    [
+     "Pour planifier",
+     "**Enseignement spiralaire** : on revient régulièrement sur les mêmes notions, à un niveau plus complexe."
+    ],
+    [
+     "En géographie",
+     "La spirale se construit autour des quatre concepts intégrateurs, dont l’échelle."
+    ]
+   ],
+   "retenir": "Pas une fois pour toutes : on y revient, chaque fois plus complexe.",
+   "source": "cours 01, d. 27. Corrigé proposé."
+  },
+  {
+   "id": "g11",
+   "type": "notion",
+   "notion": "Savoir émancipateur",
+   "bloc": "rubrique 2.10",
+   "question": "Qu’est-ce qu’un savoir émancipateur, et comment l’enseigner ?",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Un savoir qui vise l’**autonomie de pensée** et l’**action collective**, voire une transformation vers plus de liberté, de justice et d’égalité."
+    ],
+    [
+     "Comment le construire",
+     "Mettre en relation les **registres de savoirs** autour d’une question de société proche des élèves."
+    ],
+    [
+     "L’approche engagée",
+     "Faire prendre conscience d’**inégalités spatiales** ou d’injustices, et chercher comment y remédier. Exemple : des villes souvent aménagées par des hommes pour des hommes."
+    ]
+   ],
+   "retenir": "Penser par soi-même et agir ensemble.",
+   "source": "cours 01, d. 28-29 ; forum, 13.10"
+  },
+  {
+   "id": "g40",
+   "type": "notion",
+   "notion": "Géographie spontanée et raisonnée",
+   "bloc": "rubrique 3.1",
+   "question": "Qu’est-ce qui sépare la géographie spontanée de la géographie raisonnée, et que fait la géographie expérientielle ?",
+   "reponse": [
+    [
+     "Spontanée",
+     "Celle de la **pratique quotidienne** (se déplacer, se repérer) : **intérêt individuel**, savoirs propres à chacun."
+    ],
+    [
+     "Raisonnée",
+     "Des **notions, concepts et méthodes** : changer d’échelle, faire primer l’**intérêt collectif**."
+    ],
+    [
+     "Expérientielle",
+     "Elle fait **questionner** ses représentations et ses pratiques, et les relire avec les savoirs de la classe : c’est le levier pour relier les deux et donner du sens."
+    ]
+   ],
+   "retenir": "Partir de la pratique de l’élève pour la relier aux concepts.",
+   "source": "cours 02, d. 5 (Leininger-Frézal et al., 2020)"
+  },
+  {
+   "id": "s4",
+   "type": "schema",
+   "notion": "La démarche des 4I",
+   "bloc": "rubrique 3.2",
+   "question": "La démarche des 4I : quelles sont les quatre phases, dans l’ordre ? Dis ce qu’on fait à chacune.",
+   "schema": {
+    "nom": "Les 4I",
+    "h": 408,
+    "boites": [
+     {
+      "x": 20,
+      "y": 8,
+      "w": 244,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#Immersion",
+       "se confronter aux représentations",
+       "des pratiques spatiales"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 112,
+      "w": 244,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Interaction",
+       "raisonner avec des",
+       "outils géographiques"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 216,
+      "w": 244,
+      "h": 70,
+      "c": "#fff0c9",
+      "l": [
+       "#Institutionnalisation",
+       "définir les concepts",
+       "et les connaissances"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 320,
+      "w": 244,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Implémentation",
+       "valider les savoirs",
+       "par l’expérience :",
+       "les réutiliser"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M142 78 V109"
+     },
+     {
+      "d": "M142 182 V213"
+     },
+     {
+      "d": "M142 286 V317"
+     },
+     {
+      "d": "M264 360 H284 V43 H267",
+      "t": [
+       "en",
+       "boucle"
+      ],
+      "x": 292,
+      "y": 196,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Se confronter, analyser, définir, réutiliser.",
+   "source": "cours 02, d. 8 (Leininger-Frézal et al., 2020), redessiné : au cours, les phases forment un cercle"
+  },
+  {
+   "id": "g4",
+   "type": "situation",
+   "notion": "Modes de pensée spontanés et scientifiques",
+   "bloc": "rubrique 3.3",
+   "situation": "Trois élèves parlent. a) « Ce quartier a toujours été comme ça. » b) « Une ville, c’est Lausanne. » c) « Tout le monde marche pour venir à l’école : moi, je viens à pied. »",
+   "question": "Quel mode de pensée spontané reconnais-tu dans chaque phrase ? Vers quel mode scientifique le faire évoluer ? Puis cite les quatre autres couples.",
+   "reponse": [
+    [
+     "Les réponses",
+     [
+      "a) **vision figée** de l’espace → vision évolutive de l’espace",
+      "b) **mot-étiquette** → concept défini par des attributs",
+      "c) **espace vécu, temps vécu** → prendre en compte d’autres vécus"
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "Pour c), l’**observation subjective** : l’élève ne regarde que depuis sa propre expérience. Dis ton indice."
+    ],
+    [
+     "Les quatre autres couples",
+     [
+      "observation subjective → observation critériée",
+      "explications égocentriques et symboliques → explications fondées sur des enquêtes",
+      "conception mécaniste des actions humaines → processus de décision complexes",
+      "prédominance de l’instant présent (« présentisme ») → inscription dans des durées"
+     ]
+    ]
+   ],
+   "retenir": "On part de ce que dit l’élève, puis on élargit : le temps, les attributs, les autres.",
+   "source": "cours 02, d. 11 ; notes du cours 02. Corrigé proposé.",
+   "origine": "a) et b) : exemples notés au cours ; c) : phrase construite."
+  },
+  {
+   "id": "s5",
+   "type": "schema",
+   "notion": "Le schéma de la pensée complexe",
+   "bloc": "rubrique 3.4",
+   "question": "La pensée complexe (Hertig) : la base, puis quatre relations qui s’y ajoutent. Nomme les cinq cases.",
+   "schema": {
+    "nom": "Pensée complexe",
+    "h": 330,
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 344,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#La causalité",
+       "cause-effet, causes multiples,",
+       "effets multiples, syllogisme"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 128,
+      "w": 168,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Action-rétroaction",
+       "#et récursivité"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 128,
+      "w": 168,
+      "h": 66,
+      "c": "#fbe2cf",
+      "l": [
+       "#Tension dialogique",
+       "– dilemme"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 224,
+      "w": 168,
+      "h": 66,
+      "c": "#fff0c9",
+      "l": [
+       "#Principe",
+       "#hologrammique"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 224,
+      "w": 168,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Mode de pensée",
+       "#disciplinaire"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 80 V124",
+      "t": [
+       "base nécessaire,",
+       "pas suffisante"
+      ],
+      "x": 188,
+      "y": 100,
+      "a": "start"
+     }
+    ],
+    "textes": [
+     {
+      "x": 92,
+      "y": 210,
+      "t": "l’effet revient agir",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 210,
+      "t": "deux logiques s’opposent",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 92,
+      "y": 308,
+      "t": "la partie dans le tout",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 308,
+      "t": "questions de la discipline",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "La causalité est nécessaire, mais pas suffisante pour penser la complexité.",
+   "source": "cours 02, d. 12 ; forum, 15.12. Redessiné : au cours, la causalité est en bas (la base)."
+  },
+  {
+   "id": "g39",
+   "type": "notion",
+   "notion": "La base de la pensée complexe",
+   "bloc": "rubrique 3.4",
+   "question": "La base de la pensée complexe : nomme les quatre relations de causalité, avec un exemple pour chacune. Que vaut cette base ?",
+   "reponse": [
+    [
+     "Les quatre relations",
+     [
+      "**cause à effet** (linéaire) : nos habitudes et le réchauffement climatique",
+      "**causes multiples** : CO₂, méthane et azote",
+      "**effets multiples** : changement climatique → océans acidifiés et réchauffement",
+      "**syllogisme** : qui travaille hors de son domicile est pendulaire ; Léa le fait ; donc Léa est pendulaire"
+     ]
+    ],
+    [
+     "La chaîne causale",
+     "Une suite où chaque effet devient la cause du suivant : elle relève de la relation de cause à effet, ce n’est pas une cinquième."
+    ],
+    [
+     "Sa valeur",
+     "Une base **nécessaire, mais pas suffisante**."
+    ]
+   ],
+   "retenir": "Une cause, des causes, des effets, un syllogisme.",
+   "source": "cours 02, d. 12 ; forum, 15.12"
+  },
+  {
+   "id": "g5",
+   "type": "notion",
+   "notion": "Pensée complexe",
+   "bloc": "rubrique 3.4",
+   "question": "Qu’est-ce que la pensée complexe ? Donne un exemple de rétroaction.",
+   "reponse": [
+    [
+     "Ce que c’est",
+     "Un outil pour analyser une situation comme un **système** : les **acteurs**, les **facteurs**, leurs **interactions** et leur évolution."
+    ],
+    [
+     "Ce qu’elle dépasse",
+     "L’explication par une seule cause, et le raisonnement binaire (tout l’un ou tout l’autre)."
+    ],
+    [
+     "Une rétroaction",
+     "Une élève : manger moins de viande, mais elle serait jetée au magasin, « encore plus de gaspillage ». **L’effet revient contre l’action** et la freine : rétroaction négative (positive quand il l’amplifie)."
+    ]
+   ],
+   "retenir": "Plusieurs causes, plusieurs effets, et des effets qui reviennent sur les causes.",
+   "source": "cours 02, d. 12-15 ; exemple de Jenni, Varcher et Hertig (2013), ressource du cours"
+  },
+  {
+   "id": "g27",
+   "type": "situation",
+   "notion": "Reconnaître les relations de la pensée complexe",
+   "bloc": "rubrique 3.4",
+   "situation": "Des élèves parlent d’alimentation. a) « Si on mange moins de viande, elle sera jetée au magasin : encore plus de gaspillage. » b) « Tout le monde a le droit d’en manger, mais ce ne sera pas possible pour tout le monde. » c) Une élève fait remarquer que la réponse change selon l’endroit où l’on habite. d) « Trop de pollution pourrait abîmer le cacao, donc moins de fèves, donc moins de chocolat. »",
+   "origine": "Propos d’élèves résumés d’après le cours ; la suite de d) est ajoutée.",
+   "question": "Quelle relation de la pensée complexe reconnais-tu dans chaque propos ?",
+   "reponse": [
+    [
+     "Les relations",
+     [
+      "a) **action – rétroaction** (négative)",
+      "b) **tension dialogique – dilemme**",
+      "c) **mode de pensée disciplinaire**",
+      "d) **chaîne causale** (relation linéaire de cause à effet : les deux se disent)"
+     ]
+    ],
+    [
+     "Les indices",
+     [
+      "a) l’effet revient freiner l’action",
+      "b) deux logiques s’opposent",
+      "c) un concept de la géographie : on change de lieu et d’échelle",
+      "d) chaque effet devient la cause du suivant"
+     ]
+    ]
+   ],
+   "retenir": "Un effet qui revient : boucle. Deux logiques : dilemme. Une suite : chaîne.",
+   "source": "cours 02, d. 12 et 17 ; Jenni, Varcher et Hertig (2013), ressource du cours. Corrigé proposé."
+  },
+  {
+   "id": "g28",
+   "type": "situation",
+   "notion": "Des catégories situées",
+   "bloc": "rubrique 3.5",
+   "situation": "Devant la photo d’un bateau surchargé, des élèves disent « les migrants », « les réfugiés », « les sans-papiers ».",
+   "origine": "Exemple du cours, mis en situation.",
+   "question": "Que fais-tu de ces mots avec la classe, et pourquoi (Audigier) ?",
+   "reponse": [
+    [
+     "La raison",
+     "Tout discours sur le monde social est **situé** : il vient d’un point de vue, à commencer par les catégories de la langue."
+    ],
+    [
+     "Les mots",
+     [
+      "« migrants » : tenu pour neutre",
+      "« réfugiés » : connoté",
+      "« sans-papiers » : négatif",
+      "« les migrants » rend invisibles « les migrantes »"
+     ]
+    ],
+    [
+     "Le geste",
+     "Travailler et construire ces catégories avec les élèves, avec une **posture critique**."
+    ]
+   ],
+   "retenir": "Nommer des personnes, c’est déjà prendre un point de vue.",
+   "source": "cours 02, d. 18-19 ; notes du cours 02. Corrigé proposé."
+  },
+  {
+   "id": "s6",
+   "type": "schema",
+   "notion": "Modèle d’enquête CIIP 1–4H",
+   "bloc": "rubrique 3.6",
+   "question": "Modèle d’enquête CIIP 1–4H : les six étapes, dans l’ordre.",
+   "schema": {
+    "nom": "CIIP 1–4H",
+    "h": 440,
+    "boites": [
+     {
+      "x": 20,
+      "y": 8,
+      "w": 250,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Amorce",
+       "faire réagir les élèves"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 84,
+      "w": 250,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Organisation",
+       "#du questionnement"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 160,
+      "w": 250,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Démarche",
+       "#de vérification"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 236,
+      "w": 250,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Mise en commun"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 312,
+      "w": 250,
+      "h": 56,
+      "c": "#fff0c9",
+      "l": [
+       "#Bilan ou synthèse"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 388,
+      "w": 250,
+      "h": 48,
+      "c": "#fbe2cf",
+      "l": [
+       "#Relance"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M145 64 V81"
+     },
+     {
+      "d": "M145 140 V157"
+     },
+     {
+      "d": "M145 216 V233"
+     },
+     {
+      "d": "M145 292 V309"
+     },
+     {
+      "d": "M145 368 V385"
+     },
+     {
+      "d": "M270 412 H290 V36 H273",
+      "t": [
+       "nouvelle",
+       "question"
+      ],
+      "x": 298,
+      "y": 214,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Amorce : un problème ou une question d’élève, expression libre, écoute.",
+   "source": "cours 02, d. 23-25 (Guide CIIP 3e-4e, p. 34-39), redessiné"
+  },
+  {
+   "id": "g6",
+   "type": "schema",
+   "notion": "Le modèle d’enquête de Hertig",
+   "bloc": "rubrique 3.7",
+   "question": "Reconstruis les cinq éléments du modèle d’enquête de Hertig, dans l’ordre. À quoi sert chacun ?",
+   "schema": {
+    "nom": "Modèle de Hertig",
+    "h": 474,
+    "mots": [
+     "synthèse générale",
+     "problématique",
+     "élément déclencheur",
+     "action ou prise de position",
+     "unités d’apprentissage"
+    ],
+    "boites": [
+     {
+      "x": 20,
+      "y": 10,
+      "w": 320,
+      "h": 84,
+      "c": "#fff0c9",
+      "l": [
+       "#Élément déclencheur",
+       "éveille l’intérêt,",
+       "fait exprimer les représentations,",
+       "fait émerger les questions"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 126,
+      "w": 320,
+      "h": 60,
+      "c": "#fbe2cf",
+      "l": [
+       "#Problématique",
+       "la question ouverte qui lance l’enquête"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 218,
+      "w": 320,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Unités d’apprentissage",
+       "chacune traite une sous-question"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 310,
+      "w": 320,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Synthèse générale",
+       "relie les résultats, conceptualise"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 402,
+      "w": 320,
+      "h": 60,
+      "c": "#f8dade",
+      "l": [
+       "#Action ou prise de position",
+       "réinvestit les savoirs et leur donne sens"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 94 V123"
+     },
+     {
+      "d": "M180 186 V215"
+     },
+     {
+      "d": "M180 278 V307"
+     },
+     {
+      "d": "M180 370 V399"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Ce qui distingue ce modèle : il finit par une action ou une prise de position.",
+   "source": "cours 02, d. 26 (Hertig, 2009), simplifié : au cours, les unités d’apprentissage sont dessinées côte à côte"
+  },
+  {
+   "id": "s7",
+   "type": "schema",
+   "notion": "Modèle d’enquête CIIP 5–8H",
+   "bloc": "rubrique 3.8",
+   "question": "Modèle d’enquête CIIP 5–8H : que met-on dans les quatre cases ? Les deux premières forment la problématisation.",
+   "schema": {
+    "nom": "CIIP 5–8H",
+    "h": 384,
+    "boites": [
+     {
+      "x": 20,
+      "y": 8,
+      "w": 236,
+      "h": 68,
+      "c": "#dbe7f4",
+      "l": [
+       "#Amorce",
+       "une situation qui fait",
+       "réagir les élèves"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 108,
+      "w": 236,
+      "h": 68,
+      "c": "#dbe7f4",
+      "l": [
+       "#Questionnement",
+       "leurs réactions deviennent",
+       "des questions"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 208,
+      "w": 236,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Recherche",
+       "dans des documents",
+       "ou sur le terrain"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 308,
+      "w": 236,
+      "h": 68,
+      "c": "#fff0c9",
+      "l": [
+       "#Synthèse",
+       "répondre au question-",
+       "nement, institutionnaliser"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M138 76 V105"
+     },
+     {
+      "d": "M138 176 V205"
+     },
+     {
+      "d": "M138 276 V305"
+     },
+     {
+      "d": "M262 10 H272 V174 H262",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 278,
+      "y": 84,
+      "t": "A : la",
+      "a": "start",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 100,
+      "t": "problé-",
+      "a": "start",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 116,
+      "t": "matisation",
+      "a": "start",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 246,
+      "t": "B",
+      "a": "start",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 346,
+      "t": "C",
+      "a": "start",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Trois temps : problématiser, rechercher, synthétiser. Ce schéma appelle « élément déclencheur » toute la problématisation.",
+   "source": "cours 02, d. 27 (Guide didactique 5e-6e, p. 10), redessiné de haut en bas"
+  },
+  {
+   "id": "s8",
+   "type": "schema",
+   "notion": "Modèle d’enquête de Fabre",
+   "bloc": "rubrique 3.9",
+   "question": "Modèle de Fabre : d’où naît l’énigme, et comment avance l’enquête ? Commence en haut.",
+   "schema": {
+    "nom": "Modèle de Fabre",
+    "h": 590,
+    "boites": [
+     {
+      "x": 8,
+      "y": 30,
+      "w": 164,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Modèle explicatif",
+       "cause → effet"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 30,
+      "w": 164,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Données",
+       "#empiriques",
+       "des faits"
+      ]
+     },
+     {
+      "x": 70,
+      "y": 134,
+      "w": 200,
+      "h": 52,
+      "c": "#f8dade",
+      "l": [
+       "#Énigme"
+      ]
+     },
+     {
+      "x": 70,
+      "y": 212,
+      "w": 200,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Questions",
+       "#et hypothèses",
+       "générales, puis spécifiques"
+      ]
+     },
+     {
+      "x": 70,
+      "y": 308,
+      "w": 200,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Indices",
+       "tirés des sources"
+      ]
+     },
+     {
+      "x": 70,
+      "y": 390,
+      "w": 200,
+      "h": 70,
+      "c": "#fff0c9",
+      "l": [
+       "#Savoir de niveau",
+       "#supérieur",
+       "plus élaboré"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 498,
+      "w": 300,
+      "h": 82,
+      "c": "#fbe2cf",
+      "l": [
+       "#Trois enquêtes",
+       "sur l’objet, sur l’enquête,",
+       "sur notre manière de",
+       "comprendre le monde"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M108 92 L138 131"
+     },
+     {
+      "d": "M268 92 L210 131"
+     },
+     {
+      "d": "M170 186 V209"
+     },
+     {
+      "d": "M170 282 V305"
+     },
+     {
+      "d": "M170 364 V387"
+     },
+     {
+      "d": "M70 425 H20 V95",
+      "t": [
+       "on y",
+       "revient"
+      ],
+      "x": 26,
+      "y": 254,
+      "a": "start"
+     },
+     {
+      "d": "M276 214 H284 V458 H276",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 18,
+      "t": "1. Préparation",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 174,
+      "y": 114,
+      "t": "écart, tension",
+      "a": "middle",
+      "s": 12
+     },
+     {
+      "x": 290,
+      "y": 330,
+      "t": "2.",
+      "a": "start",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 290,
+      "y": 346,
+      "t": "Réalisation",
+      "a": "start",
+      "s": 12,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 486,
+      "t": "Sous l’ensemble, trois niveaux :",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "L’écart entre un modèle explicatif et un fait crée l’énigme. Exemple : Charmey, grand domaine skiable, prête à tourner le dos au ski.",
+   "source": "cours 02, d. 28-29 (Fabre, 2011, formalisé par Honoré, 2020), simplifié et redessiné de haut en bas"
+  },
+  {
+   "id": "g25",
+   "type": "situation",
+   "notion": "Expérience spatiale",
+   "bloc": "rubrique 3.10",
+   "situation": "Pour travailler sur le quartier : a) les élèves disent par où ils passent pour venir à l’école ; b) la classe part en excursion ; c) elle écoute des habitants âgés ; d) elle joue un débat de commune en jeu de rôle.",
+   "origine": "Situations construites à partir du schéma du cours.",
+   "question": "Chaque expérience spatiale est-elle directe ou indirecte ? Qu’est-ce qu’on privilégie avec des grands ?",
+   "reponse": [
+    [
+     "Directe",
+     "a) et b) : le vécu des élèves (leurs pratiques) ou le terrain pendant le cours."
+    ],
+    [
+     "Indirecte",
+     "c) et d) : les pratiques **d’autres acteurs**, par leurs discours ou par la simulation."
+    ],
+    [
+     "Avec des grands",
+     "Plus les élèves sont grands, plus on part des représentations d’autres personnes (c) ou d’un jeu de rôle (d)."
+    ]
+   ],
+   "retenir": "Directe : mon vécu, le terrain. Indirecte : le discours des autres, la simulation.",
+   "source": "cours 02, d. 9 (Leininger-Frézal et al., 2020) ; notes du cours 02. Corrigé proposé."
+  },
+  {
+   "id": "g31",
+   "type": "notion",
+   "notion": "Carte sensible",
+   "bloc": "rubrique 3.11",
+   "question": "Qu’est-ce qu’une carte sensible ? En quoi diffère-t-elle d’une carte traditionnelle ?",
+   "reponse": [
+    [
+     "Ce qu’elle montre",
+     "Les ressentis, les ambiances, les lieux qu’on aime ou qu’on évite, les souvenirs, les pratiques de l’espace."
+    ],
+    [
+     "La différence",
+     "Elle ne cherche pas à localiser avec précision : elle exprime un **vécu subjectif**."
+    ],
+    [
+     "En classe",
+     "Faire exprimer aux élèves leur rapport vécu à un lieu."
+    ]
+   ],
+   "retenir": "La carte sensible dit comment on vit un lieu.",
+   "source": "cours 02, d. 10 ; notes du cours 02"
+  },
+  {
+   "id": "g29",
+   "type": "situation",
+   "notion": "Construire un concept",
+   "bloc": "rubrique 3.12",
+   "situation": "Trois collègues : 1) « Les concepts, c’est trop abstrait pour des petits. » 2) « Je leur donne la définition du quartier, et c’est acquis. » 3) « On a étudié notre quartier : le concept est maîtrisé. »",
+   "origine": "Les trois idées reçues du cours, mises en situation.",
+   "question": "Réponds à chacun.",
+   "reponse": [
+    [
+     "Au premier",
+     "Ce n’est pas l’âge qui limite, mais la manière de construire peu à peu la compréhension (Bruner)."
+    ],
+    [
+     "Au deuxième",
+     "Une définition ne suffit pas : le concept se construit par une ou plusieurs **enquêtes**."
+    ],
+    [
+     "Au troisième",
+     "Il faut **plusieurs cas**, les confronter, et travailler le **transfert**."
+    ]
+   ],
+   "retenir": "Un concept n’est pas un mot : mot-étiquette, attributs, exemples ; il se construit sur plusieurs cas.",
+   "source": "cours 02, d. 21-22. Corrigé proposé."
+  },
+  {
+   "id": "g30",
+   "type": "situation",
+   "notion": "Choisir un modèle d’enquête",
+   "bloc": "rubrique 3.13",
+   "situation": "Une collègue dit : « Il n’y a qu’une bonne façon de mener une enquête. Prends-la, pas besoin de la nommer. »",
+   "origine": "Situation construite.",
+   "question": "Que réponds-tu, d’après le formateur et le cours ?",
+   "reponse": [
+    [
+     "Le nombre de modèles",
+     "Il en existe plusieurs, propres à la géographie ou transversaux, chacun avec ses **limites et ses avantages**."
+    ],
+    [
+     "Deux traits donnés",
+     [
+      "**Fabre** : la tension entre un modèle explicatif et un fait ; trois niveaux d’institutionnalisation",
+      "**Hertig** : le réinvestissement des savoirs"
+     ]
+    ],
+    [
+     "La règle",
+     "Choisir selon les objectifs fixés avec sa classe, et **toujours référencer** le modèle utilisé."
+    ]
+   ],
+   "retenir": "Choisir selon ses objectifs, et nommer son modèle.",
+   "source": "forum, 15.12 ; notes du cours 02. Corrigé proposé."
+  },
+  {
+   "id": "g37",
+   "type": "guidee",
+   "notion": "Proposer une démarche d’enquête",
+   "bloc": "rubrique 3.14",
+   "situation": "Une 5H met du temps à se mettre au travail. Plusieurs élèves disent : « C’est nul d’habiter à la campagne. »",
+   "origine": "Situation de l’exercice du cours, résumée.",
+   "question": "Propose les grandes lignes d’une démarche d’enquête sur « Habiter ».",
+   "etapes": [
+    [
+     "Quel modèle d’enquête suis-tu ? Cite sa référence.",
+     "Par exemple **Hertig (2009)** : élément déclencheur, problématique, unités d’apprentissage, synthèse, action ou prise de position."
+    ],
+    [
+     "Quel élément déclencheur ? Pourquoi est-il bon ?",
+     "Exemple : des photos de logements très différents, « Où voudrais-tu habiter, et où pas ? ». Un **support**, du **vécu**, un **débat**."
+    ],
+    [
+     "Formule la problématique.",
+     "Une question ouverte : « Pourquoi des personnes choisissent-elles d’habiter à des endroits différents ? »"
+    ],
+    [
+     "Que cherche la classe ? Avec quels concepts ?",
+     "Terrain (écoquartier, ville, campagne) : les **acteurs** et leurs besoins, la **localisation**, l’**organisation de l’espace**, l’**échelle** (liens local-global). Dépasser « nul / bien » : pensée complexe et critique."
+    ],
+    [
+     "Comment termines-tu ?",
+     "Les élèves synthétisent et conceptualisent, l’enseignant·e institutionnalise, trace écrite, puis réinvestissement : débat ou prise de position."
+    ]
+   ],
+   "reponse": [
+    [
+     "Les apports du retour au cours",
+     [
+      "Lussault : l’Anthropocène, l’habitat au sens large, prendre soin des autres et du monde",
+      "Hertig : les liens local-global, les acteurs et leurs actions",
+      "CIIP : travailler sur le terrain"
+     ]
+    ]
+   ],
+   "retenir": "Modèle cité, déclencheur, problématique, recherche avec les concepts, synthèse, réinvestissement.",
+   "source": "cours 02, d. 30 ; notes du cours 03. Corrigé proposé : l’exercice n’a pas de corrigé officiel."
+  },
+  {
+   "id": "g38",
+   "type": "guidee",
+   "notion": "Analyser une séquence",
+   "bloc": "rubrique 3.7",
+   "situation": "En 6H, une enseignante commence par un exposé sur le tourisme et distribue des définitions. Les élèves décrivent ensuite leur région à partir d’une affiche publicitaire. Elle écrit elle-même la synthèse au tableau, et la leçon s’arrête là.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cette séquence : ce qui ne va pas, et ce qui manque.",
+   "etapes": [
+    [
+     "L’élément déclencheur est-il bon ? Pourquoi ?",
+     "Non : un **exposé** et une **liste de définitions** n’en sont pas. Il faut un support lié au vécu, qui étonne ou pose un problème."
+    ],
+    [
+     "Quelle manière de faire de la géographie ?",
+     "**Descriptive** : on décrit un territoire particulier."
+    ],
+    [
+     "Que dire de l’affiche utilisée ?",
+     "Elle n’est pas le réel : c’est une construction avec un **point de vue**. La croiser avec d’autres sources."
+    ],
+    [
+     "Que manque-t-il par rapport au modèle de Hertig (2009) ?",
+     "Une **problématique**, des unités d’apprentissage qui y répondent, une synthèse construite avec les élèves, une **action ou prise de position**."
+    ],
+    [
+     "Propose un réinvestissement.",
+     "Par exemple un débat : « Faut-il accueillir plus de touristes dans notre région ? », avec une position justifiée."
+    ]
+   ],
+   "reponse": [
+    [
+     "À ajouter si tu l’as vu",
+     "La synthèse faite par l’enseignante seule : les élèves ne rassemblent rien eux-mêmes."
+    ]
+   ],
+   "retenir": "Déclencheur, problématique, recherche, synthèse, réinvestissement : chercher ce qui manque.",
+   "source": "cours 01, d. 18 et 30-34 ; cours 02, d. 26 ; cours 03, d. 13. Corrigé proposé."
+  },
+  {
+   "id": "g32",
+   "type": "situation",
+   "notion": "Problématiser",
+   "bloc": "rubrique 4.2",
+   "situation": "a) La classe formule : « Pourquoi certaines zones de la cour sont-elles plus fréquentées ? » b) Les groupes comparent leurs photos et en discutent. c) Par groupes, les élèves classent les zones de la cour et les photographient. Plus tard, l’enseignante corrige les comptes rendus.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Remets la problématisation dans l’ordre et nomme ses étapes. Qu’est-ce qui n’en fait pas partie ? Quel savoir vise-t-on ?",
+   "reponse": [
+    [
+     "Les étapes",
+     [
+      "1. c) une **tâche** de départ : l’élément déclencheur",
+      "2. b) **exploiter les productions** : mise en commun, débat",
+      "3. a) un **questionnement** qui fasse sens pour les élèves"
+     ]
+    ],
+    [
+     "L’intrus",
+     "Corriger les comptes rendus : c’est de l’évaluation."
+    ],
+    [
+     "Le savoir visé",
+     "Le **savoir des questions** compte plus que celui des réponses (Sgard et al.)."
+    ]
+   ],
+   "retenir": "Tâche, mise en commun, questionnement. Une étape mal faite compromet la suite.",
+   "source": "cours 03, d. 9 et 12 ; notes du cours 03. Corrigé proposé."
+  },
+  {
+   "id": "g7",
+   "type": "situation",
+   "notion": "Élément déclencheur",
+   "bloc": "rubrique 4.3",
+   "situation": "Pour une enquête sur les déchets de l’école, une enseignante commence par présenter le plan des activités et une liste de définitions.",
+   "question": "Est-ce un bon élément déclencheur ? Propose mieux, puis cite les six caractéristiques d’un bon déclencheur et ce qui n’en est pas un.",
+   "reponse": [
+    [
+     "Le verdict",
+     "Non : un plan ou une liste de définitions n’en est pas un."
+    ],
+    [
+     "Une meilleure entrée (proposée)",
+     "Faire **estimer**, puis **peser** les déchets de la classe pendant une semaine : un support, du vécu, une surprise."
+    ],
+    [
+     "Les six caractéristiques",
+     [
+      "s’appuie sur un **support**",
+      "fait le lien avec le **vécu** des élèves",
+      "**étonne** : problème, dilemme, idée reçue, énigme",
+      "développe la **créativité**",
+      "favorise le **débat**",
+      "se relie à un **enjeu d’actualité**"
+     ]
+    ],
+    [
+     "Ce qui n’en est pas un",
+     [
+      "une discussion générale",
+      "un exposé",
+      "une liste de définitions",
+      "l’annonce de l’enquête ou le plan des activités"
+     ]
+    ]
+   ],
+   "retenir": "Support, vécu, surprise, créativité, débat, actualité.",
+   "source": "cours 03, d. 13. Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "g33",
+   "type": "situation",
+   "notion": "Définir et dévoluer une tâche",
+   "bloc": "rubrique 4.4",
+   "situation": "Après la lecture d’un article sur le transport à vélo, une stagiaire dit : « Par groupes, faites une affiche semblable, avec d’autres transports, pour la ville de Rolle. »",
+   "origine": "Exemple du cours (tâche donnée en stage, 7H), résumé.",
+   "question": "Pourquoi cette tâche est-elle mal définie ? Cite ce qui manque.",
+   "reponse": [
+    [
+     "Ce qui manque",
+     [
+      "**les critères** : à quoi reconnaît-on une affiche réussie ?",
+      "**un modèle qui ressemble** : on montre un article, on demande une affiche",
+      "**un support cartographique** : de quelle partie de Rolle parle-t-on ?",
+      "**des sources** sur lesquelles s’appuyer"
+     ]
+    ]
+   ],
+   "retenir": "Définir d’abord la tâche, pour que l’élève puisse la prendre à son compte.",
+   "source": "cours 03, d. 17 ; notes du cours 03"
+  },
+  {
+   "id": "g8",
+   "type": "situation",
+   "notion": "Formuler une consigne (Hertig)",
+   "bloc": "rubrique 4.5",
+   "situation": "« Par deux, en classe, en vingt minutes, comparez les cartes de la commune en 1900 et aujourd’hui. Notez trois changements. À finir pour jeudi. »",
+   "question": "Vérifie cette consigne avec les sept questions du canevas. Que manque-t-il ?",
+   "reponse": [
+    [
+     "Ce qui est là",
+     [
+      "qui ? par deux",
+      "quoi ? comparer et noter trois changements",
+      "quand ? vingt minutes (la durée)",
+      "où ? en classe",
+      "pour quand ? jeudi (l’échéance)",
+      "comment ? avec les cartes de 1900 et d’aujourd’hui"
+     ]
+    ],
+    [
+     "Ce qui manque",
+     "**Pourquoi ?** On ne sait pas quel est le sens de la tâche, ce qu’on cherche à apprendre."
+    ]
+   ],
+   "retenir": "Qui, quoi, où, quand, pour quand, comment, pourquoi.",
+   "source": "cours 03, d. 18 (Hertig). Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "s9",
+   "type": "schema",
+   "notion": "Le cadre conceptuel",
+   "bloc": "rubrique 4.6",
+   "question": "Le cadre conceptuel (Hertig) : nomme les quatre blocs de savoirs, à l’aide des indices.",
+   "schema": {
+    "nom": "Cadre conceptuel",
+    "h": 340,
+    "boites": [
+     {
+      "x": 95,
+      "y": 28,
+      "w": 170,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Connaissances",
+       "#factuelles"
+      ]
+     },
+     {
+      "x": 105,
+      "y": 136,
+      "w": 150,
+      "h": 60,
+      "c": "#f8dade",
+      "l": [
+       "#Concepts",
+       "#intégrateurs"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 232,
+      "w": 140,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Outils"
+      ]
+     },
+     {
+      "x": 212,
+      "y": 232,
+      "w": 140,
+      "h": 60,
+      "c": "#fff0c9",
+      "l": [
+       "#Capacités",
+       "#transversales"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 88 V136",
+      "sans": 1
+     },
+     {
+      "d": "M105 166 H78 V232",
+      "sans": 1
+     },
+     {
+      "d": "M255 166 H282 V232",
+      "sans": 1
+     },
+     {
+      "d": "M95 58 H40 V232",
+      "sans": 1
+     },
+     {
+      "d": "M265 58 H320 V232",
+      "sans": 1
+     },
+     {
+      "d": "M148 276 H212",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 18,
+      "t": "notions, faits, processus",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 214,
+      "t": "outils de pensée",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 78,
+      "y": 312,
+      "t": "supports à exploiter",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 78,
+      "y": 328,
+      "t": "ou à construire",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 282,
+      "y": 312,
+      "t": "pour exploiter,",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 282,
+      "y": 328,
+      "t": "faire, rendre compte",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Savoir en géographie, ce n’est pas empiler des faits : ce sont les liens entre ces blocs.",
+   "source": "cours 03, d. 23 (Hertig, 2009), redessiné"
+  },
+  {
+   "id": "g34",
+   "type": "situation",
+   "notion": "Que veut dire savoir en géographie",
+   "bloc": "rubrique 4.10",
+   "situation": "Un élève connaît le mot « pendulaire » mais ne sait pas s’en servir. Un collègue dit : « Donne-lui plus de faits à retenir. »",
+   "origine": "Situation construite.",
+   "question": "Que veut dire « savoir » en géographie ? Montre-le avec les quatre blocs sur les pendulaires.",
+   "reponse": [
+    [
+     "Savoir",
+     "**Organiser, mettre en relation et en contexte** des informations (Morin, cité par Hertig), pas les accumuler."
+    ],
+    [
+     "Les quatre blocs",
+     [
+      "connaissance : le mot « pendulaire »",
+      "concept : « pourquoi là ? »",
+      "outil : la carte des transports publics",
+      "capacité : lire cette carte"
+     ]
+    ]
+   ],
+   "retenir": "Pas une liste de faits : un réseau de liens.",
+   "source": "cours 03, d. 22-23. Corrigé proposé."
+  },
+  {
+   "id": "g9",
+   "type": "notion",
+   "notion": "Synthétiser, conceptualiser, institutionnaliser",
+   "bloc": "rubrique 4.7",
+   "question": "Quelle différence y a-t-il entre synthétiser, conceptualiser et institutionnaliser ?",
+   "reponse": [
+    [
+     "Les trois gestes",
+     [
+      "**Synthétiser** : rassembler ce qu’on sait en un tout cohérent.",
+      "**Conceptualiser** : relier ces connaissances autour des concepts.",
+      "**Institutionnaliser** : l’enseignant montre que ce savoir existe déjà dans la discipline, et que chacun est maintenant **responsable de le savoir**."
+     ]
+    ]
+   ],
+   "retenir": "Rassembler, relier, rendre officiel.",
+   "source": "cours 03, d. 24 et 31-33"
+  },
+  {
+   "id": "g35",
+   "type": "notion",
+   "notion": "La trace écrite",
+   "bloc": "rubrique 4.8",
+   "question": "La trace écrite (Meunier et Sala) : à quoi sert-elle, sous quelles formes, à quels moments ?",
+   "reponse": [
+    [
+     "Usages",
+     "Mémorisation, compréhension, conceptualisation."
+    ],
+    [
+     "Formes",
+     "Repérages, schéma, résumé."
+    ],
+    [
+     "Moments",
+     "Au début, pendant, à la fin de la séance."
+    ],
+    [
+     "Dans une enquête",
+     "Construite avec les élèves, elle garde le raisonnement et la réponse à la problématique : ce n’est pas un texte recopié."
+    ]
+   ],
+   "retenir": "Des usages, des formes, des moments ; construite avec la classe.",
+   "source": "cours 03, d. 34 ; notes du cours 03"
+  },
+  {
+   "id": "g10",
+   "type": "situation",
+   "notion": "Le détour / retour",
+   "bloc": "rubrique 4.9",
+   "situation": "En 8H, la classe se demande s’il faut construire un parc éolien sur la crête voisine.",
+   "question": "Applique le modèle du détour / retour : que fait la classe, étape par étape ?",
+   "reponse": [
+    [
+     "Le départ",
+     "Un problème de **développement durable**, sur lequel il faudra se positionner en citoyen."
+    ],
+    [
+     "Le détour",
+     "Elle **analyse** le problème avec la géographie : par exemple les vents, les habitations, les acteurs."
+    ],
+    [
+     "Le retour",
+     "Elle revient au problème et **prend position**, en s’appuyant sur cette analyse."
+    ]
+   ],
+   "retenir": "D’abord analyser, ensuite se prononcer.",
+   "source": "cours 03, d. 35. Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "g36",
+   "type": "situation",
+   "notion": "Les dispositifs de réinvestissement",
+   "bloc": "rubrique 4.11",
+   "situation": "Après une enquête sur le quartier : a) chaque élève dit s’il faut fermer la rue aux voitures et pourquoi ; b) les élèves jouent la commerçante, l’habitant, le chauffeur de bus ; c) ils dessinent le quartier dans vingt ans, en version souhaitée et probable ; d) ils font une carte du quartier avec ce qu’ils ont appris.",
+   "origine": "Situations construites.",
+   "question": "Nomme chaque dispositif de réinvestissement et l’idée qui est derrière.",
+   "reponse": [
+    [
+     "Les dispositifs",
+     [
+      "a) le **débat**",
+      "b) le **jeu de rôle**",
+      "c) les **scénarios prospectifs**",
+      "d) la **représentation des territoires**"
+     ]
+    ],
+    [
+     "Les idées",
+     [
+      "a) justifier **sa** position avec les savoirs construits",
+      "b) défendre les intérêts de **l’acteur** représenté",
+      "c) imaginer plusieurs évolutions et leurs conséquences",
+      "d) représenter un territoire en mobilisant les savoirs"
+     ]
+    ]
+   ],
+   "retenir": "Retenir les types et leur idée, pas les exemples.",
+   "source": "cours 03, d. 36-45 ; notes du cours 03. Corrigé proposé."
+  }
+ ],
+ "format": "hep-cartes/1"
+}

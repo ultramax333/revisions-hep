@@ -1,0 +1,1244 @@
+{
+ "format": "hep-cartes/1",
+ "id": "shs-histoire-v1",
+ "titre": "SHS Histoire : cartes à réponse cachée",
+ "intro": [
+  "Tu réponds d’abord avec tes mots, comme à l’écrit. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen, tu réponds **sur le document**. Une feuille A4 recto verso, écrite à la main, est autorisée pour les trois disciplines. La présence de QCM n’est pas annoncée."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation à analyser",
+   "menu": "Une situation à analyser"
+  },
+  "notion": {
+   "nom": "Une idée : explique-la",
+   "menu": "Une idée à expliquer"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Un schéma à reconstruire"
+  }
+ },
+ "pied": [
+  "Les réponses viennent du bloc de révision et des corrigés du cours. Un corrigé « proposé » n’est pas un corrigé officiel."
+ ],
+ "cartes": [
+  {
+   "id": "h1",
+   "type": "notion",
+   "notion": "L’histoire selon Prost",
+   "bloc": "rubrique 1.1",
+   "question": "Qu’est-ce que l’histoire, selon Prost ? Donne les trois éléments.",
+   "reponse": [
+    [
+     "Les trois éléments",
+     [
+      "une **reconstitution** du passé, toujours en élaboration",
+      "des **traces** qui ont été conservées",
+      "des **questions spécifiques**, posées par l’historien en écho à son présent"
+     ]
+    ],
+    [
+     "Ce que ce n’est pas",
+     "Raconter le passé tel qu’il s’est déroulé, ranger des faits par ordre de date sans question, ou combler par l’imagination les trous des sources."
+    ]
+   ],
+   "retenir": "L’historien reconstruit le passé à partir de traces, avec des questions de son présent.",
+   "source": "question H01 ; cours d’introduction, d. 22"
+  },
+  {
+   "id": "h2",
+   "type": "situation",
+   "notion": "Analyser avec la définition de Prost",
+   "bloc": "rubrique 1.1",
+   "situation": "Une classe colle de vieilles photos du village sur une frise, dans l’ordre des dates. Puis elle passe à autre chose.",
+   "question": "Est-ce une démarche historienne au sens de Prost ? Dis dans quelle mesure, et justifie.",
+   "reponse": [
+    [
+     "Ce qui est là",
+     "Des **traces** : les vieilles photos."
+    ],
+    [
+     "Ce qui manque",
+     [
+      "une **question** posée aux photos depuis le présent",
+      "une **reconstitution** : rien n’est expliqué"
+     ]
+    ],
+    [
+     "La conclusion",
+     "Pas encore, ou très peu : il y a des traces, mais un simple classement par dates, sans question ni reconstitution, n’est pas de l’histoire au sens de Prost."
+    ]
+   ],
+   "retenir": "On cherche les trois éléments un par un, puis on conclut en degré.",
+   "source": "question H02 ; exercice en ligne du cours 01, Q2 (une compilation chronologique sans questionnement n’est pas de l’histoire). Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h3",
+   "type": "notion",
+   "notion": "Méthode historique",
+   "bloc": "rubrique 1.1",
+   "question": "Sur quelles deux procédures repose la méthode historique ? À quoi sert chacune ?",
+   "reponse": [
+    [
+     "Les deux procédures",
+     [
+      "**Construire une problématique** : elle guide la recherche et l’interprétation des sources.",
+      "**Critiquer les sources** : on analyse et on interprète les documents."
+     ]
+    ]
+   ],
+   "retenir": "Une question pour chercher, une critique pour ne pas croire un document sur parole.",
+   "source": "question H03 ; corrigé des questions de révision, p. 1"
+  },
+  {
+   "id": "h29",
+   "type": "notion",
+   "notion": "Pourquoi problématiser",
+   "question": "Pourquoi problématise-t-on en histoire ?",
+   "reponse": [
+    [
+     "La raison",
+     "Pour ne pas en rester à sa **première impression** et chercher plus loin que les évidences."
+    ],
+    [
+     "Ce que la question apporte",
+     [
+      "elle **guide l’enquête** et l’interprétation des sources",
+      "les traces ne posent pas de questions (Finley) : c’est à l’historien de les poser"
+     ]
+    ]
+   ],
+   "retenir": "Les traces ne posent pas de questions : sans problématique, pas d’enquête.",
+   "source": "question H04 ; cours 01, d. 5-6 ; corrigé des questions de révision, p. 1",
+   "bloc": "rubrique 1.2"
+  },
+  {
+   "id": "h5",
+   "type": "notion",
+   "notion": "Problématisation",
+   "bloc": "rubrique 1.2",
+   "question": "Selon Mével et Tutiaux-Guillon, quelle différence y a-t-il entre une problématique et la problématisation ?",
+   "reponse": [
+    [
+     "La problématique",
+     "La **question ouverte** qui guide la recherche."
+    ],
+    [
+     "La problématisation",
+     "**Tout le processus** : chercher, trier, interpréter. Ce qu’on trouve peut faire évoluer la question."
+    ],
+    [
+     "La curiosité ne suffit pas",
+     "Il faut des **connaissances en amont**, et le processus en produit de **nouvelles**."
+    ],
+    [
+     "L’autre sens",
+     "Ailleurs dans le cours (exercice en ligne du cours 02), « problématiser » veut aussi dire **formuler la question** de recherche."
+    ]
+   ],
+   "retenir": "La problématique est la question ; la problématisation est le chemin, qui peut changer la question.",
+   "source": "question H05 ; cours 01, d. 8 ; exercices en ligne du cours 01, Q5, et du cours 02, Q1 et Q2"
+  },
+  {
+   "id": "h4",
+   "type": "situation",
+   "notion": "Problématique (Mével et Tutiaux-Guillon)",
+   "bloc": "rubrique 1.2",
+   "situation": "Une enseignante propose à sa classe la question : « Comment allait-on à l’école autrefois ? »",
+   "question": "Est-ce une problématique historique, selon Mével et Tutiaux-Guillon ? Justifie, puis améliore la question.",
+   "reponse": [
+    [
+     "Le verdict",
+     "Non. La question appelle une réponse seulement **descriptive**."
+    ],
+    [
+     "Les critères",
+     [
+      "une question **ouverte** (éventuellement une hypothèse)",
+      "une **recherche** et un tri d’informations",
+      "une **interprétation**, avec retour sur la question"
+     ]
+    ],
+    [
+     "Une version possible (proposée)",
+     "« Dans quelle mesure l’endroit où l’on habitait décidait-il de la façon d’aller à l’école autrefois ? » Il faut chercher, trier, puis évaluer."
+    ]
+   ],
+   "retenir": "Remplacer « comment » par « dans quelle mesure » aide souvent à problématiser.",
+   "source": "question H06 ; cours 01, d. 8 ; correction du devoir 1, p. 1-2 (la méthode). Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h21",
+   "type": "schema",
+   "notion": "La démarche d’enquête (PER)",
+   "question": "La démarche d’enquête en sciences humaines et sociales (guides du PER) : remets les étapes dans l’ordre. Commence en haut.",
+   "schema": {
+    "nom": "La démarche d’enquête",
+    "h": 458,
+    "mots": [
+     "Relance",
+     "Bilan ou synthèse",
+     "Mise en commun",
+     "Démarche de vérification",
+     "Organisation du questionnement",
+     "Amorce"
+    ],
+    "boites": [
+     {
+      "x": 100,
+      "y": 8,
+      "w": 220,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Amorce",
+       "une situation pose problème"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 86,
+      "w": 220,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Organisation du",
+       "#questionnement",
+       "hypothèses"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 164,
+      "w": 220,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Démarche de",
+       "#vérification",
+       "sources, information"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 242,
+      "w": 220,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Mise en commun",
+       "des résultats"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 320,
+      "w": 220,
+      "h": 60,
+      "c": "#fff0c9",
+      "l": [
+       "#Bilan ou synthèse",
+       "hypothèses validées ou non"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 398,
+      "w": 220,
+      "h": 52,
+      "c": "#f8dade",
+      "l": [
+       "#Relance",
+       "(facultative)"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M210 68 V83"
+     },
+     {
+      "d": "M210 146 V161"
+     },
+     {
+      "d": "M210 224 V239"
+     },
+     {
+      "d": "M210 302 V317"
+     },
+     {
+      "d": "M210 380 V395"
+     },
+     {
+      "d": "M100 424 H84 V38 H97",
+      "t": [
+       "nouvelle",
+       "question"
+      ],
+      "x": 78,
+      "y": 228,
+      "a": "end"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Attention",
+     "Suivre les étapes ne suffit pas : pour une posture d’historien, les élèves font des **allers-retours** entre leurs questions et les sources."
+    ]
+   ],
+   "retenir": "Cinq étapes, puis une relance facultative ; les hypothèses sont mises à l’épreuve des sources.",
+   "source": "cours 01, d. 12 (guide 3-4) ; exercice en ligne du cours 01, Q6 ; forum du 17.12.2026. Schéma du cours redessiné sans les images ; la flèche de retour est ajoutée (la d. 12 n’en a pas).",
+   "bloc": "rubrique 1.3"
+  },
+  {
+   "id": "h30",
+   "type": "notion",
+   "notion": "Les progressions du PER",
+   "question": "Progressions d’apprentissage du PER en sciences humaines et sociales : qu’est-ce qui est commun aux cycles 1 et 2, et qu’est-ce qui change de l’un à l’autre ?",
+   "reponse": [
+    [
+     "Aux deux cycles",
+     "**(se) repérer** ; **(se) questionner et analyser**."
+    ],
+    [
+     "Au cycle 1 seulement",
+     "Percevoir ; décrire, classer et catégoriser."
+    ],
+    [
+     "Au cycle 2 seulement",
+     "S’informer."
+    ]
+   ],
+   "retenir": "Au cycle 1, on part de ce qu’on perçoit et qu’on décrit ; au cycle 2 s’ajoute la recherche d’informations.",
+   "source": "question H07 ; cours 01, d. 12 ; exercice en ligne du cours 01, Q7",
+   "bloc": "rubrique 1.3"
+  },
+  {
+   "id": "h19",
+   "type": "notion",
+   "notion": "Les quatre modulations (Martineau et Déry)",
+   "bloc": "rubrique 1.3",
+   "question": "De quelle modulation du raisonnement historique (Martineau et Déry) la démarche d’enquête du PER est-elle proche, et pourquoi ? Quelles sont les trois autres, et qu’est-ce qui caractérise chacune ?",
+   "reponse": [
+    [
+     "La plus proche du PER",
+     "L’approche **hypothético-déductive** : on part d’un problème, on fait des **hypothèses**, on cherche des informations, on valide ou non."
+    ],
+    [
+     "Les trois autres",
+     [
+      "**argumentative** : construire des arguments ; le **débat d’idées** fait avancer",
+      "**empathique** : comprendre les gestes des acteurs du passé par leur **contexte**, sans s’identifier à eux",
+      "**narrative** : un thème qui soulève des questions, des sources critiquées, puis un **récit** interprétatif soumis aux autres"
+     ]
+    ]
+   ],
+   "retenir": "Hypothèse, débat, contexte, récit : quatre façons de faire raisonner en histoire.",
+   "source": "question H09 ; corrigé de l’exercice Martineau et Déry – PER, p. 1 ; Martineau et Déry, 2002, p. 118-127"
+  },
+  {
+   "id": "h6",
+   "type": "notion",
+   "notion": "Les quatre heuristiques",
+   "bloc": "rubrique 2.1",
+   "question": "Quelles sont les quatre heuristiques de Wineburg ? Donne une question à poser à un document pour chacune.",
+   "reponse": [
+    [
+     "Les quatre heuristiques",
+     [
+      "**Sourcing** (critique des sources) : qui l’a produit, quand, pourquoi ? est-ce fiable ?",
+      "**Contextualisation** : dans quel cadre, à quelle époque ?",
+      "**Corroboration** : que disent les autres sources ?",
+      "**Lecture attentive** : quels mots, quelles affirmations, quelles preuves ?"
+     ]
+    ],
+    [
+     "Un seul document suffit-il ?",
+     "Non. Il faut le croiser et le comparer avec d’autres."
+    ]
+   ],
+   "retenir": "Qui parle ? Dans quel contexte ? Que disent les autres ? Que dit vraiment le texte ?",
+   "source": "question H10 ; cours 02, d. 10 ; corrigé des questions de révision, p. 1-2"
+  },
+  {
+   "id": "h7",
+   "type": "situation",
+   "notion": "Reconnaître une heuristique",
+   "bloc": "rubrique 2.1",
+   "situation": "a) En 5P, avant de commenter un règlement d’école de 1920 qui leur paraît très sévère, les élèves cherchent comment fonctionnait l’école à cette époque. b) En 6P, devant une vieille affiche, ils entourent les mots et les images choisis pour persuader. c) En 7P, devant le récit d’une bataille, ils cherchent d’abord qui l’a écrit, pour qui et dans quel camp il était.",
+   "question": "Quelle heuristique de Wineburg chaque situation mobilise-t-elle surtout ? Justifie par un élément de la situation.",
+   "reponse": [
+    [
+     "a)",
+     "La **contextualisation** : ils replacent le règlement dans **son époque** avant de le commenter."
+    ],
+    [
+     "b)",
+     "La **lecture attentive** : ils regardent le **langage** (mots, images) utilisé pour persuader."
+    ],
+    [
+     "c)",
+     "Le **sourcing** : ils examinent l’**auteur**, son public et sa position avant de lire."
+    ]
+   ],
+   "retenir": "Qui l’a fait : sourcing. À quelle époque : contextualisation. Avec quels mots : lecture attentive. Que disent les autres : corroboration.",
+   "source": "question H12 ; tableau de la pensée historique ; cours 02, d. 9-13. Situations construites, corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h31",
+   "type": "situation",
+   "notion": "Appliquer les quatre heuristiques",
+   "situation": "Ta classe enquête sur la cour de l’école. Tu lui donnes une lettre de 1958 : le directeur écrit aux parents que la nouvelle cour sera « la plus belle et la plus moderne de la région » et leur demande de soutenir le projet.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Applique les quatre heuristiques de Wineburg à cette lettre : pour chacune, une question à lui poser et, si possible, un élément de la situation.",
+   "reponse": [
+    [
+     "Sourcing",
+     "Qui écrit, à qui, pourquoi ? Le directeur, aux parents, pour obtenir leur soutien : il a intérêt à présenter la cour sous son meilleur jour."
+    ],
+    [
+     "Contextualisation",
+     "En 1958 : comment les circonstances du moment peuvent-elles influer sur ce que dit la lettre ? Qu’est-ce qui était différent alors, identique ?"
+    ],
+    [
+     "Corroboration",
+     "Que disent les autres sources ? Des photos de la cour, le témoignage d’un ancien élève, un autre document de l’époque."
+    ],
+    [
+     "Lecture attentive",
+     "Quels mots pour convaincre, avec quelles preuves ? « La plus belle », « la plus moderne » : des affirmations sans preuve dans ce qui est cité."
+    ],
+    [
+     "Le piège",
+     "On analyse **le document** lui-même, pas la cour. Au moins une question par heuristique, sinon la réponse est incomplète."
+    ]
+   ],
+   "retenir": "Quatre heuristiques : pour chacune, une question posée au document et ce qu’on y voit.",
+   "source": "question H13 ; tableau de la pensée historique ; corrigé du devoir 2, p. 1-2 (la méthode). Corrigé proposé.",
+   "bloc": "rubrique 2.1"
+  },
+  {
+   "id": "h8",
+   "type": "notion",
+   "notion": "Élèves et historiens",
+   "bloc": "rubrique 2.1",
+   "question": "Devant une source, que font les historiens que ne font pas les étudiants ?",
+   "reponse": [
+    [
+     "Les historiens",
+     "Ils font des **allers-retours** : ils affinent leurs questions et veulent en savoir plus."
+    ],
+    [
+     "Les étudiants",
+     "Ils s’arrêtent à un **jugement**, à partir de ce qu’ils savent déjà."
+    ],
+    [
+     "La conséquence",
+     "Wineburg ajoute une quatrième heuristique : la lecture attentive."
+    ]
+   ],
+   "retenir": "L’historien finit sa lecture avec de nouvelles questions.",
+   "source": "question H14 ; cours 02, d. 11 ; forum du 17.12.2026"
+  },
+  {
+   "id": "h9",
+   "type": "notion",
+   "notion": "Histoire et mémoire (Frank)",
+   "bloc": "rubrique 2.2",
+   "question": "Quelle différence y a-t-il entre l’histoire et la mémoire, selon Frank ?",
+   "reponse": [
+    [
+     "L’histoire",
+     "Elle **analyse** le passé avec un esprit critique. Elle cherche la vérité et rend le passé intelligible."
+    ],
+    [
+     "La mémoire",
+     "Elle **reconstruit** le passé à partir du présent. Elle trie, elle oublie, elle peut sacraliser. Elle sert à construire une **identité**."
+    ]
+   ],
+   "retenir": "L’histoire analyse ; la mémoire donne une identité.",
+   "source": "question H16 ; Frank, p. 66-67 et 71 ; cours 02"
+  },
+  {
+   "id": "h10",
+   "type": "situation",
+   "notion": "Histoire ou travail de mémoire",
+   "bloc": "rubrique 2.2",
+   "situation": "a) Une commune donne à son école le nom d’une ancienne institutrice et organise une cérémonie en son honneur. b) Une classe veut expliquer pourquoi l’école d’un hameau a fermé : elle confronte des témoignages, des archives communales et un article de l’époque. c) Une classe cherche dans les archives la vie d’un soldat du village, puis organise une cérémonie pour lui rendre hommage.",
+   "question": "Pour chaque situation : démarche d’histoire, travail de mémoire, ou les deux ? Justifie avec Frank.",
+   "reponse": [
+    [
+     "a)",
+     "Un **travail de mémoire** : on rend **hommage** ; le passé sert à honorer une personne et à souder un groupe."
+    ],
+    [
+     "b)",
+     "Une démarche d’**histoire** : des sources confrontées pour **analyser** le passé et le rendre intelligible."
+    ],
+    [
+     "c)",
+     "**Les deux** : l’enquête dans les archives relève de l’histoire, la cérémonie de la mémoire."
+    ]
+   ],
+   "retenir": "On regarde à quoi sert le passé : l’honorer, ou le comprendre ? Les deux peuvent se suivre.",
+   "source": "question H18 ; exercice en ligne du cours 02, Q5 ; Frank, 1992, p. 66 ; corrigé du devoir 2, p. 3. Situations construites, corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h26",
+   "type": "notion",
+   "notion": "Mémoire individuelle, mémoire collective, témoin",
+   "question": "Selon Frank, quelle mémoire intéresse l’historien ? Quel lien a-t-elle avec la mémoire individuelle ? Comment l’historien traite-t-il un témoin ?",
+   "reponse": [
+    [
+     "La mémoire qui l’intéresse",
+     "La mémoire **collective**."
+    ],
+    [
+     "Le lien",
+     [
+      "la mémoire individuelle n’existe que par des **cadres sociaux** (Halbwachs)",
+      "la mémoire collective est la condition des mémoires individuelles, mais elle n’existe que si des individus se l’approprient"
+     ]
+    ],
+    [
+     "Le témoin",
+     "Ses souvenirs sont une **mémoire-source** : une source à critiquer et à croiser, avec une méthode adaptée. Lui aussi reconstruit le passé depuis son présent."
+    ]
+   ],
+   "retenir": "Ce sont des individus qui se souviennent, mais dans des cadres collectifs.",
+   "source": "question H17 ; cours 02, d. 17-18 ; Frank, 1992, p. 65 et 68",
+   "bloc": "rubrique 2.2"
+  },
+  {
+   "id": "h25",
+   "type": "situation",
+   "notion": "Les composantes de la mémoire collective (Frank)",
+   "situation": "a) Une association d’anciens ouvriers monte une exposition pour que leur grève ne soit pas oubliée. b) Une historienne montre, archives à l’appui, qu’un épisode célèbre ne s’est pas passé comme on le raconte. c) Dans la population, ce qu’on se rappelle vaguement de cet épisode change au fil des années. d) Le gouvernement instaure une journée nationale pour célébrer un héros.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quelle composante de la mémoire collective (Frank) reconnais-tu dans chaque cas ?",
+   "reponse": [
+    [
+     "a)",
+     "Une **mémoire de groupe** : des acteurs, des militants ; sélective, identitaire."
+    ],
+    [
+     "b)",
+     "La **mémoire savante**, celle des historiens : elle démolit les mythes."
+    ],
+    [
+     "c)",
+     "La **mémoire diffuse** : floue et changeante."
+    ],
+    [
+     "d)",
+     "La **mémoire officielle**, celle de l’État : glorifier, mythifier ou occulter."
+    ],
+    [
+     "Le lien entre elles",
+     "Les trois mémoires organisées (officielle, de groupes, savante) cherchent à **influencer et à conquérir** la mémoire diffuse."
+    ]
+   ],
+   "retenir": "Qui porte le souvenir ? L’État, un groupe, les historiens ; et une part diffuse qu’ils se disputent.",
+   "source": "question H17 ; cours 02, d. 19 ; Frank, 1992, p. 69. Situations construites, corrigé proposé.",
+   "bloc": "rubrique 2.2"
+  },
+  {
+   "id": "h11",
+   "type": "situation",
+   "notion": "Quand la mémoire rejoint l’histoire",
+   "bloc": "rubrique 2.2",
+   "situation": "Des élèves enregistrent les souvenirs de leurs grands-parents sur l’école d’autrefois. Chacun écoute le sien, et le travail s’arrête là.",
+   "question": "Est-on dans la mémoire ou dans l’histoire ? Que faudrait-il ajouter ?",
+   "reponse": [
+    [
+     "Où on en est",
+     "Dans la **mémoire** : ce sont des souvenirs individuels."
+    ],
+    [
+     "Ce qu’il faut ajouter",
+     [
+      "mettre les récits en commun, dans la classe",
+      "les **confronter** à d’autres sources, par exemple un livre ou un musée",
+      "**analyser** le passé, sans le sacraliser"
+     ]
+    ],
+    [
+     "Pourquoi mettre en commun",
+     "Une mémoire de groupe fait partie de la **mémoire collective**, celle qui intéresse l’historien. Elle rejoint l’histoire si le passé est **analysé**, et non sacralisé."
+    ]
+   ],
+   "retenir": "Un témoignage seul reste une mémoire ; mis en commun, confronté et analysé, il rejoint l’histoire.",
+   "source": "question H35 ; corrigé du devoir 2, p. 3. Situation et corrigé proposés sur ce modèle.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h32",
+   "type": "notion",
+   "notion": "Les trois concepts centraux du PER",
+   "question": "Quels sont les trois concepts centraux de l’histoire dans le PER ? Dis ce que chacun fait faire.",
+   "reponse": [
+    [
+     "Traces et mémoire",
+     "Étudier les traces du passé et les souvenirs, leurs différences et l’usage qu’on en fait."
+    ],
+    [
+     "Changements et permanence",
+     "Repérer ce qui change et ce qui reste pareil."
+    ],
+    [
+     "Mythes et réalité",
+     "Confronter ce qu’on raconte du passé à ce qui est vrai."
+    ]
+   ],
+   "retenir": "Trois questions posées au passé : quelles traces, quels changements, qu’est-ce qui est vrai ?",
+   "source": "question H19 ; cours 02, d. 14 ; guide didactique 7-8, introduction, p. 5 et 13 ; corrigé des questions de révision, p. 2",
+   "bloc": "rubrique 2.3"
+  },
+  {
+   "id": "h23",
+   "type": "schema",
+   "notion": "Piaget : les stades et le temps",
+   "question": "Selon Piaget, quels sont les quatre stades, et comment l’enfant conçoit-il le temps à chacun ? Les âges sont à gauche. Avant de vérifier, dis de tête ce que contient chaque case.",
+   "schema": {
+    "nom": "Les stades et le temps",
+    "h": 362,
+    "mots": [
+     "Opérations formelles",
+     "Opérations concrètes",
+     "Pré-opératoire",
+     "Sensori-moteur"
+    ],
+    "boites": [
+     {
+      "x": 92,
+      "y": 8,
+      "w": 260,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Sensori-moteur",
+       "le temps est vécu : actions",
+       "et sensations"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 100,
+      "w": 260,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Pré-opératoire",
+       "le temps qui passe est très",
+       "difficile à saisir"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 192,
+      "w": 260,
+      "h": 68,
+      "c": "#fff0c9",
+      "l": [
+       "#Opérations concrètes",
+       "du temps vécu au temps perçu,",
+       "puis conçu"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 284,
+      "w": 260,
+      "h": 68,
+      "c": "#dbe7f4",
+      "l": [
+       "#Opérations formelles",
+       "le temps devient objectif"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M222 76 V97"
+     },
+     {
+      "d": "M222 168 V189"
+     },
+     {
+      "d": "M222 260 V281"
+     }
+    ],
+    "textes": [
+     {
+      "x": 84,
+      "y": 46,
+      "t": "0 à 2 ans",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 138,
+      "t": "2 à 6/7 ans",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 223,
+      "t": "6/7 à",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 239,
+      "t": "11/12 ans",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 322,
+      "t": "dès 11/12",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Un écart à connaître",
+     "Le cours dit que le temps devient **objectif** au stade formel ; l’exercice en ligne le dit dès les opérations concrètes. Si la question reprend cet exercice, réponds comme son corrigé ; sinon, retiens le stade formel."
+    ],
+    [
+     "Au pré-opératoire",
+     "Le **concret**, le vécu et le **langage** sont primordiaux."
+    ]
+   ],
+   "retenir": "Le temps se construit : d’abord vécu dans l’action, puis perçu et conçu, enfin objectif.",
+   "source": "question H20 ; cours 03, d. 6 ; exercice en ligne du cours 03, Q2. Dessin fait pour ces cartes.",
+   "bloc": "rubrique 3.1"
+  },
+  {
+   "id": "h12",
+   "type": "situation",
+   "notion": "Temps vécu, perçu, conçu",
+   "bloc": "rubrique 3.1",
+   "question": "Temps vécu, temps perçu ou temps conçu ? Justifie chaque cas.",
+   "retenir": "Vivre le temps, puis le repérer avec un instrument ou un récit, puis l’organiser dans sa tête.",
+   "source": "question H20 ; cours 03, d. 6 ; exercice en ligne du cours 03, Q1. Situations construites, corrigé proposé.",
+   "situation": "a) Un élève de 3P suit la grande aiguille de l’horloge pour savoir quand sonnera la récréation. b) Au coin construction, une enfant de 4 ans joue longtemps, sans pouvoir se représenter le temps qui passe. c) Une élève de 6P trie des événements de sa famille et en fait une chronologie.",
+   "origine": "Situation construite pour l’entraînement.",
+   "reponse": [
+    [
+     "a)",
+     "Le temps **perçu** : il saisit le temps à l’aide d’un **artefact**, l’horloge."
+    ],
+    [
+     "b)",
+     "Le temps **vécu** : le temps de l’action, **sans représentation** ; il reste subjectif."
+    ],
+    [
+     "c)",
+     "Le temps **conçu** : elle ordonne et classe, elle **construit** une chronologie."
+    ]
+   ]
+  },
+  {
+   "id": "h24",
+   "type": "schema",
+   "notion": "Tartas : les constructions temporelles",
+   "question": "Selon Tartas, que construit l’enfant à chaque période ? Les âges sont à gauche. Avant de vérifier, dis de tête ce que contient chaque case.",
+   "schema": {
+    "nom": "Les constructions temporelles selon Tartas",
+    "h": 286,
+    "mots": [
+     "Temps conventionnel",
+     "Langage et scripts",
+     "Rythmes et attitudes"
+    ],
+    "boites": [
+     {
+      "x": 92,
+      "y": 8,
+      "w": 260,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Rythmes et attitudes",
+       "percevoir des rythmes,",
+       "attendre, désirer"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 108,
+      "w": 260,
+      "h": 70,
+      "c": "#fff0c9",
+      "l": [
+       "#Langage et scripts",
+       "avant, après ; passé, futur ;",
+       "premiers récits"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 208,
+      "w": 260,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#Temps conventionnel",
+       "jours, mois, heures ; durées ;",
+       "temps historique"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M222 78 V105"
+     },
+     {
+      "d": "M222 178 V205"
+     }
+    ],
+    "textes": [
+     {
+      "x": 84,
+      "y": 40,
+      "t": "de 0 à",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 56,
+      "t": "1 an ½",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 140,
+      "t": "1 an ½ à",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 156,
+      "t": "4-5 ans",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 240,
+      "t": "5-6 à",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 84,
+      "y": 256,
+      "t": "10-11 ans",
+      "a": "end",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Le langage et le temps (Nelson)",
+     [
+      "l’ordre des événements : **avant / après**",
+      "leur localisation : **passé, présent, futur**",
+      "leur ordre construit avec des **outils culturels** : calendrier, horloge (âge scolaire)"
+     ]
+    ],
+    [
+     "Le script",
+     "L’enfant se représente des événements dans leur ordre et les raconte : la première construction temporelle dans le langage."
+    ]
+   ],
+   "retenir": "Il n’y a pas un seul concept de temps : plusieurs constructions, liées au langage.",
+   "source": "question H21 ; Tartas, 2010, p. 20 et 23 (tableau projeté au cours 03, d. 7) ; corrigé des questions de révision, p. 2-3. Tableau du cours réduit et mis en schéma.",
+   "bloc": "rubrique 3.1"
+  },
+  {
+   "id": "h13",
+   "type": "notion",
+   "notion": "Artefacts temporels (Tartas)",
+   "bloc": "rubrique 3.1",
+   "question": "À quoi servent les artefacts temporels, comme un calendrier de classe ? Quelle est leur limite ?",
+   "reponse": [
+    [
+     "À quoi ils servent",
+     [
+      "rendre le temps **visible** et **manipulable**",
+      "aider à passer du vécu au perçu, puis au conçu",
+      "faire parler du temps ensemble"
+     ]
+    ],
+    [
+     "Leur limite",
+     "Réciter les mois ne suffit pas : il faut savoir s’en servir pour résoudre un problème de temps."
+    ],
+    [
+     "Le rôle des autres",
+     "Les repères se construisent avec le **langage** et avec **les autres**."
+    ]
+   ],
+   "retenir": "Un calendrier aide s’il est utilisé et parlé, pas seulement récité.",
+   "source": "question H22 ; exercice en ligne du cours 03, Q3 ; Tartas, 2010, p. 22-24 ; Tartas, 2017, cité au cours 03, d. 8 (la limite)"
+  },
+  {
+   "id": "h33",
+   "type": "notion",
+   "notion": "L’apprentissage spiralaire (Bruner)",
+   "question": "Qu’est-ce qu’un apprentissage spiralaire, selon Bruner ? Qu’est-ce que cela change pour le temps historique à l’école ?",
+   "reponse": [
+    [
+     "L’idée",
+     "Revenir sur une même notion à plusieurs moments de la scolarité, avec une **complexité croissante**."
+    ],
+    [
+     "Pour le temps historique",
+     "L’élève ne le saisit pas d’emblée : l’école l’y amène peu à peu, par l’expérience et le tâtonnement. Il observe et **manipule** le temps."
+    ],
+    [
+     "Ce que ce n’est pas",
+     "Ni répéter mécaniquement la même activité, ni traiter la notion une seule fois."
+    ]
+   ],
+   "retenir": "On revient sur la notion, chaque fois de façon plus complexe.",
+   "source": "question H23 ; cours 03, d. 11 ; exercice en ligne du cours 03, Q4",
+   "bloc": "rubrique 3.1"
+  },
+  {
+   "id": "h34",
+   "type": "situation",
+   "notion": "Rattacher au temps des psychologues",
+   "situation": "En 2P, la classe tient un tableau de la semaine : chaque matin, un élève déplace une pince sur le jour, puis les élèves disent ensemble ce qu’ils ont fait « hier » et ce qu’ils feront « demain ».",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Cette situation se rattache-t-elle au temps des psychologues de l’enfance ? Justifie avec Tartas et Piaget.",
+   "reponse": [
+    [
+     "Le verdict",
+     "Oui."
+    ],
+    [
+     "Avec Tartas",
+     [
+      "un **artefact temporel** : le tableau de la semaine",
+      "le **langage** : « hier », « demain » situent dans le temps",
+      "des repères construits **avec les autres**"
+     ]
+    ],
+    [
+     "Avec Piaget",
+     "À cet âge (stade pré-opératoire), le temps reste lié au vécu : le **concret** et le langage sont primordiaux."
+    ]
+   ],
+   "retenir": "Cherche l’artefact, les mots du temps et ce que l’enfant vit.",
+   "source": "question H24 ; cours 03, d. 6-7 et 12 ; Tartas, 2010, p. 22-24. Corrigé proposé.",
+   "bloc": "rubrique 3.1"
+  },
+  {
+   "id": "h14",
+   "type": "notion",
+   "notion": "Temps objectivé (Prost)",
+   "bloc": "rubrique 3.2",
+   "question": "Pour Prost, que veut dire « objectiver » le temps ? Quelle différence avec le temps de la mémoire ? Quels sont les deux caractères du temps objectivé ?",
+   "reponse": [
+    [
+     "Objectiver le temps",
+     "**Mettre à distance** un passé terminé et lui donner une **structure**. On le parcourt en pensée dans les deux sens, pour comparer hier et aujourd’hui."
+    ],
+    [
+     "Le temps de la mémoire",
+     "On **revit** le passé, avec ses émotions. Il n’est jamais tout à fait mis à distance."
+    ],
+    [
+     "Ses deux caractères",
+     [
+      "il exclut la **téléologie** : ce qui vient après n’est pas la raison de ce qui s’est passé avant",
+      "il permet le **pronostic** (du présent vers le futur, avec ses probabilités), pas la prophétie"
+     ]
+    ],
+    [
+     "En classe",
+     "Objectiver aide les élèves à comparer et à prendre du recul."
+    ]
+   ],
+   "retenir": "Histoire : mettre à distance. Mémoire : revivre.",
+   "source": "questions H25 et H36 ; cours 03, d. 15-16 ; Prost, p. 111-114 ; corrigé des questions de révision, p. 3-4"
+  },
+  {
+   "id": "h15",
+   "type": "situation",
+   "notion": "Temps de l’histoire ou de la mémoire",
+   "bloc": "rubrique 3.2",
+   "situation": "Avec une classe de 6P, une habitante âgée revient dans la salle de son enfance : devant un vieux pupitre, elle revit une punition reçue et sa voix tremble. De retour en classe, les élèves placent l’année sur une frise, cherchent ce que disait alors le règlement et comparent avec aujourd’hui.",
+   "question": "À quel moment est-on dans le temps de la mémoire ? Et dans celui de l’histoire (temps objectivé) ? Justifie avec Prost.",
+   "reponse": [
+    [
+     "Dans la salle",
+     "Le temps de la **mémoire** : elle **revit** le passé avec ses émotions, sans le mettre à distance."
+    ],
+    [
+     "De retour en classe",
+     "Le temps de l’**histoire** : le passé est **mis à distance**, structuré (frise) et comparé au présent."
+    ]
+   ],
+   "retenir": "Comme l’ancien combattant de Prost : sur les plages il revit, au Mémorial il comprend.",
+   "source": "question H26 ; cours 03, d. 16 ; Prost, p. 111-114. Situation construite, corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h16",
+   "type": "notion",
+   "notion": "Périodiser (Prost)",
+   "bloc": "rubrique 3.2",
+   "question": "Qu’est-ce que périodiser, pour Prost ? Quelles sont les quatre périodes classiques ? Quels risques y a-t-il à donner aux élèves une frise toute faite ?",
+   "reponse": [
+    [
+     "Périodiser",
+     "Repérer des **ruptures**, dire **ce qui change** et le dater. On pense à la fois la continuité et la rupture."
+    ],
+    [
+     "Les quatre périodes classiques",
+     "Antiquité, Moyen Âge, période moderne, période contemporaine."
+    ],
+    [
+     "Les risques",
+     [
+      "la période devient un **carcan**, comme si elle allait de soi",
+      "fermée sur elle-même, elle **empêche d’en saisir l’originalité**",
+      "elle donne une unité artificielle à des choses différentes",
+      "une frise toute faite **sacralise** le temps"
+     ]
+    ],
+    [
+     "En classe",
+     "Les élèves construisent leur frise et **justifient** leurs choix."
+    ]
+   ],
+   "retenir": "Une période est un choix de l’historien, pas une évidence.",
+   "source": "question H27 ; Prost, p. 115-118 ; corrigé des questions de révision, p. 4-5 ; notes du cours 03, d. 27"
+  },
+  {
+   "id": "h35",
+   "type": "notion",
+   "notion": "Les trois temps de Braudel",
+   "question": "Quels sont les trois temps de Braudel ? Donne une caractéristique pour chacun.",
+   "reponse": [
+    [
+     "Temps long",
+     "Les structures géographiques et matérielles : une histoire « quasi immobile », l’homme et son milieu."
+    ],
+    [
+     "Temps intermédiaire",
+     "Les cycles économiques, la conjoncture : une histoire sociale, celle des groupes."
+    ],
+    [
+     "Temps court",
+     "Le politique, l’événement : à la dimension de l’individu, « une agitation de surface »."
+    ]
+   ],
+   "retenir": "Trois étages qui ne changent pas au même rythme.",
+   "source": "question H28 ; Prost, 2010, p. 120-121 ; corrigé des questions de révision, p. 5",
+   "bloc": "rubrique 3.2"
+  },
+  {
+   "id": "h17",
+   "type": "notion",
+   "notion": "Synchronie et diachronie (Martineau)",
+   "bloc": "rubrique 3.3",
+   "question": "Quelle différence y a-t-il entre la synchronie et la diachronie ? Donne un exemple de chacune, en classe.",
+   "reponse": [
+    [
+     "La synchronie",
+     "Regarder plusieurs éléments **d’une même époque**, ou comparer des sociétés d’une même époque. Exemple : la nourriture, l’habitat et les croyances au Moyen Âge."
+    ],
+    [
+     "La diachronie",
+     "Faire des liens entre des époques **différentes**, ou entre le passé et le présent. Exemple : l’alimentation, ou la manière d’enterrer ses morts, à travers plusieurs époques."
+    ]
+   ],
+   "retenir": "Synchronie : même époque. Diachronie : à travers le temps.",
+   "source": "question H29 ; cours 03, d. 20-21 ; corrigé des questions de révision, p. 6"
+  },
+  {
+   "id": "h18",
+   "type": "situation",
+   "notion": "Les concepts de Martineau",
+   "bloc": "rubrique 3.3",
+   "situation": "Trois activités : a) chercher pourquoi les habitants d’un village l’ont quitté ; b) décrire le rôle et le fonctionnement d’un monastère au Moyen Âge ; c) remettre dans l’ordre les photos des travaux de construction de l’école.",
+   "question": "Quel concept de Martineau chaque activité travaille-t-elle ? Justifie en quelques mots.",
+   "reponse": [
+    [
+     "a)",
+     "La **causalité** : on analyse des causes."
+    ],
+    [
+     "b)",
+     "L’**occurrence** : on décrit les caractéristiques d’une institution."
+    ],
+    [
+     "c)",
+     "La **chronologie** : on met des faits en ordre dans la durée."
+    ]
+   ],
+   "retenir": "Pourquoi : causalité. Rôle et fonctionnement : occurrence. Mettre en ordre : chronologie.",
+   "source": "question H30 ; cours 03, d. 20-21 ; corrigé des questions de révision, p. 5. Situations construites sur ses modèles, corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h39",
+   "type": "situation",
+   "notion": "Les concepts de Martineau (2)",
+   "situation": "Trois activités : a) étudier ce que la construction d’un barrage a entraîné pour les habitants d’une vallée ; b) se demander comment ces habitants voyaient leur départ, quelles étaient leurs craintes et leurs raisons, sans les juger ; c) repérer ce qui est resté pareil au marché de la ville entre le Moyen Âge et aujourd’hui.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel concept de Martineau chaque activité travaille-t-elle ? Justifie en quelques mots.",
+   "reponse": [
+    [
+     "Les réponses",
+     [
+      "a) l’**incidence** : des conséquences",
+      "b) l’**empathie historique** : les points de vue des acteurs du passé",
+      "c) la **continuité** : ce qui demeure"
+     ]
+    ],
+    [
+     "Le piège",
+     "Trois réponses du corrigé en ligne surprennent : causes **et** conséquences de la Révolution industrielle = causalité ; traces de la 2e Guerre mondiale dans sa ville = incidence ; effets de l’imprimerie = continuité. Si l’une revient telle quelle, donne la réponse du corrigé."
+    ]
+   ],
+   "retenir": "Conséquences : incidence. Ce qui demeure : continuité. Ce que pensaient les gens : empathie historique.",
+   "source": "question H30 ; cours 03, d. 20-21 ; corrigé du devoir 3, p. 1 ; exercice en ligne du cours 03, Q7. Situations construites, corrigé proposé.",
+   "bloc": "rubrique 3.3"
+  },
+  {
+   "id": "h40",
+   "type": "situation",
+   "notion": "Les concepts de Martineau (3)",
+   "situation": "Trois activités : a) découper l’histoire de l’école du village en trois grandes étapes et justifier chaque coupure par une rupture ; b) comparer comment on vivait, vers 1500, en Europe et en Chine ; c) relever, sur des photos de 1950 et d’aujourd’hui, les aspects du métier de facteur qui se sont modifiés.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quel concept de Martineau chaque activité travaille-t-elle surtout ? Justifie en quelques mots.",
+   "reponse": [
+    [
+     "a)",
+     "La **périodisation** : des périodes séparées par des **ruptures**."
+    ],
+    [
+     "b)",
+     "La **synchronie** : des sociétés d’une **même époque** comparées."
+    ],
+    [
+     "c)",
+     "Le **changement** : les modifications d’un aspect de la société **dans la durée**."
+    ],
+    [
+     "Le piège",
+     "Changement et diachronie se touchent : un corrigé du cours appelle aussi diachronie l’intérêt pour « une évolution dans le temps ». Ici on relève ce qui s’est modifié : réponds « changement » et justifie par la définition."
+    ]
+   ],
+   "retenir": "Des ruptures : périodisation. Même époque : synchronie. Ce qui se modifie : changement.",
+   "source": "questions H29 et H30 ; cours 03, d. 20-21 ; Prost, p. 115. Situations construites, corrigé proposé.",
+   "bloc": "rubrique 3.3"
+  },
+  {
+   "id": "h36",
+   "type": "situation",
+   "notion": "Le temps dans le PER au cycle 1",
+   "situation": "Le PER demande à l’élève du cycle 1 : a) d’établir des relations de succession et de simultanéité ; b) de constater des changements et des permanences dans la vie d’autrefois ; c) de se représenter le temps vécu avec une ligne du temps ou une roue.",
+   "origine": "Extraits de la composante du PER cycle 1 (cours 03, d. 25).",
+   "question": "Pour chaque élément : temps des psychologues de l’enfance ou temps des historiens ? Justifie.",
+   "reponse": [
+    [
+     "Les psychologues : a) et c)",
+     "Le temps **vécu** ou perçu (Piaget) ; des repères construits et manipulés avec le langage, selon les stades (Tartas)."
+    ],
+    [
+     "Les historiens : b)",
+     "**Changement** et **continuité** (permanence) sont des concepts de Martineau."
+    ]
+   ],
+   "retenir": "Se repérer dans son propre temps : psychologues. Comparer autrefois et aujourd’hui : historiens.",
+   "source": "question H31 ; cours 03, d. 25 ; corrigé des questions de révision, p. 6",
+   "bloc": "rubrique 3.4"
+  },
+  {
+   "id": "h37",
+   "type": "notion",
+   "notion": "Le temps objectivé dans le PER au cycle 2",
+   "question": "Au cycle 2, le PER demande de reconstituer la vie d’une société, de travailler les périodisations et de relier passé et présent. Pourquoi chacun rejoint-il le temps objectivé de Prost ?",
+   "reponse": [
+    [
+     "Reconstituer la vie d’une société",
+     "On met le passé **à distance** et on construit sa **structure** dans le temps."
+    ],
+    [
+     "Travailler les périodisations",
+     "À condition de les travailler et non de les prendre comme données : on procède comme l’historien."
+    ],
+    [
+     "Relier passé et présent",
+     "Le **va-et-vient** entre les deux est l’opération même de l’histoire."
+    ]
+   ],
+   "retenir": "Le temps de l’histoire se construit : on ne se contente pas de réciter des périodes.",
+   "source": "question H31 ; cours 03, d. 28 ; corrigé des questions de révision, p. 6-7",
+   "bloc": "rubrique 3.4"
+  },
+  {
+   "id": "h28",
+   "type": "notion",
+   "notion": "L’histoire dans le PER par degré",
+   "question": "PER : sur quoi porte l’histoire en 1-2P, en 3-4P, en 5-6P puis en 7-8P ?",
+   "reponse": [
+    [
+     "1-2P",
+     "Son **propre temps** : sa vie, la journée, les jours, les saisons."
+    ],
+    [
+     "3-4P",
+     "Un **passé proche** : changements et permanences dans les modes de vie."
+    ],
+    [
+     "5-6P",
+     "De la **Préhistoire à l’Antiquité** : vie quotidienne, société."
+    ],
+    [
+     "7-8P",
+     "Du **Moyen Âge à aujourd’hui** : causes, conséquences, ruptures."
+    ]
+   ],
+   "retenir": "On part de son propre temps et on va vers un passé de plus en plus large.",
+   "source": "question H33 ; exercice en ligne du cours 03, Q8 (corrigé)",
+   "bloc": "rubrique 3.4"
+  }
+ ]
+}

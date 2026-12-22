@@ -1,0 +1,8 @@
+{ "format": "hep-cartes-index/1",
+  "matieres": [
+    { "id": "shs", "titre": "Sciences humaines et sociales", "paquets": ["shs-histoire", "shs-geographie", "shs-ecr"],
+      "qcm": { "id": "shs-qcm-s1", "banque": "data/qcm-shs.json", "page": "qcm-shs.html" } },
+    { "id": "dev", "titre": "Développement", "paquets": ["dev-uf2"],
+      "qcm": { "id": "dev-qcm-uf1", "banque": "data/qcm-dev.json", "page": "qcm-dev.html", "nom": "QCM de l’UF1" } }
+  ]
+}

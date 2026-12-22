@@ -1,0 +1,1399 @@
+{
+ "format": "hep-cartes/1",
+ "id": "shs-ecr-v1",
+ "titre": "SHS ECR : cartes à réponse cachée",
+ "intro": [
+  "Tu réponds d’abord avec tes mots, comme à l’écrit. Ensuite tu ouvres la réponse et tu dis si tu savais.",
+  "À l’examen, tu réponds **sur le document**. Une feuille A4 recto verso, écrite à la main, est autorisée pour les trois disciplines. La présence de QCM n’est pas annoncée."
+ ],
+ "types": {
+  "situation": {
+   "nom": "Une situation à analyser",
+   "menu": "Une situation à analyser"
+  },
+  "notion": {
+   "nom": "Une idée : explique-la",
+   "menu": "Une idée à expliquer"
+  },
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Un schéma à reconstruire"
+  }
+ },
+ "pied": [
+  "Les réponses partent de la liste de questions du bloc et des supports du cours ; une situation construite est signalée."
+ ],
+ "cartes": [
+  {
+   "id": "n1",
+   "type": "situation",
+   "notion": "L’ECR et les autres enseignements religieux",
+   "bloc": "EC01 et EC03",
+   "situation": "Avant Noël, trois collègues de 4P préparent une leçon sur le récit de la naissance de Jésus. A fait apprendre une prière chrétienne et les principes qu’un chrétien doit suivre. B lit le récit pour en tirer une morale : « soyons accueillants comme les bergers ». C fait chercher aux élèves le sens du récit pour les chrétiens et son lien avec la fête de Noël.",
+   "question": "Laquelle reste dans l’ECR ? Nomme ce que font les deux autres.",
+   "reponse": [
+    [
+     "Les trois leçons",
+     [
+      "**C** : de l’**ECR**. Le récit biblique garde sa place ; c’est la manière de l’aborder qui change : on cherche son **sens**.",
+      "**A** : du **catéchisme** (enseigner les principes de la religion chrétienne).",
+      "**B** : de l’**histoire biblique** (étudier des récits dans une perspective éducative et morale)."
+     ]
+    ],
+    [
+     "L’évolution",
+     "Jusqu’en **2011**, la discipline vaudoise s’appelait « histoire biblique ». Le passage à l’ECR est un changement de **paradigme**, pas seulement de nom."
+    ],
+    [
+     "La perspective",
+     "Aucun **prosélytisme** (zèle pour attirer de nouveaux adeptes) à l’école."
+    ]
+   ],
+   "retenir": "L’ECR fait connaître les religions ; elle ne cherche pas à faire croire.",
+   "source": "questions EC01 et EC03 ; cours 02, d. 4-9 ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
+  },
+  {
+   "id": "n5",
+   "type": "notion",
+   "notion": "Les conditions cadre et les deux plans d’études",
+   "bloc": "EC02 et EC11",
+   "question": "Une collègue arrive d’un autre canton. Explique-lui pourquoi Vaud a son propre plan d’études en plus du PER, qui suit le cours d’ECR et ce qui y est évalué.",
+   "reponse": [
+    [
+     "Deux plans",
+     "L’ECR est une discipline **cantonale** : chaque canton a la liberté de l’**adopter** et de l’**adapter**. D’où le PER (romand) et un plan vaudois."
+    ],
+    [
+     "Pour qui, avec quoi",
+     "**Tous les élèves**, dans le respect des convictions de chacun. Dans le canton de Vaud, l’ECR est **associée à l’histoire**."
+    ],
+    [
+     "L’évaluation",
+     "Seule la partie **cultures religieuses** est évaluée, avec l’histoire. La partie éthique ne reçoit pas de note."
+    ],
+    [
+     "Pour ta feuille A4",
+     "Modules de 15 périodes de 45 minutes de la 1re à la 6e année ; huit périodes de la 7e à la 11e."
+    ]
+   ],
+   "retenir": "Cantonale, pour tous, associée à l’histoire ; l’éthique n’est pas notée.",
+   "source": "questions EC02 et EC11 ; cours 02, d. 7, 8, 10 et 20"
+  },
+  {
+   "id": "e1",
+   "type": "notion",
+   "notion": "Neutralité confessionnelle et laïcité",
+   "bloc": "EC04 et EC05",
+   "question": "Quelle différence y a-t-il entre la neutralité confessionnelle et la laïcité ? Que réponds-tu à un parent qui dit : « L’école n’a pas à parler de religion » ?",
+   "reponse": [
+    [
+     "En commun",
+     "Le politique et le religieux sont **mis à distance** ; les citoyennes et citoyens sont égaux politiquement."
+    ],
+    [
+     "La différence",
+     [
+      "La **laïcité** exclut le religieux ; elle vise la liberté d’expression.",
+      "La **neutralité confessionnelle** met moins de distance : elle **prend en compte le religieux**, sans prendre parti, et vise la **paix confessionnelle**."
+     ]
+    ],
+    [
+     "La réponse au parent",
+     "Parler des religions reste possible : la neutralité est même **favorable** à cet enseignement. Elle interprète la **liberté de croyance** de la Constitution fédérale (art. 15)."
+    ]
+   ],
+   "retenir": "Neutre ne veut pas dire silencieux.",
+   "source": "questions EC04 et EC05 ; cours 02, d. 12-15"
+  },
+  {
+   "id": "n2",
+   "type": "situation",
+   "notion": "La neutralité confessionnelle dans la vie scolaire",
+   "bloc": "EC06",
+   "situation": "En 6P, un parent demande qu’on interdise le foulard d’une élève ; un autre, que son enfant soit dispensé d’ECR. Toi, tu aimerais porter ta croix bien visible en classe.",
+   "question": "Que réponds-tu à chacun, au nom de la neutralité confessionnelle ?",
+   "reponse": [
+    [
+     "Le foulard",
+     "On ne l’interdit pas : le port de signes religieux est **autorisé aux élèves**."
+    ],
+    [
+     "La dispense",
+     "Refusée : le cours d’ECR est **obligatoire**, à suivre pour les élèves et à donner pour les enseignants."
+    ],
+    [
+     "Ta croix",
+     "Non : l’enseignant doit une **posture de neutralité** (détachement, distance méthodologique, devoir d’abstention) et n’affiche pas de signe religieux dans sa fonction."
+    ],
+    [
+     "Les deux autres traductions",
+     "Enseignement neutre ; interdiction du prosélytisme."
+    ]
+   ],
+   "retenir": "Les élèves peuvent montrer leur religion ; l’enseignant dans sa fonction, non.",
+   "source": "question EC06 ; cours 02, d. 16 ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "e2",
+   "type": "situation",
+   "notion": "La neutralité d’un manuel",
+   "bloc": "EC07",
+   "situation": "Un manuel de 3P présente les juifs, les chrétiens et les musulmans, dans l’ordre d’apparition de ces religions. Dans son introduction, des enfants disent leurs convictions ; l’un écrit : « Je ne crois en rien, mais je suis quelqu’un de curieux. » Le manuel écrit toujours « ils » et « leur ».",
+   "question": "Qu’est-ce qui rend ce manuel conforme à la neutralité confessionnelle ?",
+   "reponse": [
+    [
+     "Les trois indices du corrigé",
+     [
+      "Il **prend en compte (toutes) les conceptions** d’une société pluraliste (ici, on peut citer l’enfant qui ne croit en rien : lien proposé).",
+      "Les monothéismes sont présentés selon la **chronologie historique**.",
+      "Il emploie toujours la **troisième personne du pluriel** (il/leur)."
+     ]
+    ],
+    [
+     "À savoir",
+     "La liste du corrigé reste ouverte : d’autres indices sont possibles."
+    ]
+   ],
+   "retenir": "On nomme le principe, puis on montre des indices précis du manuel.",
+   "source": "question EC07 ; bilan, d. 13 et 15",
+   "origine": "Tâche d’analyse du 03.12 sur le manuel « Un monde en couleurs », résumée. Réponses du bilan du 17.12.2026."
+  },
+  {
+   "id": "n3",
+   "type": "notion",
+   "notion": "Le principe de diversité",
+   "bloc": "EC08",
+   "question": "Une collègue dit : « La diversité, c’est constater qu’il y a plusieurs religions dans ma classe. » Que manque-t-il pour que la diversité soit un principe ?",
+   "reponse": [
+    [
+     "Ce qui manque",
+     "Ne pas seulement la **reconnaître** : en faire le **point de départ d’actions et de décisions** qui visent à la **préserver** et à la **faire vivre**."
+    ],
+    [
+     "Dans l’ECR",
+     "Un fait social, mais aussi une **valeur à promouvoir**. Elle se lit au pluriel dans le nom de la discipline : éthique et **cultures religieuses**."
+    ]
+   ],
+   "retenir": "Constater ne suffit pas : on agit pour la préserver et la faire vivre.",
+   "source": "question EC08 ; cours 02, d. 17 ; corrigé du quiz 02"
+  },
+  {
+   "id": "e6",
+   "type": "situation",
+   "notion": "Les formes de diversité religieuse",
+   "bloc": "EC09 et EC10",
+   "situation": "Trois constats : a) les rites changent d’une religion à l’autre ; b) une majorité de juifs vit en Israël et aux États-Unis ; c) un enfant dit : « Je ne crois en rien, mais je suis quelqu’un de curieux. »",
+   "question": "Quelle forme de diversité religieuse chaque constat montre-t-il ?",
+   "reponse": [
+    [
+     "Les réponses",
+     [
+      "a) **culturelle** : croyances, rites, lieux de culte, courants (y compris à l’intérieur d’une religion)",
+      "b) **sociale** : répartition des religions, leur poids dans la société, leurs liens avec l’État",
+      "c) **individuelle** : l’identité d’une personne (elle peut combiner des croyances : syncrétisme ; elle varie aussi en intensité)"
+     ]
+    ]
+   ],
+   "retenir": "Culturelle, sociale, individuelle (Baumann et Stolz).",
+   "source": "questions EC09 et EC10 ; bilan, d. 15",
+   "origine": "Constats tirés du corrigé de la tâche du 03.12."
+  },
+  {
+   "id": "n6",
+   "type": "schema",
+   "notion": "Finalités, visées, objectifs, composantes",
+   "bloc": "EC12, EC13 et EC17",
+   "question": "Les niveaux du cours, du plus large au plus précis : replace les quatre mots. Les deux du haut sont au même étage.",
+   "schema": {
+    "nom": "Les niveaux de la discipline",
+    "h": 322,
+    "mots": [
+     "Finalités",
+     "Visées",
+     "Objectifs",
+     "Composantes"
+    ],
+    "boites": [
+     {
+      "x": 36,
+      "y": 26,
+      "w": 156,
+      "h": 96,
+      "c": "#e0eedb",
+      "l": [
+       "#Finalités",
+       "civique,",
+       "intellectuelle,",
+       "pratique"
+      ]
+     },
+     {
+      "x": 200,
+      "y": 26,
+      "w": 156,
+      "h": 96,
+      "c": "#fff0c9",
+      "l": [
+       "#Visées",
+       "diversité,",
+       "responsabilité",
+       "éthique"
+      ]
+     },
+     {
+      "x": 66,
+      "y": 150,
+      "w": 260,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Objectifs",
+       "un par cycle :",
+       "SHS 15, 25, 35"
+      ]
+     },
+     {
+      "x": 96,
+      "y": 244,
+      "w": 200,
+      "h": 66,
+      "c": "#fbe2cf",
+      "l": [
+       "#Composantes",
+       "précisent",
+       "chaque objectif"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M18 40 V292"
+     }
+    ],
+    "textes": [
+     {
+      "x": 114,
+      "y": 17,
+      "t": "communes aux SHS"
+     },
+     {
+      "x": 278,
+      "y": 17,
+      "t": "propres à l’ECR"
+     },
+     {
+      "x": 18,
+      "y": 30,
+      "t": "large",
+      "s": 12
+     },
+     {
+      "x": 18,
+      "y": 312,
+      "t": "précis",
+      "s": 12
+     }
+    ]
+   },
+   "retenir": "Les finalités valent pour les SHS, les visées pour l’ECR, les objectifs pour un cycle ; les composantes précisent l’objectif. Les deux visées : découvrir la diversité ; développer le sens d’une responsabilité éthique.",
+   "source": "questions EC12, EC13 et EC17 ; cours 02, d. 22-24. Dessin repris de l’entonnoir de la d. 22, mis en cases."
+  },
+  {
+   "id": "e3",
+   "type": "situation",
+   "notion": "Les finalités d’un manuel",
+   "bloc": "EC14",
+   "situation": "Un manuel de 3P présente les juifs, les chrétiens et les musulmans, dans l’ordre d’apparition de ces religions. Il écrit toujours « ils » et « leur ». Il montre des lieux de culte, des rites et des livres sacrés. L’élève colle des mots et classe des images.",
+   "question": "Quelles finalités des SHS ce manuel permet-il de travailler ? Dis dans quelle mesure, avec un indice pour chacune.",
+   "reponse": [
+    [
+     "Les trois finalités, ici",
+     [
+      "**Civique ou patrimoniale** (repères communs) : fortement. Les images montrent le patrimoine, les rites, les livres.",
+      "**Intellectuelle ou critique** (questionner, mettre à distance) : faiblement. L’élève classe, mais il ne questionne pas le phénomène religieux.",
+      "**Pratique** (savoirs utiles au quotidien) : pas en tant que telle. Elle pourrait l’être, par un dialogue interreligieux."
+     ]
+    ]
+   ],
+   "retenir": "Une finalité peut être fortement, faiblement ou pas du tout travaillée : on le justifie.",
+   "source": "questions EC12 et EC14 ; cours 02, d. 23 ; bilan, d. 14",
+   "origine": "Tâche d’analyse du 03.12 sur le manuel « Un monde en couleurs », résumée. Réponses du bilan du 17.12.2026."
+  },
+  {
+   "id": "n4",
+   "type": "situation",
+   "notion": "Les sens de « responsable »",
+   "bloc": "EC15",
+   "situation": "a) « Comme maîtresse de classe, je dois surveiller la sortie. » b) « À six ans, il n’est pas encore en mesure de tenir le rôle de capitaine. » c) « Quelle élève responsable : c’est une belle qualité ! » d) « Le conducteur a abîmé la barrière : il doit en répondre devant la loi. »",
+   "question": "Quel sens a la responsabilité dans chaque phrase ?",
+   "reponse": [
+    [
+     "Les quatre sens",
+     [
+      "a) les **devoirs d’un rôle**",
+      "b) une **capacité** : pouvoir tenir un rôle",
+      "c) une **qualité morale** (une vertu)",
+      "d) **répondre d’un dommage** (sens juridique)"
+     ]
+    ],
+    [
+     "L’idée",
+     "Le concept est **polysémique** : son sens change selon le contexte, juridique ou moral. La responsabilité **éthique** va plus loin : prendre soin de ce qui est fragile."
+    ]
+   ],
+   "retenir": "Rôle, capacité, vertu, dommage : un même mot, plusieurs sens.",
+   "source": "question EC15 ; cours 02, d. 25 (Hart) ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
+  },
+  {
+   "id": "e8",
+   "type": "situation",
+   "notion": "Responsabilité éthique",
+   "bloc": "EC16",
+   "situation": "Avant les vacances, des élèves de 5P décident d’arroser à tour de rôle les plantes de l’école, « sinon elles vont mourir ». Un autre dit : « Moi, je respecte le règlement, c’est tout. »",
+   "question": "Où vois-tu la dimension éthique de la responsabilité ? Justifie avec le cours.",
+   "reponse": [
+    [
+     "Chez ceux qui arrosent",
+     "Ils **prennent soin d’une réalité fragile**, qui pourrait dépérir (Pommier). Personne ne les y oblige."
+    ],
+    [
+     "Chez l’autre élève",
+     "Pas à elle seule : la responsabilité éthique **ne se réduit pas** au respect des devoirs."
+    ]
+   ],
+   "retenir": "Être responsable, au sens éthique, c’est prendre soin de ce qui est fragile.",
+   "source": "question EC16 ; cours 02, d. 27-28",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n7",
+   "type": "situation",
+   "notion": "Objectif du cycle et composantes",
+   "bloc": "EC17 à EC19",
+   "situation": "Un manuel de 3P présente les trois religions monothéistes et fait observer leurs pratiques. Sous tes yeux, les composantes : 1. En développant le respect de soi et des autres. 2. En observant la diversité de la culture et de la pratique religieuse dans le quotidien. 3. En étudiant les trois grandes religions monothéistes et leurs caractéristiques principales.",
+   "question": "À quel objectif te réfères-tu ? Quelles composantes le manuel travaille-t-il, et comment ?",
+   "reponse": [
+    [
+     "L’objectif",
+     "La 3P est au **cycle 1** : **SHS 15**, s’ouvrir à l’altérité et se situer dans son contexte socio-religieux. (5P à 8P : **SHS 25**, valeurs et fait religieux ; cycle 3 : **SHS 35**, problématique éthique et fait religieux.)"
+    ],
+    [
+     "Les trois composantes (corrigé)",
+     [
+      "3 : c’est l’**objet** de la séquence",
+      "2 : c’est la **démarche** de la séquence",
+      "1 (propre à l’éthique) : **indirectement**, à travers l’objet et la démarche"
+     ]
+    ]
+   ],
+   "retenir": "Le degré donne l’objectif ; les mots de la composante doivent se retrouver dans ce que font les élèves.",
+   "source": "questions EC17 à EC19 ; cours 02, d. 29 et 36 ; bilan, d. 17",
+   "origine": "Tâche d’analyse du 03.12 sur le manuel « Un monde en couleurs », résumée. Réponses du bilan du 17.12.2026."
+  },
+  {
+   "id": "n8",
+   "type": "situation",
+   "notion": "L’altérité",
+   "bloc": "EC21 et EC22",
+   "situation": "En 2P, des élèves apportent une photo d’une fête de famille et découvrent que leurs camarades ne mangent pas, ne chantent pas et ne s’habillent pas comme eux.",
+   "question": "Qu’est-ce que l’altérité, et qu’est-ce qui la fait apparaître ici ? Comment se voit-elle dans ces phrases d’un manuel de 3P : « Leur livre s’appelle le Coran » ; « Chaque semaine ils fêtent le shabbat » ?",
+   "reponse": [
+    [
+     "La notion",
+     "Ce qui renvoie à l’**autre** et à l’**ailleurs**, à ce qui n’est pas nous, par opposition à l’identité."
+    ],
+    [
+     "Dans la classe",
+     "Des pratiques **autres que les siennes** : le concept permet de reconnaître et de penser la **différence**, ici à petite échelle."
+    ],
+    [
+     "Dans le manuel (corrigé)",
+     "Elle est **omniprésente** : chaque image ou texte peut renvoyer à un autre ou à un ailleurs. Indices surlignés par l’équipe : « leur », « ils »."
+    ]
+   ],
+   "retenir": "L’altérité : l’autre et l’ailleurs, ce qui n’est pas moi.",
+   "source": "questions EC21 et EC22 ; cours 02, d. 30 ; bilan, d. 16 ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n9",
+   "type": "situation",
+   "notion": "L’échelle du contexte socio-religieux",
+   "bloc": "EC23 et EC24",
+   "situation": "a) Des élèves font le tour du quartier pour repérer les lieux de culte. b) Ils comparent, sur une carte, les religions de plusieurs pays. c) Ils comptent les lieux de culte de différentes religions dans le canton de Vaud. d) Un manuel de 3P dit qu’on rencontre juifs, chrétiens et musulmans « un peu partout sur terre ».",
+   "question": "Quelle échelle pour chaque situation : micro, méso ou macro ?",
+   "reponse": [
+    [
+     "Les réponses",
+     [
+      "a) **micro** : petite échelle (école, quartier), la plus travaillée au cycle 1",
+      "b) **macro** : grande échelle (un pays, et au-delà)",
+      "c) **méso** : échelle moyenne, plus large que la classe mais locale (le canton)",
+      "d) **macro** ; au bilan, l’équipe précise « à valeur illustrative uniquement »"
+     ]
+    ]
+   ],
+   "retenir": "Micro : le quartier. Méso : une collectivité locale. Macro : un pays, le monde.",
+   "source": "questions EC23 et EC24 ; cours 02, d. 31 ; corrigé du quiz 02 ; bilan, d. 18",
+   "origine": "Situations a) à c) construites pour l’entraînement ; d) vient de la tâche d’analyse du 03.12."
+  },
+  {
+   "id": "n10",
+   "type": "situation",
+   "notion": "Valeur, valeurs humanistes et religieuses",
+   "bloc": "EC20 et EC25",
+   "situation": "Deux élèves partagent leur goûter. La première dit : « On est copines, c’est normal de s’entraider. » La seconde : « Dans ma religion, Dieu nous demande de partager. »",
+   "question": "Pourquoi le partage est-il une valeur ? Qu’est-ce qui rend une justification humaniste et l’autre religieuse ?",
+   "reponse": [
+    [
+     "Une valeur (Raynaud)",
+     "Une représentation ou un énoncé **investi affectivement**, qui peut **soutenir** une personne en désignant ce qui est **bien, bon, beau ou vrai**."
+    ],
+    [
+     "Humaniste",
+     "La première : une valeur qui **relie les personnes** et permet des relations harmonieuses (immanente : son sens est dans la vie humaine)."
+    ],
+    [
+     "Religieuse",
+     "La seconde : elle trouve sa garantie en **Dieu** (Piaget) (transcendante)."
+    ]
+   ],
+   "retenir": "Une même valeur, deux justifications différentes.",
+   "source": "questions EC20 et EC25 ; introduction, p. 6 ; cours 02, d. 32 ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "e4",
+   "type": "notion",
+   "notion": "Le fait religieux et ses dimensions",
+   "bloc": "EC26 à EC28",
+   "question": "Que souligne l’expression « fait religieux » ? Quelles en sont les quatre dimensions, avec un exemple pour chacune ?",
+   "reponse": [
+    [
+     "« Fait religieux »",
+     "Les phénomènes religieux comme **faits d’histoire et de société**, construits par plusieurs disciplines (histoire, sociologie, anthropologie) : des **objets d’étude**."
+    ],
+    [
+     "Les quatre dimensions, avec un exemple du manuel",
+     [
+      "**Collective** (les personnes qui partagent) : une mosquée pleine de fidèles",
+      "**Matérielle** (œuvres et traces visibles) : une Bible ouverte dans une chapelle",
+      "**Symbolique** (représentations et sens) : la croyance en un Dieu unique créateur",
+      "**Expérientielle et sensible** (ce qui est vécu) : deux filles en prière, mains ouvertes"
+     ]
+    ],
+    [
+     "Le manuel (bilan)",
+     "Les quatre sont présentes dans les supports et les illustrations, **sans faire l’objet d’un apprentissage** dans les activités."
+    ]
+   ],
+   "retenir": "Ensemble, objets, sens, vécu.",
+   "source": "questions EC26 à EC28 ; cours 02, d. 33-34 ; bilan, d. 19"
+  },
+  {
+   "id": "n19",
+   "type": "notion",
+   "notion": "Éthique et problématique éthique",
+   "bloc": "EC29 et EC45",
+   "question": "Un parent pense que l’éthique à l’école, c’est « dire aux enfants ce qui est bien ou mal ». Qu’est-ce que l’éthique selon le cours ? Et une problématique éthique ?",
+   "reponse": [
+    [
+     "L’éthique",
+     "Une approche qui explore les **conditions de possibilité d’une posture humaine responsable**, avec le souci d’autrui et de l’environnement. Elle ouvre à la **réflexion et au questionnement** ; elle se travaille par des **pratiques philosophiques**."
+    ],
+    [
+     "La problématique éthique",
+     "Les **implications des actions humaines** sur l’être humain et sur le vivant, jusque dans la **vie quotidienne**. Elle concerne toute personne, à tout âge."
+    ]
+   ],
+   "retenir": "L’éthique à l’école fait réfléchir à une façon responsable d’agir.",
+   "source": "questions EC45 et EC29 ; introduction, p. 2 ; cours 02, d. 35"
+  },
+  {
+   "id": "n12",
+   "type": "situation",
+   "notion": "La pensée compréhensive et l’artefact religieux",
+   "bloc": "EC30, EC31 et EC34",
+   "situation": "Des élèves de 7P visitent une église et remarquent un bénitier à l’entrée : des fidèles y trempent les doigts en arrivant.",
+   "question": "Pourquoi le bénitier est-il un artefact religieux ? Que leur ferait chercher la pensée compréhensive, en ses trois points ?",
+   "reponse": [
+    [
+     "L’artefact",
+     "Un objet **créé ou utilisé par des croyants** dans des pratiques religieuses, souvent chargé d’un sens sacré ou symbolique."
+    ],
+    [
+     "La pensée compréhensive",
+     "Chercher le **sens** du phénomène, pour ceux qui le vivent et ceux qui l’étudient, plutôt que sa vérité."
+    ],
+    [
+     "Les trois points, ici",
+     [
+      "Comprendre le sens de cet objet en le situant dans une histoire plus générale.",
+      "Recomposer le sens du geste, de l’**intérieur** (« pourquoi faisons-nous cela ? ») et de l’**extérieur** (« pourquoi font-ils cela ? »).",
+      "Porter attention aux **symboles**."
+     ]
+    ]
+   ],
+   "retenir": "Comprendre, c’est chercher le sens, pas prouver.",
+   "source": "questions EC30, EC31 et EC34 ; cours 01, d. 6, 7 et 11",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n13",
+   "type": "situation",
+   "notion": "Approche positiviste ou approche par le sens",
+   "bloc": "EC32",
+   "situation": "Des élèves étudient le récit du déluge. a) « Y a-t-il vraiment eu assez d’eau pour couvrir la terre ? » b) « Que veut dire ce récit pour les croyants aujourd’hui ? » c) « Retrouve-t-on un déluge dans d’autres récits ? » d) « A-t-on des preuves que l’arche a existé ? »",
+   "question": "Quelle approche y a-t-il derrière chaque question ?",
+   "reponse": [
+    [
+     "Positiviste : a) et d)",
+     "N’est vrai que ce qui est **scientifiquement prouvé**."
+    ],
+    [
+     "Par le sens : b) et c)",
+     "Le **sens** du récit, sa place dans le système religieux, ses liens avec d’autres récits. La vérité historique n’est pas la priorité."
+    ],
+    [
+     "La nuance",
+     "Cela ne veut pas dire que rien n’est historique dans les traditions religieuses."
+    ]
+   ],
+   "retenir": "Positiviste : est-ce vrai ? Par le sens : qu’est-ce que cela veut dire ?",
+   "source": "question EC32 ; cours 01, d. 8",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n14",
+   "type": "schema",
+   "notion": "Le caractère systémique de la pensée compréhensive",
+   "bloc": "EC33",
+   "question": "Autour de chaque case, un exemple du cours. Quelle composante du phénomène religieux illustre-t-il ?",
+   "schema": {
+    "nom": "Un phénomène religieux comme système",
+    "h": 328,
+    "mots": [
+     "Institution",
+     "Pratique",
+     "Objet",
+     "Rite",
+     "Texte"
+    ],
+    "boites": [
+     {
+      "x": 40,
+      "y": 6,
+      "w": 280,
+      "h": 48,
+      "c": "#eef0f3",
+      "l": [
+       "#Le sens d’un phénomène religieux",
+       "la traversée de la mer Rouge"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 12,
+      "y": 90,
+      "w": 136,
+      "h": 44,
+      "c": "#dbe7f4",
+      "l": [
+       "#Institution"
+      ]
+     },
+     {
+      "x": 212,
+      "y": 90,
+      "w": 136,
+      "h": 44,
+      "c": "#dbe7f4",
+      "l": [
+       "#Pratique"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 232,
+      "w": 100,
+      "h": 44,
+      "c": "#e0eedb",
+      "l": [
+       "#Objet"
+      ]
+     },
+     {
+      "x": 130,
+      "y": 232,
+      "w": 100,
+      "h": 44,
+      "c": "#fff0c9",
+      "l": [
+       "#Rite"
+      ]
+     },
+     {
+      "x": 252,
+      "y": 232,
+      "w": 100,
+      "h": 44,
+      "c": "#fbe2cf",
+      "l": [
+       "#Texte"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M148 112 H212",
+      "sans": 1
+     },
+     {
+      "d": "M62 134 L48 232",
+      "sans": 1
+     },
+     {
+      "d": "M82 134 L170 232",
+      "sans": 1
+     },
+     {
+      "d": "M104 134 L282 232",
+      "sans": 1
+     },
+     {
+      "d": "M256 134 L76 232",
+      "sans": 1
+     },
+     {
+      "d": "M278 134 L190 232",
+      "sans": 1
+     },
+     {
+      "d": "M300 134 L312 232",
+      "sans": 1
+     },
+     {
+      "d": "M108 254 H130",
+      "sans": 1
+     },
+     {
+      "d": "M230 254 H252",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 80,
+      "y": 80,
+      "t": "autorités juives"
+     },
+     {
+      "x": 280,
+      "y": 80,
+      "t": "pèlerinage au temple"
+     },
+     {
+      "x": 58,
+      "y": 294,
+      "t": "aliments"
+     },
+     {
+      "x": 180,
+      "y": 294,
+      "t": "repas du Seder"
+     },
+     {
+      "x": 302,
+      "y": 294,
+      "t": "récit de la Torah"
+     },
+     {
+      "x": 180,
+      "y": 320,
+      "t": "réunis ici autour de la fête de Pessah",
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "Systémique : on cherche les relations de sens entre les composantes ; chacune prend sens par les autres. Sans le texte de la Torah, le reste ne serait plus vraiment cohérent.",
+   "source": "question EC33 ; cours 01, d. 9-10 ; notes du cours 01. Dessin repris de la d. 10, présenté en cases."
+  },
+  {
+   "id": "n15",
+   "type": "situation",
+   "notion": "Les opérations de pensée compréhensive",
+   "bloc": "EC35",
+   "situation": "En 6P, une élève enquête sur une procession de sa région : « Je voudrais savoir ce qu’elle voulait dire pour les gens d’autrefois, et ce qu’elle veut dire pour eux aujourd’hui. »",
+   "question": "Cite de mémoire trois opérations de pensée compréhensive, puis dis avec tes mots celle que cette élève exerce.",
+   "reponse": [
+    [
+     "Trois opérations",
+     [
+      "relier un signe et une signification",
+      "recomposer le sens d’une activité pour le ou les sujets concernés",
+      "adopter une perspective émique en recherchant le sens des symboles d’une culture"
+     ]
+    ],
+    [
+     "Chez cette élève",
+     "Préciser le sens d’un rite pour une société **et son évolution dans le temps**."
+    ],
+    [
+     "Se défend aussi",
+     "Recomposer le sens d’une activité pour les sujets concernés, si tu le justifies ; mais cette opération ne dit rien de l’évolution."
+    ]
+   ],
+   "retenir": "On nomme l’opération et on cite les mots de l’élève qui la montrent.",
+   "source": "question EC35 ; cours 01, d. 12",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
+  },
+  {
+   "id": "e7",
+   "type": "situation",
+   "notion": "Émique, étique, comparaison différentielle, spirale herméneutique",
+   "bloc": "EC36",
+   "situation": "a) Une élève explique ce que veut dire pour elle la bougie qu’on allume chez elle pour une fête religieuse. b) Un historien des religions reconstruit, à partir de textes et de témoignages, le sens de cette coutume. c) La classe met côte à côte deux fêtes de lumière pour voir ce que chacune a de propre. d) Après avoir lu les sources, un groupe remplace sa question « quand ? » par « pourquoi ? » et cherche de nouveaux documents.",
+   "question": "Quel concept reconnais-tu dans chaque situation ?",
+   "reponse": [
+    [
+     "Les quatre concepts",
+     [
+      "a) perspective **émique** : le sens vu de l’intérieur du groupe",
+      "b) perspective **étique** : le sens vu de l’extérieur, par les chercheurs",
+      "c) **comparaison différentielle** : similitudes et différences, pour saisir le propre de chacun",
+      "d) **spirale herméneutique** : l’interprétation change la question de départ, qui redéfinit les sources"
+     ]
+    ]
+   ],
+   "retenir": "Émique : du dedans. Étique : du dehors.",
+   "source": "question EC36 ; cours 01, d. 13 ; corrigé du quiz 01",
+   "origine": "Situation construite, proche du quiz du cours 01."
+  },
+  {
+   "id": "e9",
+   "type": "situation",
+   "notion": "Problématiser et mettre à distance",
+   "bloc": "EC37 à EC39",
+   "situation": "Des élèves vont étudier le pèlerinage de Compostelle à partir de l’interview de deux chercheurs.",
+   "question": "Propose une problématisation. En quoi met-elle au travail la pensée compréhensive, et pourquoi demande-t-elle une mise à distance ?",
+   "reponse": [
+    [
+     "Des questions possibles",
+     [
+      "quel **sens** les pèlerins espèrent-ils trouver, et lequel découvrent-ils ?",
+      "comment ce sens a-t-il **évolué** ?",
+      "qu’est-ce qui distingue Compostelle de Lourdes ? (comparaison différentielle)"
+     ]
+    ],
+    [
+     "Le lien avec la pensée compréhensive",
+     "On questionne le **sens** et les **relations de sens internes et externes** (émique et étique), avant de savoir si c’est historiquement vrai."
+    ],
+    [
+     "La mise à distance, condition de la problématisation",
+     [
+      "Quoi : **s’éloigner pour mieux comprendre**",
+      "Comment : **confronter les sources** et les documents",
+      "Pour quoi : **faire croiser les différents sens** d’un phénomène"
+     ]
+    ]
+   ],
+   "retenir": "Le sens, son évolution, la comparaison.",
+   "source": "questions EC37 à EC39 ; cours 01, d. 16-17 ; retour sur la tâche du 24.09, p. 1-2",
+   "origine": "Tâche d’analyse du 24.09, résumée ; le formateur propose des réponses correctes, pas un corrigé unique."
+  },
+  {
+   "id": "n17",
+   "type": "schema",
+   "notion": "Les étapes de l’enquête en classe",
+   "bloc": "EC40",
+   "question": "Les quatre étapes de l’enquête montrées au cours 03 (un fer à repasser ancien arrive en classe) : replace-les dans l’ordre.",
+   "schema": {
+    "nom": "Une enquête en quatre étapes",
+    "h": 350,
+    "mots": [
+     "Amorce",
+     "Organisation du questionnement",
+     "Réponse",
+     "Bilan"
+    ],
+    "boites": [
+     {
+      "x": 40,
+      "y": 8,
+      "w": 280,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Amorce",
+       "un objet inconnu étonne,",
+       "des questions naissent"
+      ]
+     },
+     {
+      "x": 40,
+      "y": 98,
+      "w": 280,
+      "h": 64,
+      "c": "#fbe2cf",
+      "l": [
+       "#Organisation du questionnement",
+       "les questions sont",
+       "triées au tableau"
+      ]
+     },
+     {
+      "x": 40,
+      "y": 188,
+      "w": 280,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Réponse",
+       "on cherche : livres,",
+       "terrain, entretiens"
+      ]
+     },
+     {
+      "x": 40,
+      "y": 278,
+      "w": 280,
+      "h": 64,
+      "c": "#dbe7f4",
+      "l": [
+       "#Bilan",
+       "les réponses sont mises",
+       "en commun au tableau"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 72 V95"
+     },
+     {
+      "d": "M180 162 V185"
+     },
+     {
+      "d": "M180 252 V275"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On s’étonne, on trie ses questions, on cherche, on met en commun.",
+   "source": "question EC40 ; cours 03, d. 33 (quatre vignettes sans texte) ; noms des étapes : notes du cours 03. Dessin construit : les vignettes sont lues d’après leur contenu."
+  },
+  {
+   "id": "e10",
+   "type": "schema",
+   "notion": "La démarche d’enquête",
+   "bloc": "EC41",
+   "question": "Reconstruis les cinq étapes de la démarche d’enquête du cours 01, dans l’ordre.",
+   "schema": {
+    "nom": "Démarche d’enquête",
+    "h": 380,
+    "mots": [
+     "hypothèses",
+     "synthèse",
+     "surprise",
+     "test des hypothèses",
+     "problématisation"
+    ],
+    "boites": [
+     {
+      "x": 60,
+      "y": 10,
+      "w": 240,
+      "h": 46,
+      "c": "#fff0c9",
+      "l": [
+       "#Surprise"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 86,
+      "w": 240,
+      "h": 46,
+      "c": "#fbe2cf",
+      "l": [
+       "#Problématisation"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 162,
+      "w": 240,
+      "h": 46,
+      "c": "#e0eedb",
+      "l": [
+       "#Hypothèses"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 238,
+      "w": 240,
+      "h": 46,
+      "c": "#dbe7f4",
+      "l": [
+       "#Test des hypothèses"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 314,
+      "w": 240,
+      "h": 46,
+      "c": "#f8dade",
+      "l": [
+       "#Synthèse"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 56 V83"
+     },
+     {
+      "d": "M180 132 V159"
+     },
+     {
+      "d": "M180 208 V235"
+     },
+     {
+      "d": "M180 284 V311"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On s’étonne, on questionne, on suppose, on teste, on conclut.",
+   "source": "question EC41 ; cours 01, d. 15. La diapositive n’a pas d’étiquette jaune : aucune source de l’équipe ne dit qu’elle est évaluée."
+  },
+  {
+   "id": "e5",
+   "type": "situation",
+   "notion": "Les types de tâches d’enquête",
+   "bloc": "EC44",
+   "situation": "Un manuel de 3P présente les juifs, les chrétiens et les musulmans, dans l’ordre d’apparition de ces religions. Il écrit toujours « ils » et « leur ». Il montre des lieux de culte, des rites et des livres sacrés. L’élève colle des mots et classe des images.",
+   "question": "L’élève colle et classe seulement. Propose une tâche de chaque type : ethnographique, « traduction », comparatiste.",
+   "reponse": [
+    [
+     "Les trois tâches",
+     [
+      "**Ethnographique** : aller observer un lieu de culte du canton.",
+      "**« Traduction »** : chercher le sens d’un symbole ou d’une pratique, comme le chandelier ou le tapis de prière.",
+      "**Comparatiste** : relever les ressemblances et les différences entre deux lieux de culte."
+     ]
+    ],
+    [
+     "Ce qui les distingue",
+     [
+      "ethnographique : une **enquête de terrain** (observations, entretiens)",
+      "« traduction » : une enquête sur la **signification** d’un phénomène",
+      "comparatiste : **confronter** deux éléments de même nature pour saisir le propre de chacun"
+     ]
+    ]
+   ],
+   "retenir": "Observer sur place, chercher le sens, comparer.",
+   "source": "questions EC42 à EC44 ; cours 03, d. 34-37 ; bilan, d. 20",
+   "origine": "Tâche d’analyse du 03.12 sur le manuel « Un monde en couleurs », résumée. Réponses du bilan du 17.12.2026."
+  },
+  {
+   "id": "n20",
+   "type": "notion",
+   "notion": "Les trois modes de pensée",
+   "bloc": "EC46",
+   "question": "Cite les trois modes de pensée de l’éthique et ce que fait chacun. Lesquels convoque : « Que pourrait-on imaginer, en tenant compte de l’existant, pour faire de cette cour un vrai espace de vie ? »",
+   "reponse": [
+    [
+     "Les trois (Lipman)",
+     [
+      "**Critique** : juger à l’aide de critères, se corriger, tenir compte du contexte",
+      "**Créative** : imaginer, créer, inventer, chercher de nouvelles hypothèses",
+      "**Attentive** : penser avec intérêt à l’objet, et se soucier de sa propre façon de penser"
+     ]
+    ],
+    [
+     "La question de la cour",
+     "Les trois : **attentive, créative et critique** (réponse du support)."
+    ]
+   ],
+   "retenir": "Une même question peut convoquer plusieurs types de pensée.",
+   "source": "question EC46 ; introduction, p. 11-12"
+  },
+  {
+   "id": "n21",
+   "type": "schema",
+   "notion": "Les trois actes du philosopher",
+   "bloc": "EC47",
+   "question": "Philosopher, en trois actes : replace les quatre mots. L’un d’eux se place au même niveau qu’un acte.",
+   "schema": {
+    "nom": "Philosopher en trois actes",
+    "h": 284,
+    "mots": [
+     "Formuler une question philosophique",
+     "Problématiser",
+     "Conceptualiser",
+     "Argumenter"
+    ],
+    "boites": [
+     {
+      "x": 20,
+      "y": 8,
+      "w": 220,
+      "h": 76,
+      "c": "#fff0c9",
+      "l": [
+       "#Formuler une question",
+       "#philosophique",
+       "en lien avec un thème"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 112,
+      "w": 200,
+      "h": 68,
+      "c": "#fbe2cf",
+      "l": [
+       "#Problématiser",
+       "questionner la question"
+      ]
+     },
+     {
+      "x": 246,
+      "y": 112,
+      "w": 110,
+      "h": 68,
+      "c": "#fbe2cf",
+      "l": [
+       "#Conceptualiser",
+       "définir une",
+       "notion"
+      ]
+     },
+     {
+      "x": 20,
+      "y": 208,
+      "w": 200,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Argumenter",
+       "donner ses raisons"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M120 84 V109"
+     },
+     {
+      "d": "M120 180 V205"
+     },
+     {
+      "d": "M220 146 H246",
+      "sans": 1
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Question, puis problématiser (ce qui demande de conceptualiser), puis argumenter. On conceptualise une notion, pas une problématique.",
+   "source": "question EC47 ; cours 01, d. 22 ; forum d’ECR du 06.10.2026. Dessin repris de la d. 22, mis en colonne."
+  },
+  {
+   "id": "n22",
+   "type": "situation",
+   "notion": "La question philosophique",
+   "bloc": "EC48",
+   "situation": "a) « Combien de temps met la lumière du Soleil pour nous arriver ? » b) « Peut-on être heureux sans les autres ? » c) « Pourquoi Léo a-t-il été puni mardi et pas moi ? »",
+   "question": "Laquelle est une question philosophique ? Justifie, et dis pourquoi pas les deux autres.",
+   "reponse": [
+    [
+     "La question philosophique",
+     "**b)** : une question de **sens** ou de valeur pour l’être humain ; **générale**, avec des **notions abstraites** et **ouverte**."
+    ],
+    [
+     "Les deux autres",
+     [
+      "a) des explications scientifiques y répondent",
+      "c) elle porte sur un **cas individuel** : elle n’est pas générale"
+     ]
+    ]
+   ],
+   "retenir": "De sens, générale, abstraite, ouverte.",
+   "source": "question EC48 ; cours 01, d. 23-24 et 29",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n23",
+   "type": "notion",
+   "notion": "Problématiser une question philosophique",
+   "bloc": "EC49",
+   "question": "Problématise avec les opérations de Tozzi (l’ordre n’est pas demandé) : « Peut-on dire que le développement technique est le seul critère de la valeur d’une civilisation ? »",
+   "reponse": [
+    [
+     "Ce que dit la question",
+     [
+      "**embrayeur** : « Peut-on… ? », au sens moral : est-il légitime de le dire ?",
+      "**notion-clé** : la valeur d’une civilisation (pas forcément le premier mot)",
+      "**notions secondaires** : le développement technique (à distinguer du progrès)"
+     ]
+    ],
+    [
+     "Ce qu’elle suppose et d’où elle parle",
+     [
+      "**présupposés** : une civilisation a une valeur ; cette valeur se mesure",
+      "**champ** : surtout politique, aussi éthique et esthétique"
+     ]
+    ],
+    [
+     "Le problème sous la question",
+     "Qu’est-ce qui fait la valeur d’une civilisation ?"
+    ]
+   ],
+   "retenir": "Problématiser, c’est questionner la question jusqu’au problème qu’elle recouvre.",
+   "source": "question EC49 ; cours 01, d. 25 et 29 ; retour sur la tâche du 24.09, partie B",
+   "origine": "Tâche du 24.09, partie B ; réponse modèle du formateur, résumée."
+  },
+  {
+   "id": "n25",
+   "type": "situation",
+   "notion": "La communauté de recherche philosophique",
+   "bloc": "EC50 et EC51",
+   "situation": "En 6P, après un récit, la classe discute : « Est-ce qu’un ami doit toujours dire la vérité ? » Léa propose une idée ; Tom la complète ; Sami donne un contre-exemple ; Inès demande à Tom comment il passe de son exemple à sa conclusion ; la classe décide de continuer la semaine suivante.",
+   "question": "À quoi reconnais-tu une communauté de recherche ? L’enseignante doit-elle donner la bonne réponse à la fin ? De qui vient cette idée ?",
+   "reponse": [
+    [
+     "La définition (Sharp)",
+     "Des enfants mènent **ensemble une enquête** sur des questions **communes et problématiques**."
+    ],
+    [
+     "Dans la scène",
+     [
+      "Tom **construit à partir des autres**",
+      "Sami offre un **contre-exemple**",
+      "Inès **questionne une inférence**",
+      "la classe **poursuit la recherche** là où elle mène"
+     ]
+    ],
+    [
+     "La fin",
+     "Ni corrigé préétabli, ni accord obligé : la communauté se corrige elle-même."
+    ],
+    [
+     "L’origine",
+     "**Lipman et Sharp**, la philosophie pour enfants (le cours situe leur projet en 1974, d. 18). Sharp imagine une communauté **collaborative** : on s’entraide, on ne se répartit pas seulement le travail."
+    ]
+   ],
+   "retenir": "Chercher ensemble, sans réponse écrite d’avance.",
+   "source": "questions EC50 et EC51 ; cours 03, d. 17-20 ; notes du cours 03, p. 18 ; corrigé du quiz 03",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n26",
+   "type": "situation",
+   "notion": "L’inférence",
+   "bloc": "EC52",
+   "situation": "Dans une communauté de recherche sur les animaux, Noé dit : « Mon chien vient quand je l’appelle, donc il comprend ce que je dis. »",
+   "question": "Quelle inférence Noé fait-il ? Propose une relance qui la questionne.",
+   "reponse": [
+    [
+     "Une inférence (Gagnon)",
+     "Partir d’une « vérité » pour en **dégager une autre** ; la seconde dépend du **lien** entre les deux."
+    ],
+    [
+     "Chez Noé",
+     "Il part de « mon chien vient quand je l’appelle » pour conclure « il comprend ce que je dis »."
+    ],
+    [
+     "La relance",
+     "« Qu’il vienne **suffit-il** pour dire qu’il comprend ? Pourquoi ? » Demander un autre exemple ou une définition ne questionne pas ce passage."
+    ]
+   ],
+   "retenir": "Questionner une inférence, c’est questionner le « donc ».",
+   "source": "question EC52 ; cours 03, d. 21-22 ; corrigé du quiz 03",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
+  },
+  {
+   "id": "n27",
+   "type": "situation",
+   "notion": "Le care et ses objets",
+   "bloc": "EC53",
+   "situation": "Pendant une discussion en 7P : a) Mia demande qu’on vérifie les raisons avant de conclure ; b) Yanis trouve une idée du groupe précieuse et veut la creuser ; c) Lou encourage un camarade qui n’ose pas parler.",
+   "question": "Qu’est-ce que le caring thinking ? À quel objet du care renvoie chaque geste ?",
+   "reponse": [
+    [
+     "Le caring thinking",
+     "La **pensée attentive** : « What do you care about? », à quoi accordes-tu de la valeur ?"
+    ],
+    [
+     "Les trois objets",
+     [
+      "a) le care envers les **procédures** de la recherche",
+      "b) envers les **objets** de la recherche (idées, valeurs)",
+      "c) envers **soi-même et autrui**"
+     ]
+    ],
+    [
+     "Le foyer du care",
+     "La communauté de recherche développe les **trois** ; n’en garder qu’un est incomplet."
+    ]
+   ],
+   "retenir": "La manière de chercher, ce qu’on cherche, les personnes qui cherchent.",
+   "source": "question EC53 ; cours 03, d. 23 ; corrigé du quiz 03",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n28",
+   "type": "situation",
+   "notion": "Le faillibilisme et les présupposés du dialogue",
+   "bloc": "EC54",
+   "situation": "Au début d’une discussion, Hugo dit : « Moi j’ai raison, je ne changerai pas d’avis. » Jade répond : « Alors tous les avis se valent. »",
+   "question": "Reformule le faillibilisme. Pourquoi ces deux attitudes gênent-elles la recherche ?",
+   "reponse": [
+    [
+     "Le faillibilisme",
+     "**Nul n’a toujours raison** : nos connaissances peuvent contenir des erreurs et être **révisées**."
+    ],
+    [
+     "Les deux autres présupposés",
+     [
+      "nos points de vue sont **limités**",
+      "nous devons être **ouverts** aux différentes façons d’appréhender l’expérience"
+     ]
+    ],
+    [
+     "Les deux élèves",
+     [
+      "Hugo : s’il ne peut pas se tromper, il n’y a plus rien à chercher",
+      "Jade : pouvoir se tromper ne veut pas dire que tous les points de vue se valent"
+     ]
+    ]
+   ],
+   "retenir": "Accepter de réviser ses jugements, sans renoncer à juger.",
+   "source": "question EC54 ; cours 03, d. 24 ; notes du cours 03 ; corrigé du quiz 03",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n29",
+   "type": "schema",
+   "notion": "Les trois temps de la communauté de recherche",
+   "bloc": "EC55",
+   "question": "Les trois temps d’une communauté de recherche philosophique : replace-les, puis décris chacun.",
+   "schema": {
+    "nom": "Un processus en trois temps",
+    "h": 316,
+    "mots": [
+     "Lecture d’un récit philosophique",
+     "Cueillette des questions",
+     "Délibération ou dialogue philosophique"
+    ],
+    "boites": [
+     {
+      "x": 30,
+      "y": 8,
+      "w": 300,
+      "h": 76,
+      "c": "#fff0c9",
+      "l": [
+       "#Lecture d’un récit",
+       "#philosophique",
+       "juste et bien en tension,",
+       "personnages faillibles"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 112,
+      "w": 300,
+      "h": 76,
+      "c": "#fbe2cf",
+      "l": [
+       "#Cueillette des questions",
+       "les élèves repèrent ce qui pose",
+       "problème et retiennent une",
+       "question complexe"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 216,
+      "w": 300,
+      "h": 92,
+      "c": "#e0eedb",
+      "l": [
+       "#Délibération",
+       "#ou dialogue philosophique",
+       "raisonnement collectif : écouter,",
+       "remettre en jeu ses idées,",
+       "se corriger ensemble"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 84 V109"
+     },
+     {
+      "d": "M180 188 V213"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On lit pour penser, on questionne pour chercher, on délibère pour construire ensemble.",
+   "source": "question EC55 ; cours 03, d. 26-29 ; corrigé du quiz 03. Dessin repris de la d. 26, mis de haut en bas."
+  },
+  {
+   "id": "n30",
+   "type": "situation",
+   "notion": "Les habiletés cognitives",
+   "bloc": "EC56",
+   "situation": "a) Nora cherche les caractéristiques qui font qu’une phrase est un mensonge. b) Eli propose un contre-exemple à l’idée du groupe. c) Sara redit avec ses mots ce que Tom a voulu dire. d) Adam vérifie si la conclusion se déduit bien des raisons données.",
+   "question": "Quelle habileté cognitive chaque élève exerce-t-il surtout ?",
+   "reponse": [
+    [
+     "Les réponses",
+     [
+      "a) **définir** : dégager des caractéristiques",
+      "b) **rechercher** : douter, supposer, exemplifier, contre-exemplifier",
+      "c) **traduire** : dire avec ses propres mots, interpréter",
+      "d) **raisonner** : induire, déduire, différencier"
+     ]
+    ]
+   ],
+   "retenir": "Raisonner, rechercher, définir, traduire.",
+   "source": "question EC56 ; cours 03, d. 30 (d’après Sasseville) ; corrigé du quiz 03",
+   "origine": "Situation construite, proche du quiz du cours 03."
+  },
+  {
+   "id": "n31",
+   "type": "situation",
+   "notion": "Les rôles de l’animateur",
+   "bloc": "EC57",
+   "situation": "Pendant le dialogue, l’enseignante : a) note qu’un élève généralise à partir d’un seul cas ; b) demande : « Qui peut donner un contre-exemple ? » ; c) quand la discussion s’essouffle, lance une nouvelle question ; d) à la fin, donne la bonne réponse et exige un accord.",
+   "question": "Quel rôle de l’animateur vois-tu en a), b), c) ? Qu’est-ce qui ne va pas en d) ?",
+   "reponse": [
+    [
+     "Les trois rôles",
+     [
+      "a) **veiller** aux habiletés cognitives",
+      "b) les **solliciter**",
+      "c) **nourrir** la discussion par de nouvelles questions, si la situation s’y prête"
+     ]
+    ],
+    [
+     "En d)",
+     "L’animateur n’impose **jamais** un modèle de réponse, et le consensus n’est pas forcément le but. « L’on doit s’effacer philosophiquement. »"
+    ]
+   ],
+   "retenir": "Veiller, solliciter, nourrir.",
+   "source": "question EC57 ; cours 03, d. 18 et 31 ; corrigé du quiz 03",
+   "origine": "Situation construite pour l’entraînement."
+  }
+ ]
+}
