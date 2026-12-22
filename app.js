@@ -253,9 +253,9 @@
   const barre = (dessus, boutons) => `<div class="barre"><p class="barre-info">${dessus}</p><div class="barre-boutons">${boutons}</div></div>`;
   function barreMatiere(m, p) {
     const s = enCours(), mode = p ? 'partie:' + p.id : 'serie', nom = p ? nomBloc(p) : nomCourt(m);
-    if (s && s.m === m.id && (!p || blocDe(s) === p)) return barre(`Série en cours · ${esc(nomSerie(s))} · question ${s.pos + 1} sur ${s.items.length}`, `<button class="btn secondary court" data-start="${m.id}|${mode}|${SERIE}">Nouvelle série</button><button class="btn primary" data-a="resume"><span aria-hidden="true">▶</span> Reprendre</button>`);
+    if (s && s.m === m.id && (!p || blocDe(s) === p)) return barre(`Série en cours · ${esc(nomSerie(s))} · question ${s.pos + 1} sur ${s.items.length}`, `<button class="btn secondary court" data-start="${m.id}|${mode}|${SERIE}">Nouvelle série</button><button class="btn primary" data-a="resume"><span aria-hidden="true">▶</span> Reprendre · ${esc(nomSerie(s).split(' · ')[0])}</button>`);
     const dus = duBloc(m, p).filter(x => x.etat === 'revoir').length;
-    return barre(`<strong>${esc(nom)}</strong> · ${dus ? pl(dus, 'erreur') + ' à revoir d’abord, puis du nouveau' : 'du nouveau et des rappels'}`, `<button class="btn secondary court" data-start="${m.id}|${mode}|${COURTE}">Juste ${COURTE}</button><button class="btn primary" data-start="${m.id}|${mode}|${SERIE}"><span aria-hidden="true">▶</span> Commencer · ${SERIE}</button>`);
+    return barre(`<strong>${esc(nom)}</strong> · ${dus ? pl(dus, 'erreur') + ' à revoir d’abord, puis du nouveau' : 'du nouveau et des rappels'}`, `<button class="btn secondary court" data-start="${m.id}|${mode}|${COURTE}">Juste ${COURTE}</button><button class="btn primary" data-start="${m.id}|${mode}|${SERIE}"><span aria-hidden="true">▶</span> ${esc(nom)} · ${SERIE}</button>`);
   }
 
   // ---------- Sauvegarde : une seule pour tout ----------
@@ -263,7 +263,7 @@
   function quand() {
     const d = Sauvegarde.derniere();
     if (!d) return 'Aucune copie faite depuis cet appareil';
-    const n = M.ecart(M.jourDe(d), M.jourDe(Date.now()));
+    const n = M.ecart(M.jourDe(+d), M.jourDe(Date.now()));
     return 'Dernière copie : ' + (n <= 0 ? 'aujourd’hui' : n === 1 ? 'hier' : 'il y a ' + n + ' jours');
   }
   const remarques = () => S.feedbackThreads(repo.state).filter(x => !x.deleted && x.comment.trim());
