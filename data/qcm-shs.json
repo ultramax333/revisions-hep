@@ -542,12 +542,12 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.1, rubrique « Définition de la géographie »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.1 « Définition de la géographie »"
         },
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "2, première question de « L'essentiel du bloc »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie__ESSENTIEL.docx (v25)",
+          "location": "1 « Qu’est-ce que la géographie, et comment justifier qu’une activité en relève ? »"
         }
       ],
       "steps": [
@@ -676,20 +676,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.1, rubrique « Quatre concepts centraux » (tableau 1)"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.1, rubrique « Toute activité reliée à la définition et aux concepts » ; rubrique « L'enquête géographique » (cas des pendulaires)"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "4, paires « Localisation ≠ organisation de l'espace ≠ échelle » et « Échelle géographique ≠ échelle cartographique »"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "Phrase-pont (3.1, après le tableau 1) : « Les concepts se complètent : les personnes concernées ont des buts, ces buts aident à expliquer les lieux choisis et leur organisation, et les réponses changent selon l’espace considéré. »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.2 « Les concepts centraux / intégrateurs » ; 1.3 « Faire de la géographie » ; « À ne pas confondre », paire « Échelle géographique et échelle d’une carte »"
         }
       ],
       "steps": [
@@ -1169,16 +1157,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.1, rubrique « L'enquête géographique » (tableau 2)"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Quatre modèles de démarche d'enquête » (étape 2 du modèle de Hertig) ; 3.4, rubrique « Problématiser »"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "4, paires « Problématique ≠ thème » et « Problématisation ≠ problématique »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.3 « Faire de la géographie » ; 3.7 « Démarches d’enquête : Hertig » ; 4.1 « Problématiser : le savoir des questions » ; 4.2 « Trois étapes de la problématisation » ; « À ne pas confondre », paire « Problématique et problématisation »"
         }
       ],
       "steps": [
@@ -1977,12 +1957,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "1, fil conducteur ; 2, première question de « L'essentiel du bloc »"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.4, rubrique « Problématiser » (deux vues de Berne)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.4 « Éléments communs et spécifiques des trois didactiques »"
         }
       ],
       "steps": [
@@ -4006,8 +3982,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Épistémologie » (définition, mot « critique », démarche de l'enseignant, trois raisons, géographie scolaire renouvelée)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.8 « Qu’est-ce que l’épistémologie ? »"
         }
       ],
       "steps": [
@@ -4147,8 +4123,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubriques « Du cycle 1 au cycle 2 » (tableaux 5 et 6) et « Épistémologie » (géographie scolaire renouvelée)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.3 « Espaces travaillés aux cycles 1 et 2 » ; 2.8 « Qu’est-ce que l’épistémologie ? » (géographie scolaire renouvelée)"
         }
       ],
       "steps": [
@@ -4211,8 +4187,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Cinq paradigmes » (définitions, tableaux 3 et 4) ; 4 À ne pas confondre, paires « Paradigme vidalien ≠ environnementaliste » et « Paradigme structuraliste ≠ sociopolitique »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.1 « Les paradigmes de la géographie » ; « À ne pas confondre », paire « Paradigme vidalien et paradigme environnementaliste »"
         }
       ],
       "steps": [
@@ -4511,8 +4487,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Cinq paradigmes » (tableaux 3 et 4, paragraphe ▲ sur les termes de méthode) ; 4 À ne pas confondre, paire « Paradigme culturel ≠ vidalien »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.1 « Les paradigmes de la géographie »"
         }
       ],
       "steps": [
@@ -4571,8 +4547,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Cinq paradigmes » (tableaux 3 et 4, paragraphe sur l'exercice du cours)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.1 « Les paradigmes de la géographie »"
         }
       ],
       "steps": [
@@ -4868,8 +4844,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubriques « Trois manières de faire de la géographie à l'école » (dernier paragraphe) et « Cinq paradigmes » ; 4 À ne pas confondre, paires « Paradigme ≠ manière de faire de la géographie » et « Manière descriptive ≠ analytique ≠ actorielle »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.2 « Trois manières de faire de la géographie à l’école » ; 2.1 « Les paradigmes de la géographie » ; « À ne pas confondre », paire « Paradigme et manière de faire »"
         }
       ],
       "steps": [
@@ -4963,8 +4939,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Trois manières de faire de la géographie à l'école » (figure 2) ; 4 À ne pas confondre, paire « Manière descriptive ≠ analytique ≠ actorielle »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.2 « Trois manières de faire de la géographie à l’école »"
         }
       ],
       "steps": [
@@ -5250,8 +5226,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Dépasser l'apprentissage des noms de lieux »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.1 « Définition de la géographie »"
         }
       ],
       "steps": [
@@ -5317,8 +5293,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Dépasser l'apprentissage des noms de lieux » (liste des trois visées des SHS selon le PER)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.1 « Définition de la géographie » (les trois visées des sciences humaines et sociales)"
         }
       ],
       "steps": [
@@ -5377,8 +5353,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Du cycle 1 au cycle 2 » (tableaux 5 et 6 et paragraphes ▲)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.3 « Espaces travaillés aux cycles 1 et 2 »"
         }
       ],
       "steps": [
@@ -5469,8 +5445,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Enseignement spiralaire »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.9 « Un enseignement spiralaire centré sur les quatre concepts »"
         }
       ],
       "steps": [
@@ -5529,8 +5505,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Savoirs émancipateurs et registres de savoirs » (figure 3) ; 4 À ne pas confondre, paires « Paradigme ≠ registre de savoirs » et « Savoir à enseigner ≠ savoir académique »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.4 « Les registres de savoirs »"
         }
       ],
       "steps": [
@@ -5624,8 +5600,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Savoirs émancipateurs et registres de savoirs » (figure 3)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.4 « Les registres de savoirs » ; 2.10 « Des savoirs émancipateurs »"
         }
       ],
       "steps": [
@@ -5789,8 +5765,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubrique « Savoirs émancipateurs et registres de savoirs » ; 4 À ne pas confondre, paire « Savoir académique ≠ savoir des experts »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.4 « Les registres de savoirs » ; « À ne pas confondre », paire « Savoir académique et savoir des experts »"
         }
       ],
       "steps": [
@@ -5992,8 +5968,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubriques « Cinq constats fondamentaux » et « Ethnocentrisme » (figure 4)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.5 « Le document, une construction sociale » ; 2.7 « Un écueil à éviter : l’ethnocentrisme »"
         }
       ],
       "steps": [
@@ -6084,8 +6060,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubriques « Cinq constats fondamentaux » et « Ethnocentrisme » (figure 4)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.5 « Le document, une construction sociale » ; 2.6 « Déconstruire les stéréotypes » ; 2.7 « Un écueil à éviter : l’ethnocentrisme »"
         }
       ],
       "steps": [
@@ -6352,8 +6328,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.2 Épistémologie, savoirs et discours géographiques, rubriques « Quatre enjeux prioritaires » et « Pratiques de référence des géographes »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.8 « Qu’est-ce que l’épistémologie ? » (quatre enjeux, pratiques de référence)"
         }
       ],
       "steps": [
@@ -6447,12 +6423,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « De l'expérience spatiale à la géographie raisonnée »"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "4, paires « Géographie spontanée ≠ géographie raisonnée » et « Géographie expérientielle ≠ géographie spontanée »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.1 « De la géographie spontanée à la géographie raisonnée » ; 3.10 « L’expérience spatiale, directe ou indirecte » ; « À ne pas confondre », paire « Géographie spontanée et géographie raisonnée »"
         }
       ],
       "steps": [
@@ -6632,8 +6604,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Démarche des 4I » (tableau 7, figure 5)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.2 « La démarche des 4I »"
         }
       ],
       "steps": [
@@ -6899,8 +6871,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Carte sensible »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.11 « La carte sensible »"
         }
       ],
       "steps": [
@@ -6966,8 +6938,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.3 Élèves et démarches d'enquête, rubrique « De la pensée spontanée à la pensée scientifique » (tableau 8 et exemples qui le suivent) ; 4 À ne pas confondre, « Pensée spontanée ≠ pensée scientifique »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.3 « Des modes de pensée spontanés aux modes de pensée scientifiques »"
         },
         {
           "file": "SYNTHESE_BP1-18SHS_GEOGRAPHIE_S1_COURS_02.docx",
@@ -7439,8 +7411,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Pensée complexe » (figure 6, tableau 9)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.4 « Éducation à la pensée complexe »"
         }
       ],
       "steps": [
@@ -7864,12 +7836,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Construire des concepts » (paragraphes ▲) ; 4, paire « Concept scientifique ≠ mot-étiquette »"
-        },
-        {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.2, rubrique « Enseignement spiralaire » (citation de Bruner, 1971, p. 33)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.12 « Des mots aux concepts scientifiques » ; 3.5 « Des catégories situées » ; 2.9 « Un enseignement spiralaire centré sur les quatre concepts » (citation de Bruner)"
         }
       ],
       "steps": [
@@ -8089,8 +8057,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Quatre modèles de démarche d'enquête » (tableau 10) ; 4, paire « Modèle CIIP 1–4H ≠ modèle de Hertig »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.6 « Démarches d’enquête : le modèle CIIP 1-4 »"
         }
       ],
       "steps": [
@@ -8347,8 +8315,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Quatre modèles de démarche d'enquête » (figure 7) ; compte rendu de l'ancien examen (classe de 6e, Loisirs/Tourisme, exercices 2022) ; 4, paire « Modèle CIIP 1–4H ≠ modèle de Hertig »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.7 « Démarches d’enquête : Hertig » ; 3.6 « Démarches d’enquête : le modèle CIIP 1-4 » ; compte rendu de l’ancien examen (classe de 6e, Loisirs/Tourisme, exercices 2022)"
         }
       ],
       "steps": [
@@ -8682,8 +8650,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v10)",
-          "location": "3.3, rubrique « Quatre modèles de démarche d'enquête » ; 4, paire « Modèle CIIP 5–8H ≠ modèle de Fabre »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.8 « Démarches d’enquête : le modèle CIIP 5-8 » ; 3.9 « Démarches d’enquête : le modèle de Fabre »"
         }
       ],
       "steps": [
@@ -8774,8 +8742,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Problématiser » (tableau 11) ; 4 À ne pas confondre, paires « Problématisation ≠ problématique » et « Problématique ≠ thème »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.1 « Problématiser : le savoir des questions » ; 4.2 « Trois étapes de la problématisation » ; « À ne pas confondre », paire « Problématique et problématisation »"
         }
       ],
       "steps": [
@@ -9047,8 +9015,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Problématiser » (paragraphes sur l'élément déclencheur) ; 4 À ne pas confondre, « Élément déclencheur ≠ présentation de l'enquête »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.3 « Les caractéristiques d’un bon élément déclencheur »"
         }
       ],
       "steps": [
@@ -9153,8 +9121,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Définir et dévoluer une tâche » (tableau 12) ; 4 À ne pas confondre, « Quand ? ≠ Pour quand ? »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.4 « Définir et dévoluer une tâche » ; 4.5 « Questions à se poser afin de formuler une bonne consigne » ; « À ne pas confondre », paire « Quand ? et Pour quand ? »"
         }
       ],
       "steps": [
@@ -9289,8 +9257,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Synthétiser, conceptualiser, institutionnaliser » (conception du savoir)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.10 « Quelle conception du savoir ? »"
         }
       ],
       "steps": [
@@ -9381,8 +9349,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Synthétiser, conceptualiser, institutionnaliser » (figure 8) ; 3.1, rubrique « Quatre concepts centraux » ; 4 À ne pas confondre, « Concept intégrateur ≠ notion de vocabulaire »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.6 « Le cadre conceptuel » ; 1.2 « Les concepts centraux / intégrateurs »"
         }
       ],
       "steps": [
@@ -9529,8 +9497,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Synthétiser, conceptualiser, institutionnaliser » ; 4 À ne pas confondre, « Synthèse ≠ conceptualisation ≠ institutionnalisation » et « Institutionnalisation ≠ trace écrite »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.7 « Synthétiser, conceptualiser, institutionnaliser » ; « À ne pas confondre », paire « Synthétiser, conceptualiser, institutionnaliser »"
         }
       ],
       "steps": [
@@ -9699,8 +9667,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Synthétiser, conceptualiser, institutionnaliser » (trace écrite, figure 9)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.8 « L’importance de la trace écrite »"
         }
       ],
       "steps": [
@@ -9798,8 +9766,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Réinvestir des savoirs pour agir » (figure 10)"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.9 « Le modèle du détour / retour »"
         }
       ],
       "steps": [
@@ -9894,8 +9862,8 @@
       ],
       "sources": [
         {
-          "file": "REVISION_BP1-18SHS_S1_Geographie.docx",
-          "location": "3.4 Gestes professionnels de l'enseignant, rubrique « Réinvestir des savoirs pour agir » ; 4 À ne pas confondre, « Débat ≠ jeu de rôle » et « Scénario prospectif ≠ prévision »"
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.11 « Quatre dispositifs permettant le réinvestissement des savoirs » ; « À ne pas confondre », paire « Débat et jeu de rôle »"
         }
       ],
       "steps": [
@@ -15999,5 +15967,5 @@
       "version": "v04"
     }
   ],
-  "bankRevision": "0b1a356cbb58fbc5"
+  "bankRevision": "4e0480d4a48569f6"
 }

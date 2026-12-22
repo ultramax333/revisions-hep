@@ -23,7 +23,7 @@
 .carte-copie { margin: 4px 0 8px; padding: 12px 14px; border-left: 5px solid var(--bad-line); border-radius: 0 12px 12px 0; background: var(--bg-card); font-size: 1.0625rem; }
 .coche label { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; padding: 8px 0; }
 .coche input { width: 24px; height: 24px; flex: none; margin: 0; }
-.carte-question { margin: 10px 0 14px; font-size: 1.1875rem; line-height: 1.4; }
+.carte-question { margin: 10px 0 14px; font-size: 1.1875rem; line-height: 1.4; white-space: pre-line; }
 .carte-question.de-schema { font-size: 1.0625rem; margin-bottom: 8px; }
 .carte-reponse { margin-top: 14px; padding-top: 4px; border-top: 3px solid var(--good-line); scroll-margin-top: 90px; }
 .carte-reponse:focus, .guide-step:focus { outline: none; }

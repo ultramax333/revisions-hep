@@ -264,5 +264,13 @@
       this.state.feedback[event.id] = { ...event, originId: event.id }; this.save(); return event;
     }
   }
-  return { SCHEMA, KEY, uuid, empty, normalize, merge, stable, fingerprint, localDay, errorReview, latestFeedback, feedbackThreads, currentFeedback, attemptsFor, mastery, feedbackBundle, Repository };
+  // Questions « deux affirmations » : à l'examen, les quatre choix sont toujours dans cet ordre.
+  // L'ordre s'impose à l'affichage ; l'ordre enregistré avec un essai n'est pas réécrit (les réponses tiennent à l'identifiant).
+  const AFFIRMATIONS = ['l’affirmation 1 seulement', 'l’affirmation 2 seulement', 'les deux affirmations', 'aucune des deux affirmations'];
+  const fixedOrder = step => {
+    if (step?.choices?.length !== AFFIRMATIONS.length) return null;
+    const ids = AFFIRMATIONS.map(label => step.choices.find(choice => String(choice.text || '').replace(/\*\*/g, '').replace(/'/g, '’').replace(/\.$/, '').trim().toLowerCase() === label)?.id);
+    return ids.every(Boolean) ? ids : null;
+  };
+  return { SCHEMA, KEY, uuid, empty, normalize, merge, stable, fingerprint, localDay, errorReview, latestFeedback, feedbackThreads, currentFeedback, attemptsFor, mastery, feedbackBundle, fixedOrder, Repository };
 }));

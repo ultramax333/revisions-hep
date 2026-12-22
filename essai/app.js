@@ -30,6 +30,7 @@
     for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
     return out;
   }
+  const fixeOuMele = step => S.fixedOrder(step) || shuffled(step.choices.map(c => c.id));
 
   // ---------- Matières : une par épreuve ----------
   // Les identifiants de paquets et de banques ne changent pas : ce sont les clés de la progression.
@@ -194,7 +195,7 @@
     const items = list.map(x => x.t === 'c' ? { t: 'c', d: x.d, i: x.i, n: motif(x) } : { t: 'q', b: x.b, e: x.e, s: x.s, n: motif(x), ...(window.HEP_EPREUVES[m.id].ecrit && x.sansChoix && (x.etat === 'encours' || x.etat === 'acquis' || x.confirmer) ? { sc: 1 } : {}) });
     const suite = { v: 1, m: id, mode, items, pos: 0, res: [] };
     try { await chargerSerie(suite); } catch (_) { toast('Contenu indisponible : reconnecte-toi, puis réessaie.'); return; }
-    for (const x of suite.items) if (x.t === 'q') x.o = shuffled(banques.get(x.b).byId.get(x.e + '|' + x.s).step.choices.map(c => c.id));
+    for (const x of suite.items) if (x.t === 'q') x.o = fixeOuMele(banques.get(x.b).byId.get(x.e + '|' + x.s).step);
     session = suite; ui = null; saveSession(); go('s');
   }
   const motif = x => x.confirmer ? 'À confirmer' : x.etat === 'revoir' ? 'À revoir' : x.etat === 'nouveau' ? 'Nouveau' : 'Rappel';
@@ -377,7 +378,7 @@
   function qcmView(c) {
     const { e, item } = c, { q, step } = e, chosen = item.c, answered = chosen !== undefined;
     const correct = step.choices.find(x => x.id === step.correctId), picked = step.choices.find(x => x.id === chosen), juste = answered && chosen === step.correctId;
-    const order = (item.o || step.choices.map(x => x.id)).filter(id => step.choices.some(x => x.id === id));
+    const order = S.fixedOrder(step) || (item.o || step.choices.map(x => x.id)).filter(id => step.choices.some(x => x.id === id));
     const utile = id => id === step.correctId || id === chosen;
     const bouton = ([id, i]) => { const x = step.choices.find(y => y.id === id), letter = String.fromCharCode(65 + i); const good = answered && id === step.correctId, bad = answered && id === chosen && !good; return `<button type="button" class="qcm-choice${good ? ' qcm-correct' : bad ? ' qcm-incorrect' : answered ? ' eteint' : ''}" data-choice="${esc(id)}" ${answered ? 'disabled' : ''} aria-label="${good ? 'Bonne réponse : ' : bad ? 'Ton choix, faux : ' : ''}${letter}. ${esc(x.text.replace(/\*\*/g, ''))}"><span class="choice-letter" aria-hidden="true">${good ? '✓' : bad ? '✗' : letter}</span><span class="choice-body"><span class="choice-text">${md(x.text)}</span></span></button>`; };
     const autres = answered ? order.map((id, i) => [id, i]).filter(([id]) => !utile(id)) : [];

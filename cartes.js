@@ -99,7 +99,7 @@
   const qcmRevs = e => [e.q.qcmRevision, ...(Array.isArray(e.step.compatibleRevisions) ? e.step.compatibleRevisions : [])];
   const allCards = m => m.decks.flatMap(deck => deck.cartes.map(card => ({ deck, card, status: status(cardKey(deck, card), [deck.revs.get(card.id)]) })));
   const cardItem = x => ({ t: 'c', d: x.deck.key, i: x.card.id });
-  const qcmItem = e => ({ t: 'q', e: e.q.id, s: e.step.id, o: shuffled(e.step.choices.map(c => c.id)) });
+  const qcmItem = e => ({ t: 'q', e: e.q.id, s: e.step.id, o: S.fixedOrder?.(e.step) || shuffled(e.step.choices.map(c => c.id)) });
   // « À revoir » de l'accueil : cartes (révision courante) et QCM ratés dans les séries, sans charger les banques.
   function dueCount(m) {
     let n = allCards(m).filter(x => x.status.wrong).length;
@@ -297,7 +297,7 @@
     const answered = chosen !== undefined;
     const correct = step.choices.find(x => x.id === step.correctId), picked = step.choices.find(x => x.id === chosen);
     const course = b.groups.get(q.courseGroupKey);
-    const order = item.o.filter(id => step.choices.some(x => x.id === id));
+    const order = S.fixedOrder?.(step) || item.o.filter(id => step.choices.some(x => x.id === id));
     const attente = b.attentes.get(step.attenteId);
     return `<p class="carte-type">QCM${course ? ' · ' + esc(course) : ''}</p>${step.requiresContext && q.context ? `<div class="exercise-context carte-situation exercise-text">${md(q.context)}</div>` : ''}<h2 class="carte-question">${md(step.prompt)}</h2>
       <div class="qcm-choices">${order.map((id, i) => { const x = step.choices.find(y => y.id === id), letter = String.fromCharCode(65 + i); const good = answered && id === step.correctId, bad = answered && id === chosen && !good; return `<button type="button" class="qcm-choice${good ? ' qcm-correct' : bad ? ' qcm-incorrect' : ''}" data-choice="${esc(id)}" ${answered ? 'disabled' : ''} aria-label="${good ? 'Bonne réponse : ' : bad ? 'Ton choix, faux : ' : ''}${letter}. ${esc(x.text.replace(/\*\*/g, ''))}"><span class="choice-letter" aria-hidden="true">${letter}</span><span class="choice-body">${good ? `<span class="choice-tag good"><span aria-hidden="true">✓</span> ${chosen === id ? 'Ta réponse · Juste' : 'Bonne réponse'}</span>` : bad ? '<span class="choice-tag bad"><span aria-hidden="true">✗</span> Ta réponse · Fausse</span>' : ''}<span class="choice-text">${md(x.text)}</span></span></button>`; }).join('')}</div>

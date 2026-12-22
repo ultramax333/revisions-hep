@@ -71,7 +71,7 @@
    "id": "l02",
    "type": "exercice",
    "notion": "Compter et manipuler les phonèmes",
-   "bloc": "rubrique 2.1",
+   "bloc": "rubrique 2.2",
    "question": "Combien de phonèmes et de graphèmes compte « mouton » ? Puis, à partir de « chaton », trouve une paire minimale et nomme l’opération.",
    "reponse": [
     [
@@ -101,7 +101,7 @@
    "id": "l03",
    "type": "schema",
    "notion": "La structure d’une syllabe",
-   "bloc": "rubrique 2.1",
+   "bloc": "rubrique 1.1",
    "question": "Reconstruis la structure d’une syllabe. Puis décompose « mur » et dis combien « passerelle » a de syllabes à l’oral et à l’écrit.",
    "schema": {
     "nom": "La syllabe",
@@ -1090,7 +1090,7 @@
    "id": "l29",
    "type": "notion",
    "notion": "La lecture par effraction",
-   "bloc": "rubrique 3.2",
+   "bloc": "rubriques 3.2 et 4.2",
    "question": "Qu’est-ce que la lecture par effraction ? Comment la mène-t-on et que fait-elle apprendre ?",
    "reponse": [
     [
@@ -1145,7 +1145,7 @@
    "id": "l31",
    "type": "situation",
    "notion": "Le rappel de récit",
-   "bloc": "rubrique 3.2",
+   "bloc": "rubriques 3.2 et 4.2",
    "situation": "Après un épisode, l’enseignante demande à la classe : « Qui se souvient ? » Chaque élève ajoute une petite phrase.",
    "origine": "Situation construite pour l’entraînement.",
    "question": "Qu’est-ce que ce rappel ne permet pas ? Comment l’organiser, et à quoi sert-il ?",

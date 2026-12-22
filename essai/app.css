@@ -94,7 +94,7 @@ i.j-nouveau { background: var(--nouveau); }
 .etiquettes { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 8px; color: var(--text-dim); font-size: 0.875rem; line-height: 1.35; }
 .motif { padding: 1px 9px; border-radius: 999px; background: var(--bg-card-2); color: var(--text); font-weight: 700; }
 .motif.fort { background: var(--bg-bad); color: var(--bad); }
-.serie .carte-question { margin: 8px 0 14px; font-size: 1.25rem; line-height: 1.35; outline: none; scroll-margin-top: 80px; text-wrap: pretty; }
+.serie .carte-question { margin: 8px 0 14px; font-size: 1.25rem; line-height: 1.35; outline: none; scroll-margin-top: 80px; text-wrap: pretty; white-space: pre-line; }
 .serie .carte-question.de-schema { margin: 4px 0; font-size: 1.0625rem; }
 .serie .exercise-context { padding: 14px 16px; background: var(--bg-card); box-shadow: var(--shadow); font-size: 1.0625rem; line-height: 1.5; }
 .consigne { color: var(--text-dim); }
