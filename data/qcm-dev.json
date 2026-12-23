@@ -14631,154 +14631,154 @@
       "label": "Développement, apprentissage, maturation",
       "operation": "définir et distinguer les trois notions ; reconnaître un exemple de maturation",
       "weight": 1,
-      "savoir": "Trois notions de base du cours 01 et ce qui les distingue"
+      "savoir": "Le développement est un changement continu, pas une suite d’étapes vers un but. Ce qui distingue la maturation de l’apprentissage, c’est l’origine du changement : un programme interne, propre à l’espèce, pour l’une ; une interaction avec le milieu pour l’autre."
     },
     {
       "id": "D02",
       "label": "Ontogenèse, phylogenèse et loi de Haeckel",
       "operation": "distinguer les deux notions ; dire ce qu'on pense aujourd'hui de la loi de récapitulation",
       "weight": 2,
-      "savoir": "Développement de l'individu et évolution de l'espèce ; loi biogénétique fondamentale (Haeckel, 1866), abandonnée"
+      "savoir": "L’ontogenèse est le développement d’un individu, de la conception à la maturité ; la phylogenèse est l’évolution des espèces. L’une ne répète pas l’autre en raccourci : la loi de Haeckel, qui le disait, est tenue pour fausse aujourd’hui."
     },
     {
       "id": "D03",
       "label": "Facteurs génétiques et diversité",
       "operation": "expliquer d'où vient la diversité et ce qu'elle implique pour l'éducation",
       "weight": 2,
-      "savoir": "La reproduction génère de la diversité génétique ; un risque génétique n'exclut pas l'action sur l'environnement"
+      "savoir": "La reproduction crée de la diversité : ses nombreuses erreurs génétiques donnent des variantes, probablement utiles à l’évolution. Et comme les gènes et le milieu s’entrelacent, un risque génétique n’empêche pas d’agir sur l’environnement de l’enfant."
     },
     {
       "id": "D04",
       "label": "La myélinisation, exemple de maturation",
       "operation": "décrire le processus et en tirer une conséquence développementale",
       "weight": 1,
-      "savoir": "Définition, fonction, dynamique, plasticité et effets de l'environnement ; décalage de maturation à l'adolescence"
+      "savoir": "La myélinisation entoure les axones des neurones d’une gaine, la myéline, qui accélère l’influx nerveux. C’est une maturation, mais pas un programme fermé : elle s’étend sur des années et semble rester sensible à l’expérience et aux conditions de vie de l’enfant."
     },
     {
       "id": "D05",
       "label": "Habituation et sensibilisation",
       "operation": "distinguer et classer un exemple (habituation ou sensibilisation)",
       "weight": 1,
-      "savoir": "Deux apprentissages élémentaires opposés, comparés sur cinq critères"
+      "savoir": "Habituation et sensibilisation sont deux apprentissages élémentaires de sens opposé : la réponse diminue peu à peu face à un stimulus répété et sans danger, ou s’amplifie face à un stimulus souvent intense ou menaçant. Toutes deux aident l’organisme à s’adapter."
     },
     {
       "id": "D06",
       "label": "Homéostasie, allostasie, charge allostatique",
       "operation": "définir et distinguer ; reconnaître un exemple ; dire ce que fait l'adulte",
       "weight": 1,
-      "savoir": "Réactions de l'organisme au stress et rôle de l'adulte"
+      "savoir": "Face au stress, l’organisme change ses réglages pour retrouver son équilibre : c’est l’allostasie, une adaptation utile. Trop intense ou trop prolongée, elle finit par l’user (charge allostatique) ; l’adulte évite cette usure en aidant l’enfant à redescendre."
     },
     {
       "id": "D07",
       "label": "Expériences adverses précoces : effets « épigénétiques » et tampon relationnel",
       "operation": "expliquer les effets et en tirer les conséquences pour l'école",
       "weight": 1,
-      "savoir": "Ce que le stress lié aux EAP affecte, et ce qui protège"
+      "savoir": "Le stress des expériences adverses précoces laisse des marques jusque dans l’activité des gènes et dans le cerveau. Mais le cerveau garde sa plasticité : une relation stable, bienveillante et prévisible sert de « tampon », surtout chez le jeune enfant, et l’école peut l’offrir."
     },
     {
       "id": "D08",
       "label": "Approche comportementaliste",
       "operation": "reconnaître les principes et la limite de la punition",
       "weight": 3,
-      "savoir": "Troisième exemple du rôle de l'environnement : analyse fonctionnelle, punition, renforcement concurrent"
+      "savoir": "L’approche comportementaliste étudie le comportement observable, avec ce qui le précède et ce qui le suit. Une punition peut réduire un comportement gênant, mais n’installe pas celui qu’on attend ; une autre voie est de renforcer une activité qui fait concurrence au premier."
     },
     {
       "id": "D09",
       "label": "Approche écosystémique de Bronfenbrenner",
       "operation": "nommer les systèmes et classer un élément de l'environnement de l'enfant",
       "weight": 1,
-      "savoir": "Les systèmes emboîtés autour de l'enfant et ce qu'ils impliquent pour l'enseignant·e"
+      "savoir": "Pour Bronfenbrenner, l’enfant se développe au centre de milieux emboîtés, des plus proches (la famille, l’école) au plus large (la culture), et dans le temps. Pour comprendre une difficulté, on regarde donc ces milieux, leurs relations et l’histoire de l’enfant."
     },
     {
       "id": "D10",
       "label": "Histoire de la mesure de l'intelligence",
       "operation": "associer chaque auteur à son apport et situer le QI classique",
       "weight": 3,
-      "savoir": "De Gall à Wechsler et au modèle CHC : ce qu'apporte chaque auteur"
+      "savoir": "À la différence de Gall et de Galton, Binet et Simon mesurent des processus supérieurs de la pensée, comme la mémoire ou le raisonnement, et leur test aide à prévoir les performances scolaires. Wechsler prolonge leurs travaux."
     },
     {
       "id": "D11",
       "label": "Limites du QI et théorie triarchique de Sternberg",
       "operation": "expliquer les limites du QI et décrire la théorie de Sternberg",
       "weight": 3,
-      "savoir": "Ce que le QI ne mesure pas ; les trois sous-théories de Sternberg"
+      "savoir": "Un test de QI ne mesure qu’une partie de ce qui compte pour réussir : la créativité, la motivation ou les compétences sociales, par exemple, lui échappent. Un score faible se comprend avant de se juger, car la langue ou le milieu social de l’élève ont pu peser."
     },
     {
       "id": "D12",
       "label": "Éducabilité de l'intelligence (Binet) et implication méthodologique",
       "operation": "expliquer le principe d'éducabilité et la boucle croyance-action ; ordonner les étapes de la démarche",
       "weight": 3,
-      "savoir": "Binet et l'orthopédie mentale ; effet d'une croyance de fixité ; démarche collective de résolution de problème"
+      "savoir": "Pour Binet, l’intelligence n’est pas une quantité fixe : l’éducation peut la développer, même en cas de déficience intellectuelle. Ce que croit l’adulte compte : s’il pense que « ça ne changera pas », il ne fait rien, et rien ne change."
     },
     {
       "id": "D13",
       "label": "Diversité des élèves : égalité et équité",
       "operation": "distinguer égalité et équité ; reconnaître les deux formes d'équité",
       "weight": 1,
-      "savoir": "Sources de la diversité scolaire, deux perspectives de réponse, égalité simple, équité par compensation, équité par accessibilité"
+      "savoir": "Face à la diversité des élèves, l’égalité simple donne la même chose à tous, ce qui peut laisser un élève désavantagé. L’équité va plus loin : par compensation, elle donne plus à ceux qui en ont le plus besoin ; par accessibilité, elle supprime les obstacles dès le départ, pour tous."
     },
     {
       "id": "D14",
       "label": "Neurodiversité, impératif moral et modèle biopsychosocial",
       "operation": "expliquer la notion et sa conséquence pour l'école",
       "weight": 3,
-      "savoir": "Neurodiversité (références montrées au cours : Silberman, Judith Singer, Baron-Cohen, 2017 ; pas de définition), impératif moral de l'école, définition biopsychosociale de l'OMS (2001)"
+      "savoir": "Le modèle de santé de l’OMS (2001) ne regarde pas seulement la maladie : il tient compte de facteurs biologiques, psychologiques et sociaux. Comme l’école ignore une partie de ce que vit chaque enfant, elle doit lui assurer, sans condition, un environnement protecteur et sécurisant."
     },
     {
       "id": "D15",
       "label": "Spitz et Harlow : le besoin de relation",
       "operation": "décrire chaque recherche et sa conclusion",
       "weight": 3,
-      "savoir": "Hospitalisme (Spitz) ; la recherche de sécurité prime la nourriture (Harlow)"
+      "savoir": "Un enfant a besoin de relation autant que de soins : privé d’échanges affectifs, il voit son développement se dégrader, même s’il est bien nourri (Spitz). Chez le petit singe aussi, la recherche de sécurité passe avant la nourriture (Harlow)."
     },
     {
       "id": "D16",
       "label": "Bowlby : attachement, conduites d'attachement, base de sécurité",
       "operation": "définir et distinguer attachement et conduites d'attachement ; expliquer le lien sécurité-exploration",
       "weight": 1,
-      "savoir": "Théorie de l'attachement de Bowlby"
+      "savoir": "L’attachement est un lien émotionnel durable ; les conduites d’attachement (pleurer, s’agripper) sont ce qu’on en voit, surtout en cas de stress. Plus l’enfant se sent en sécurité grâce à sa figure d’attachement, plus il ose explorer et apprendre."
     },
     {
       "id": "D17",
       "label": "Ainsworth : situation étrange et types d'attachement",
       "operation": "décrire le dispositif ; reconnaître un type d'après une conduite",
       "weight": 1,
-      "savoir": "Dispositif de la situation étrange et les quatre types d'attachement"
+      "savoir": "La situation étrange augmente peu à peu le besoin de sécurité de l’enfant, pour observer comment il se lie à sa figure d’attachement. Le type d’attachement se lit dans l’ensemble de sa conduite, surtout aux retrouvailles : un enfant qui montre peu de détresse n’est pas forcément un enfant qui se sent en sécurité."
     },
     {
       "id": "D18",
       "label": "Modèle opérationnel interne",
       "operation": "définir et expliquer comment le MOI oriente les conduites",
       "weight": 1,
-      "savoir": "Modèles mentaux construits à partir des expériences relationnelles répétées"
+      "savoir": "À force d’expériences répétées avec les autres, l’enfant se fait une idée de lui-même, d’autrui et de ce qu’il peut en attendre : ce sont ses modèles opérationnels internes. Ils lui servent à prévoir, mais ne sont pas des vérités : deux enfants peuvent comprendre différemment la même phrase."
     },
     {
       "id": "D19",
       "label": "Émotions primaires ; état et expérience émotionnels",
       "operation": "définir et distinguer ; situer les étapes",
       "weight": 2,
-      "savoir": "Premières émotions, étapes de la discrimination émotionnelle, distinction état / expérience"
+      "savoir": "Les premières émotions, comme la peur ou la joie, sont largement biologiques ; elles évoluent avec la cognition, qu’elles soutiennent en retour. La réaction qu’on observe (l’état émotionnel) vient avant la conscience de ce qu’on ressent (l’expérience émotionnelle)."
     },
     {
       "id": "D20",
       "label": "Conscience de soi et émotions secondaires",
       "operation": "expliquer ce que permet la conscience de soi et ordonner les émotions",
       "weight": 1,
-      "savoir": "Conscience de soi (Lewis), émotions auto-conscientes puis auto-évaluatives"
+      "savoir": "Se savoir distinct des autres change la vie émotionnelle : la conscience de soi rend possibles les émotions secondaires. Les émotions auto-conscientes viennent d’abord ; les émotions auto-évaluatives, qui demandent en plus de juger ses propres actions, viennent ensuite."
     },
     {
       "id": "D21",
       "label": "Émotions auto-évaluatives : le modèle de Lewis",
       "operation": "prédire l'émotion que favorise une remarque d'adulte et choisir la remarque qui soutient l'apprentissage",
       "weight": 1,
-      "savoir": "Normes, règles et objectifs intériorisés ; attribution globale ou spécifique ; honte, culpabilité, orgueil, fierté"
+      "savoir": "Avec les émotions auto-évaluatives, l’enfant juge ses actions selon des normes, des règles et des objectifs devenus les siens. L’émotion dépend de l’explication qu’il se donne : « je suis » vise toute sa personne, « j’ai fait » vise son action, et c’est la seconde qui aide à apprendre et motive."
     },
     {
       "id": "D22",
       "label": "Implications : sécurité relationnelle, co-régulation, mentaliser",
       "operation": "proposer une conduite d'enseignant·e devant une situation d'élève",
       "weight": 2,
-      "savoir": "L'enseignant·e figure de sécurité secondaire ; émotions co-régulées avant d'être autorégulées ; mentaliser"
+      "savoir": "Un élève qui se sent en sécurité avec son enseignant·e ose davantage explorer, ce qui soutient ses apprentissages. L’adulte l’aide d’abord à réguler ses émotions, avant qu’il sache le faire seul, et cherche ce que l’élève pense ou ressent derrière ce qu’il fait."
     },
     {
       "id": "D23",
@@ -14792,70 +14792,70 @@
       "label": "Théorie de l'esprit : définition, cognition sociale, décentration",
       "operation": "définir et situer la théorie de l'esprit",
       "weight": 1,
-      "savoir": "Inférer des états mentaux non observables ; place dans la cognition sociale ; premières manifestations"
+      "savoir": "On ne voit pas ce qu’une autre personne pense, croit ou ressent : on le déduit d’indices observables, sans confondre le point de vue de l’autre avec le sien. Cette capacité, la théorie de l’esprit, se construit peu à peu, en lien avec d’autres compétences."
     },
     {
       "id": "D25",
       "label": "Représentation, méta-représentation, ordres et états mentaux",
       "operation": "classer un énoncé (ordre, type d'état mental)",
       "weight": 1,
-      "savoir": "Mécanisme central de la théorie de l'esprit ; premier et deuxième ordre ; états cognitifs et affectifs"
+      "savoir": "Comprendre autrui, c’est se représenter ce qu’il a dans la tête (une méta-représentation), et pas seulement la réalité telle qu’on la connaît (une représentation). On peut ainsi lui attribuer une pensée ou une émotion, et même une idée sur ce que pense quelqu’un d’autre."
     },
     {
       "id": "D26",
       "label": "Évaluer la théorie de l'esprit : poupée, fausse croyance, tâches mixtes",
       "operation": "prédire et interpréter la réponse d'un enfant selon son âge",
       "weight": 1,
-      "savoir": "Trois types de tâches, réponses selon l'âge, réponse réaliste"
+      "savoir": "Ce que croit une personne dépend de ce qu’elle a pu savoir, pas de ce que l’enfant sait. Les tâches de théorie de l’esprit vérifient s’il en tient compte, pour attribuer à autrui une incertitude, une croyance fausse, ou l’émotion qui découle de ce qu’il croit."
     },
     {
       "id": "D27",
       "label": "Théorie de l'esprit : compétences associées et école",
       "operation": "nommer les compétences associées et dire à quoi la théorie de l'esprit contribue à l'école",
       "weight": 3,
-      "savoir": "Avec quelles compétences la théorie de l'esprit se développe ; à quoi elle contribue à l'école"
+      "savoir": "La théorie de l’esprit ne se développe pas seule : les compétences cognitives, les échanges et les expériences socio-affectives la nourrissent, et elle les nourrit en retour. À l’école, elle aide l’élève à comprendre ses camarades, mais aussi les situations de classe."
     },
     {
       "id": "D28",
       "label": "Inférence, raisonnement opératoire, opération mentale",
       "operation": "définir ; reconnaître une opération mentale",
       "weight": 1,
-      "savoir": "Notions de base du cours 07"
+      "savoir": "Raisonner, c’est relier des informations pour en tirer une conclusion. En grandissant, l’enfant passe de l’action sur les objets à l’opération mentale : une action faite dans la tête, réversible, qui porte encore sur des situations concrètes."
     },
     {
       "id": "D29",
       "label": "Stade préopératoire (2–7 ans)",
       "operation": "expliquer une erreur typique d'un enfant de 5 ans par la centration ou l'irréversibilité",
       "weight": 1,
-      "savoir": "Fonction symbolique ; raisonnement dépendant des apparences ; centration, irréversibilité ; échecs typiques"
+      "savoir": "Entre 2 et 7 ans environ, l’enfant sait déjà se représenter un objet absent, mais il juge d’après les apparences : il s’arrête à un seul aspect et a du mal à revenir en pensée au point de départ. Classer des objets ou comprendre qu’une quantité n’a pas changé lui reste difficile."
     },
     {
       "id": "D30",
       "label": "Stade des opérations concrètes (7–12 ans)",
       "operation": "reconnaître l'opération en jeu dans une tâche ; ordonner les conservations",
       "weight": 1,
-      "savoir": "Décentration et réversibilité ; conservation, classification, inclusion de classe, sériation, transitivité ; décalage horizontal ; raisonnement inductif"
+      "savoir": "Entre 7 et 12 ans environ, l’enfant tient compte de plusieurs aspects à la fois et revient en pensée au point de départ : son raisonnement devient logique, à propos de situations concrètes. Ces acquis viennent peu à peu : réussir avec un contenu ne garantit pas de réussir avec un autre."
     },
     {
       "id": "D31",
       "label": "Performance et compétence",
       "operation": "expliquer qu'une erreur ne suffit pas à conclure à une incapacité",
       "weight": 1,
-      "savoir": "Une performance ne reflète pas toujours la compétence ; quatre facteurs"
+      "savoir": "Ce qu’un enfant réussit ou rate dans une tâche ne montre pas toujours ce dont il est capable. Sa performance dépend aussi de la façon dont la tâche est formulée et comprise, de ses connaissances, de la stratégie qu’il utilise et de sa capacité à résister à un automatisme."
     },
     {
       "id": "D32",
       "label": "Stratégie logique, heuristique, résistance cognitive ; conception dynamique",
       "operation": "reconnaître une heuristique dans une erreur d'élève et dire ce qu'il faut inhiber",
       "weight": 1,
-      "savoir": "Coexistence de stratégies ; heuristiques typiques ; inhiber l'heuristique ; modèle de Siegler"
+      "savoir": "Un même enfant dispose de plusieurs stratégies : un raccourci rapide peut concurrencer un raisonnement logique, plus coûteux. Se développer, ce n’est pas remplacer l’un par l’autre, mais choisir de mieux en mieux et savoir bloquer un automatisme qui ne convient pas."
     },
     {
       "id": "D33",
       "label": "Implications pédagogiques : raisonnement",
       "operation": "proposer une conduite d'enseignant·e",
       "weight": 1,
-      "savoir": "Rendre les stratégies visibles, feedbacks explicites, faire expliquer, manipuler"
+      "savoir": "Une erreur renseigne sur le raisonnement de l’élève : on cherche d’où elle vient avant de choisir comment l’aider. On fait ensuite évoluer ce raisonnement en montrant, en expliquant et en comparant les stratégies, à partir de ce que l’élève sait déjà et dans des situations variées."
     },
     {
       "id": "D34",
@@ -14869,124 +14869,124 @@
       "label": "Systèmes de mémoire : mémoire sensorielle et mémoire de travail",
       "operation": "distinguer MCT et MT ; attribuer une tâche à une composante",
       "weight": 1,
-      "savoir": "Trois grands systèmes ; mémoire sensorielle ; mémoire à court terme et mémoire de travail ; boucle phonologique, calepin visuo-spatial, administrateur central ; capacité limitée ; échanges avec la mémoire à long terme"
+      "savoir": "La mémoire n’est pas un système unique. La mémoire de travail garde peu d’informations à la fois, le temps de s’en servir, avec des sous-systèmes qui n’ont pas tous le même rôle ; elle ne travaille jamais seule, car elle échange sans cesse avec la mémoire à long terme."
     },
     {
       "id": "D36",
       "label": "Mémoire à long terme et ses systèmes",
       "operation": "classer un souvenir ou un savoir-faire dans le bon système",
       "weight": 1,
-      "savoir": "Déclarative et non déclarative ; épisodique, sémantique, procédurale"
+      "savoir": "La mémoire à long terme conserve durablement des contenus différents : ce qu’on a vécu, ce qu’on sait du monde et ce qu’on sait faire. Savoir expliquer comment on fait quelque chose, ce n’est pas encore savoir le faire."
     },
     {
       "id": "D37",
       "label": "Encodage, stockage, consolidation, récupération",
       "operation": "nommer le processus en jeu ; classer une tâche selon le mode de récupération",
       "weight": 1,
-      "savoir": "Les processus mnésiques et les trois modes de récupération"
+      "savoir": "Mémoriser demande de transformer l’information en trace, de la conserver, puis de la retrouver. Rien n’est garanti d’avance : une information encodée peut ne pas durer, et une information conservée peut rester difficile à retrouver sans aide."
     },
     {
       "id": "D38",
       "label": "Développement des capacités mnésiques",
       "operation": "expliquer pourquoi un enfant plus âgé retient mieux, sans réduire à des normes d'âge",
       "weight": 1,
-      "savoir": "Les capacités évoluent avec l'âge ; vitesse de traitement ; MT plus grande mais limitée ; variabilité"
+      "savoir": "En grandissant, l’enfant traite l’information plus efficacement et peut en garder davantage en tête, toujours dans certaines limites. Ce sont des tendances : d’un enfant à l’autre, et chez un même enfant, les performances de mémoire varient beaucoup."
     },
     {
       "id": "D39",
       "label": "Mémorisation intentionnelle, oubli et perte en mémoire de travail",
       "operation": "distinguer perte et oubli ; interpréter une absence de rappel",
       "weight": 1,
-      "savoir": "Mémoriser avec ou sans intention ; l'oubli est normal ; perte en MT et difficulté de récupération en MLT"
+      "savoir": "On retient tantôt en le voulant, avec un effort, tantôt sans le vouloir, et il est normal d’oublier. Ne pas retrouver une information n’a pas toujours la même cause : elle a pu se perdre en mémoire de travail, ou être en mémoire à long terme mais difficile d’accès."
     },
     {
       "id": "D40",
       "label": "Conditions de la récupération : spécificité d'encodage, émotions, longueur, position",
       "operation": "expliquer un résultat de rappel par ces effets",
       "weight": 1,
-      "savoir": "Rôle du contexte d'encodage et des émotions ; effets de longueur, de primauté, de récence"
+      "savoir": "Toutes les informations ne se rappellent pas aussi bien : leur longueur, leur place dans une liste et les indices disponibles comptent. Le contexte où on les a apprises peut servir d’indice, sans que ce soit une garantie."
     },
     {
       "id": "D41",
       "label": "Consolider : réactivation, récupération active, apprentissage distribué, stratégies",
       "operation": "choisir la stratégie adaptée à un objectif de mémorisation",
       "weight": 1,
-      "savoir": "Réactivations distribuées et récupération active ; répétition mentale, organisation, élaboration"
+      "savoir": "Apprendre une fois ne garantit pas de retenir : une information dure mieux si on y revient à des moments espacés et si on fait l’effort de la rappeler. Se la répéter dans sa tête la garde surtout un moment ; la structurer et la relier à d’autres aide à la retrouver."
     },
     {
       "id": "D42",
       "label": "Soutenir la mémoire en classe",
       "operation": "proposer une adaptation devant une surcharge de mémoire de travail",
       "weight": 1,
-      "savoir": "Limites de la MT en classe ; adapter tâches et consignes ; automatisation, supports externes, stratégies"
+      "savoir": "Oublier une consigne ou sauter une étape ne veut pas toujours dire qu’on n’a pas écouté ou pas compris : la mémoire de travail peut être surchargée. L’alléger, ce n’est pas simplifier la tâche, c’est libérer des ressources pour l’essentiel."
     },
     {
       "id": "D43",
       "label": "Contrôle exécutif",
       "operation": "définir et situer les deux volets",
       "weight": 1,
-      "savoir": "Orienter, réguler, adapter son activité ; capacités attentionnelles et fonctions exécutives"
+      "savoir": "Réussir ne dépend pas seulement de ce qu’on sait : il faut aussi régler son activité sur son but et la modifier quand la situation change. C’est ce que permet le contrôle exécutif, qui s’appuie sur l’attention et les fonctions exécutives, et qui n’est pas une mémoire de plus."
     },
     {
       "id": "D44",
       "label": "Capacités attentionnelles",
       "operation": "reconnaître la forme d'attention ou le réseau sollicité dans une situation",
       "weight": 1,
-      "savoir": "Sélection et focalisation ; trois réseaux ; attention soutenue, sélective, divisée ; cécité d'inattention ; développement progressif et variable"
+      "savoir": "Être attentif, c’est faire un tri : on se concentre sur ce qui est utile, et le reste peut nous échapper, même sous nos yeux. L’attention n’est pas une capacité unique : ses réseaux et ses formes se complètent et progressent peu à peu pendant l’enfance."
     },
     {
       "id": "D45",
       "label": "Ressources limitées : traitement contrôlé, automatisation, double tâche",
       "operation": "prédire une difficulté en double tâche et dire ce qui la réduit",
       "weight": 1,
-      "savoir": "Une tâche nouvelle coûte plus ; l'automatisation libère des ressources ; interférences en double tâche"
+      "savoir": "Les ressources attentionnelles sont limitées : celles qu’une tâche mobilise ne sont plus disponibles pour une autre. Une tâche nouvelle en demande beaucoup ; quand elle est bien maîtrisée, elle en demande moins et en laisse pour autre chose."
     },
     {
       "id": "D46",
       "label": "Soutenir l'attention en classe",
       "operation": "analyser une tâche et proposer un soutien",
       "weight": 2,
-      "savoir": "Analyser ce qu'une tâche demande avant d'invoquer un manque d'attention ; adapter les conditions et guider l'attention"
+      "savoir": "Une erreur n’est pas forcément un manque d’attention. Avant de le penser, on se demande ce que la tâche exige vraiment de l’élève ; on peut ensuite l’aider à savoir sur quoi porter son attention et dans quel but."
     },
     {
       "id": "D47",
       "label": "Fonctions exécutives : définition et composantes",
       "operation": "définir chaque fonction ; distinguer mise à jour de la MT et MT",
       "weight": 1,
-      "savoir": "Inhibition, flexibilité cognitive, mise à jour de la MT ; planification, qui en mobilise plusieurs"
+      "savoir": "Les fonctions exécutives servent surtout quand l’habitude ne suffit plus : il faut alors résister, changer de façon de faire, actualiser ce qu’on garde en tête ou organiser ses actions. Elles contrôlent ce qu’on pense et ce qu’on fait ; elles ne sont pas une mémoire."
     },
     {
       "id": "D48",
       "label": "Reconnaître la fonction exécutive mobilisée",
       "operation": "identifier la fonction principalement mobilisée dans une situation scolaire",
       "weight": 1,
-      "savoir": "Exemples scolaires d'inhibition, de flexibilité, de mise à jour et de planification"
+      "savoir": "Ce qui rend une tâche difficile montre la fonction exécutive surtout mobilisée : retenir une réponse toute faite, changer de stratégie, remplacer une information gardée en tête ou prévoir des étapes. Les autres fonctions peuvent intervenir en même temps."
     },
     {
       "id": "D49",
       "label": "Évaluer les fonctions exécutives : principe des tâches",
       "operation": "associer chaque tâche à la fonction évaluée et en dire le principe",
       "weight": 1,
-      "savoir": "Stroop, DCCS, n-back, Tour de Hanoï"
+      "savoir": "Une tâche d’évaluation place l’élève devant une difficulté choisie pour l’obliger à contrôler sa réponse. Elle vise surtout une fonction exécutive, mais peut en mobiliser plusieurs, avec d’autres capacités : son résultat ne se lit pas comme la mesure d’une seule fonction."
     },
     {
       "id": "D50",
       "label": "Développement des fonctions exécutives et apprentissages",
       "operation": "expliquer le rôle des FE et proposer un soutien",
       "weight": 1,
-      "savoir": "Développement précoce et prolongé ; rôle dans la régulation des apprentissages ; soutien en classe"
+      "savoir": "Les fonctions exécutives se développent tôt et longtemps, et pas seulement parce que le cerveau mûrit : l’expérience et l’environnement comptent aussi, et l’école peut donc les soutenir. Elles aident à apprendre, mais ne remplacent pas les connaissances."
     },
     {
       "id": "D51",
       "label": "Conclusion de l'UF1 : trois idées transversales",
       "operation": "expliquer chaque idée avec un exemple tiré des cours",
       "weight": 2,
-      "savoir": "Développement progressif et variable ; processus interdépendants ; rôle du contexte"
+      "savoir": "Les enfants n’avancent ni tous au même rythme ni en ligne droite, et une conduite ne s’explique pas par un seul processus : raisonnement, mémoire, attention et émotions agissent ensemble. Les expériences vécues et la situation comptent aussi."
     }
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18DEV_S1_UF1",
-    "version": "v06"
+    "version": "v07"
   },
-  "bankRevision": "461d4881256ca071"
+  "bankRevision": "fbe99abf09f8e63c"
 }

@@ -4304,7 +4304,7 @@
               "explanation": "Une répétition totale reprend tout l'énoncé de l'enfant, sans le modifier. Or, ici la forme de l'énoncé est modifiée (« prendu » devient « pris » : la forme du verbe change, sans information en plus)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "attenteId": "L4"
         },
@@ -4335,7 +4335,7 @@
               "explanation": "Une répétition partielle reprend une partie de l'énoncé de l'enfant, sans la modifier. Or, ici l'adulte modifie l'énoncé et lui ajoute des informations (l'adulte reprend « un chien » et ajoute sa taille, sa couleur et ce qu'il fait)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "attenteId": "L4",
           "compatibleRevisions": [
@@ -4993,7 +4993,7 @@
               "explanation": "Le langage est l'activité psychologique par laquelle un sujet produit du sens au moyen d'une langue. Cette notion n'est pas ce que la phrase met au premier plan : elle présente des paroles concrètes dites dans une situation précise."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "attenteId": "L1",
           "compatibleRevisions": [
@@ -5808,7 +5808,7 @@
               "explanation": "Le langage d'évocation parle de situations que l'on n'est pas en train de vivre : passées, imaginaires ou à venir. Ici, l'enfant parle d'un événement passé."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "attenteId": "L9"
         },
@@ -6131,7 +6131,7 @@
               "explanation": "L'oral comme outil pour apprendre est l'usage de la parole et de l'écoute pour apprendre autre chose : reformuler, verbaliser, échanger pour coopérer. Ici, la cible est un autre apprentissage : la parole sert à retenir ce qu'on observe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "attenteId": "O1",
           "compatibleRevisions": [
@@ -18073,6 +18073,18 @@
       "stepId": "Q8"
     },
     {
+      "exerciseId": "ORAL-P-F06",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "ORAL-P-F06",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "ORAL-P-F16",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "ORAL-P-F70",
       "stepId": "Q6"
     },
@@ -18157,6 +18169,10 @@
       "stepId": "Q3"
     },
     {
+      "exerciseId": "ORAL-P-F24",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "ORAL-P-F26",
       "stepId": "Q6"
     },
@@ -18234,6 +18250,10 @@
     },
     {
       "exerciseId": "ORAL-P-F97",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "ORAL-P-F26",
       "stepId": "Q1"
     },
     {
@@ -18377,20 +18397,8 @@
       "stepId": "Q2"
     },
     {
-      "exerciseId": "ORAL-P-F06",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "ORAL-P-F06",
-      "stepId": "Q4"
-    },
-    {
       "exerciseId": "ORAL-P-F16",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F16",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "ORAL-P-F16",
@@ -18634,10 +18642,6 @@
     },
     {
       "exerciseId": "ORAL-P-F24",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "ORAL-P-F24",
       "stepId": "Q2"
     },
     {
@@ -18747,10 +18751,6 @@
     {
       "exerciseId": "ORAL-P-F26",
       "stepId": "Q5"
-    },
-    {
-      "exerciseId": "ORAL-P-F26",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "ORAL-P-F26",
@@ -19762,5 +19762,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v21"
   },
-  "bankRevision": "3cde7600d486"
+  "bankRevision": "7995e2d59722"
 }

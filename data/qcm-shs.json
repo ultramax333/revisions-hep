@@ -29,6 +29,16 @@
       "block": "histoire"
     },
     {
+      "key": "11",
+      "label": "Cours 2",
+      "block": "histoire"
+    },
+    {
+      "key": "12",
+      "label": "Cours 3",
+      "block": "histoire"
+    },
+    {
       "key": "1",
       "label": "Introduction",
       "block": "geographie"
@@ -84,6 +94,14 @@
     },
     "QCM_BP1-18SHS_S1_HISTOIRE::C01": {
       "label": "Histoire · Cours 1",
+      "date": ""
+    },
+    "QCM_BP1-18SHS_S1_HISTOIRE::C02": {
+      "label": "Histoire · Cours 2",
+      "date": ""
+    },
+    "QCM_BP1-18SHS_S1_HISTOIRE::C03": {
+      "label": "Histoire · Cours 3",
       "date": ""
     },
     "QCM_BP1-18SHS_S1_GEOGRAPHIE::C01": {
@@ -201,6 +219,46 @@
       "id": "SHS-HIS-F10",
       "title": "Raisonnement historique et exercices isolés (Martineau et Déry)",
       "course": "C01"
+    },
+    {
+      "id": "SHS-HIS-F11",
+      "title": "Les quatre heuristiques de Wineburg : lire attentivement un document et l’interroger",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F12",
+      "title": "Histoire et mémoire selon Frank",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F13",
+      "title": "La mémoire selon Frank : une reconstruction, et une source pour l’historien",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F14",
+      "title": "Le temps chez les psychologues de l’enfance : temps vécu, perçu, conçu (Piaget)",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F15",
+      "title": "Les constructions temporelles selon Tartas : langage et artefacts",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F16",
+      "title": "Temps de l’histoire et temps de la mémoire (Prost)",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F17",
+      "title": "Périodiser (Prost)",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F19",
+      "title": "Les concepts relatifs au temps de Martineau",
+      "course": "C03"
     },
     {
       "id": "SHS-GEO-F01",
@@ -468,13 +526,28 @@
       "course": "C02"
     },
     {
+      "id": "SHS-ECR-F29",
+      "title": "Neutralité confessionnelle : relire un manuel",
+      "course": "C02"
+    },
+    {
       "id": "SHS-ECR-F17",
       "title": "Principe de diversité et formes de diversité religieuse",
       "course": "C02"
     },
     {
+      "id": "SHS-ECR-F31",
+      "title": "Diversité religieuse : reconnaître la forme sociale",
+      "course": "C02"
+    },
+    {
       "id": "SHS-ECR-F18",
       "title": "Plans d’études, finalités et visées",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F30",
+      "title": "Finalités des SHS : en distinguer deux",
       "course": "C02"
     },
     {
@@ -488,8 +561,28 @@
       "course": "C02"
     },
     {
+      "id": "SHS-ECR-F34",
+      "title": "Composantes de SHS 15 : les relier à une activité",
+      "course": "C02"
+    },
+    {
       "id": "SHS-ECR-F21",
       "title": "Altérité, échelles et valeurs",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F32",
+      "title": "Altérité : s’en servir pour analyser",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F33",
+      "title": "Contexte socio-religieux : meso et macro",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F35",
+      "title": "Valeur humaniste ou religieuse : regarder la raison donnée",
       "course": "C02"
     },
     {
@@ -498,8 +591,18 @@
       "course": "C02"
     },
     {
+      "id": "SHS-ECR-F36",
+      "title": "Fait religieux : la dimension symbolique parmi les quatre",
+      "course": "C02"
+    },
+    {
       "id": "SHS-ECR-F23",
       "title": "Enquêter en cultures religieuses : étapes et tâches",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-ECR-F37",
+      "title": "Tâches d’enquête : la tâche « traduction »",
       "course": "C03"
     },
     {
@@ -820,7 +923,7 @@
               "explanation": "C’est la question des acteurs. L’organisation de l’espace, elle, examine comment ces groupes aménagent l’espace selon leurs buts."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N04",
           "attenteId": "G02"
@@ -1331,9 +1434,10 @@
               "explanation": "Rassembler et afficher des traces ne suffit pas à reconstituer : l’élaboration d’une compréhension du passé manque."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
-          "notionId": "N09"
+          "notionId": "N09",
+          "attenteId": "H02"
         }
       ],
       "qcmRevision": "b29781d0e4751380",
@@ -1394,9 +1498,10 @@
               "explanation": "Accumuler des documents ne les analyse pas ; la problématique sert justement à éviter l’accumulation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N13",
+          "attenteId": "H03",
           "compatibleRevisions": [
             "6e523b51b9a28108"
           ]
@@ -1430,7 +1535,8 @@
           ],
           "level": "essentiel-approfondi",
           "sansChoix": true,
-          "notionId": "N13"
+          "notionId": "N13",
+          "attenteId": "H03"
         }
       ],
       "qcmRevision": "96e1f822dc71569d",
@@ -3545,7 +3651,7 @@
               "explanation": "Les élèves discutent, mais pour comprendre un acteur dans son contexte, non pour défendre des positions opposées appuyées sur des sources."
             }
           ],
-          "level": "approfondissement",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N09",
           "ancienExamen": {
@@ -3575,7 +3681,7 @@
       "prompt": "",
       "hints": [
         "Demande-toi ce que les élèves font des documents : examinent-ils qui a produit un document et avec quels biais ? Confrontent-ils plusieurs sources entre elles ? Replacent-ils un événement ou un geste dans son contexte de temps et de lieu ? Ou proposent-ils d’abord des réponses provisoires ?",
-        "Heuristiques de Wineburg (présentées par Martineau et Déry, 2002, p. 125) : façons de procéder des historiens quand ils travaillent les documents. Critique des sources : examen de l’auteur d’un document et des biais qu’il peut avoir introduits. Corroboration : comparer plusieurs sources pour vérifier la cohérence des informations et renforcer la validité d’une interprétation. Contextualisation : situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens. Les auteurs y ajoutent l’attention au sous-texte (intentions et procédés rhétoriques d’un document, au-delà de son contenu explicite), qui n’est pas une quatrième heuristique de même rang. Ces heuristiques précisent le travail sur les documents dans l’approche narrative, et l’on devrait les retrouver dans le raisonnement des élèves. Attention : dans la méthode historique, « critique des sources » désigne plus largement l’analyse et l’interprétation des documents. Problématique : question de recherche à laquelle on va tâcher de répondre, en étudiant les sources et en exploitant les informations pertinentes. Pour Mével et Tutiaux-Guillon, c’est une question construite et ouverte (éventuellement une hypothèse), qui oriente l’organisation des faits pour construire un discours qui fait sens ; elle ouvre sur un processus de recherche et de tri d’informations, puis sur leur interprétation. Hypothèse : réponse provisoire à une interrogation, destinée à être travaillée et à évoluer. Démarche d’enquête (PER) : amorce, hypothèses, vérification, mise en commun, bilan."
+        "Heuristiques de Wineburg (présentées par Martineau et Déry, 2002, p. 125) : façons de procéder des historiens quand ils travaillent les documents. Critique des sources : examen de l’auteur d’un document et des biais qu’il peut avoir introduits. Corroboration : comparer plusieurs sources pour vérifier la cohérence des informations et renforcer la validité d’une interprétation. Contextualisation : situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens. Les auteurs y ajoutent l’attention au sous-texte (intentions et procédés rhétoriques d’un document, au-delà de son contenu explicite), qui n’est pas une quatrième heuristique de même rang. Pour Wineburg et son école de Stanford, une quatrième en découle : la lecture attentive. Ces heuristiques précisent le travail sur les documents dans l’approche narrative, et l’on devrait les retrouver dans le raisonnement des élèves. Attention : dans la méthode historique, « critique des sources » désigne plus largement l’analyse et l’interprétation des documents. Problématique : question de recherche à laquelle on va tâcher de répondre, en étudiant les sources et en exploitant les informations pertinentes. Pour Mével et Tutiaux-Guillon, c’est une question construite et ouverte (éventuellement une hypothèse), qui oriente l’organisation des faits pour construire un discours qui fait sens ; elle ouvre sur un processus de recherche et de tri d’informations, puis sur leur interprétation. Hypothèse : réponse provisoire à une interrogation, destinée à être travaillée et à évoluer. Démarche d’enquête (PER) : amorce, hypothèses, vérification, mise en commun, bilan."
       ],
       "sources": [
         {
@@ -3961,6 +4067,1082 @@
         }
       ],
       "qcmRevision": "df07a11a82c0c283",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F11",
+      "familyId": "SHS-HIS-F11",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde ce qui est interrogé : la personne qui a produit le document, l’époque où il a été produit, d’autres documents, ou bien les mots, les images et les preuves du document lui-même ?",
+        "Quatre heuristiques (Wineburg et son école de Stanford). Sourcing : examiner la provenance, l’auteur, la date et les intentions d’un document avant de l’interpréter. Contextualisation : situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens. Corroboration : comparer plusieurs sources pour vérifier la cohérence des informations et renforcer la validité d’une interprétation. Lecture attentive : lire attentivement un texte historique pour repérer les indices, nuances et sous-entendus. Le tableau de la pensée historique donne, pour chacune, des questions à poser au document."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.1 Les quatre heuristiques de Wineburg (tableau de la pensée historique)"
+        },
+        {
+          "file": "2026-11-12_BP1-18SHS_HISTOIRE_SUPPORT_COURS_02.pdf",
+          "location": "Première partie : les heuristiques ; tableau de la pensée historique (Stanford History Education Group), distribué au cours 02"
+        },
+        {
+          "file": "2026-11-12_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_02_TENTATIVE_CORRIGEE_2026-11-14.pdf",
+          "location": "Q3, situation E (lecture approfondie)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon l’école de Stanford (Wineburg), que cherche-t-on dans un document par la lecture attentive ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce que vaut la source, d’après son auteur, sa date et ses intentions.",
+              "explanation": "L’auteur, la date et les intentions relèvent du sourcing : on examine d’où vient le document avant de l’interpréter."
+            },
+            {
+              "id": "b",
+              "text": "Ce que les conditions de vie de l’époque aident à en comprendre.",
+              "explanation": "Éclairer le document par les conditions de l’époque, c’est la contextualisation : on le situe dans son cadre historique, culturel et social."
+            },
+            {
+              "id": "c",
+              "text": "Ce que ses mots, ses images et ses preuves laissent entendre.",
+              "explanation": "La lecture attentive (ou approfondie) consiste à lire attentivement un texte historique pour repérer les indices, nuances et sous-entendus. Le tableau de la pensée historique fait demander quelles affirmations l’auteur avance, sur quelles preuves, et avec quels mots, phrases, images ou symboles il cherche à persuader."
+            },
+            {
+              "id": "d",
+              "text": "Ce que d’autres sources du même moment confirment ou contredisent.",
+              "explanation": "Chercher ce que d’autres sources confirment ou contredisent, c’est la corroboration : elle demande au moins un second document."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "H10"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans un discours de 1955, un maire affirme que le nouveau barrage « a fait le bonheur de toute la vallée ». Des élèves de 7P se demandent sur quoi il s’appuie pour le dire, et pourquoi il choisit « bonheur » et « toute ». Quelle heuristique de Wineburg mobilisent-ils principalement ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La lecture attentive.",
+              "explanation": "Les élèves restent dans le texte : ils cherchent les preuves du maire et l’effet de ses mots. C’est ce que fait la lecture attentive : repérer les indices, nuances et sous-entendus, et évaluer les affirmations et le choix des mots."
+            },
+            {
+              "id": "b",
+              "text": "La corroboration.",
+              "explanation": "Pour corroborer, il faudrait un autre document, par exemple une lettre d’habitants déplacés, et comparer ce que chacun affirme. Ici, seul le discours est interrogé."
+            },
+            {
+              "id": "c",
+              "text": "Le sourcing.",
+              "explanation": "Le sourcing demanderait qui parle, à qui et dans quel but, avant de lire. Le maire et la date sont déjà donnés ; les élèves travaillent sur ce que dit le texte et comment il le dit."
+            },
+            {
+              "id": "d",
+              "text": "La contextualisation.",
+              "explanation": "La contextualisation demanderait ce qu’était la vie dans la vallée en 1955, ou pourquoi on construisait des barrages à cette époque. Les élèves ne cherchent pas ces circonstances."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "H12"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une classe étudie une lettre de 1912 : un patron y félicite ses ouvrières de douze ans. Quelle question poser à cette lettre pour la contextualiser, au sens de Wineburg ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "À qui le patron écrit-il, et dans quel but ?",
+              "explanation": "Le destinataire et le but relèvent du sourcing : on examine l’auteur et ses intentions."
+            },
+            {
+              "id": "b",
+              "text": "À quel âge quittait-on l’école, à cette époque ?",
+              "explanation": "On replace la lettre dans son temps : savoir quand les enfants quittaient l’école aide à comprendre pourquoi ce travail pouvait paraître normal. Contextualiser, c’est situer un document dans son cadre historique, culturel et social pour en comprendre le sens."
+            },
+            {
+              "id": "c",
+              "text": "Que racontent les ouvrières de leur travail, ailleurs ?",
+              "explanation": "Chercher ce que disent d’autres témoins du même fait, c’est la corroboration : on compare plusieurs sources."
+            },
+            {
+              "id": "d",
+              "text": "Pourquoi écrit-il « mes chères petites » ?",
+              "explanation": "S’arrêter sur le choix des mots, c’est la lecture attentive : on repère les nuances et les sous-entendus."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "H13"
+        }
+      ],
+      "qcmRevision": "2f37692f585cd124",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F12",
+      "familyId": "SHS-HIS-F12",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque proposition, demande-toi ce que l’on fait du passé : cherche-t-on à le comprendre, ou à le célébrer et à souder un groupe ? L’authenticité d’un document ne répond pas à cette question.",
+        "Frank (1992) : histoire et mémoire s’emparent toutes deux du passé. L’histoire l’analyse, le décortique, le démythifie et le rend intelligible au présent ; elle est critique et recherche la vérité. La mémoire le sacralise et lui donne une cohérence mythique par rapport au présent, pour aider l’individu ou le groupe à vivre ; elle construit une identité. Une situation peut contenir des éléments de l’une et de l’autre. La mémoire qui intéresse l’historien est la mémoire collective ; elle rejoint l’histoire quand le passé est analysé, et non sacralisé ou mythifié (corrigé du devoir 2)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.2 Histoire et mémoire (Frank)"
+        },
+        {
+          "file": "Frank_1992_Memoire_et_histoire_pp065-072.docx",
+          "location": "p. 65-66 et 71"
+        },
+        {
+          "file": "2026-11-12_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_02_TENTATIVE_CORRIGEE_2026-11-14.pdf",
+          "location": "Q5 : histoire ou mémoire"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_2_CORRECTION.pdf",
+          "location": "2.2 Travail de mémoire ou travail d’histoire ?"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Frank, que fait l’histoire du passé, contrairement à la mémoire ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle le rapporte aux questions du présent.",
+              "explanation": "Les deux le font : l’histoire rend le passé intelligible au présent, et la mémoire lui donne une cohérence « par rapport à ce même présent ». Ce n’est donc pas ce qui les sépare."
+            },
+            {
+              "id": "b",
+              "text": "Elle lui donne une cohérence qui soude un groupe.",
+              "explanation": "C’est la mémoire qui donne au passé une cohérence mythique, pour aider l’individu ou le groupe à vivre et construire une identité."
+            },
+            {
+              "id": "c",
+              "text": "Elle le garde tel que les témoins l’ont vécu.",
+              "explanation": "Ni l’une ni l’autre : pour Frank, la mémoire est une reconstruction, pas une conservation, et l’histoire traite les souvenirs des témoins comme une source à travailler."
+            },
+            {
+              "id": "d",
+              "text": "Elle l’analyse pour le rendre intelligible.",
+              "explanation": "Pour Frank, l’histoire s’empare du passé « pour l’analyser, le décortiquer, le démythifier, le rendre intelligible au présent » ; la mémoire, « au contraire pour le sacraliser » et lui donner une cohérence mythique, afin d’aider l’individu ou le groupe à vivre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H16"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un musée présente la fermeture d’une mine avec un rapport de l’entreprise, des lettres de mineurs et un journal de l’époque. Les panneaux montrent où ces documents se contredisent, et pourquoi. Qu’est-ce qui rattache cette exposition à l’histoire, au sens de Frank ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle montre au public des documents authentiques.",
+              "explanation": "Une cérémonie du souvenir montre aussi des documents authentiques. Chez Frank, ce n’est pas la trace qui fait l’histoire, c’est ce que l’on en fait."
+            },
+            {
+              "id": "b",
+              "text": "Elle cherche à faire comprendre, avec un regard critique.",
+              "explanation": "Comparer des sources et expliquer leurs contradictions, c’est analyser et décortiquer le passé pour le rendre intelligible : une démarche critique, celle de l’histoire selon Frank."
+            },
+            {
+              "id": "c",
+              "text": "Elle fait entendre la voix de ceux qui ont travaillé là.",
+              "explanation": "Donner la parole à un groupe peut servir sa mémoire autant que l’histoire. Ces lettres servent ici l’histoire parce qu’on les confronte aux autres documents."
+            },
+            {
+              "id": "d",
+              "text": "Elle traite d’un passé qui a marqué la région.",
+              "explanation": "Un passé qui a marqué un groupe peut nourrir sa mémoire collective autant que l’histoire. Le sujet ne tranche pas ; la façon de le traiter, si."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H18"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Pour ses cent ans, un club de montagne projette des films d’époque et célèbre « le courage de nos fondateurs ». Un élève dit : « C’est de l’histoire, les films sont vrais. » Que lui répondre avec Frank ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est de la mémoire : on honore ce passé, sans le questionner.",
+              "explanation": "Le club met en valeur ses fondateurs et renforce son identité (« nos ») : pour Frank, c’est la fonction de la mémoire. Des films authentiques n’y changent rien, tant que personne ne les interroge."
+            },
+            {
+              "id": "b",
+              "text": "C’est de la mémoire : l’histoire demande des traces écrites.",
+              "explanation": "La conclusion est juste, pas la raison : un film d’époque est une trace que l’historien peut interroger. Ce qui compte est qu’ici on le projette pour célébrer."
+            },
+            {
+              "id": "c",
+              "text": "C’est de l’histoire : le club relie son passé à son présent.",
+              "explanation": "Relier le passé au présent ne suffit pas : la mémoire le fait aussi, « par rapport à ce même présent ». Il manque l’analyse critique."
+            },
+            {
+              "id": "d",
+              "text": "C’est de l’histoire : ce souvenir est celui d’un groupe.",
+              "explanation": "Un groupe qui se souvient, c’est une mémoire collective. Elle intéresse l’historien, mais elle ne devient pas de l’histoire d’elle-même : il faut que le passé soit analysé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H18"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Une classe réunit les souvenirs de tous les grands-parents sur leur école. Elle en tire un livret, « La belle école de nos aînés », et laisse de côté les punitions. Avec Frank, que faut-il encore pour que ce travail rejoigne l’histoire ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Passer de souvenirs isolés à ceux d’un groupe.",
+              "explanation": "C’est déjà fait : les souvenirs de toutes les familles sont réunis. Cette étape rapproche de la mémoire collective, mais elle ne suffit pas."
+            },
+            {
+              "id": "b",
+              "text": "Remplacer les témoignages par des documents écrits.",
+              "explanation": "Pour Frank, l’historien peut et doit traiter la mémoire du témoin comme une source. D’autres documents aideraient à la croiser, pas à la remplacer."
+            },
+            {
+              "id": "c",
+              "text": "Chercher à comprendre cette école, sans l’embellir.",
+              "explanation": "Le corrigé du devoir 2, qui s’appuie sur Frank, dit à quelle condition la mémoire d’un groupe rejoint l’histoire : le passé est analysé et rendu intelligible, et non sacralisé ou mythifié. Ici, le titre et l’oubli des punitions embellissent l’école d’autrefois."
+            },
+            {
+              "id": "d",
+              "text": "Inviter les grands-parents à raconter en classe.",
+              "explanation": "Un témoin qui raconte ses souvenirs reste du côté de la mémoire : son récit est subjectif. C’est le travail fait ensuite sur ce récit qui peut devenir de l’histoire."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H35"
+        }
+      ],
+      "qcmRevision": "3249a42fb8b7de79",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F13",
+      "familyId": "SHS-HIS-F13",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que devient le passé quand quelqu’un s’en souvient, puis ce que l’historien peut faire de ce souvenir.",
+        "Mémoire (Frank) : elle est par essence sélective et structure l’identité individuelle ou collective ; l’oubli est une des formes privilégiées de son organisation. Mémoire-source : la mémoire du témoin, que l’on sollicite en lui donnant la parole. Histoire de la mémoire : la façon dont on s’est souvenu d’un événement jusqu’à nos jours, que l’historien étudie en plus de l’événement. À côté, l’histoire (Prost) : une reconstitution du passé à partir de traces et de questions ; et le temps objectivé : un passé tenu à distance pour comparer."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.2 Histoire et mémoire (Frank) : Mémoire ; Mémoire-source ; Histoire de la mémoire"
+        },
+        {
+          "file": "Frank_1992_Memoire_et_histoire_pp065-072.docx",
+          "location": "p. 65, 67 et 71"
+        },
+        {
+          "file": "2026-11-12_BP1-18SHS_HISTOIRE_SUPPORT_COURS_02.pdf",
+          "location": "d. 17 : extraits 2a et 2b"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que fait la mémoire du passé, selon Frank ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle le conserve, puis l’oubli l’efface peu à peu.",
+              "explanation": "Frank dit le contraire : « La mémoire n’est pas conservation ». Et l’oubli n’est pas seulement une usure : c’est une des formes privilégiées de son organisation."
+            },
+            {
+              "id": "b",
+              "text": "Elle le reconstruit depuis le présent, en faisant un tri.",
+              "explanation": "Pour Frank, la mémoire n’est pas conservation, mais reconstruction du passé à partir du présent. Elle est par essence sélective, et l’oubli est une des formes privilégiées de son organisation ; elle sert à structurer l’identité individuelle ou collective."
+            },
+            {
+              "id": "c",
+              "text": "Elle le tient à distance, afin de le comparer au présent.",
+              "explanation": "Tenir le passé à distance pour comparer, c’est le temps objectivé de l’historien, chez Prost. Le temps de la mémoire, lui, ne peut jamais être entièrement mis à distance."
+            },
+            {
+              "id": "d",
+              "text": "Elle le reconstitue à partir de traces et de questions.",
+              "explanation": "Des traces conservées et des questions posées depuis le présent : c’est la définition de l’histoire chez Prost."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N20",
+          "attenteId": "H16"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un historien enregistre les souvenirs d’un ancien facteur sur une grève de 1960. Selon Frank, comment doit-il traiter ce témoignage ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’écarter, puisque la mémoire reconstruit le passé.",
+              "explanation": "La mémoire reconstruit, c’est vrai, mais Frank n’en tire pas qu’il faut l’écarter : l’historien « peut et doit » la traiter comme une source."
+            },
+            {
+              "id": "b",
+              "text": "Le suivre tel quel, puisque le facteur a vécu la grève.",
+              "explanation": "Avoir vécu l’événement ne rend pas le récit exact : le témoin aussi reconstruit le passé depuis son présent. Une source s’examine."
+            },
+            {
+              "id": "c",
+              "text": "Le réserver à l’étude des souvenirs laissés par la grève.",
+              "explanation": "Étudier comment on s’est souvenu de la grève, c’est l’histoire de la mémoire. Le témoignage peut y servir, mais Frank l’accepte aussi comme source sur l’événement."
+            },
+            {
+              "id": "d",
+              "text": "Le travailler comme une source, avec une méthode adaptée.",
+              "explanation": "C’est la mémoire-source : la mémoire du témoin, que l’historien peut et doit traiter comme une source ordinaire, à la condition d’inventer une méthodologie particulière, adaptée à sa recherche."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N20",
+          "attenteId": "H17"
+        }
+      ],
+      "qcmRevision": "1783c57f67ee3678",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F14",
+      "familyId": "SHS-HIS-F14",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche ce que l’enfant fait avec le temps : est-il pris dans l’action ? s’appuie-t-il sur un repère extérieur ? met-il lui-même des événements en ordre ?",
+        "Piaget. Temps vécu : temps de l’expérience immédiate et de l’action, que l’enfant vit sans se le représenter. Temps perçu : saisi à l’aide de médiateurs comme la montre, l’heure ou une histoire racontée ; l’enfant perçoit des successions et des durées sans les organiser de façon abstraite. Temps conçu : représenté de façon structurée ; l’enfant peut ordonner, trier et classer des événements. Tartas étudie aussi les repères de la société (jours, heures, mois) et les instruments qui les portent. Le temps des historiens s’intéresse au passé des sociétés : ce qui change, ce qui demeure, les causes, les ruptures."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.1 Le temps chez les psychologues de l’enfance (Piaget, Tartas) ; 3.4 Le temps dans le PER, cycle 1"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_SUPPORT_COURS_03_Temporalites.pdf",
+          "location": "d. 6 et 7"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_03_TENTATIVE_2026-11-22.pdf",
+          "location": "Q1 à Q3"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "cours 03 : le temps dans le PER, cycle 1"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Chez Piaget, que devient capable de faire l’enfant quand il passe du temps perçu au temps conçu ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sentir que des moments se suivent et durent.",
+              "explanation": "Percevoir des successions et des durées, c’est déjà le temps perçu."
+            },
+            {
+              "id": "b",
+              "text": "S’aider d’une montre pour attendre un moment.",
+              "explanation": "S’appuyer sur un médiateur comme la montre relève du temps perçu : le repère reste à l’extérieur de l’enfant."
+            },
+            {
+              "id": "c",
+              "text": "Trier des événements et en faire une chronologie.",
+              "explanation": "Le temps conçu est celui que l’enfant se représente de façon structurée : il peut ordonner, trier et classer des événements, et construire une chronologie. Avec le temps perçu, il saisit des successions et des durées, sans les organiser de façon abstraite."
+            },
+            {
+              "id": "d",
+              "text": "Vivre une activité en oubliant le temps qui passe.",
+              "explanation": "Être dans l’action sans se représenter le temps, c’est le temps vécu, le premier des trois."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "H20"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Chaque soir, Lina, 6 ans, écoute la même histoire enregistrée. Elle annonce : « Quand le loup arrive, c’est bientôt l’heure de dormir. » Quel temps saisit-elle ainsi, dans les termes de Piaget ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le temps perçu.",
+              "explanation": "Lina saisit une durée et une suite grâce à un médiateur, l’histoire qu’on lui raconte. C’est le temps perçu : elle perçoit que des moments se suivent, sans les organiser de façon abstraite."
+            },
+            {
+              "id": "b",
+              "text": "Le temps vécu.",
+              "explanation": "Dans le temps vécu, Lina serait prise dans l’histoire sans se représenter le temps. Or elle s’en sert pour situer un moment à venir."
+            },
+            {
+              "id": "c",
+              "text": "Le temps conçu.",
+              "explanation": "Le temps conçu demanderait qu’elle ordonne ou classe elle-même des événements, par exemple tous les moments de sa soirée. Ici, l’ordre lui est donné par l’histoire."
+            },
+            {
+              "id": "d",
+              "text": "Le temps objectivé.",
+              "explanation": "Le temps objectivé est celui de l’historien chez Prost : un passé tenu à distance pour être étudié. Il ne décrit pas une étape du développement de l’enfant."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "H24"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Laquelle de ces activités se rattache au temps des psychologues de l’enfance (Piaget, Tartas) plutôt qu’à celui des historiens ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Relever ce qui a changé au village depuis l’enfance des grands-parents.",
+              "explanation": "S’interroger sur la vie d’autrefois et constater des changements et des permanences relève du temps des historiens : ce sont deux dimensions du temps chez Martineau."
+            },
+            {
+              "id": "b",
+              "text": "Chercher pourquoi la gare du village a fermé après la guerre.",
+              "explanation": "Chercher les causes d’un événement passé, c’est la causalité, un concept de Martineau : le temps des historiens."
+            },
+            {
+              "id": "c",
+              "text": "Découper l’histoire de l’école selon ses grandes transformations.",
+              "explanation": "Découper le passé à partir de ruptures, c’est périodiser : le temps des historiens."
+            },
+            {
+              "id": "d",
+              "text": "Compter sur un calendrier les jours qui restent avant la sortie.",
+              "explanation": "Utiliser des repères et se représenter le temps vécu avec un système conventionnel relève du temps des psychologues de l’enfance : l’élève apprend à se repérer dans le temps avec un instrument, un artefact temporel (Tartas)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N21",
+          "attenteId": "H24"
+        }
+      ],
+      "qcmRevision": "5604471a51e104f0",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F15",
+      "familyId": "SHS-HIS-F15",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour Tartas, l’enfant ne construit pas « le temps » d’un coup : il en construit plusieurs aspects. Demande-toi lequel est en jeu, et ce qui l’aide.",
+        "Construction temporelle (Tartas, 2010) : les différents aspects du temps, et pas seulement un concept de temps unique, que les enfants construisent au cours de leur développement linguistique et cognitif. Avec le langage, trois aspects selon Nelson : l’ordre immédiat des événements, leur localisation dans le présent, le passé ou le futur, et leur ordre construit avec des outils culturels comme le calendrier. Artefact temporel : instrument pour nous repérer dans le temps (calendriers, agendas, montres). S’orienter dans le temps est une activité sociale médiatisée : par le langage, par les autres et par ces instruments."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.1 Le temps chez les psychologues de l’enfance : Script ; Localisation dans le temps ; Artefact temporel"
+        },
+        {
+          "file": "Tartas_2010_Notions_temporelles_enfant_pp017-026.pdf",
+          "location": "p. 19-21, 23 (tableau 1) et 24"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_03_TENTATIVE_2026-11-22.pdf",
+          "location": "Q3 : les artefacts"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Tartas, quelle construction du temps apparaît la première dans le langage de l’enfant ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Situer un événement dans le passé, le présent ou le futur.",
+              "explanation": "C’est le deuxième aspect, la localisation dans le temps. Il est relativement difficile pour les jeunes enfants : certains hésitent encore sur « hier » et « demain » après l’école maternelle."
+            },
+            {
+              "id": "b",
+              "text": "Raconter des moments familiers avec un avant et un après.",
+              "explanation": "C’est le script : l’enfant se représente des événements dans leur ordre et les raconte, par exemple « je me réveille après je finis mon petit déjeuner… ». Il les ordonne entre eux avant de savoir les situer dans le temps."
+            },
+            {
+              "id": "c",
+              "text": "Ranger des moments à l’aide des jours et des heures.",
+              "explanation": "Le temps conventionnel, avec ses jours, ses heures et ses mois, se construit surtout à l’âge scolaire."
+            },
+            {
+              "id": "d",
+              "text": "Comparer la durée de deux activités ou de deux trajets.",
+              "explanation": "Les calculs de durée et de vitesse appartiennent à l’enfance scolaire, dans le tableau de Tartas."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N22",
+          "attenteId": "H21"
+        },
+        {
+          "id": "Q2",
+          "prompt": "D’après le cours, à quoi sert un artefact temporel, comme un calendrier de classe, dans la construction du temps chez l’enfant ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "À voir et à manipuler le temps, et à en parler.",
+              "explanation": "Un artefact temporel est un instrument pour nous repérer dans le temps (calendriers, agendas, montres). Selon le corrigé du quiz du cours 03, il rend le temps visible et manipulable, aide l’enfant à passer du temps vécu au temps perçu puis conçu, et sert de support au langage sur le temps."
+            },
+            {
+              "id": "b",
+              "text": "À retenir par cœur l’ordre des jours et des mois.",
+              "explanation": "Mémoriser des repères ne remplace pas la compréhension : pour Tartas, des enfants connaissent parfaitement les mois sans s’en servir pour résoudre des problèmes temporels."
+            },
+            {
+              "id": "c",
+              "text": "À faire voir le temps comme une seule ligne droite.",
+              "explanation": "Bien utilisés, les artefacts ne limitent pas le temps à une ligne : ils font aussi aborder ce qui revient, comme les jours de la semaine, et le temps de l’histoire."
+            },
+            {
+              "id": "d",
+              "text": "À sentir les rythmes, première forme du temps chez lui.",
+              "explanation": "La perception des rythmes vient bien en premier dans le tableau de Tartas, mais chez le bébé, avant le langage et sans instrument. Le calendrier sert à d’autres constructions, comme l’ordre des jours et leur retour."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N22",
+          "attenteId": "H22"
+        }
+      ],
+      "qcmRevision": "11faee9999849ccb",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F16",
+      "familyId": "SHS-HIS-F16",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si le passé est tenu à distance pour être étudié et comparé, ou revécu. Pour une explication, regarde aussi dans quel sens elle va : de l’avant vers l’après, ou l’inverse ?",
+        "Prost (2010). Temps objectivé (temps de l’histoire) : le temps du passé que l’historien met à distance de travail et auquel il donne une structure ; un temps déjà écoulé. Temps de la mémoire : celui du souvenir, qui ne peut jamais être entièrement objectivé ni mis à distance ; il revit avec une charge affective et se remanie. Le temps objectivé a deux caractères : il exclut la perspective téléologique et il permet le pronostic, qui va du présent au futur en s’appuyant sur le passé. Le temps « objectif » de Piaget est autre chose : une étape du développement de l’enfant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.2 Les temps de l’historien·ne (Prost)"
+        },
+        {
+          "file": "Prost_2010_Douze_lecons_histoire_Ch05_pp110-123.pdf",
+          "location": "p. 111-114"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_SUPPORT_COURS_03_Temporalites.pdf",
+          "location": "d. 15 et 16"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "cours 03 : temps objectivé et temps de la mémoire"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pour Prost, que veut dire que le temps de l’histoire est « objectivé » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il se mesure avec des dates et un calendrier commun.",
+              "explanation": "Les dates aident l’historien à se repérer, mais « objectivé » dit autre chose : la distance qu’il prend avec le passé pour l’étudier."
+            },
+            {
+              "id": "b",
+              "text": "Il se raconte en écartant le présent de l’historien.",
+              "explanation": "Pour Prost, l’historien fait un va-et-vient permanent entre le passé et le présent : le présent n’est pas mis de côté, il permet la comparaison."
+            },
+            {
+              "id": "c",
+              "text": "Il se construit chez l’enfant, vers onze ou douze ans.",
+              "explanation": "C’est le temps « objectif » de Piaget, au stade des opérations formelles : une étape du développement, pas le temps de l’historien."
+            },
+            {
+              "id": "d",
+              "text": "Il est tenu à distance, et on le parcourt dans les deux sens.",
+              "explanation": "Le temps objectivé est le temps du passé que l’historien met à distance de travail et auquel il donne une structure : un temps déjà écoulé, qu’il parcourt par l’esprit dans les deux sens pour comparer le passé et le présent."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "H25"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une ancienne ouvrière visite son usine, devenue musée. À quel moment entre-t-elle dans le temps de l’histoire, au sens de Prost ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quand elle retrouve la date exacte de son premier jour.",
+              "explanation": "Une date précise peut appartenir au souvenir : chez Prost, l’ancien combattant a « une mémoire des lieux, des dates et du vécu ». Dater n’est pas encore mettre à distance."
+            },
+            {
+              "id": "b",
+              "text": "Quand elle compare ses horaires à ceux des autres usines.",
+              "explanation": "Elle ne revit plus son passé, elle l’étudie : elle le met à distance et le compare. Prost décrit ce passage au Mémorial, où il ne s’agit « plus de revivre mais de comprendre »."
+            },
+            {
+              "id": "c",
+              "text": "Quand elle raconte au guide les gestes de son métier.",
+              "explanation": "Raconter ce que l’on a vécu reste dans le souvenir : son récit peut devenir une source, mais c’est encore le temps de la mémoire. Pour Prost, « faire de l’histoire n’est jamais raconter ses souvenirs »."
+            },
+            {
+              "id": "d",
+              "text": "Quand elle reconnaît sa machine et que sa voix tremble.",
+              "explanation": "Le passé revit avec une charge affective : c’est le temps de la mémoire, comme pour l’ancien combattant submergé par le souvenir sur les plages."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N23",
+          "attenteId": "H26"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Élève, Marc détestait son internat. Devenu directeur d’école, il en garde « un souvenir merveilleux ». Quel trait du temps de la mémoire, chez Prost, explique cet écart ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il se laisse parcourir dans les deux sens pour comparer.",
+              "explanation": "Parcourir le temps dans les deux sens pour comparer, c’est ce que fait l’historien : un trait du temps objectivé."
+            },
+            {
+              "id": "b",
+              "text": "Il range les moments vécus selon l’ordre des dates.",
+              "explanation": "Ranger des faits selon leur date, c’est la chronologie. Le souvenir, lui, n’est pas tenu à cet ordre, et l’ordre n’explique pas qu’il s’embellisse."
+            },
+            {
+              "id": "c",
+              "text": "Il se remanie selon ce que l’on a vécu ensuite.",
+              "explanation": "Pour Prost, le temps de la mémoire est « infléchi, modifié, remanié en fonction des expériences ultérieures ». Le métier de Marc a donné un sens nouveau à son internat. Ce temps ne peut jamais être entièrement mis à distance."
+            },
+            {
+              "id": "d",
+              "text": "Il s’appuie sur le passé pour annoncer l’avenir.",
+              "explanation": "Aller du présent au futur en s’appuyant sur le passé, c’est le pronostic, un caractère du temps objectivé. Marc n’annonce rien : c’est son souvenir qui a changé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "H25"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Une élève écrit : « En 1860, le village a construit cette route large pour que les voitures puissent y passer un jour. » Que reprocherait Prost à cette explication ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle explique l’avant par ce qui est venu après.",
+              "explanation": "C’est la perspective téléologique, « qui cherche dans l’après la raison de l’avant », et que le temps objectivé exclut : ce qui se passe après ne peut pas être la cause de ce qui s’est produit avant. En 1860, il n’y avait pas de voitures ; il faut chercher les raisons de l’époque."
+            },
+            {
+              "id": "b",
+              "text": "Elle annonce l’avenir à partir du passé.",
+              "explanation": "Aller du présent au futur en s’appuyant sur le passé, c’est le pronostic, et Prost l’admet : c’est le second caractère du temps objectivé. L’élève n’annonce rien, elle explique le passé."
+            },
+            {
+              "id": "c",
+              "text": "Elle juge le passé avec les valeurs du présent.",
+              "explanation": "Juger les gens d’autrefois du haut de notre savoir, c’est ce que l’empathie historique cherche à éviter. L’élève ne juge pas : elle se trompe de raison."
+            },
+            {
+              "id": "d",
+              "text": "Elle revit le passé au lieu de le tenir à distance.",
+              "explanation": "Revivre le passé avec ses émotions, c’est le temps de la mémoire. L’élève parle d’un fait qu’elle n’a pas vécu, et sans charge affective."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "H36"
+        }
+      ],
+      "qcmRevision": "a024f3586f664582",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F17",
+      "familyId": "SHS-HIS-F17",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si l’on range seulement des faits, ou si l’on prend position sur ce qui fait passer d’un temps à un autre.",
+        "Chronologie : vérifier la datation des faits, leur situation et leur mise en ordre dans la durée. Périodisation : découper le temps en étapes qui ont chacune une unité suffisante, sur la base de la conscience d’une rupture. Pour Prost, elle permet de penser à la fois la continuité et la rupture. Aucun historien ne peut s’en passer ; mais une période reçue toute faite « prend l’allure […] d’un carcan qui déforme la réalité », et l’enseignement y contribue."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.2 Les temps de l’historien·ne : Périodisation ; La période, un carcan ?"
+        },
+        {
+          "file": "Prost_2010_Douze_lecons_histoire_Ch05_pp110-123.pdf",
+          "location": "p. 114-117"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_3_CORRECTION.pdf",
+          "location": "Proposer une périodisation et une chronologie"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_03_TENTATIVE_2026-11-22.pdf",
+          "location": "Q7, situations B et H"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Prost, qu’est-ce que périodiser ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Vérifier à quelle date chaque fait a eu lieu.",
+              "explanation": "Vérifier la datation des faits, c’est le travail de la chronologie."
+            },
+            {
+              "id": "b",
+              "text": "Dire ce qui change et situer les ruptures.",
+              "explanation": "Pour Prost, « périodiser, c’est donc identifier des ruptures, prendre parti sur ce qui change, dater le changement et en donner une première définition ». La chronologie range les faits ; la périodisation les découpe et commence à les interpréter."
+            },
+            {
+              "id": "c",
+              "text": "Ranger les événements dans l’ordre du temps.",
+              "explanation": "Ranger les événements dans l’ordre du temps, c’est la chronologie, le premier travail de l’historien."
+            },
+            {
+              "id": "d",
+              "text": "Établir les conséquences de chaque événement.",
+              "explanation": "Étudier les conséquences d’un événement, c’est l’incidence chez Martineau. Périodiser porte sur le découpage du temps."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N24",
+          "attenteId": "H27"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une classe étudie l’histoire de sa commune. Lequel de ces découpages est une périodisation au sens de Prost ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Des tranches de cinquante ans, de 1800 à aujourd’hui.",
+              "explanation": "Des tranches égales découpent le temps sans regarder ce qui change. Il manque la rupture ; le corrigé du devoir 3 demande d’ailleurs de ne pas périodiser par siècle."
+            },
+            {
+              "id": "b",
+              "text": "1857, l’arrivée du train ; 1902, la nouvelle école ; 1960, l’usine.",
+              "explanation": "Ce sont des faits datés, mis en ordre : une chronologie. Aucun n’est encore présenté comme une rupture entre deux périodes."
+            },
+            {
+              "id": "c",
+              "text": "Avant et après le train, qui change le travail et les trajets.",
+              "explanation": "La coupure repose sur une rupture nommée et justifiée : on dit ce qui change et quand. C’est ce que Prost appelle périodiser."
+            },
+            {
+              "id": "d",
+              "text": "Par thèmes : l’école, puis les fermes, puis l’usine.",
+              "explanation": "On découpe la matière étudiée, pas le temps : aucune rupture n’est située. Périodiser, c’est découper le temps en étapes, à partir de ce qui change."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N24",
+          "attenteId": "H27"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Prost craint que la période devienne « un carcan qui déforme la réalité ». Quelle pratique de classe répond à cette crainte ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Faire apprendre les périodes classiques avec leurs dates.",
+              "explanation": "Apprises comme un donné, les périodes prennent « une sorte d’évidence qu’elles ne comportent pas » : c’est le durcissement que Prost décrit."
+            },
+            {
+              "id": "b",
+              "text": "Faire placer des événements dans des périodes déjà données.",
+              "explanation": "Les élèves remplissent un cadre sans le discuter. Le découpage reste reçu, et non travaillé."
+            },
+            {
+              "id": "c",
+              "text": "Renoncer aux périodes, et suivre l’ordre des dates.",
+              "explanation": "Pour Prost, « aucun historien ne peut s’en passer » : périodiser est nécessaire pour penser la continuité et la rupture. Le problème vient de la période figée, pas de l’action de périodiser."
+            },
+            {
+              "id": "d",
+              "text": "Faire justifier par les élèves leurs propres coupures.",
+              "explanation": "Les élèves périodisent eux-mêmes : ils cherchent des ruptures et défendent leur choix. La période redevient une construction que l’on discute, au lieu d’une évidence reçue."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N24",
+          "attenteId": "H27"
+        }
+      ],
+      "qcmRevision": "fb8507cfab8adc0a",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F19",
+      "familyId": "SHS-HIS-F19",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Repère d’abord l’événement ou la situation étudiés, puis demande-toi ce que la classe cherche à son propos : ce qui l’a produit, ce qu’il a produit, ce qui demeure, ce qui existait au même moment ?",
+        "Concepts relatifs au temps (Martineau, 1999). Causalité : les causes d’un événement ou d’une situation, et l’influence des contextes. Incidence : les conséquences. Occurrence : les circonstances (que s’est-il passé, qui, quand, où, comment). Chronologie : la datation et la mise en ordre des faits. Changement : les modifications d’une société dans la durée. Continuité : ce qui demeure entre des situations d’époques différentes. Synchronie : des sociétés ou des situations d’une même époque. Diachronie : des liens entre le passé et le présent, ou entre des époques différentes. Empathie historique : les valeurs, croyances, idées et points de vue des acteurs du passé."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.3 La perspective du temps : les concepts de Martineau"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_SUPPORT_COURS_03_Temporalites.pdf",
+          "location": "d. 20 (définitions) et d. 21 (exemples)"
+        },
+        {
+          "file": "2026-11-19_BP1-18SHS_HISTOIRE_TRAVAIL_INTERSEANCE_COURS_03_TENTATIVE_2026-11-22.pdf",
+          "location": "Q6 et Q7"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_3_CORRECTION.pdf",
+          "location": "Proposer une activité pour un concept"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une classe étudie la fermeture de trois auberges sur une vieille route de col. Elle cherche ce qui y a conduit et découvre l’ouverture d’un tunnel. Quel concept relatif au temps de Martineau travaille-t-elle ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’incidence.",
+              "explanation": "L’incidence porte sur les conséquences. La classe la travaillerait si elle partait du tunnel pour chercher ses effets. Or elle étudie les fermetures et remonte à ce qui les explique."
+            },
+            {
+              "id": "b",
+              "text": "L’occurrence.",
+              "explanation": "L’occurrence décrit les circonstances : quelles auberges ont fermé, quand, comment. Ici, la classe ne s’arrête pas à décrire, elle explique."
+            },
+            {
+              "id": "c",
+              "text": "La causalité.",
+              "explanation": "La causalité analyse les causes d’un événement ou d’une situation historique. L’événement étudié est la fermeture des auberges ; le tunnel en est une cause."
+            },
+            {
+              "id": "d",
+              "text": "La chronologie.",
+              "explanation": "La chronologie date les faits et les met en ordre. Savoir que le tunnel vient avant aide, mais la classe cherche un lien de cause, pas un ordre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une classe travaille sur l’alimentation. Laquelle de ces activités relève de la synchronie, au sens de Martineau ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Comparer les repas des paysans et des seigneurs vers 1300.",
+              "explanation": "La synchronie compare des sociétés ou des situations d’une même époque : ici, deux groupes sociaux qui vivent au même moment."
+            },
+            {
+              "id": "b",
+              "text": "Suivre la place du pain, de l’Antiquité à nos jours.",
+              "explanation": "Relier plusieurs époques, c’est la diachronie. Le cours donne justement l’alimentation à travers plusieurs époques comme exemple."
+            },
+            {
+              "id": "c",
+              "text": "Établir à quelle date la pomme de terre arrive dans la région.",
+              "explanation": "Dater un fait et le situer dans la durée, c’est la chronologie."
+            },
+            {
+              "id": "d",
+              "text": "Chercher pourquoi une famine a frappé la région.",
+              "explanation": "Analyser les causes d’un événement, c’est la causalité."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N26",
+          "attenteId": "H29"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Des élèves ont relevé tout ce qui s’est modifié au bureau de poste entre 1950 et aujourd’hui. Que leur faire chercher de plus pour travailler la continuité, au sens de Martineau ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les raisons qui expliquent ces modifications.",
+              "explanation": "Chercher les raisons, c’est travailler la causalité."
+            },
+            {
+              "id": "b",
+              "text": "Le service que la poste rend aux deux époques.",
+              "explanation": "La continuité se rapporte à ce qui demeure entre des situations d’époques différentes. Les guichets et les machines ont changé ; faire parvenir le courrier demeure. Le cours fait de même avec l’école, dont la fonction sociale continue."
+            },
+            {
+              "id": "c",
+              "text": "Ce que les clients de 1950 pensaient de la poste.",
+              "explanation": "Chercher ce que pensaient les gens d’autrefois, c’est travailler l’empathie historique, qui porte sur les valeurs, les croyances, les idées et les points de vue des acteurs du passé."
+            },
+            {
+              "id": "d",
+              "text": "L’année où chacune de ces modifications a eu lieu.",
+              "explanation": "Dater les modifications et les ordonner, c’est la chronologie. On reste sur ce qui a changé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30"
+        }
+      ],
+      "qcmRevision": "555aae4ab5cf9ca7",
       "blockKey": "histoire"
     },
     {
@@ -4427,7 +5609,7 @@
               "explanation": "C’est le vidalien, dont il faut justement distinguer l’environnementaliste : il décrit un territoire et s’attache à ce qui le rend particulier."
             }
           ],
-          "level": "approfondissement",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N03",
           "attenteId": "G09"
@@ -4735,7 +5917,7 @@
               "explanation": "Le structuraliste chercherait la structure des trajets ou des flux ; ici, ce qui compte est la signification des lieux pour chacun."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N06",
           "attenteId": "G59",
@@ -5038,7 +6220,7 @@
               "explanation": "La tâche interprète les représentations de chacun, ce qui évoque le paradigme culturel : elle ne compare pas des territoires pour dégager des régularités."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N09",
           "attenteId": "G10",
@@ -5902,7 +7084,7 @@
               "explanation": "Ce savoir n'a pas été sélectionné et organisé pour l'enseignement."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N19",
           "attenteId": "G17",
@@ -5937,7 +7119,7 @@
               "explanation": "Inductif et hypothético-déductif décrivent des façons de raisonner propres aux paradigmes ; ils ne distinguent pas deux registres de savoirs."
             }
           ],
-          "level": "approfondissement",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N18",
           "attenteId": "G17",
@@ -6227,7 +7409,7 @@
               "explanation": "La vision figée consiste à croire qu'un espace n'a jamais changé ; l'élève ne parle pas des transformations du monde, mais de la manière de le représenter."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N22",
           "attenteId": "G19",
@@ -7281,7 +8463,7 @@
               "explanation": "Expliquer la présence des montagnes par le plaisir de skier ramène l'explication à soi et à ses désirs : c'est une explication égocentrique et symbolique. On développe des explications fondées sur des enquêtes, qui cherchent dans des observations et des documents pourquoi les choses sont ainsi."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N29",
           "attenteId": "G25"
@@ -7762,7 +8944,7 @@
               "explanation": "Aucun effet n'agit en retour sur sa cause dans la situation décrite."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N31",
           "attenteId": "G26",
@@ -8166,7 +9348,7 @@
               "explanation": "Aucune découverte n'est encore partagée : l'enquête n'a pas commencé."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N37",
           "attenteId": "G31",
@@ -9082,7 +10264,7 @@
               "explanation": "Estimer puis peser les déchets de sa propre classe est une tâche sur un support lié au vécu des élèves ; l'écart entre l'estimation et le poids réel peut les étonner et faire naître des questions (d'où viennent ces déchets ? que deviennent-ils ?)."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N43",
           "attenteId": "G36",
@@ -12415,6 +13597,74 @@
       "blockKey": "ecr"
     },
     {
+      "id": "SHS-ECR-F29",
+      "familyId": "SHS-ECR-F29",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque phrase, demande-toi qui parle et qui croit : le manuel raconte-t-il ce que des personnes font ou pensent, ou l’affirme-t-il lui-même ?",
+        "Neutralité confessionnelle : elle n’a pas pour sens d’exclure tout élément religieux des activités de l’État ; elle tend à ce que toutes les conceptions existant dans une société pluraliste soient prises en compte sans esprit partisan, c’est-à-dire sans parti pris. À l’école, l’enseignement est neutre du point de vue religieux et le prosélytisme est interdit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.3 Neutralité confessionnelle"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 1"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Neutralité confessionnelle : définition et traductions dans la pratique"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un manuel de 5P présente plusieurs convictions. Quelle phrase, écrite telle quelle, s’écarte de la neutralité confessionnelle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Le vendredi soir, des familles juives allument deux bougies. »",
+              "explanation": "La phrase décrit ce que font des familles. La neutralité confessionnelle n’exclut pas le religieux : c’est la laïcité qui l’exclut. On peut donc montrer un rite."
+            },
+            {
+              "id": "b",
+              "text": "« Le troisième jour, Jésus sort vivant de son tombeau. »",
+              "explanation": "Le manuel affirme lui-même une croyance, comme un fait : il prend parti. « Pour les chrétiens, Jésus… » conviendrait, car la neutralité prend en compte toutes les conceptions sans esprit partisan."
+            },
+            {
+              "id": "c",
+              "text": "« Dans la famille de Nora, personne ne croit en un dieu. »",
+              "explanation": "La phrase dit ce que pense une famille, sans la juger. Une société pluraliste compte aussi des personnes sans religion : la neutralité demande de prendre en compte toutes les conceptions."
+            },
+            {
+              "id": "d",
+              "text": "« Les musulmans pensent que le Coran vient de Dieu. »",
+              "explanation": "La croyance est attribuée à ceux qui la partagent. Dire ce que des personnes croient n’est pas du prosélytisme : on ne cherche pas à attirer de nouveaux adeptes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N49",
+          "attenteId": "EC07"
+        }
+      ],
+      "qcmRevision": "29db07f28ae067c7",
+      "blockKey": "ecr"
+    },
+    {
       "id": "SHS-ECR-F17",
       "familyId": "SHS-ECR-F17",
       "module": "BP1-18SHS",
@@ -12524,13 +13774,81 @@
               "explanation": "La forme sociale concerne la répartition et le poids des religions dans la société et leurs liens avec l’État."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N23",
           "attenteId": "EC09"
         }
       ],
       "qcmRevision": "d3402582f3514aba",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F31",
+      "familyId": "SHS-ECR-F31",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque exemple, demande-toi ce qui varie : ce qu’une religion croit et fait, sa place dans la société, ou la façon dont une personne vit la sienne.",
+        "Diversité religieuse (Baumann et Stolz). Formes culturelles : différences objectives, relationnelles, internes ; ce sont les croyances, les rites et les courants, aussi à l’intérieur d’une même religion. Formes sociales : caractéristiques d’un groupe socialement qualifiable, comme sa répartition et son poids dans la société. Formes individuelles : l’identité et ses variations (syncrétisme et intensité)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.4 Diversité"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Diversité religieuse (schéma d’après Baumann et Stolz)"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Question 4"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Baumann et Stolz distinguent trois formes de diversité religieuse. Quel exemple montre la forme sociale ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Certaines Églises baptisent les bébés, d’autres les adultes.",
+              "explanation": "C’est la forme culturelle, à l’intérieur du christianisme : le rite n’est pas compris ni pratiqué de la même façon. Que des Églises soient des groupes ne suffit pas : c’est le rite qui varie, pas leur place dans la société."
+            },
+            {
+              "id": "b",
+              "text": "Un canton compte cent églises et deux mosquées.",
+              "explanation": "La forme sociale touche la place d’une religion dans la société : sa répartition dans l’histoire et sur le territoire, son poids, ses liens avec l’État. Ici, on compte les lieux de culte ; ce qui les distingue relèverait de la forme culturelle."
+            },
+            {
+              "id": "c",
+              "text": "Deux sœurs sont catholiques : l’une prie chaque jour, l’autre à Noël.",
+              "explanation": "C’est la forme individuelle : l’intensité change d’une personne à l’autre, même dans une seule famille."
+            },
+            {
+              "id": "d",
+              "text": "Les juifs se réunissent à la synagogue, les musulmans à la mosquée.",
+              "explanation": "C’est la forme culturelle : on compare les lieux de culte propres à deux religions, pas la place qu’elles ont dans la société."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N51",
+          "attenteId": "EC09"
+        }
+      ],
+      "qcmRevision": "68db748dff49efd8",
       "blockKey": "ecr"
     },
     {
@@ -12681,6 +13999,69 @@
         }
       ],
       "qcmRevision": "9b5b5522a2d4c5cd",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F30",
+      "familyId": "SHS-ECR-F30",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche ce que les élèves apprennent à faire, pas le sujet dont ils parlent.",
+        "Trois finalités, communes aux SHS. Civique ou patrimoniale : connaître les sociétés et construire des repères communs. Intellectuelle ou critique : questionner et analyser les phénomènes sociaux pour les mettre à distance. Pratique : des savoirs utiles au quotidien, dans la vie professionnelle et sociale. Compare le verbe de chaque définition avec l’activité des élèves."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.6 Finalités et visées"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les trois finalités (tableau)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 2"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Avant un débat en classe, des élèves de 7P apprennent à formuler un argument et à le dire clairement. Quelle finalité des SHS cet apprentissage travaille-t-il ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La finalité civique ou patrimoniale",
+              "explanation": "Cette finalité fait connaître les sociétés et construit des repères communs, par exemple savoir reconnaître un lieu de culte. Ici, les élèves n’étudient pas ces repères : ils apprennent à s’exprimer."
+            },
+            {
+              "id": "b",
+              "text": "La finalité intellectuelle ou critique",
+              "explanation": "Cette finalité fait questionner un phénomène pour le mettre à distance, par exemple se demander pourquoi une règle alimentaire existe. Ici, on s’entraîne à défendre une idée, pas à analyser un phénomène social."
+            },
+            {
+              "id": "c",
+              "text": "La finalité pratique",
+              "explanation": "La finalité pratique porte sur les savoirs utiles au quotidien, dans la vie professionnelle et sociale : s’orienter, rechercher une information, formuler un argument, faire entendre sa voix dans un débat."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N50",
+          "attenteId": "EC12"
+        }
+      ],
+      "qcmRevision": "e9565af9a6268b5c",
       "blockKey": "ecr"
     },
     {
@@ -12885,13 +14266,81 @@
               "explanation": "Cette composante de SHS 15 porte sur les religions et leurs caractéristiques principales ; ici, les élèves partent de ce qu’ils vivent."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N30",
           "attenteId": "EC18"
         }
       ],
       "qcmRevision": "629df64900f82834",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F34",
+      "familyId": "SHS-ECR-F34",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Prends les mots de la composante un à un, et cherche l’activité qui les met tous en œuvre.",
+        "Composante : élément spécifique directement rattaché à un objectif d’apprentissage et constitutif de celui-ci. SHS 15 en a trois : développer le respect de soi et des autres ; observer la diversité de la culture et de la pratique religieuse dans le quotidien ; étudier les trois grandes religions monothéistes et leurs caractéristiques principales. Rien n’est à apprendre par cœur : on relie."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.8 Objectifs par cycle et composantes"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Composantes des objectifs (plan cantonal)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 5"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une composante de SHS 15 est : « En étudiant les trois grandes religions monothéistes et leurs caractéristiques principales ». Quelle activité de 4P la travaille directement ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Noter les signes religieux que l’on voit sur le chemin de l’école.",
+              "explanation": "Cette activité travaille une autre composante de SHS 15 : « En observant la diversité de la culture et de la pratique religieuse dans le quotidien »."
+            },
+            {
+              "id": "b",
+              "text": "Décider ensemble comment écouter un avis différent du sien.",
+              "explanation": "Cette activité travaille une autre composante de SHS 15 : « En développant le respect de soi et des autres ». Elle est propre à l’éthique."
+            },
+            {
+              "id": "c",
+              "text": "Lire deux albums, l’un sur une fête hindoue, l’autre bouddhiste.",
+              "explanation": "On découvre des rites, mais ni l’hindouisme ni le bouddhisme ne font partie des trois grandes religions monothéistes. Découvrir les rites des principales religions est une composante de SHS 25, au cycle 2."
+            },
+            {
+              "id": "d",
+              "text": "Lire à quoi servent la synagogue, l’église et la mosquée.",
+              "explanation": "Les élèves étudient le judaïsme, le christianisme et l’islam par une caractéristique, le lieu de culte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N54",
+          "attenteId": "EC18"
+        }
+      ],
+      "qcmRevision": "7882a2f521a1e838",
       "blockKey": "ecr"
     },
     {
@@ -13036,13 +14485,248 @@
               "explanation": "C’est vrai du partage en général, mais on classe la justification donnée dans la situation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N33",
           "attenteId": "EC25"
         }
       ],
       "qcmRevision": "3fec207555891d36",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F32",
+      "familyId": "SHS-ECR-F32",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce qui est familier à chacun, et ce qui ne l’est pas.",
+        "Altérité : concept culturel qui renvoie à l’autre et à l’ailleurs, c’est-à-dire à ce qui n’est pas nous, par opposition à la notion d’identité. Il permet de reconnaître et de penser la différence. À ne pas confondre avec l’appartenance religieuse (la religion à laquelle une personne dit appartenir), la perspective émique (le sens donné de l’intérieur d’un groupe) et le principe de diversité (partir de la diversité pour agir)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Altérité (glossaire Géoconfluences)"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Questions 8 et 9"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 4"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans un manuel de 4P, une page présente l’Aïd. Pour Amina, c’est la fête de sa famille ; Tom, lui, la découvre. Que montre le concept d’altérité dans cette situation ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Amina connaît le sens de la fête de l’intérieur du groupe.",
+              "explanation": "C’est vraisemblable, mais c’est la perspective émique : le sens que donnent à la fête ceux qui la vivent. L’altérité, elle, dit ce qui est autre pour quelqu’un."
+            },
+            {
+              "id": "b",
+              "text": "La page renvoie Tom à un ailleurs, mais pas Amina.",
+              "explanation": "L’altérité renvoie à l’autre et à l’ailleurs, par opposition à l’identité. La même page montre un ailleurs à Tom ; à Amina, elle parle de ce qui lui est familier. Tout dépend de qui regarde."
+            },
+            {
+              "id": "c",
+              "text": "La page invite Tom et Amina à préserver la diversité.",
+              "explanation": "Partir de la diversité pour la préserver et la faire vivre, c’est le principe de diversité. Ici, rien n’est encore décidé ni fait."
+            },
+            {
+              "id": "d",
+              "text": "La page montre que Tom et Amina n’ont pas la même religion.",
+              "explanation": "Ce serait l’appartenance religieuse, et l’on ne sait pas quelle est celle de Tom. L’altérité ne dit pas la religion de chacun : elle dit ce qui est autre pour quelqu’un."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N52",
+          "attenteId": "EC21"
+        }
+      ],
+      "qcmRevision": "30b6b75e7af00593",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F33",
+      "familyId": "SHS-ECR-F33",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Ne te fie ni au sujet ni à l’âge des élèves : regarde l’étendue de ce qu’ils étudient.",
+        "Contexte socio-religieux, trois échelles. Micro : petite échelle (école, quartier), le quotidien immédiat des élèves. Meso : échelle moyenne (groupe), une collectivité plus large que la classe, mais locale. Macro : grande échelle (pays), les phénomènes de société et les grandes tendances."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Contexte socio-religieux (Rouiller)"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Question 8"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une classe de 7P étudie comment les paroisses orthodoxes d’un même canton se réunissent pour fêter Pâques. À quelle échelle du contexte socio-religieux travaille-t-elle ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "À l’échelle micro",
+              "explanation": "L’échelle micro est celle du quotidien immédiat : la classe, la famille, l’école, le quartier. Ici, on suit plusieurs paroisses dans tout un canton."
+            },
+            {
+              "id": "b",
+              "text": "À l’échelle macro",
+              "explanation": "L’échelle macro est celle du pays et des grandes tendances de société. Un canton reste local."
+            },
+            {
+              "id": "c",
+              "text": "À l’échelle meso",
+              "explanation": "L’échelle meso est moyenne : une collectivité plus large que la classe, mais locale. Le corrigé de l’équipe y range le canton, ses groupes et ses communautés religieuses."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N53",
+          "attenteId": "EC23"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une classe de 8P travaille sur le mariage religieux. Quelle question la place à l’échelle macro du contexte socio-religieux ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Se marie-t-on moins à l’église qu’autrefois en Suisse ?",
+              "explanation": "On étudie une tendance dans tout un pays : c’est l’échelle macro, celle des phénomènes de société. Un sujet aussi familial que le mariage peut donc s’étudier à grande échelle."
+            },
+            {
+              "id": "b",
+              "text": "Quelles communautés du canton célèbrent des mariages ?",
+              "explanation": "On regarde des communautés religieuses dans un espace local, le canton : c’est l’échelle meso."
+            },
+            {
+              "id": "c",
+              "text": "Comment les grands-parents des élèves se sont-ils mariés ?",
+              "explanation": "On part des familles des élèves, même si l’on remonte dans le temps : c’est l’échelle micro."
+            },
+            {
+              "id": "d",
+              "text": "Que voit-on pendant un mariage au temple du quartier ?",
+              "explanation": "On observe un lieu du quartier : c’est l’échelle micro."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N53",
+          "attenteId": "EC23"
+        }
+      ],
+      "qcmRevision": "fcad5ddb69caa54f",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F35",
+      "familyId": "SHS-ECR-F35",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Ce n’est ni la personne ni la valeur qui décide : relis la raison donnée.",
+        "Valeur humaniste : elle relie des personnes entre elles et leur permet d’avoir des relations harmonieuses et épanouissantes. Valeur religieuse : véhiculée par les traditions religieuses, elle trouve, selon Piaget, sa garantie dans une valeur absolue qui est Dieu. Une même valeur peut exister dans les deux registres."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Valeurs humanistes et religieuses"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Question 10"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Après une dispute, Lina, qui va au catéchisme, pardonne à Marc : « Sinon, on ne pourra plus jouer ensemble. » D’après cette phrase, comment classer la valeur qu’elle exprime ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Religieuse : le pardon est d’abord une qualité de Dieu",
+              "explanation": "Le pardon peut être une valeur religieuse, quand on le comprend comme un attribut de Dieu. Mais Lina ne se réfère pas à Dieu."
+            },
+            {
+              "id": "b",
+              "text": "Religieuse : Lina pratique elle-même une religion",
+              "explanation": "La religion de la personne ne décide pas : une croyante peut donner une raison humaniste. On regarde ce qui justifie la valeur."
+            },
+            {
+              "id": "c",
+              "text": "Humaniste : Lina tient à garder une bonne relation",
+              "explanation": "Une valeur humaniste relie des personnes et leur permet d’avoir des relations harmonieuses. Lina justifie son pardon par le lien qu’elle veut garder avec Marc."
+            },
+            {
+              "id": "d",
+              "text": "Humaniste : le pardon est d’abord une affaire humaine",
+              "explanation": "Le pardon n’est pas humaniste par nature : une même valeur peut exister dans les deux registres. Ce qui la classe, c’est la raison que Lina donne : garder le lien avec Marc."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N55",
+          "attenteId": "EC25"
+        }
+      ],
+      "qcmRevision": "6b66a614699ac77e",
       "blockKey": "ecr"
     },
     {
@@ -13202,6 +14886,78 @@
       "blockKey": "ecr"
     },
     {
+      "id": "SHS-ECR-F36",
+      "familyId": "SHS-ECR-F36",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque question, imagine la réponse attendue : des personnes, une chose visible, un sens ou un vécu ?",
+        "Quatre dimensions du fait religieux. Collective : des individus qui partagent du commun dans le religieux. Matérielle : des œuvres et des traces qui se donnent à voir. Symbolique : des représentations et du sens. Expérientielle et sensible : les représentations et les pratiques telles qu’elles sont vécues par les individus. Un même objet peut être regardé sous plusieurs dimensions."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les dimensions du fait religieux (tableau)"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Question 11"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 7"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Des élèves étudient Divali, une fête hindoue où l’on allume des lampes. Quelle question porte sur la dimension symbolique du fait religieux ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avec qui se réunit-on pour allumer les lampes ?",
+              "explanation": "La réponse décrit des personnes qui partagent quelque chose : c’est la dimension collective."
+            },
+            {
+              "id": "b",
+              "text": "En quelle matière les lampes sont-elles faites ?",
+              "explanation": "La réponse décrit un objet que l’on peut voir et toucher : c’est la dimension matérielle. Un objet religieux n’est pas toujours étudié pour ce qu’il symbolise."
+            },
+            {
+              "id": "c",
+              "text": "Que ressent-on quand la rue s’éclaire ?",
+              "explanation": "La réponse décrit un vécu : c’est la dimension expérientielle et sensible."
+            },
+            {
+              "id": "d",
+              "text": "Pourquoi allumer des lampes ce soir-là ?",
+              "explanation": "La réponse dit ce que la lumière représente pour les personnes qui fêtent Divali, par exemple sa victoire sur l’obscurité. La dimension symbolique est celle des représentations et du sens."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N56",
+          "attenteId": "EC27"
+        }
+      ],
+      "qcmRevision": "37a56e5c5ad12cce",
+      "blockKey": "ecr"
+    },
+    {
       "id": "SHS-ECR-F23",
       "familyId": "SHS-ECR-F23",
       "module": "BP1-18SHS",
@@ -13286,6 +15042,101 @@
         }
       ],
       "qcmRevision": "0e7d00d76cba9fa1",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F37",
+      "familyId": "SHS-ECR-F37",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C03",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Laisse de côté le nom et le nombre de documents : demande-toi ce que les élèves cherchent à savoir.",
+        "Trois types de tâches, parmi d’autres, pour tester ses hypothèses. Ethnographique : une enquête de terrain, pour voir la religion « de près ». Comparatiste : la confrontation de deux éléments religieux de même nature, ou plus, pour identifier ce qui est propre à chacun. « Traduction » : une enquête sur la signification, menée à partir de ce qu’en disent les personnes concernées, de liens entre phénomènes ou de symboles."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "II.5 Enquêter en cultures religieuses"
+        },
+        {
+          "file": "2026-12-03_BP1-18SHS_ECR_SUPPORT_COURS_03_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Trois types de tâches pour tester ses hypothèses"
+        },
+        {
+          "file": "2026-12-10_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_03_CORRIGE__AVEC_NOTES.docx",
+          "location": "Questions 7 et 8"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En cultures religieuses, en quoi consiste une tâche d’enquête de type « traduction » ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chercher ce que signifie une pratique, un objet ou un geste religieux.",
+              "explanation": "C’est une enquête sur la signification d’un phénomène religieux. Elle attribue du sens à une pratique, un objet ou un geste, à partir de ce qu’en disent les personnes concernées, de liens entre phénomènes ou de symboles."
+            },
+            {
+              "id": "b",
+              "text": "Redire avec ses propres mots ce qu’un camarade vient d’expliquer.",
+              "explanation": "C’est « traduire » au sens d’une habileté cognitive, dans la communauté de recherche philosophique. Le mot est proche, mais ce n’est pas une enquête sur un phénomène religieux."
+            },
+            {
+              "id": "c",
+              "text": "Observer une pratique sur place et interroger ceux qui la vivent.",
+              "explanation": "C’est une tâche de type ethnographique : une enquête de terrain, par observations et entretiens."
+            },
+            {
+              "id": "d",
+              "text": "Confronter deux objets religieux pour voir ce qui est propre à chacun.",
+              "explanation": "C’est une tâche de type comparatiste : un va-et-vient entre deux éléments de même nature."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N57",
+          "attenteId": "EC42"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Des élèves de 7P rapprochent le récit de l’entrée de Jésus à Jérusalem, une photo de branches bénies le dimanche des Rameaux et la lettre d’une famille catholique. Ils veulent savoir ce que ces branches rappellent. De quel type de tâche d’enquête s’agit-il ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une tâche comparatiste",
+              "explanation": "Comparer demanderait deux éléments de même nature, par exemple deux fêtes, pour voir ce qui est propre à chacune. Ici, les documents sont rapprochés pour éclairer un seul élément, les branches."
+            },
+            {
+              "id": "b",
+              "text": "Une tâche « traduction »",
+              "explanation": "Les élèves relient plusieurs éléments pour reconstruire le sens des branches : c’est une enquête sur la signification d’un phénomène religieux."
+            },
+            {
+              "id": "c",
+              "text": "Une tâche ethnographique",
+              "explanation": "La lettre donne la parole à une famille, mais les élèves ne font pas d’enquête de terrain : ils n’observent rien sur place et n’interrogent personne."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N57",
+          "attenteId": "EC42"
+        }
+      ],
+      "qcmRevision": "5cc70212b81fadf4",
       "blockKey": "ecr"
     },
     {
@@ -13698,6 +15549,14 @@
   ],
   "navigationOrder": [
     {
+      "exerciseId": "SHS-COM-F04",
+      "stepId": "Q9"
+    },
+    {
+      "exerciseId": "SHS-COM-F05",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "SHS-COM-F06",
       "stepId": "Q1"
     },
@@ -13754,6 +15613,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "SHS-HIS-F08",
+      "stepId": "Q10"
+    },
+    {
       "exerciseId": "SHS-HIS-F09",
       "stepId": "Q2"
     },
@@ -13774,6 +15637,102 @@
       "stepId": "Q7"
     },
     {
+      "exerciseId": "SHS-HIS-F11",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F11",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F11",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F12",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F12",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F12",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F12",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F13",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F13",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F14",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F14",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F14",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F15",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F15",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F16",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F16",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F16",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F16",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F17",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F17",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F17",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F19",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F19",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F19",
+      "stepId": "Q3"
+    },
+    {
       "exerciseId": "SHS-COM-F01",
       "stepId": "Q4"
     },
@@ -13784,6 +15743,10 @@
     {
       "exerciseId": "SHS-COM-F02",
       "stepId": "Q13"
+    },
+    {
+      "exerciseId": "SHS-COM-F02",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-COM-F02",
@@ -13798,8 +15761,20 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "SHS-GEO-F03",
+      "stepId": "Q5"
+    },
+    {
+      "exerciseId": "SHS-GEO-F02",
+      "stepId": "Q7"
+    },
+    {
       "exerciseId": "SHS-GEO-F04",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F04",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F04",
@@ -13818,12 +15793,24 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "SHS-GEO-F09",
+      "stepId": "Q5"
+    },
+    {
+      "exerciseId": "SHS-GEO-F09",
+      "stepId": "Q9"
+    },
+    {
       "exerciseId": "SHS-GEO-F64",
       "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F10",
       "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-GEO-F10",
+      "stepId": "Q5"
     },
     {
       "exerciseId": "SHS-GEO-F11",
@@ -13842,6 +15829,10 @@
       "stepId": "Q9"
     },
     {
+      "exerciseId": "SHS-GEO-F14",
+      "stepId": "Q10"
+    },
+    {
       "exerciseId": "SHS-GEO-F15",
       "stepId": "Q1"
     },
@@ -13850,8 +15841,16 @@
       "stepId": "Q2"
     },
     {
+      "exerciseId": "SHS-GEO-F15",
+      "stepId": "Q14"
+    },
+    {
       "exerciseId": "SHS-GEO-F17",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F17",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F18",
@@ -13868,6 +15867,10 @@
     {
       "exerciseId": "SHS-GEO-F22",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F22",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F23",
@@ -14018,12 +16021,24 @@
       "stepId": "Q3"
     },
     {
+      "exerciseId": "SHS-ECR-F29",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "SHS-ECR-F17",
       "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F17",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F17",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F31",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F18",
@@ -14038,12 +16053,24 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "SHS-ECR-F30",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "SHS-ECR-F19",
       "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F19",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F20",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F34",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F21",
@@ -14056,6 +16083,26 @@
     {
       "exerciseId": "SHS-ECR-F21",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F21",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-ECR-F32",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F33",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F33",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F35",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F22",
@@ -14074,11 +16121,23 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "SHS-ECR-F36",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "SHS-ECR-F23",
       "stepId": "Q1"
     },
     {
       "exerciseId": "SHS-ECR-F23",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F37",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F37",
       "stepId": "Q2"
     },
     {
@@ -14116,14 +16175,6 @@
     {
       "exerciseId": "SHS-COM-F04",
       "stepId": "Q8"
-    },
-    {
-      "exerciseId": "SHS-COM-F04",
-      "stepId": "Q9"
-    },
-    {
-      "exerciseId": "SHS-COM-F05",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "SHS-COM-F05",
@@ -14223,10 +16274,6 @@
     },
     {
       "exerciseId": "SHS-COM-F02",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "SHS-COM-F02",
       "stepId": "Q4"
     },
     {
@@ -14266,14 +16313,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "SHS-GEO-F03",
-      "stepId": "Q5"
-    },
-    {
-      "exerciseId": "SHS-GEO-F04",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "SHS-GEO-F04",
       "stepId": "Q4"
     },
@@ -14294,10 +16333,6 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "SHS-GEO-F09",
-      "stepId": "Q5"
-    },
-    {
       "exerciseId": "SHS-GEO-F63",
       "stepId": "Q2"
     },
@@ -14308,10 +16343,6 @@
     {
       "exerciseId": "SHS-GEO-F10",
       "stepId": "Q7"
-    },
-    {
-      "exerciseId": "SHS-GEO-F10",
-      "stepId": "Q5"
     },
     {
       "exerciseId": "SHS-GEO-F11",
@@ -14343,10 +16374,6 @@
     },
     {
       "exerciseId": "SHS-GEO-F14",
-      "stepId": "Q10"
-    },
-    {
-      "exerciseId": "SHS-GEO-F14",
       "stepId": "Q11"
     },
     {
@@ -14370,10 +16397,6 @@
       "stepId": "Q13"
     },
     {
-      "exerciseId": "SHS-GEO-F15",
-      "stepId": "Q14"
-    },
-    {
       "exerciseId": "SHS-GEO-F16",
       "stepId": "Q6"
     },
@@ -14384,10 +16407,6 @@
     {
       "exerciseId": "SHS-GEO-F16",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "SHS-GEO-F17",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F17",
@@ -14412,10 +16431,6 @@
     {
       "exerciseId": "SHS-GEO-F19",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "SHS-GEO-F22",
-      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-GEO-F28",
@@ -14482,10 +16497,6 @@
       "stepId": "Q3"
     },
     {
-      "exerciseId": "SHS-ECR-F17",
-      "stepId": "Q3"
-    },
-    {
       "exerciseId": "SHS-ECR-F18",
       "stepId": "Q1"
     },
@@ -14496,14 +16507,6 @@
     {
       "exerciseId": "SHS-ECR-F20",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "SHS-ECR-F20",
-      "stepId": "Q2"
-    },
-    {
-      "exerciseId": "SHS-ECR-F21",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "SHS-ECR-F25",
@@ -14582,10 +16585,6 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "SHS-HIS-F08",
-      "stepId": "Q10"
-    },
-    {
       "exerciseId": "SHS-HIS-F10",
       "stepId": "Q4"
     },
@@ -14636,10 +16635,6 @@
     {
       "exerciseId": "SHS-GEO-F03",
       "stepId": "Q10"
-    },
-    {
-      "exerciseId": "SHS-GEO-F02",
-      "stepId": "Q7"
     },
     {
       "exerciseId": "SHS-GEO-F02",
@@ -14700,10 +16695,6 @@
     {
       "exerciseId": "SHS-GEO-F09",
       "stepId": "Q4"
-    },
-    {
-      "exerciseId": "SHS-GEO-F09",
-      "stepId": "Q9"
     },
     {
       "exerciseId": "SHS-GEO-F10",
@@ -15960,12 +17951,12 @@
     },
     {
       "id": "GRILLE_BP1-18SHS_S1_HISTOIRE",
-      "version": "v07"
+      "version": "v08"
     },
     {
       "id": "GRILLE_BP1-18SHS_S1_ECR",
-      "version": "v04"
+      "version": "v05"
     }
   ],
-  "bankRevision": "4e0480d4a48569f6"
+  "bankRevision": "2e22c59847f60588"
 }

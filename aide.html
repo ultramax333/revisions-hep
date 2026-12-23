@@ -3,40 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1319" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark">
-  <title>Comment ça marche · Révisions HEP</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark">
+  <title>Aide · Révisions HEP</title>
   <meta name="description" content="Démarrer, répondre, comprendre les couleurs.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=80"><link rel="stylesheet" href="app.css?v=80">
+  <link rel="stylesheet" href="app.css?v=81">
 </head>
 <body>
-  <main id="app" class="page aide-page">
-    <p class="aide-back"><a class="btn ghost" href="index.html"><span aria-hidden="true">‹</span> Aujourd’hui</a></p>
-    <h1>Comment ça marche ?</h1>
-    <ol class="aide-etapes">
-      <li><strong>Touche le bouton bleu.</strong> Le site choisit la matière et les questions : tes erreurs d’abord, puis du nouveau.</li>
-      <li><strong>Réponds de tête, puis vérifie.</strong> Dis si tu savais. Un QCM réussi par chance ? Touche « J’ai deviné » : il reviendra.</li>
-      <li><strong>Arrête quand tu veux.</strong> La série reprend où tu l’as laissée.</li>
-    </ol>
-    <h2>Les couleurs</h2>
-    <ul>
-      <li><strong>Acquis</strong> : réussi deux jours différents.</li>
-      <li><strong>En cours</strong> : réussi un jour. La question revient trois jours plus tard.</li>
-      <li><strong>À revoir</strong> : ratée, ou réussie le jour même de l’erreur et à confirmer un autre jour.</li>
-      <li><strong>Nouveau</strong> : pas encore vu.</li>
-    </ul>
-    <h2>Combien par jour ?</h2>
-    <p>Le nombre du jour répartit ce qui reste jusqu’à l’examen. C’est un repère, pas une obligation.</p>
-    <h2>Choisir soi-même</h2>
-    <p>Chaque bloc est sur l’accueil, rangé sous son examen : touche-le pour n’avoir que lui (QCM, cartes, schémas, réponses complètes, tes erreurs). « Mélanger » réunit les blocs d’un même examen. En bas d’un bloc, « Tous les QCM, par cours » garde les réglages complets.</p>
-    <h2>Une erreur dans une question ?</h2>
-    <p>Après la réponse, touche « Donner un avis ou signaler un problème ». Pour un QCM, l’avis et le signalement partent à Maxim. Pour une carte, copie ta remarque et envoie-la-lui.</p>
-    <h2>Garder ta progression</h2>
-    <p>En bas de « Aujourd’hui », « Sauvegarde de tout » : Google Drive ou un fichier. Fais une copie de temps en temps : vider les données du navigateur efface ce qui est sur le téléphone.</p>
-    <p>Le site s’ouvre aussi sans réseau, après une première ouverture.</p>
-
-    <p class="aide-back aide-back-end"><a class="btn primary" href="index.html"><span aria-hidden="true">‹</span> Aujourd’hui</a></p>
+  <main id="app" class="aide-page">
+    <header class="haut"><a class="bt nu" href="index.html#plus"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.78 12.78a.75.75 0 0 1-1.06 0L4.47 8.53a.75.75 0 0 1 0-1.06l4.25-4.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L6.06 8l3.72 3.72a.75.75 0 0 1 0 1.06Z"/></svg>Aide et sauvegarde</a><span></span><span></span></header>
+    <div class="corps">
+      <h1 class="titre">Comment ça marche ?</h1>
+      <ol>
+        <li><strong>Touche le bouton bleu.</strong> Le site choisit l’examen où il te reste le plus à faire aujourd’hui, en tenant compte de ceux que tu n’as pas travaillés depuis longtemps ; la veille et le jour d’un examen, c’est celui-là. Tes erreurs viennent d’abord, puis du nouveau. « Juste 5 » fait une série courte.</li>
+        <li><strong>Réponds, puis vérifie.</strong> De tête ou en écrivant ; dis ensuite si tu savais. Un QCM réussi par chance ? « J’ai deviné » le note à revoir et passe à la suite (à la dernière question, on reste) ; pour annuler, touche-le de nouveau, après « Préc. » si tu as avancé.</li>
+        <li><strong>Arrête quand tu veux.</strong> La série reprend où tu l’as laissée.</li>
+      </ol>
+      <h2>Avec ou sans les questions ouvertes</h2>
+      <p>L’interrupteur au-dessus du bouton bleu est activé au départ. Coupé, les séries et les compteurs gardent seulement ce qui se touche : les QCM (toujours avec leurs choix) et les schémas. Il reste ainsi jusqu’à ce que tu le remettes. Une série déjà commencée ne change pas.</p>
+      <h2>Les couleurs</h2>
+      <ul class="couleurs">
+        <li><i class="acquis"></i><strong>Acquis</strong> : réussi deux jours différents.</li>
+        <li><i class="encours"></i><strong>En cours</strong> : réussi un jour. La question revient trois jours plus tard (le lendemain quand l’examen est à quatre jours ou moins).</li>
+        <li><i class="revoir"></i><strong>À revoir</strong> : ratée, ou réussie le jour même de l’erreur et à confirmer un autre jour.</li>
+        <li><i class="nouveau"></i><strong>Nouveau</strong> : pas encore vu.</li>
+      </ul>
+      <h2>Choisir soi-même</h2>
+      <p>Sur l’accueil, touche un bloc pour n’avoir que lui, ou le nom d’un examen pour mélanger ses blocs. « Choisir les questions » propose tes erreurs, les anciens examens, un type de question, tous les QCM par cours, les exercices rédigés de l’oral, puis les consignes et les sources.</p>
+      <h2>Combien par jour ?</h2>
+      <p>Le nombre du jour répartit ce qui reste jusqu’à l’examen. C’est un repère, pas une obligation ; la veille et le jour d’un examen, il n’est pas affiché.</p>
+      <h2>Une erreur dans une question ?</h2>
+      <p>Après la réponse, touche « Avis et source » : tu y vois d’où vient la question. Pour un QCM, ton avis et ton message partent à Maxim. Pour une carte, copie ta remarque et envoie-la-lui. Le prénom et la copie de toutes tes remarques sont dans « Aide et sauvegarde ».</p>
+      <h2>Garder ta progression</h2>
+      <p>« Aide et sauvegarde », en bas de l’accueil : Google Drive ou un fichier. Fais une copie de temps en temps : vider les données du navigateur efface ce qui est sur le téléphone. Si une synchronisation échoue, l’accueil l’affiche en rouge.</p>
+      <p>Le site s’ouvre aussi sans réseau, après une première ouverture.</p>
+      <p>Questions d’entraînement, non officielles. En cas de doute, ton bloc de révision fait foi.</p>
+      <p class="petit doux">Couleurs d’après Primer Primitives et icônes Octicons, sous licence MIT, Copyright (c) GitHub Inc. Ce site n’est pas un produit de GitHub.</p>
+    </div>
+    <div class="barre"><a class="bt plein large" href="index.html">Aujourd’hui</a></div>
   </main>
-  <script src="config.js?v=80"></script><script src="app-version.js?v=80"></script>
+  <script src="config.js?v=81"></script><script src="app-version.js?v=81"></script>
 </body>
 </html>

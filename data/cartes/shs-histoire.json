@@ -1516,6 +1516,402 @@
    ],
    "retenir": "Nomme le concept, puis le mot de l’activité qui le justifie : causes, conséquences, ce qui demeure…",
    "source": "Bloc histoire 3.3 (définitions de Martineau) ; corrigé du devoir 3, p. 1-2 (un exemple d’activité pour quatre concepts). Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "h41",
+   "type": "schema",
+   "notion": "Problématique et problématisation",
+   "question": "Mével et Tutiaux-Guillon : remets le processus dans l’ordre, en commençant en haut. La case du bas nomme l’ensemble.",
+   "schema": {
+    "nom": "De la problématique à la problématisation",
+    "h": 382,
+    "mots": [
+     "Interprétation",
+     "Problématisation",
+     "Recherche et tri",
+     "Problématique"
+    ],
+    "boites": [
+     {
+      "x": 88,
+      "y": 8,
+      "w": 216,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Problématique",
+       "une question ouverte,",
+       "parfois une hypothèse"
+      ]
+     },
+     {
+      "x": 88,
+      "y": 106,
+      "w": 216,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Recherche et tri",
+       "des informations"
+      ]
+     },
+     {
+      "x": 88,
+      "y": 196,
+      "w": 216,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Interprétation",
+       "un discours qui fait sens"
+      ]
+     },
+     {
+      "x": 88,
+      "y": 306,
+      "w": 216,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Problématisation",
+       "tout ce processus"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M196 76 V103"
+     },
+     {
+      "d": "M196 166 V193"
+     },
+     {
+      "d": "M88 226 H68 V42 H85",
+      "t": [
+       "la",
+       "question",
+       "peut",
+       "changer"
+      ],
+      "x": 62,
+      "y": 114,
+      "a": "end"
+     },
+     {
+      "d": "M312 12 H326 V252 H312",
+      "sans": true
+     },
+     {
+      "d": "M326 132 H340 V338 H307"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Le retour vers la question",
+     "La démarche est **dialectique** : le traitement des informations contribue à transformer la problématique."
+    ],
+    [
+     "Devant une situation",
+     "Cherche chaque étape. Une question ouverte seule ne suffit pas : il faut aussi **la recherche, le tri et l’interprétation**."
+    ]
+   ],
+   "retenir": "La problématique est la question ; la problématisation est tout le processus qu’elle ouvre, et qui peut la transformer.",
+   "source": "question H05 ; cours 01, d. 8 (Mével et Tutiaux-Guillon, 2013, p. 105-106) ; corrigé du devoir 1, p. 2. Dessin fait pour ces cartes.",
+   "bloc": "rubrique 1.2"
+  },
+  {
+   "id": "h42",
+   "type": "schema",
+   "notion": "Les composantes de la mémoire collective (Frank)",
+   "question": "Selon Frank, quelles sont les composantes de la mémoire collective, et laquelle les trois autres cherchent-elles à influencer ? Sous chaque numéro du haut, on lit qui la porte.",
+   "schema": {
+    "nom": "Les composantes de la mémoire collective",
+    "h": 300,
+    "mots": [
+     "Mémoire diffuse",
+     "Mémoire savante",
+     "Mémoires de groupes",
+     "Mémoire officielle"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 30,
+      "w": 110,
+      "h": 82,
+      "c": "#e0eedb",
+      "l": [
+       "#Mémoire",
+       "#officielle"
+      ]
+     },
+     {
+      "x": 125,
+      "y": 30,
+      "w": 110,
+      "h": 82,
+      "c": "#e0eedb",
+      "l": [
+       "#Mémoires",
+       "#de groupes"
+      ]
+     },
+     {
+      "x": 244,
+      "y": 30,
+      "w": 110,
+      "h": 82,
+      "c": "#dbe7f4",
+      "l": [
+       "#Mémoire",
+       "#savante"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 218,
+      "w": 200,
+      "h": 68,
+      "c": "#fff0c9",
+      "l": [
+       "#Mémoire diffuse",
+       "floue et changeante"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M61 152 V176 H130 V215"
+     },
+     {
+      "d": "M180 152 V215"
+     },
+     {
+      "d": "M299 152 V176 H230 V215"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 18,
+      "t": "les mémoires organisées",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 61,
+      "y": 130,
+      "t": "l’État",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 130,
+      "t": "partis,",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 146,
+      "t": "associations",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 299,
+      "y": 130,
+      "t": "les historiens",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 320,
+      "y": 240,
+      "t": "chacune",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 320,
+      "y": 256,
+      "t": "cherche à",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 320,
+      "y": 272,
+      "t": "l’influencer",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Officielle",
+     "Elle forge une identité nationale : glorification, mythification ou **occultation**."
+    ],
+    [
+     "De groupes",
+     "Sélective elle aussi, elle construit l’identité du groupe."
+    ],
+    [
+     "Savante",
+     "À l’inverse, elle **démolit les mythes**, et finit par influencer la mémoire collective."
+    ],
+    [
+     "Diffuse",
+     "Elle est l’enjeu des trois autres, qui font tout pour la solliciter, l’influencer et la conquérir."
+    ]
+   ],
+   "retenir": "L’État, les groupes et les historiens portent des mémoires organisées ; toutes cherchent à influencer la mémoire diffuse.",
+   "source": "question H17 ; cours 02, d. 19 ; Frank, 1992, p. 69. Dessin fait pour ces cartes.",
+   "bloc": "rubrique 2.2"
+  },
+  {
+   "id": "h43",
+   "type": "schema",
+   "notion": "Quand la mémoire rejoint l’histoire",
+   "question": "Des élèves récoltent des souvenirs. D’après le corrigé du devoir 2, qu’est-ce qui mène à l’histoire, et qu’est-ce qui laisse dans la mémoire ? Commence en haut.",
+   "schema": {
+    "nom": "De la mémoire à l’histoire",
+    "h": 372,
+    "mots": [
+     "Passé sacralisé",
+     "Mémoire de groupe",
+     "Passé analysé",
+     "Souvenirs individuels"
+    ],
+    "boites": [
+     {
+      "x": 80,
+      "y": 8,
+      "w": 200,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Souvenirs individuels",
+       "des témoignages, un à un"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 108,
+      "w": 200,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Mémoire de groupe",
+       "une mémoire collective"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 212,
+      "w": 160,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Passé analysé",
+       "rendu intelligible"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 212,
+      "w": 160,
+      "h": 60,
+      "c": "#f8dade",
+      "l": [
+       "#Passé sacralisé",
+       "ou mythifié"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 308,
+      "w": 160,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Histoire"
+      ],
+      "donne": true
+     },
+     {
+      "x": 192,
+      "y": 308,
+      "w": 160,
+      "h": 54,
+      "c": "#f8dade",
+      "l": [
+       "#Mémoire"
+      ],
+      "donne": true
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 68 V105"
+     },
+     {
+      "d": "M140 168 V190 H88 V209"
+     },
+     {
+      "d": "M220 168 V190 H272 V209"
+     },
+     {
+      "d": "M88 272 V305"
+     },
+     {
+      "d": "M272 272 V305"
+     }
+    ],
+    "textes": [
+     {
+      "x": 188,
+      "y": 91,
+      "t": "intégrés à un groupe",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Au départ",
+     "Des souvenirs recueillis un à un : on est dans la mémoire, **pas encore dans l’histoire**."
+    ],
+    [
+     "Le passage par le groupe",
+     "La mémoire de groupe fait partie de la mémoire collective, celle qui intéresse l’historien. Cela ne suffit pas encore."
+    ],
+    [
+     "Ce qui décide",
+     "Le passé est **analysé et rendu intelligible** (histoire), ou **sacralisé et mythifié** (mémoire)."
+    ],
+    [
+     "Dans une copie",
+     "Conclus en degré : les deux « s’imbriquent » souvent."
+    ]
+   ],
+   "retenir": "La mémoire va vers l’histoire quand elle dépasse l’individu et que le passé est analysé, non sacralisé. Les deux s’imbriquent souvent.",
+   "source": "question H35 ; corrigé du devoir 2, 2.2 ; Frank, 1992, p. 66 et 68-69. Dessin fait pour ces cartes, d’après le raisonnement du corrigé.",
+   "bloc": "rubrique 2.2"
   }
  ]
 }

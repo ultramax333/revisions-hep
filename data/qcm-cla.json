@@ -2309,7 +2309,7 @@
               "explanation": "Gérer les ressources consiste à organiser le temps, l'espace, le matériel et les ressources humaines ou technologiques. Ici, les sacs et les cahiers servent à décrire la conduite apprise ; l'enseignante travaille la routine d'entrée, plutôt que l'aménagement ou la disponibilité de ces ressources."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N16",
           "attenteId": "CL13",
@@ -4798,7 +4798,7 @@
               "explanation": "Cette vigilance concerne le travail en collectif, activité commune conduite avec toute la classe. Limiter sa durée et organiser les prises de parole aide à soutenir la participation."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N508",
           "attenteId": "CL38"
@@ -6860,7 +6860,7 @@
               "explanation": "C'est « établir des attentes claires » (Gaudreau, 2024), une composante de la gestion de classe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N34",
           "attenteId": "CL20",
@@ -7025,7 +7025,7 @@
               "explanation": "Ce critère concerne un environnement fonctionnel, sécurisant et stimulant : le lieu et le matériel, pas les paroles."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N35",
           "attenteId": "CL20"
@@ -7088,7 +7088,7 @@
               "explanation": "Ce besoin se manifeste dans les paroles, les gestes et les attitudes, mais Marsollier relie ici ces gestes à la place dans le groupe."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N36",
           "attenteId": "CL20",
@@ -7911,7 +7911,7 @@
               "explanation": "L'instrumentation concerne l'accessibilité et le rangement du matériel pour développer l'autonomie : un emplacement repéré où chacun prend et remet le livre sans l'adulte en est un moyen. Un même coin soutient d'autres fonctions par d'autres aspects."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": false,
           "notionId": "N314",
           "attenteId": "CL21"
@@ -8464,6 +8464,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F53",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F09",
       "stepId": "Q1"
     },
@@ -8486,6 +8490,18 @@
     {
       "exerciseId": "CLA-S-F04",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-S-F05",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-S-F07",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "CLA-S-F06",
+      "stepId": "Q4"
     },
     {
       "exerciseId": "CLA-S-F29",
@@ -8530,6 +8546,10 @@
     {
       "exerciseId": "CLA-C-F23",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-S-F120",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F23",
@@ -8578,6 +8598,10 @@
     {
       "exerciseId": "CLA-S-F141",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F46",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "CLA-C-F44",
@@ -8668,10 +8692,6 @@
       "stepId": "Q5"
     },
     {
-      "exerciseId": "CLA-C-F53",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-C-F104",
       "stepId": "Q1"
     },
@@ -8701,10 +8721,6 @@
     },
     {
       "exerciseId": "CLA-S-F05",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-S-F05",
       "stepId": "Q3"
     },
     {
@@ -8712,16 +8728,8 @@
       "stepId": "Q4"
     },
     {
-      "exerciseId": "CLA-S-F07",
-      "stepId": "Q4"
-    },
-    {
       "exerciseId": "CLA-S-F06",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-S-F06",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "CLA-S-F29",
@@ -8782,10 +8790,6 @@
     {
       "exerciseId": "CLA-C-F22",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-S-F120",
-      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F22",
@@ -8865,10 +8869,6 @@
     },
     {
       "exerciseId": "CLA-C-F45",
-      "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-C-F46",
       "stepId": "Q3"
     },
     {
@@ -9703,5 +9703,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v12"
   },
-  "bankRevision": "dbeb90895bd4a902"
+  "bankRevision": "95f4203662aab683"
 }

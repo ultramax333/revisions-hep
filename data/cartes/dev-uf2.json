@@ -88,6 +88,157 @@
    ]
   },
   {
+   "id": "d10",
+   "type": "schema",
+   "notion": "ZPD inter-psychique, ZPD intra-psychique et tension",
+   "bloc": "rubrique 7.2",
+   "question": "Nora, en 4P, apprend à soustraire en colonnes (cas inventé). Quelle notion va avec chaque moment, et que produit la fin du chemin ?",
+   "schema": {
+    "nom": "Les deux ZPD, l’une après l’autre",
+    "h": 452,
+    "mots": [
+     "ZPD intra-psychique",
+     "développement",
+     "ZPD inter-psychique",
+     "tension"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 10,
+      "w": 158,
+      "h": 84,
+      "c": "#e0eedb",
+      "l": [
+       "#ZPD",
+       "#inter-psychique",
+       "entre seul et guidé"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 132,
+      "w": 158,
+      "h": 96,
+      "c": "#dbe7f4",
+      "l": [
+       "#ZPD",
+       "#intra-psychique",
+       "de « faire seul »",
+       "à la tension résolue"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 266,
+      "w": 158,
+      "h": 70,
+      "c": "#f8dade",
+      "l": [
+       "#Tension",
+       "entre le nouvel outil",
+       "et les anciens"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 374,
+      "w": 158,
+      "h": 70,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "l’outil est devenu",
+       "le sien"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 14,
+      "w": 172,
+      "h": 76,
+      "c": "#eeeeee",
+      "l": [
+       "Seule, elle n’y arrive pas.",
+       "Avec l’enseignante,",
+       "elle y arrive."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 184,
+      "y": 146,
+      "w": 172,
+      "h": 68,
+      "c": "#eeeeee",
+      "l": [
+       "Elle soustrait seule",
+       "en colonnes."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 184,
+      "y": 266,
+      "w": 172,
+      "h": 70,
+      "c": "#eeeeee",
+      "l": [
+       "Mais elle hésite encore :",
+       "compter sur ses doigts,",
+       "comme avant ?"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M162 52 H184",
+      "sans": 1
+     },
+     {
+      "d": "M83 94 V129",
+      "t": [
+       "puis elle sait faire sans aide"
+      ],
+      "x": 91,
+      "y": 117,
+      "a": "start"
+     },
+     {
+      "d": "M162 180 H184",
+      "sans": 1
+     },
+     {
+      "d": "M83 228 V263",
+      "t": [
+       "où il reste à résoudre :"
+      ],
+      "x": 91,
+      "y": 251,
+      "a": "start"
+     },
+     {
+      "d": "M162 301 H184",
+      "sans": 1
+     },
+     {
+      "d": "M83 336 V371",
+      "t": [
+       "sa résolution produit :"
+      ],
+      "x": 91,
+      "y": 359,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Faire seul n’est pas la fin. « La résolution de cette tension est génératrice de développement. » (cours)",
+   "source": "question EN22 ; cours UF2 04, p. 5 et 7. Dessin et cas construits pour l’entraînement : ce n’est pas le schéma du cours.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
    "id": "c1",
    "type": "copie",
    "notion": "ZPD",
@@ -988,6 +1139,188 @@
    "source": "question EN30 ; cours UF2 06, p. 12-15 (schéma du bloc, simplifié pour le téléphone)"
   },
   {
+   "id": "d14",
+   "type": "schema",
+   "notion": "Métacognition : une tâche du début à la fin",
+   "bloc": "rubrique 9.2",
+   "question": "Ilan, en 7P, apprend dix mots d’allemand (cas inventé). Que montre chaque moment ? Et que change la fin pour la prochaine fois ?",
+   "schema": {
+    "nom": "La métacognition pendant une tâche",
+    "h": 430,
+    "mots": [
+     "contrôle",
+     "prise de conscience",
+     "planification",
+     "connaissance métacognitive",
+     "régulation"
+    ],
+    "boites": [
+     {
+      "x": 188,
+      "y": 8,
+      "w": 118,
+      "h": 64,
+      "c": "#dbe7f4",
+      "l": [
+       "#Connaissance",
+       "#métacognitive"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 96,
+      "w": 118,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Planification",
+       "prévoir"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 184,
+      "w": 118,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Contrôle",
+       "surveiller"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 272,
+      "w": 118,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Régulation",
+       "corriger"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 360,
+      "w": 118,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Prise de",
+       "#conscience"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "w": 170,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "« Je retiens mieux",
+       "quand j’écris. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 96,
+      "w": 170,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "« Ce soir, je recopierai",
+       "les dix mots. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 184,
+      "w": 170,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "« Je cache la liste :",
+       "j’en sais six. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 272,
+      "w": 170,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "« Je change de méthode :",
+       "je les dis à voix haute. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 360,
+      "w": 170,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "À la fin, il explique ce qui",
+       "a marché dans sa méthode",
+       "et ce qui n’a pas marché."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M174 40 H188",
+      "sans": 1
+     },
+     {
+      "d": "M174 128 H188",
+      "sans": 1
+     },
+     {
+      "d": "M174 216 H188",
+      "sans": 1
+     },
+     {
+      "d": "M174 304 H188",
+      "sans": 1
+     },
+     {
+      "d": "M174 392 H188",
+      "sans": 1
+     },
+     {
+      "d": "M247 72 V93"
+     },
+     {
+      "d": "M247 160 V181"
+     },
+     {
+      "d": "M247 248 V269"
+     },
+     {
+      "d": "M247 336 V357"
+     },
+     {
+      "d": "M306 392 H318 V40 H309",
+      "t": [
+       "ajuste"
+      ],
+      "x": 340,
+      "y": 220
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Il sait, il prévoit, il surveille, il corrige, puis il fait le point. Ce qu’il a compris de sa méthode change ce qu’il sait pour la prochaine fois.",
+   "source": "question EN30 ; cours UF2 06, p. 12-15 ; contrôle puis régulation : Lafortune, Jacob et Hébert, p. 11 ; le questionnement du cours (p. 20) place aussi la régulation en fin de tâche. Cycle du cours, déplié et appliqué à un cas construit pour l’entraînement.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
    "id": "s5",
    "type": "situation",
    "notion": "Volition",
@@ -1041,6 +1374,158 @@
    ],
    "retenir": "Le concept quotidien est le terreau du concept scientifique.",
    "source": "question EN11 ; cours UF2 04, p. 15-17 ; cours UF2 05, p. 24"
+  },
+  {
+   "id": "d11",
+   "type": "schema",
+   "notion": "Concept quotidien et concept scientifique",
+   "bloc": "rubrique 4.3",
+   "question": "Deux sortes de concepts : d’où viennent-ils, et que font-ils l’un pour l’autre ? Remplis chaque ligne, de gauche à droite.",
+   "schema": {
+    "nom": "Deux voies pour développer des concepts",
+    "h": 354,
+    "mots": [
+     "concept scientifique",
+     "écouter pour pouvoir raconter",
+     "expérience",
+     "apprentissage systématique",
+     "concept quotidien",
+     "écouter pour le plaisir"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 12,
+      "w": 136,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "#Expérience",
+       "ce qu’on vit"
+      ]
+     },
+     {
+      "x": 220,
+      "y": 12,
+      "w": 136,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "#Apprentissage",
+       "#systématique"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 120,
+      "w": 136,
+      "h": 96,
+      "c": "#fff0c9",
+      "l": [
+       "#Concept",
+       "#quotidien",
+       "on s’en sert sans",
+       "pouvoir le définir"
+      ]
+     },
+     {
+      "x": 220,
+      "y": 120,
+      "w": 136,
+      "h": 96,
+      "c": "#dbe7f4",
+      "l": [
+       "#Concept",
+       "#scientifique",
+       "on le définit,",
+       "usage volontaire"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 284,
+      "w": 136,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#Écouter",
+       "#pour le plaisir"
+      ]
+     },
+     {
+      "x": 220,
+      "y": 284,
+      "w": 136,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Écouter pour",
+       "#pouvoir raconter",
+       "« plus scientifique »"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M72 76 V117",
+      "t": [
+       "du concret",
+       "vers l’abstrait"
+      ],
+      "x": 80,
+      "y": 92,
+      "a": "start"
+     },
+     {
+      "d": "M288 76 V117",
+      "t": [
+       "du haut",
+       "vers le bas"
+      ],
+      "x": 280,
+      "y": 92,
+      "a": "end"
+     },
+     {
+      "d": "M140 150 H217",
+      "t": [
+       "sert d’appui"
+      ],
+      "x": 180,
+      "y": 143
+     },
+     {
+      "d": "M220 190 H143",
+      "t": [
+       "transforme"
+      ],
+      "x": 180,
+      "y": 207
+     },
+     {
+      "d": "M72 216 V284",
+      "sans": 1
+     },
+     {
+      "d": "M288 216 V284",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 244,
+      "t": "Exemple du cours :"
+     },
+     {
+      "x": 180,
+      "y": 260,
+      "t": "une histoire lue"
+     }
+    ]
+   },
+   "retenir": "Le concept scientifique prend appui sur le concept quotidien, puis le transforme. L’enseignant part donc de ce que les élèves connaissent déjà.",
+   "source": "question EN11 ; cours UF2 04, p. 15-16 ; exemple de l’écoute : cours UF2 05, p. 24. Dessin fait à partir de ces textes : ce n’est pas un schéma du cours."
   },
   {
    "id": "n6",
@@ -1381,6 +1866,172 @@
    "source": "question EN08 ; cours UF2 04, p. 9-10 ; bloc, rubriques 1.3 et 3"
   },
   {
+   "id": "d13",
+   "type": "schema",
+   "notion": "Activités et nouvelles fonctions selon l’âge",
+   "bloc": "rubriques 1.3, 2.3 et 3",
+   "question": "À chaque âge, quelle activité, et quelle nouvelle fonction psychique se développe ? Remplis chaque ligne, de gauche à droite.",
+   "schema": {
+    "nom": "À chaque âge, une activité et une nouvelle fonction",
+    "h": 352,
+    "mots": [
+     "imagination",
+     "apprentissages systématiques",
+     "agentivité",
+     "raisonnement théorique",
+     "jeu de faire semblant",
+     "activité sensori-motrice"
+    ],
+    "boites": [
+     {
+      "x": 66,
+      "y": 28,
+      "w": 138,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Activité",
+       "#sensori-motrice"
+      ]
+     },
+     {
+      "x": 232,
+      "y": 28,
+      "w": 124,
+      "h": 74,
+      "c": "#fff0c9",
+      "l": [
+       "#Agentivité",
+       "conscience de",
+       "pouvoir agir"
+      ]
+     },
+     {
+      "x": 66,
+      "y": 136,
+      "w": 138,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Jeu de",
+       "#faire semblant",
+       "« faire comme si »"
+      ]
+     },
+     {
+      "x": 232,
+      "y": 136,
+      "w": 124,
+      "h": 74,
+      "c": "#fff0c9",
+      "l": [
+       "#Imagination",
+       "transformer",
+       "ce qu’on a vécu"
+      ]
+     },
+     {
+      "x": 66,
+      "y": 244,
+      "w": 138,
+      "h": 100,
+      "c": "#e0eedb",
+      "l": [
+       "#Apprentissages",
+       "#systématiques",
+       "s’y investir",
+       "volontairement"
+      ]
+     },
+     {
+      "x": 232,
+      "y": 244,
+      "w": 124,
+      "h": 100,
+      "c": "#fff0c9",
+      "l": [
+       "#Raisonnement",
+       "#théorique",
+       "systèmes",
+       "de concepts"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M204 65 H232",
+      "sans": 1
+     },
+     {
+      "d": "M204 173 H232",
+      "sans": 1
+     },
+     {
+      "d": "M204 294 H232",
+      "sans": 1
+     },
+     {
+      "d": "M30 84 V146"
+     },
+     {
+      "d": "M30 192 V254"
+     }
+    ],
+    "textes": [
+     {
+      "x": 135,
+      "y": 18,
+      "t": "Activité",
+      "b": 1
+     },
+     {
+      "x": 294,
+      "y": 18,
+      "t": "Nouvelle fonction",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 62,
+      "t": "Avant",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 78,
+      "t": "3 ans",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 168,
+      "t": "3 à",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 184,
+      "t": "7 ans",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 287,
+      "t": "8 à",
+      "b": 1
+     },
+     {
+      "x": 30,
+      "y": 303,
+      "t": "12 ans",
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "L’imagination est la nouvelle fonction des 3 à 7 ans, et elle se développe par le jeu de faire semblant. Elle doit pourtant être enseignée tout au long de l’école.",
+   "source": "questions EN07 et EN08 ; cours UF2 04, p. 3 et 9-10 ; agentivité : forum du 30.11.2026. Schéma du cours simplifié et remis en lignes : la mémoire volontaire (dès 3 ans) et le raisonnement abstrait (12 à 16 ans) n’y sont pas."
+  },
+  {
    "id": "d6",
    "type": "schema",
    "notion": "Quatre phases d’intériorisation",
@@ -1650,6 +2301,155 @@
    "source": "question EN17 ; cours UF2 03, p. 15"
   },
   {
+   "id": "d9",
+   "type": "schema",
+   "notion": "Double médiation et langage",
+   "bloc": "rubriques 1.1, 5.2 et 6.1",
+   "question": "Comment l’aide de l’expert devient-elle une aide pour penser ? Les mots sur les flèches t’aident.",
+   "schema": {
+    "nom": "Double médiation et langage",
+    "h": 506,
+    "mots": [
+     "médiation par l’outil",
+     "langage",
+     "outil sémiotique",
+     "médiation par autrui",
+     "outil de la pensée"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 86,
+      "w": 180,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation par autrui",
+       "entre l’enseignant et moi"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 184,
+      "w": 180,
+      "h": 84,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outil sémiotique",
+       "il agit sur soi",
+       "et sur les autres"
+      ]
+     },
+     {
+      "x": 254,
+      "y": 184,
+      "w": 102,
+      "h": 84,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil",
+       "fondamental"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 306,
+      "w": 180,
+      "h": 72,
+      "c": "#fff0c9",
+      "l": [
+       "#Outil de la pensée",
+       "intermédiaire entre",
+       "l’homme et sa pensée"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 418,
+      "w": 180,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation par l’outil",
+       "entre moi et moi,",
+       "pour penser mieux"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 8,
+      "w": 180,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "#Expert"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M98 48 V83",
+      "t": [
+       "d’abord, assure"
+      ],
+      "x": 106,
+      "y": 71,
+      "a": "start"
+     },
+     {
+      "d": "M98 146 V181",
+      "t": [
+       "donne accès à"
+      ],
+      "x": 106,
+      "y": 169,
+      "a": "start"
+     },
+     {
+      "d": "M188 204 H251",
+      "t": [
+       "inclut"
+      ],
+      "x": 220,
+      "y": 198
+     },
+     {
+      "d": "M254 226 H191",
+      "t": [
+       "aide à",
+       "en créer",
+       "d’autres"
+      ],
+      "x": 221,
+      "y": 242
+     },
+     {
+      "d": "M98 268 V303",
+      "t": [
+       "une fois intériorisé, devient"
+      ],
+      "x": 106,
+      "y": 291,
+      "a": "start"
+     },
+     {
+      "d": "M98 378 V415",
+      "t": [
+       "ensuite, assure"
+      ],
+      "x": 106,
+      "y": 402,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Deux médiations. D’abord, l’expert m’aide à m’approprier l’outil. Ensuite, l’outil intériorisé m’aide à penser. Le langage est l’outil fondamental : il sert à apprendre et à construire d’autres outils.",
+   "source": "questions EN03, EN13 et EN17 ; cours UF2 03, p. 10 et 14-15 ; séminaire 04, p. 4 ; langage : Tartas (2009), p. 38, séminaire 02, p. 6, et schéma de synthèse du bloc (rubrique 0.4). Dessin fait pour l’entraînement : ce n’est pas un schéma du cours."
+  },
+  {
    "id": "s8",
    "type": "situation",
    "notion": "Qualités et conditions de la médiation",
@@ -1840,6 +2640,170 @@
    ],
    "retenir": "Des concepts qui se rapprochent, sans être identiques.",
    "source": "cours UF2 05, p. 14 et 19 ; forum du 17.12.2026 ; bloc, rubriques 6.4 et 8.2"
+  },
+  {
+   "id": "d12",
+   "type": "schema",
+   "notion": "Les mots de chaque approche",
+   "bloc": "rubriques 4.2 et 8.2",
+   "question": "Tom, en 6P, apprend à lire un plan du quartier (cas inventé). Dis chaque moment avec le mot de chaque approche.",
+   "schema": {
+    "nom": "Le même chemin dit par deux approches",
+    "h": 402,
+    "mots": [
+     "autorégulation",
+     "inter-psychique",
+     "désétayage",
+     "intra-psychique",
+     "hétéro-régulation"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 80,
+      "w": 166,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Inter-psychique",
+       "faire avec"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 80,
+      "w": 166,
+      "h": 54,
+      "c": "#e9e0f4",
+      "l": [
+       "#Hétéro-régulation",
+       "et étayage"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 202,
+      "w": 166,
+      "h": 72,
+      "c": "#e9e0f4",
+      "l": [
+       "#Désétayage",
+       "autorégulation",
+       "en devenir"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 342,
+      "w": 166,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Intra-psychique",
+       "faire seul"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 342,
+      "w": 166,
+      "h": 54,
+      "c": "#e9e0f4",
+      "l": [
+       "#Autorégulation",
+       "il se guide lui-même"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 42,
+      "w": 352,
+      "h": 30,
+      "c": "#eeeeee",
+      "l": [
+       "Tom cherche une rue avec son enseignante."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 164,
+      "w": 352,
+      "h": 30,
+      "c": "#eeeeee",
+      "l": [
+       "Elle l’aide de moins en moins."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 202,
+      "w": 166,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#Appropriation",
+       "s’exercer à faire seul"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 304,
+      "w": 352,
+      "h": 30,
+      "c": "#eeeeee",
+      "l": [
+       "Tom se repère seul avec le plan."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M87 134 V161"
+     },
+     {
+      "d": "M273 134 V161"
+     },
+     {
+      "d": "M87 274 V301"
+     },
+     {
+      "d": "M273 274 V301"
+     }
+    ],
+    "textes": [
+     {
+      "x": 87,
+      "y": 14,
+      "t": "Approche",
+      "b": 1
+     },
+     {
+      "x": 87,
+      "y": 30,
+      "t": "historico-culturelle",
+      "b": 1
+     },
+     {
+      "x": 273,
+      "y": 14,
+      "t": "Sciences",
+      "b": 1
+     },
+     {
+      "x": 273,
+      "y": 30,
+      "t": "cognitives",
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "Les mots des deux colonnes se rapprochent, sans être identiques. Si la question demande des concepts historico-culturels, prends ceux de gauche.",
+   "source": "cours UF2 04, p. 13 ; cours UF2 05, p. 14 ; forum du 17.12.2026 ; cas inspiré de la question EN02. Schéma des étapes du cours, réduit à trois étapes et appliqué à un cas construit pour l’entraînement.",
+   "origine": "Situation construite pour l’entraînement."
   },
   {
    "id": "s10",
