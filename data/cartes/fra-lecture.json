@@ -1462,6 +1462,600 @@
    ],
    "retenir": "Choisir une aide qui rend visible l’implicite, et que l’élève pourra reprendre.",
    "source": "cours 08 ; C. Taisson, forum du 17.12.2026 ; bloc lecture 4.1 et 4.3"
+  },
+  {
+   "id": "l41",
+   "type": "schema",
+   "notion": "Trois consciences : ce que chacune contient",
+   "bloc": "rubrique 1.3",
+   "question": "Place les trois consciences et ce qu’elles préparent, de haut en bas. Le cadre dit laquelle contient l’autre.",
+   "schema": {
+    "nom": "Les trois consciences, de haut en bas : une est avant le cadre, une est le cadre entier, une en est la partie la plus fine ; après le cadre, ce que le tout prépare",
+    "h": 404,
+    "mots": [
+     "Conscience phonémique",
+     "Conscience phonique",
+     "Principe alphabétique",
+     "Conscience phonologique"
+    ],
+    "boites": [
+     {
+      "x": 34,
+      "y": 24,
+      "w": 292,
+      "h": 54,
+      "c": "#eeeeee",
+      "l": [
+       "#Conscience phonique",
+       "les bruits, comme une voiture"
+      ],
+      "r": 9
+     },
+     {
+      "x": 34,
+      "y": 134,
+      "w": 292,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Conscience phonologique",
+       "les unités de la langue orale"
+      ],
+      "r": 9
+     },
+     {
+      "x": 34,
+      "y": 222,
+      "w": 292,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Conscience phonémique",
+       "seulement les phonèmes"
+      ],
+      "r": 9
+     },
+     {
+      "x": 34,
+      "y": 342,
+      "w": 292,
+      "h": 54,
+      "c": "#fff0c9",
+      "l": [
+       "#Principe alphabétique",
+       "les graphèmes notent les phonèmes"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 78 V101"
+     },
+     {
+      "d": "M14 104 H346 V292 H14 Z",
+      "sans": 1
+     },
+     {
+      "d": "M180 292 V339",
+      "t": [
+       "prépare"
+      ],
+      "x": 190,
+      "y": 322,
+      "a": "start"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 16,
+      "t": "avant",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 125,
+      "t": "le tout",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 212,
+      "t": "dans ce tout, la partie la plus fine",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Phonique : les bruits, avant ; phonologique : toutes les unités de l’oral ; phonémique : sa partie la plus fine, les phonèmes.",
+   "source": "cours 06, d. 21 (l’accolade « conscience phonologique » va des syllabes aux phonèmes, les bruits restent dehors) ; bloc, rubrique 1.3. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l42",
+   "type": "schema",
+   "notion": "Se représenter ou manipuler une unité",
+   "bloc": "rubrique 1.3",
+   "question": "Range chaque exemple dans le tableau. En haut, la syllabe ; en bas, le phonème. À gauche, l’élève sait que l’unité est là ; à droite, il agit exprès sur elle.",
+   "schema": {
+    "nom": "Tableau à deux entrées : la syllabe puis le phonème, chaque fois se représenter à gauche et manipuler à droite",
+    "h": 270,
+    "mots": [
+     "“Pierre” devient “bière”",
+     "“Chaton” : deux syllabes",
+     "Même début : “fusée”, “fleur”",
+     "“Chaton” sans “cha”"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 62,
+      "w": 160,
+      "h": 76,
+      "c": "#dbe7f4",
+      "l": [
+       "#“Chaton” :",
+       "#deux syllabes",
+       "il les entend"
+      ],
+      "r": 9
+     },
+     {
+      "x": 194,
+      "y": 62,
+      "w": 160,
+      "h": 76,
+      "c": "#fff0c9",
+      "l": [
+       "#“Chaton”",
+       "#sans “cha”",
+       "il supprime"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 186,
+      "w": 160,
+      "h": 76,
+      "c": "#dbe7f4",
+      "l": [
+       "#Même début :",
+       "#“fusée”, “fleur”",
+       "il l’entend"
+      ],
+      "r": 9
+     },
+     {
+      "x": 194,
+      "y": 186,
+      "w": 160,
+      "h": 76,
+      "c": "#fff0c9",
+      "l": [
+       "#“Pierre”",
+       "#devient “bière”",
+       "il remplace"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [],
+    "textes": [
+     {
+      "x": 86,
+      "y": 16,
+      "t": "se représenter",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 274,
+      "y": 16,
+      "t": "manipuler exprès",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 48,
+      "t": "la syllabe",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 172,
+      "t": "le phonème",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Se représenter une unité, c’est savoir qu’elle est là ; la manipuler, c’est agir exprès sur elle.",
+   "source": "cours 06, d. 20 (les deux capacités) ; bloc, rubriques 1.3 et 2.2 ; Giasson (2011), chapitre 7. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l43",
+   "type": "schema",
+   "notion": "Comment un mot devient connu à l’écrit",
+   "bloc": "rubrique 1.6",
+   "question": "Un élève rencontre un mot écrit nouveau. Remets dans l’ordre, de haut en bas, ce qui mène de cette première rencontre à la compréhension du texte.",
+   "schema": {
+    "nom": "Chemin d’un mot, de haut en bas : d’un mot écrit inconnu jusqu’à la compréhension du texte",
+    "h": 470,
+    "mots": [
+     "Voie directe",
+     "Plusieurs relectures",
+     "Compréhension",
+     "Voie indirecte",
+     "Lexique orthographique"
+    ],
+    "boites": [
+     {
+      "x": 48,
+      "y": 6,
+      "w": 264,
+      "h": 48,
+      "c": "#eeeeee",
+      "l": [
+       "Mot écrit inconnu,",
+       "mais connu à l’oral"
+      ],
+      "r": 9,
+      "donne": 1
+     },
+     {
+      "x": 48,
+      "y": 80,
+      "w": 264,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Voie indirecte",
+       "il le déchiffre et le reconnait"
+      ],
+      "r": 9
+     },
+     {
+      "x": 48,
+      "y": 162,
+      "w": 264,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Plusieurs relectures",
+       "chaque fois sans erreur"
+      ],
+      "r": 9
+     },
+     {
+      "x": 48,
+      "y": 244,
+      "w": 264,
+      "h": 56,
+      "c": "#fff0c9",
+      "l": [
+       "#Lexique orthographique",
+       "la suite des lettres est en mémoire"
+      ],
+      "r": 9
+     },
+     {
+      "x": 48,
+      "y": 326,
+      "w": 264,
+      "h": 56,
+      "c": "#fbe2cf",
+      "l": [
+       "#Voie directe",
+       "il le reconnait d’un coup"
+      ],
+      "r": 9
+     },
+     {
+      "x": 48,
+      "y": 408,
+      "w": 264,
+      "h": 56,
+      "c": "#f8dade",
+      "l": [
+       "#Compréhension",
+       "l’énergie va au sens du texte"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 54 V77"
+     },
+     {
+      "d": "M180 136 V159"
+     },
+     {
+      "d": "M180 218 V241"
+     },
+     {
+      "d": "M180 300 V323"
+     },
+     {
+      "d": "M180 382 V405"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "La voie indirecte construit la voie directe : un mot bien décodé et souvent relu entre dans le lexique orthographique.",
+   "source": "Giasson (2011), p. 146-147 ; cours 07, d. 56-57 et 72 ; bloc, rubrique 1.6. Dessin fait pour ces cartes."
+  },
+  {
+   "id": "l44",
+   "type": "schema",
+   "notion": "De l’identification des mots à la compréhension",
+   "bloc": "rubriques 1.6 et 2.4",
+   "question": "Reconstruis le schéma du séminaire 07, de haut en bas : les deux voies, ce qu’elles permettent, et ce qui aide l’élève à comprendre.",
+   "schema": {
+    "nom": "Les deux voies mènent à une même case, qui mène à la case du bas ; une case à droite agit sur les deux",
+    "h": 396,
+    "mots": [
+     "Lexique orthographique",
+     "Compréhension",
+     "Déchiffrage",
+     "Fluidité",
+     "Identification des mots"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 24,
+      "w": 166,
+      "h": 66,
+      "c": "#dbe7f4",
+      "l": [
+       "#Déchiffrage",
+       "puis fusion syllabique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 188,
+      "y": 24,
+      "w": 166,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Lexique orthographique",
+       "la mémoire des mots"
+      ],
+      "r": 9
+     },
+     {
+      "x": 20,
+      "y": 134,
+      "w": 212,
+      "h": 58,
+      "c": "#fff0c9",
+      "l": [
+       "#Identification des mots",
+       "le décodage"
+      ],
+      "r": 9
+     },
+     {
+      "x": 200,
+      "y": 236,
+      "w": 154,
+      "h": 58,
+      "c": "#eeeeee",
+      "l": [
+       "#Fluidité",
+       "vite, juste, avec le ton"
+      ],
+      "r": 9
+     },
+     {
+      "x": 20,
+      "y": 332,
+      "w": 212,
+      "h": 58,
+      "c": "#f8dade",
+      "l": [
+       "#Compréhension",
+       "le sens du texte"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M89 90 V131"
+     },
+     {
+      "d": "M271 90 V110 H190 V131"
+     },
+     {
+      "d": "M84 192 V329"
+     },
+     {
+      "d": "M300 236 V163 H235",
+      "t": [
+       "fluence"
+      ],
+      "x": 294,
+      "y": 218,
+      "a": "end"
+     },
+     {
+      "d": "M300 294 V361 H235",
+      "t": [
+       "expressivité"
+      ],
+      "x": 294,
+      "y": 320,
+      "a": "end"
+     }
+    ],
+    "textes": [
+     {
+      "x": 89,
+      "y": 15,
+      "t": "voie indirecte",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 271,
+      "y": 15,
+      "t": "voie directe",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "Fluence (vite et juste) pour identifier les mots, expressivité pour comprendre : ensemble, c’est la fluidité.",
+   "source": "séminaire 07, d. 36. Schéma du cours redessiné de haut en bas."
+  },
+  {
+   "id": "l45",
+   "type": "guidee",
+   "notion": "Justifier les étapes, de la 1P à la 4P",
+   "bloc": "rubriques 1.7 et 2.4",
+   "situation": "En 1P, un parent s’étonne : « Vous jouez avec des syllabes et vous frappez dans les mains. Pourquoi ne pas commencer tout de suite à lire ? »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "etapes": [
+    [
+     "Que travaille-t-on à l’oral en 1P, puis en 2P ?",
+     "En 1P, les **syllabes** ; en 2P, les **phonèmes**. C’est la **conscience phonologique**, sans mots écrits."
+    ],
+    [
+     "Pourquoi la syllabe d’abord ?",
+     "Elle est plus facile à manipuler. L’élève apprend sur elle des gestes (segmenter, supprimer, fusionner) qu’il reprend ensuite sur les phonèmes."
+    ],
+    [
+     "En quoi ces jeux préparent-ils la lecture ?",
+     "Un élève qui entend les sons d’un mot peut comprendre que les lettres les notent : c’est le **principe alphabétique**, que beaucoup d’enfants découvrent en 2P. L’élève découvre aussi les lettres : nom, son et forme."
+    ],
+    [
+     "Que fait-on en 3P-4P, et pourquoi à ce moment ?",
+     "L’étude **systématique** des **correspondances** entre graphèmes et phonèmes, pour **décoder** et **encoder**. Elle demande d’avoir compris le principe alphabétique."
+    ],
+    [
+     "Où veut-on arriver ?",
+     "À l’**automatisation** : quand l’élève identifie les mots sans effort, son énergie va à la **compréhension**."
+    ]
+   ],
+   "question": "Réponds au parent : décris les étapes de la 1P à la 4P et justifie leur ordre.",
+   "reponse": [
+    [
+     "Les trois compétences à nommer",
+     "Pour lire son premier mot : **conscience phonologique**, **principe alphabétique**, **connaissance des lettres**."
+    ],
+    [
+     "Le piège",
+     "Donner la liste des étapes sans dire en quoi chacune prépare la suivante."
+    ]
+   ],
+   "retenir": "Chaque étape prépare la suivante : entendre les sons, comprendre que les lettres les notent, étudier le code, puis l’automatiser pour comprendre.",
+   "source": "cours 06 et 07 ; séminaire 07, d. 32 ; présentation du module Décodage-encodage, p. 1 ; bloc, rubriques 1.4, 1.7 et 2.4"
+  },
+  {
+   "id": "l46",
+   "type": "situation",
+   "notion": "Trois procédures dans une même phrase",
+   "bloc": "rubriques 1.6 et 2.3",
+   "situation": "Sous une image de port, un élève de 3P lit : « Mia lave le bateau de papa. » Il lit d’un coup « Mia » (une camarade de classe), « le », « de » et « papa ». Il dit « l… a… v… lave ». Il ne connait pas encore « eau » : devant « bateau », il lit « bat… », regarde l’image et dit « bateau ! ».",
+   "origine": "Situation construite pour l’entraînement, sur le modèle de « Je donne une pomme à mon papa. » (cours 07). Corrigé proposé.",
+   "question": "Quelle procédure l’élève utilise-t-il pour chaque mot ? Justifie par ce qu’il fait. Puis dis comment « bateau » entrera dans la voie directe.",
+   "reponse": [
+    [
+     "Voie directe",
+     "« Mia », « le », « de », « papa » : il les reconnait d’emblée, ils sont dans son **lexique orthographique**."
+    ],
+    [
+     "Voie indirecte",
+     "« lave » : il convertit les graphèmes en phonèmes, puis les **fusionne**."
+    ],
+    [
+     "Recours au contexte",
+     "« bateau » : l’image et la phrase lui donnent une **hypothèse**, que le début du mot confirme (b-a-t). Ce n’est pas deviner : il **vérifie** dans les lettres."
+    ],
+    [
+     "Et ensuite",
+     "Apprendre la correspondance « eau »-/o/, décoder « bateau » correctement, puis le relire plusieurs fois dans des textes différents (**auto-apprentissage**)."
+    ]
+   ],
+   "retenir": "Ce n’est pas le mot qui décide de la procédure, mais ce que l’élève en connait déjà.",
+   "source": "cours 07, d. 50-57 ; Giasson (2011), p. 140-141 et 146 ; bloc, rubriques 1.6 et 2.3"
+  },
+  {
+   "id": "l47",
+   "type": "guidee",
+   "notion": "Analyser un jeu de sons à l’oral",
+   "bloc": "rubriques 1.4 et 2.3",
+   "situation": "En 1P, l’enseignante montre l’image d’un papillon. Un élève dit le mot et pose un jeton par morceau : « pa », « pi », « llon ». Elle enlève le premier jeton : « Et maintenant, que reste-t-il ? » Il répond : « Pillon ! »",
+   "origine": "Situation construite pour l’entraînement, sur le modèle du domino des syllabes (séminaire 06). Corrigé proposé.",
+   "etapes": [
+    [
+     "Sur quoi l’élève agit-il : des sons ou de l’écrit ? Quelle unité ?",
+     "Des **sons** : il y a une image, aucun mot écrit. L’unité est la **syllabe**."
+    ],
+    [
+     "Nomme les deux opérations.",
+     "Il **segmente** le mot en trois syllabes, puis il **supprime** la première."
+    ],
+    [
+     "Quel concept travaille-t-il ? Justifie.",
+     "La **conscience phonologique**. Il ne fait pas qu’entendre les syllabes : il agit exprès sur elles, c’est une **manipulation consciente**. Elle n’est pas phonémique, car l’unité n’est pas le phonème."
+    ],
+    [
+     "À quoi servent les jetons ?",
+     "C’est un **outil médiateur** : ils rendent les syllabes visibles sans passer par l’écrit."
+    ],
+    [
+     "Quelle activité proposer plus tard, en 2P ?",
+     "La même opération sur un **phonème**, au début d’un mot court : « fil » sans /f/, « il »."
+    ]
+   ],
+   "question": "Analyse cette activité : l’unité, les opérations, le concept, le rôle des jetons et la suite possible.",
+   "reponse": [
+    [
+     "Le piège",
+     "Écrire « conscience phonémique » dès qu’on parle de sons, ou ajouter le mot écrit sous l’image : l’élève regarderait les lettres au lieu d’écouter."
+    ]
+   ],
+   "retenir": "On nomme l’unité, puis l’opération, puis le concept, et on justifie par le geste de l’élève.",
+   "source": "séminaire 06, TP1 et corrigé (domino des syllabes) ; cours 06, d. 20 et 24 ; bloc, rubriques 1.4, 2.2 et 2.3"
+  },
+  {
+   "id": "l48",
+   "type": "copie",
+   "notion": "Conscience phonémique et lecture",
+   "bloc": "rubriques 1.3 et 1.4",
+   "origine": "Copie inventée pour l’entraînement.",
+   "copie": "« Un élève doit maitriser la conscience phonémique avant d’apprendre à lire. En 3P, quand il apprend à lire, il n’a donc plus besoin de travailler les phonèmes. »",
+   "question": "Corrige cette réponse : garde ce qui est juste et explique ce qui est faux.",
+   "reponse": [
+    [
+     "Ce qui est juste",
+     "La conscience phonologique **prépare** la lecture : comprendre que les mots se composent de phonèmes aide à découvrir le **principe alphabétique**."
+    ],
+    [
+     "Ce qui est faux",
+     "Il ne faut pas la **maitriser** avant : c’est surtout **en apprenant à lire et à écrire** que l’élève progresse dans la manipulation des phonèmes. Le lien va dans les deux sens."
+    ],
+    [
+     "En 3P",
+     "On continue donc : repérer le phonème d’une correspondance, le situer dans le mot, segmenter le mot en phonèmes pour l’écrire."
+    ]
+   ],
+   "retenir": "La conscience phonologique est à la fois cause et effet de la lecture.",
+   "source": "Giasson (2011), chapitre 7 ; séminaire 07 (démarche du module et page « ou ») ; bloc, rubriques 1.3, 1.4 et 2.3"
   }
  ]
 }

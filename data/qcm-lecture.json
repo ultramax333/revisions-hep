@@ -243,6 +243,81 @@
       "id": "FRL-P41",
       "title": "Une question posée, sa stratégie de compréhension",
       "course": "C08"
+    },
+    {
+      "id": "FRL-P42",
+      "title": "Les constituants d’une syllabe",
+      "course": "S05"
+    },
+    {
+      "id": "FRL-P43",
+      "title": "La paire minimale",
+      "course": "C05"
+    },
+    {
+      "id": "FRL-P44",
+      "title": "Transcrire une liaison",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P45",
+      "title": "Deux consonnes voisines",
+      "course": "C05"
+    },
+    {
+      "id": "FRL-P46",
+      "title": "Travailler les sons sans mots écrits",
+      "course": "C06"
+    },
+    {
+      "id": "FRL-P47",
+      "title": "Repérer un groupe de lettres",
+      "course": "S07"
+    },
+    {
+      "id": "FRL-P48",
+      "title": "Déchiffrer sans comprendre",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P49",
+      "title": "Se servir du contexte sans deviner",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P50",
+      "title": "Ce qu’on retient d’un mot écrit",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P51",
+      "title": "Trois compétences pour lire un premier mot",
+      "course": "S07"
+    },
+    {
+      "id": "FRL-P52",
+      "title": "Le rythme des correspondances",
+      "course": "C07"
+    },
+    {
+      "id": "FRL-P53",
+      "title": "Le modèle cognitif de Goigoux",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P54",
+      "title": "Reconnaitre une composante dans une activité",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P55",
+      "title": "Enseigner les quatre composantes en parallèle",
+      "course": "C08"
+    },
+    {
+      "id": "FRL-P56",
+      "title": "Le modelage",
+      "course": "C08"
     }
   ],
   "assessmentConditions": {
@@ -1406,7 +1481,7 @@
               "explanation": "On découpe ch-a-m-eau : « ch » note un seul son, et « eau » aussi. Quatre graphèmes, pour quatre phonèmes /ʃamo/."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "FRL-N17",
           "attenteId": "C19"
@@ -3031,6 +3106,1031 @@
         }
       ],
       "qcmRevision": "51cafb0a7b30a669"
+    },
+    {
+      "id": "FRL-P42",
+      "familyId": "FRL-P42",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S05",
+      "referenceId": "S05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherchez d’abord la voyelle, puis demandez-vous ce qu’elle entraine avec elle.",
+        "Pour décider. Attaque : les consonnes placées avant la voyelle. Noyau : la voyelle, toujours présente. Coda : les consonnes qui suivent la voyelle. Deux mots qui riment, comme « mur » et « sur », ont la même fin à partir de la voyelle."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.1 Les unités de la langue ; 2.2, « Décomposer une syllabe »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Le mot « bec » se dit /bɛk/. Quelle est la rime de cette syllabe ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "/b/",
+              "explanation": "C’est l’attaque : la consonne placée avant la voyelle."
+            },
+            {
+              "id": "b",
+              "text": "/ɛk/",
+              "explanation": "La rime réunit le noyau, /ɛ/, et la coda, /k/ : la voyelle et ce qui la suit. « Bec » rime ainsi avec « sec »."
+            },
+            {
+              "id": "c",
+              "text": "/ɛ/",
+              "explanation": "C’est le noyau, la voyelle seule. La rime le contient, mais ici une consonne le suit."
+            },
+            {
+              "id": "d",
+              "text": "/bɛ/",
+              "explanation": "C’est l’attaque et le noyau. La rime commence à la voyelle et laisse l’attaque dehors."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N41",
+          "attenteId": "C2"
+        }
+      ],
+      "qcmRevision": "b5eab9cd56454a00"
+    },
+    {
+      "id": "FRL-P43",
+      "familyId": "FRL-P43",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Dites les deux mots à voix haute et comparez les sons, un par un.",
+        "Pour décider. Paire minimale : deux mots qui se distinguent par un seul phonème. Le phonème s’entend ; l’orthographe ne compte pas."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "2.2 Manipuler les unités de la langue, « Commuter »"
+        },
+        {
+          "file": "2026-09-24_BP1-18FRA-1_NOTES_COURS_02.docx",
+          "location": "repère « p.21 » : paires minimales"
+        },
+        {
+          "file": "2026-11-05_BP1-18FRA-2_SUPPORT_SEMINAIRE_06.pdf",
+          "location": "d. 6, loto des paires minimales"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quels deux mots forment une paire minimale ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« vert » et « verre »",
+              "explanation": "Ces deux mots se prononcent pareil, /vɛʁ/ : aucun phonème ne change, seule l’orthographe diffère."
+            },
+            {
+              "id": "b",
+              "text": "« chapeau » et « bateau »",
+              "explanation": "Ils riment, mais deux phonèmes changent : /ʃ/ et /p/ dans l’un, /b/ et /t/ dans l’autre."
+            },
+            {
+              "id": "c",
+              "text": "« fil » et « four »",
+              "explanation": "Ils commencent par le même son, /f/, mais tout ce qui suit change."
+            },
+            {
+              "id": "d",
+              "text": "« poule » et « boule »",
+              "explanation": "Un seul phonème change, à la même place : /p/ devient /b/. Remplacer ainsi un phonème s’appelle commuter."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "FRL-N42",
+          "attenteId": "C19"
+        }
+      ],
+      "qcmRevision": "459432d68110bb36"
+    },
+    {
+      "id": "FRL-P44",
+      "familyId": "FRL-P44",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Dites les deux mots d’une traite, puis écoutez ce qui se passe entre eux.",
+        "Pour décider. En alphabet phonétique, un signe note un son entendu ; une lettre qu’on n’entend pas ne se note pas."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "2.1 Réaliser une transcription phonétique"
+        },
+        {
+          "file": "2026-11-05_BP1-18FRA-1_SUPPORT_COURS_06_Principe_alphabetique.pdf",
+          "location": "d. 9 et 10 : la parole entendue, avec ses liaisons"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Comment transcrit-on « les amis », dit d’une traite, en alphabet phonétique ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "/lezami/",
+              "explanation": "On note ce qu’on entend : la liaison fait entendre /z/ entre les deux mots, et le s final d’« amis » reste muet."
+            },
+            {
+              "id": "b",
+              "text": "/lesami/",
+              "explanation": "Le s de « les » s’écrit s, mais dans la liaison on entend /z/, comme dans « les étudiants »."
+            },
+            {
+              "id": "c",
+              "text": "/leami/",
+              "explanation": "Il manque le son de la liaison : on ne dit pas « lé ami », on entend une consonne entre les deux mots."
+            },
+            {
+              "id": "d",
+              "text": "/ləzami/",
+              "explanation": "/ə/ est la voyelle de « le ». Dans « les », on entend /e/."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N43",
+          "attenteId": "C4"
+        }
+      ],
+      "qcmRevision": "0f5912e96cc08e2f"
+    },
+    {
+      "id": "FRL-P45",
+      "familyId": "FRL-P45",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Dites les deux sons et comparez-les sur les trois critères d’une consonne.",
+        "Pour décider. Une consonne se décrit par trois choses : la manière dont l’air sort (en explosion ou en frottement), l’endroit où le son se forme, et la vibration ou non des cordes vocales. Pour /m/ et /n/, l’air sort par le nez."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.5 Les phonèmes dans l’appareil phonatoire"
+        },
+        {
+          "file": "2026-10-15_BP1-18FRA_COURS_05.pdf",
+          "location": "d. 51 à 53 : définition et classement des consonnes"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève dit « fache » au lieu de « vache ». Qu’est-ce qui change entre le son attendu et le son qu’il produit ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le lieu : /v/ se forme aux lèvres, /f/ au fond de la gorge",
+              "explanation": "Les deux sons se forment au même endroit, à l’avant de la bouche."
+            },
+            {
+              "id": "b",
+              "text": "Le mode : /v/ sort en explosion, /f/ en frottement",
+              "explanation": "Les deux sortent en frottement : on peut les prolonger, « vvvv » et « ffff »."
+            },
+            {
+              "id": "c",
+              "text": "Les cordes vocales : elles vibrent pour /v/, pas pour /f/",
+              "explanation": "/v/ est une consonne sonore, /f/ une consonne sourde. Tout le reste est pareil : c’est pourquoi on les confond facilement."
+            },
+            {
+              "id": "d",
+              "text": "Le passage de l’air : par le nez pour /v/, par la bouche pour /f/",
+              "explanation": "Dans les deux cas, l’air sort par la bouche. Il sort par le nez pour /m/, /n/ et /ɲ/."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N44",
+          "attenteId": "C3"
+        }
+      ],
+      "qcmRevision": "6da76749aec14773"
+    },
+    {
+      "id": "FRL-P46",
+      "familyId": "FRL-P46",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Imaginez ce que fait un élève quand le mot est écrit sous l’image.",
+        "Pour décider. Conscience phonologique : se représenter la langue orale comme une suite d’unités et agir sur elles. Lexique orthographique : les mots écrits que l’on reconnait aussitôt. Phonème : l’unité de son ; lettre : un signe de l’alphabet."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.4 Les étapes de l’enseignement de la conscience phonologique"
+        },
+        {
+          "file": "2026-11-05_BP1-18FRA-1_SUPPORT_COURS_06_Principe_alphabetique.pdf",
+          "location": "d. 24 : « à éviter ! »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 2P, les élèves trient des images selon qu’on entend /u/ (« ou ») ou non dans le mot. L’enseignante cache le mot écrit sous chaque image. Pourquoi ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour que l’élève ne retienne pas le mot par sa silhouette",
+              "explanation": "C’est un souci de la mémorisation des mots écrits, quand on construit le lexique orthographique. Ici, l’élève doit écouter."
+            },
+            {
+              "id": "b",
+              "text": "Pour que l’élève écoute le son au lieu de chercher les lettres",
+              "explanation": "Avec le mot écrit, l’élève peut trier à l’œil, en cherchant « ou ». La tâche ne travaillerait plus la conscience phonologique, qui porte sur l’oral."
+            },
+            {
+              "id": "c",
+              "text": "Pour que l’élève travaille la syllabe avant le phonème",
+              "explanation": "C’est l’ordre des unités, un autre principe. Cacher l’écrit n’y change rien : l’unité est ici un phonème."
+            },
+            {
+              "id": "d",
+              "text": "Pour que l’élève ne rencontre pas les lettres avant la 3P",
+              "explanation": "Les élèves découvrent déjà les lettres en 1P-2P, dans d’autres activités. L’étude systématique du code commence en 3P."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N45",
+          "attenteId": "C9"
+        }
+      ],
+      "qcmRevision": "12f1319141ef69a1"
+    },
+    {
+      "id": "FRL-P47",
+      "familyId": "FRL-P47",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S07",
+      "referenceId": "S07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous si l’élève a besoin d’entendre ou de comprendre le mot pour réussir.",
+        "Pour décider. Conscience phonémique : agir sur les phonèmes, à l’oral. Correspondance phonème-graphème : relier un graphème au son qu’il note. Décodage : identifier un mot écrit et en comprendre le sens. Graphème : une lettre ou un groupe de lettres, l’unité de l’écrit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "2.3 Analyser les concepts, page « ou » du fascicule Code, tâche 3"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-2_SUPPORT_SEMINAIRE_07.pdf",
+          "location": "d. 26 : page « ou » du fascicule Code"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 3P, les élèves entourent « ch » dans une liste de mots écrits. Ils ne lisent pas les mots et ne disent aucun son. Que travaillent-ils ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La conscience phonémique",
+              "explanation": "Il faudrait agir sur le son /ʃ/, par exemple trier des images selon qu’on l’entend. Ici, personne ne dit ni n’écoute rien."
+            },
+            {
+              "id": "b",
+              "text": "Le décodage des mots",
+              "explanation": "Il faudrait identifier chaque mot et le comprendre. On peut entourer « ch » sans savoir lire le mot."
+            },
+            {
+              "id": "c",
+              "text": "La correspondance entre « ch » et son phonème",
+              "explanation": "Il faudrait relier « ch » au son /ʃ/, en le disant ou en l’écrivant sous dictée. Ce lien n’est pas demandé ici."
+            },
+            {
+              "id": "d",
+              "text": "Le graphème « ch »",
+              "explanation": "L’élève repère à l’œil un groupe de lettres, comme un bloc. C’est le geste qui permet de nommer le concept."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N46",
+          "attenteId": "C18"
+        }
+      ],
+      "qcmRevision": "cbdbf3d6ef97cf02"
+    },
+    {
+      "id": "FRL-P48",
+      "familyId": "FRL-P48",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regardez ce que l’élève réussit, puis ce qui lui manque encore.",
+        "Pour décider. Déchiffrer : donner à chaque graphème son phonème, puis fusionner. Décoder : identifier le mot écrit et en comprendre le sens. Encoder : partir des sons d’un mot pour l’écrire. Voie directe : reconnaitre aussitôt un mot que l’on connait à l’écrit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.6 Décodage et encodage"
+        },
+        {
+          "file": "08_Giasson_2011_Lecture_Ch11_Identification_mots_pp130-143.pdf",
+          "location": "p. 131 : déchiffrage et décodage"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-1_SUPPORT_COURS_07.pdf",
+          "location": "d. 44 et 46"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève assemble les sons de « tapir » et dit le mot sans erreur. Il n’a jamais entendu ce mot et ne sait pas ce qu’il veut dire. Qu’a-t-il fait ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il a déchiffré le mot, sans le décoder",
+              "explanation": "Il a converti les graphèmes en sons et les a fusionnés : c’est déchiffrer. Pour décoder, il faudrait aussi reconnaitre le sens du mot."
+            },
+            {
+              "id": "b",
+              "text": "Il a décodé le mot, même sans le comprendre",
+              "explanation": "Décoder va jusqu’au sens. Dire le mot juste n’y suffit pas."
+            },
+            {
+              "id": "c",
+              "text": "Il a reconnu le mot par la voie directe",
+              "explanation": "La voie directe reconnait d’emblée un mot connu. Ici, le mot est nouveau et l’élève assemble ses sons."
+            },
+            {
+              "id": "d",
+              "text": "Il a encodé le mot, un son après l’autre",
+              "explanation": "Encoder fait le chemin inverse : on part des sons pour écrire le mot."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N47",
+          "attenteId": "C12"
+        }
+      ],
+      "qcmRevision": "17d5fcdf735b9108"
+    },
+    {
+      "id": "FRL-P49",
+      "familyId": "FRL-P49",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Le reste de la phrase donne une idée. Qu’est-ce qui permet de savoir si elle est bonne ?",
+        "Pour décider. Recours au contexte : se servir de la phrase et des images pour identifier un mot qu’on ne sait pas encore déchiffrer. Il ne remplace pas le décodage : on part d’une hypothèse, pas d’une devinette."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.6 Recours au contexte"
+        },
+        {
+          "file": "08_Giasson_2011_Lecture_Ch11_Identification_mots_pp130-143.pdf",
+          "location": "p. 140-141 : l’apport du contexte ; se servir du contexte n’est pas synonyme de deviner"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans « Papa coupe le pain avec un couteau », un élève bute sur le dernier mot. D’après la phrase, il pense à « couteau ». Que doit-il faire ensuite ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Continuer sa lecture, puisque la phrase a du sens",
+              "explanation": "« Papa coupe le pain avec un canif » aurait aussi du sens. Sans regarder le mot, il devine."
+            },
+            {
+              "id": "b",
+              "text": "Regarder l’image pour confirmer son idée",
+              "explanation": "L’image peut donner l’idée, mais elle ne vérifie pas le mot écrit : ce sont les lettres qui le disent."
+            },
+            {
+              "id": "c",
+              "text": "Vérifier son idée dans les lettres du mot écrit",
+              "explanation": "Le contexte donne une hypothèse ; les lettres disent si elle est juste. Ici, le début du mot, « cou », la confirme."
+            },
+            {
+              "id": "d",
+              "text": "Abandonner son idée : se servir du contexte, c’est deviner",
+              "explanation": "Se servir du contexte n’est pas deviner : on fait une hypothèse, puis on la vérifie dans le mot écrit."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N48",
+          "attenteId": "C14"
+        }
+      ],
+      "qcmRevision": "e533230bafde043e"
+    },
+    {
+      "id": "FRL-P50",
+      "familyId": "FRL-P50",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Qu’est-ce qui aide l’élève devant l’affiche et qui n’est plus là dans le livre ?",
+        "Pour décider. Mémorisation orthographique : retenir un mot lettre après lettre, dans l’ordre. Lexique orthographique : les mots écrits que l’élève reconnait aussitôt. Encoder : écrire un mot à partir de ses sons."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.6 Lexique orthographique, « Mémorisation orthographique »"
+        },
+        {
+          "file": "Goigoux_Cebe_2006_Chapitre_2.pdf",
+          "location": "p. 26 : mémoriser la suite des lettres, pas l’allure du mot"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-1_SUPPORT_COURS_07.pdf",
+          "location": "d. 49 et 56"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une élève lit tout de suite « samedi » sur l’affiche des jours de la classe, mais pas dans un livre. Comment l’expliquer ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle ne connait pas encore ce mot à l’oral",
+              "explanation": "Elle le dit devant l’affiche : elle le connait à l’oral. C’est le mot écrit qu’elle ne reconnait pas."
+            },
+            {
+              "id": "b",
+              "text": "Elle a trop déchiffré ce mot au lieu de le photographier",
+              "explanation": "C’est l’inverse : décoder un mot laisse une trace en mémoire, alors que « photographier » son allure ne marche pas."
+            },
+            {
+              "id": "c",
+              "text": "Elle sait déjà lire ce mot, mais pas encore l’encoder",
+              "explanation": "Encoder, c’est écrire le mot. Ici, la difficulté est de le reconnaitre en lisant."
+            },
+            {
+              "id": "d",
+              "text": "Elle s’aide de ce qui entoure le mot, pas de ses lettres",
+              "explanation": "L’affiche donne des indices qui n’ont rien à voir avec les lettres. Pour que le mot entre dans son lexique orthographique, il faut lui faire analyser la suite des lettres."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N49",
+          "attenteId": "C15"
+        }
+      ],
+      "qcmRevision": "6dba4a815720d032"
+    },
+    {
+      "id": "FRL-P51",
+      "familyId": "FRL-P51",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "S07",
+      "referenceId": "S07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pensez à un élève de 2P qui n’a encore jamais lu un mot seul : que doit-il déjà entendre, savoir et comprendre ?",
+        "Pour décider. Conscience phonologique : se représenter et manipuler les unités de l’oral. Principe alphabétique : comprendre que les graphèmes notent les phonèmes. Trois facteurs de Goigoux : ce dont dépend la performance en lecture. Trois procédures : ce que fait un lecteur débutant devant un mot."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "1.7 Les étapes de l’apprentissage initial de la lecture"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-2_SUPPORT_SEMINAIRE_07.pdf",
+          "location": "d. 32 : « 3 compétences essentielles »"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-2_NOTES_SEMINAIRE_07.docx",
+          "location": "repère p. 31"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quelles sont les trois compétences essentielles pour qu’un élève lise son premier mot ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Conscience phonologique, principe alphabétique, lettres",
+              "explanation": "Entendre les sons, comprendre que l’écrit les note, connaitre les lettres : avec ces trois compétences, l’élève peut commencer à déchiffrer."
+            },
+            {
+              "id": "b",
+              "text": "Décodage, compréhension de l’oral, compréhension de l’écrit",
+              "explanation": "Ce sont les trois facteurs du modèle de Goigoux : ils disent de quoi dépend la lecture, pas ce qu’il faut pour un premier mot."
+            },
+            {
+              "id": "c",
+              "text": "Voie indirecte, voie directe, recours au contexte",
+              "explanation": "Ce sont les trois procédures que le lecteur débutant utilise pour identifier les mots."
+            },
+            {
+              "id": "d",
+              "text": "Lexique orthographique, fluence, expressivité",
+              "explanation": "Ils viennent après le premier mot : des mots reconnus aussitôt, puis une lecture rapide, juste et avec le ton."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N50",
+          "attenteId": "C16"
+        }
+      ],
+      "qcmRevision": "39643e8af5ff8320"
+    },
+    {
+      "id": "FRL-P52",
+      "familyId": "FRL-P52",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C07",
+      "referenceId": "C07",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Reprenez un par un les choix que l’on fait en planifiant.",
+        "Pour décider. Planifier l’étude des correspondances, c’est fixer un ordre, un rythme et une entrée (par le son ou par l’écrit). Synthèse : partir des sons pour former des mots. Analyse : partir de mots connus."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "2.4, « Planifier, c’est fixer l’ordre, le rythme et l’entrée »"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-1_SUPPORT_COURS_07.pdf",
+          "location": "d. 31"
+        },
+        {
+          "file": "2026-11-12_BP1-18FRA-1_NOTES_COURS_07.docx",
+          "location": "repère p. 31 : le type d’entrée n’est pas un prédicteur de réussite, le rythme oui"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans l’étude des correspondances, qu’est-ce qui prédit la réussite en lecture ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’entrée : partir du phonème",
+              "explanation": "Au cours, le type d’entrée ne prédit pas la réussite. Giasson conseille de partir du phonème en 3P, sans en faire un prédicteur."
+            },
+            {
+              "id": "b",
+              "text": "Le rythme : aller vite dès le début",
+              "explanation": "Environ deux correspondances par semaine au début : l’élève a vite de quoi fusionner et lire de vrais mots. Le rythme ralentit quand les correspondances deviennent plus complexes."
+            },
+            {
+              "id": "c",
+              "text": "La maitrise : tout acquérir avant d’avancer",
+              "explanation": "On avance sans attendre : la consolidation, à la fin de chaque temps, reprend toutes les correspondances étudiées."
+            },
+            {
+              "id": "d",
+              "text": "La démarche : partir de mots entiers",
+              "explanation": "Partir des mots est l’analyse, partir des sons la synthèse. Aucune recherche n’a montré qu’une démarche était supérieure."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N51",
+          "attenteId": "C17"
+        }
+      ],
+      "qcmRevision": "405ed2e22c00042f"
+    },
+    {
+      "id": "FRL-P53",
+      "familyId": "FRL-P53",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque situation, demandez-vous ce que l’élève réussit déjà, et ce qui se passe quand un des éléments manque.",
+        "Pour décider. Décodage : identifier les mots écrits. Compréhension de l’oral : comprendre les phrases et une histoire racontée. Compréhension de l’écrit : relier les informations d’un texte écrit et trouver l’implicite. La production de textes appartient à un autre modèle, celui des quatre composantes."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "3.1 Les modèles de la lecture"
+        },
+        {
+          "file": "2026-11-19_BP1-18FRA-1_SUPPORT_COURS_08_Lecture.pdf",
+          "location": "d. 38 (Goigoux, 2008) et d. 62-63"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève de 4P lit vite et sans erreur. Il ne comprend pas l’histoire, et pas davantage quand on la lui raconte avec des mots simples. Quel facteur du modèle de Goigoux faut-il renforcer d’abord ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le décodage",
+              "explanation": "Il lit vite et sans erreur : ce facteur est solide."
+            },
+            {
+              "id": "b",
+              "text": "La production de textes",
+              "explanation": "C’est une des quatre composantes, l’autre modèle de Goigoux. Les trois facteurs ne concernent que la lecture."
+            },
+            {
+              "id": "c",
+              "text": "La compréhension de l’oral",
+              "explanation": "La difficulté est là même sans écrit, avec une histoire racontée simplement. Il faut donc renforcer l’oral : vocabulaire courant, phrases, histoires racontées."
+            },
+            {
+              "id": "d",
+              "text": "La compréhension de l’écrit",
+              "explanation": "Elle serait en cause s’il comprenait l’histoire racontée, mais pas le texte écrit, avec ses reprises et son implicite."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N52",
+          "attenteId": "T3"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans le modèle de Goigoux, « Lecture = D × Co × Cé », que veulent dire les signes « × » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un facteur fort peut remplacer un facteur faible",
+              "explanation": "Ce serait vrai si les facteurs s’additionnaient. Dans un produit, aucun ne compense un facteur nul."
+            },
+            {
+              "id": "b",
+              "text": "Les facteurs se travaillent l’un après l’autre",
+              "explanation": "Au contraire, il faut travailler les trois dès la 1P. Le signe dit comment ils se combinent, pas dans quel ordre on les enseigne."
+            },
+            {
+              "id": "c",
+              "text": "Chaque facteur se travaille avec plusieurs activités",
+              "explanation": "Le signe ne parle pas des activités : il dit de quoi dépend la performance en lecture."
+            },
+            {
+              "id": "d",
+              "text": "Si un facteur est nul, la lecture l’est aussi",
+              "explanation": "C’est un produit : zéro fois n’importe quoi donne zéro. Un élève qui ne décode rien ne lit pas, même s’il comprend très bien à l’oral."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N52",
+          "attenteId": "T3"
+        }
+      ],
+      "qcmRevision": "afbb149b1e7bebd6"
+    },
+    {
+      "id": "FRL-P54",
+      "familyId": "FRL-P54",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demandez-vous ce que l’élève doit surtout faire pour réussir : lire un mot, comprendre une histoire, composer un texte ou découvrir à quoi sert un écrit.",
+        "Pour décider. Identification et production de mots écrits : lire ou écrire des mots. Compréhension de textes écrits : comprendre une histoire, lue par l’élève ou par l’adulte. Production de textes écrits : composer un texte, seul ou en le dictant. Acculturation à l’écrit : se familiariser avec les supports de l’écrit et leurs usages."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "3.1 Les quatre composantes ; 4.1"
+        },
+        {
+          "file": "2026-11-19_BP1-18FRA-1_SUPPORT_COURS_08_Lecture.pdf",
+          "location": "d. 45 à 60 (Goigoux, 2004)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 1P, l’affiche d’un cirque est accrochée au tableau. Les élèves cherchent qui l’a faite, à qui elle s’adresse et à quoi elle sert. Quelle composante travaille-t-on surtout ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Acculturation à l’écrit",
+              "explanation": "Les élèves découvrent un support de l’écrit et son usage : une affiche sert à annoncer quelque chose à un public."
+            },
+            {
+              "id": "b",
+              "text": "Identification et production de mots écrits",
+              "explanation": "On ne leur demande ni de lire ni d’écrire un mot de l’affiche."
+            },
+            {
+              "id": "c",
+              "text": "Compréhension de textes écrits",
+              "explanation": "Il s’agirait de comprendre un texte, par exemple une histoire. Ici, on cherche à quoi sert ce genre d’écrit."
+            },
+            {
+              "id": "d",
+              "text": "Production de textes écrits",
+              "explanation": "Il faudrait composer un texte, par exemple dicter une affiche à l’enseignante."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N53",
+          "attenteId": "T6"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 2P, l’enseignante lit un album à la classe. Chaque élève choisit ensuite, entre trois dessins, celui qui montre pourquoi le héros s’est enfui. Quelle composante travaille-t-on surtout ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Acculturation à l’écrit",
+              "explanation": "Les élèves ne cherchent pas à quoi sert un album : ils cherchent ce qui se passe dans l’histoire."
+            },
+            {
+              "id": "b",
+              "text": "Identification et production de mots écrits",
+              "explanation": "Les élèves ne lisent aucun mot : c’est l’enseignante qui lit."
+            },
+            {
+              "id": "c",
+              "text": "Compréhension de textes écrits",
+              "explanation": "L’enseignante décode à leur place ; les élèves doivent comprendre l’histoire et trouver une cause. C’est bien un texte écrit, même s’ils l’entendent."
+            },
+            {
+              "id": "d",
+              "text": "Production de textes écrits",
+              "explanation": "Les élèves choisissent un dessin. Ils ne composent aucun texte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N53",
+          "attenteId": "T6"
+        }
+      ],
+      "qcmRevision": "e99e553e2c5aefcb"
+    },
+    {
+      "id": "FRL-P55",
+      "familyId": "FRL-P55",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Imaginez la semaine d’une classe de 1P : que verrait-on chaque jour ?",
+        "Pour décider. Les quatre composantes : acculturation à l’écrit, identification et production de mots, compréhension de textes, production de textes. Goigoux parle de les « mener de front »."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "3.1 Les quatre composantes et leur enseignement en parallèle"
+        },
+        {
+          "file": "2026-11-19_BP1-18FRA-1_SUPPORT_COURS_08_Lecture.pdf",
+          "location": "d. 45 (Goigoux, 2004, p. 40)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que veut dire enseigner les quatre composantes de la lecture « en parallèle » ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Consacrer à chacune une période de l’année, l’une après l’autre",
+              "explanation": "Les élèves travailleraient alors une composante à la fois. En parallèle, les quatre avancent ensemble."
+            },
+            {
+              "id": "b",
+              "text": "Travailler les quatre chaque jour, sans attendre d’en maitriser une",
+              "explanation": "On les mène de front. Un élève qui ne sait pas encore lire comprend déjà des histoires qu’on lui lit et dicte déjà des textes."
+            },
+            {
+              "id": "c",
+              "text": "Réunir les quatre dans chaque activité proposée aux élèves",
+              "explanation": "Une activité a souvent une composante dominante. C’est l’ensemble des activités de la journée qui couvre les quatre."
+            },
+            {
+              "id": "d",
+              "text": "Commencer par les mots, et garder les textes pour la 3P et la 4P",
+              "explanation": "C’est justement ce qu’on évite : on n’attend pas que l’élève identifie les mots pour travailler la compréhension et la production de textes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRL-N54",
+          "attenteId": "T4"
+        }
+      ],
+      "qcmRevision": "f734505f9191fd6f"
+    },
+    {
+      "id": "FRL-P56",
+      "familyId": "FRL-P56",
+      "module": "BP1-18FRA",
+      "collection": "fra-lecture-pilote",
+      "sourceBankId": "QCM_BP1-18FRA_S1_LECTURE_PILOTE",
+      "course": "C08",
+      "referenceId": "C08",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Lot pilote · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherchez la phrase où l’enseignante montre comment elle pense.",
+        "Pour décider. Modelage : rendre visibles les raisonnements de l’expert·e, en montrant comment on s’y prend. Rappel de récit : l’élève dit avec ses mots ce qu’il a compris. Échanges oraux : les élèves discutent et justifient."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Lecture.docx (v37)",
+          "location": "3.2, « Modelage »"
+        },
+        {
+          "file": "2026-11-19_BP1-18FRA-1_SUPPORT_COURS_08_Lecture.pdf",
+          "location": "d. 43 : « Pratiquer le modelage : rendre visibles les raisonnements de l’expert·e »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "L’enseignante lit : « Tom claque des dents et cherche sa veste. » Que dit-elle ensuite si elle pratique le modelage ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Moi, je me dis : il claque des dents, il cherche sa veste, donc il a froid. »",
+              "explanation": "Elle montre son propre raisonnement, des indices jusqu’à la conclusion. Les élèves voient comment elle comble ce que le texte ne dit pas."
+            },
+            {
+              "id": "b",
+              "text": "« À votre avis, pourquoi claque-t-il des dents ? Dites-le à la classe. »",
+              "explanation": "Elle fait échanger les élèves à l’oral, un autre principe. Elle ne montre pas encore comment elle raisonne."
+            },
+            {
+              "id": "c",
+              "text": "« Tom a froid. Retenez-le bien, car c’est important pour la suite. »",
+              "explanation": "Elle donne la conclusion sans montrer comment elle l’a trouvée."
+            },
+            {
+              "id": "d",
+              "text": "« Racontez-moi avec vos mots ce qui arrive à Tom depuis le début. »",
+              "explanation": "C’est un rappel de récit : l’élève dit ce qu’il a compris."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "FRL-N55",
+          "attenteId": "T8.1"
+        }
+      ],
+      "qcmRevision": "30b89fe28c931836"
     }
   ],
   "attentes": [
@@ -3221,7 +4321,7 @@
       "label": "Modèles de la lecture : modèle de Goigoux",
       "operation": "présenter le modèle de Goigoux, dire ce que contient chaque facteur et ce qu'il implique pour l'enseignement",
       "weight": 1,
-      "savoir": "Modèles de la lecture : modèle de Goigoux (trois facteurs)"
+      "savoir": "Dans le modèle cognitif de Goigoux, la lecture dépend de trois facteurs qui se multiplient : le décodage, la compréhension de l’oral et la compréhension de l’écrit. Si l’un est nul, la lecture l’est aussi : on travaille donc les trois dès la 1P."
     },
     {
       "id": "T3.1",
@@ -3317,7 +4417,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_LECTURE",
-    "version": "v06"
+    "version": "v07"
   },
-  "bankRevision": "de4adffc0a69e0bd"
+  "bankRevision": "91d3bbd84ec9ca46"
 }

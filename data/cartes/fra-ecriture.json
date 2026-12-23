@@ -117,6 +117,37 @@
    "source": "cours 09, d. 27-30 ; bloc, rubrique 3.1.1"
   },
   {
+   "id": "e40",
+   "type": "notion",
+   "notion": "La nature de l’écrit : la réponse d’ensemble",
+   "bloc": "rubrique 3.1.1",
+   "question": "Que veut-on dire quand on parle de la **nature de l’écrit** ? Donne les grandes idées du cours, avec un exemple pour chacune.",
+   "reponse": [
+    [
+     "Écrire a deux sens",
+     "**Rédiger un texte** (production de l’écrit, L1 11-12) et **tracer des lettres** (geste d’écriture, L1 18). Exemple : inventer une devinette ; tracer un « m »."
+    ],
+    [
+     "L’écrit est plus abstrait que l’oral",
+     [
+      "**Double symbolisation** : la chose, puis le mot dit, puis le mot écrit.",
+      "**Double abstraction** : ni intonation, ni interlocuteur présent.",
+      "Exemple : dans une lettre, « il est là-bas » ne se comprend pas ; il faut dire qui et où."
+     ]
+    ],
+    [
+     "L’écrit est un système de codes",
+     [
+      "**Alphabétique** : note du son (« ch »).",
+      "**Orthographique** : note du sens (le « s » de « amis »).",
+      "**Extra-alphabétiques** : forme des lettres, page, lisibilité."
+     ]
+    ]
+   ],
+   "retenir": "Écrire a deux sens, l’écrit est plus abstrait que l’oral, et il forme un système de codes.",
+   "source": "cours 09, d. 17-31 ; bloc, rubrique 3.1.1. Exemples construits pour l’entraînement."
+  },
+  {
    "id": "e4",
    "type": "situation",
    "notion": "L’oral écrivable",
@@ -147,6 +178,208 @@
    ],
    "retenir": "Le français parlé n’est pas « incorrect », mais on ne peut pas écrire comme on parle.",
    "source": "RNE, p. 3.1-3.3 ; cours 09, d. 61-66 ; bloc, rubrique 3.1.2"
+  },
+  {
+   "id": "e36",
+   "type": "schema",
+   "notion": "Le système d’écriture du français",
+   "bloc": "rubrique 3.1.1",
+   "question": "À droite, un exemple pour chaque code. Place les codes du système d’écriture, de haut en bas.",
+   "schema": {
+    "nom": "Schéma en arbre du système d’écriture du français : le code alphabétique, le code orthographique et les codes extra-alphabétiques, qui se divisent en trois codes",
+    "h": 452,
+    "mots": [
+     "Textuel",
+     "Orthographique",
+     "Des supports",
+     "Extra-alphabétiques",
+     "Alphabétique",
+     "Typographique"
+    ],
+    "boites": [
+     {
+      "x": 32,
+      "y": 60,
+      "w": 190,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Alphabétique",
+       "note du son"
+      ]
+     },
+     {
+      "x": 32,
+      "y": 130,
+      "w": 190,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Orthographique",
+       "note du sens"
+      ]
+     },
+     {
+      "x": 32,
+      "y": 200,
+      "w": 190,
+      "h": 56,
+      "c": "#fff0c9",
+      "l": [
+       "#Extra-alphabétiques",
+       "trois autres codes"
+      ]
+     },
+     {
+      "x": 56,
+      "y": 284,
+      "w": 186,
+      "h": 48,
+      "c": "#fbe2cf",
+      "l": [
+       "#Typographique",
+       "forme des lettres"
+      ]
+     },
+     {
+      "x": 56,
+      "y": 342,
+      "w": 186,
+      "h": 48,
+      "c": "#fbe2cf",
+      "l": [
+       "#Des supports",
+       "place sur la page"
+      ]
+     },
+     {
+      "x": 56,
+      "y": 400,
+      "w": 186,
+      "h": 48,
+      "c": "#fbe2cf",
+      "l": [
+       "#Textuel",
+       "lisibilité du texte"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 8,
+      "w": 344,
+      "h": 34,
+      "c": "#eeeeee",
+      "l": [
+       "#Système d’écriture du français"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M18 42 V88 H29"
+     },
+     {
+      "d": "M18 88 V158 H29"
+     },
+     {
+      "d": "M18 158 V228 H29"
+     },
+     {
+      "d": "M46 256 V308 H53"
+     },
+     {
+      "d": "M46 308 V366 H53"
+     },
+     {
+      "d": "M46 366 V424 H53"
+     }
+    ],
+    "textes": [
+     {
+      "x": 232,
+      "y": 85,
+      "t": "« ch » note",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 232,
+      "y": 101,
+      "t": "[ʃ] dans « chat »",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 232,
+      "y": 155,
+      "t": "le « t » d’« enfant »",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 232,
+      "y": 171,
+      "t": "rappelle « enfantin »",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 305,
+      "t": "capitale,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 321,
+      "t": "cursive",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 363,
+      "t": "date en haut,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 379,
+      "t": "liste en colonne",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 421,
+      "t": "espaces, titres,",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     },
+     {
+      "x": 248,
+      "y": 437,
+      "t": "ponctuation",
+      "a": "start",
+      "s": 12.5,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "L’alphabétique note du son, l’orthographique note du sens ; les extra-alphabétiques concernent la forme des lettres, la page et la lisibilité.",
+   "source": "cours 09, d. 27-31 et 43 (d’après Catach) ; bloc, rubrique 3.1.1. Dessin fait pour ces cartes à partir du cours."
   },
   {
    "id": "e5",
@@ -316,6 +549,164 @@
    "source": "cours 09, d. 41 et 51-55 ; séminaire 09 ; bloc, rubriques 3.1.3 et 3.1.8"
   },
   {
+   "id": "e38",
+   "type": "schema",
+   "notion": "Méthode d’analyse des écrits émergents : les quatre temps",
+   "bloc": "rubrique 3.1.8",
+   "question": "Une élève de 2P a écrit « LE GATO È BON ». À droite, l’analyse de sa trace : place à gauche le temps de la méthode qui correspond.",
+   "schema": {
+    "nom": "Schéma de la méthode d’analyse d’un écrit émergent : à gauche les quatre temps, à droite l’exemple « LE GATO È BON »",
+    "h": 398,
+    "mots": [
+     "Extra-alphabétiques",
+     "Piste didactique",
+     "Stade dominant",
+     "Argument et exemple"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 40,
+      "w": 182,
+      "h": 64,
+      "c": "#dbe7f4",
+      "l": [
+       "#Stade dominant",
+       "avec Frith"
+      ]
+     },
+     {
+      "x": 6,
+      "y": 134,
+      "w": 182,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Argument",
+       "#et exemple"
+      ]
+     },
+     {
+      "x": 6,
+      "y": 228,
+      "w": 182,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Extra-alphabétiques",
+       "une remarque, avec Catach"
+      ]
+     },
+     {
+      "x": 6,
+      "y": 322,
+      "w": 182,
+      "h": 64,
+      "c": "#fbe2cf",
+      "l": [
+       "#Piste didactique",
+       "pour une difficulté vue"
+      ]
+     },
+     {
+      "x": 208,
+      "y": 40,
+      "w": 146,
+      "h": 64,
+      "c": "#ffffff",
+      "l": [
+       "« Elle en est",
+       "à l’alphabétique. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 208,
+      "y": 134,
+      "w": 146,
+      "h": 64,
+      "c": "#ffffff",
+      "l": [
+       "« GATO » : ce qu’on",
+       "entend est noté."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 208,
+      "y": 228,
+      "w": 146,
+      "h": 64,
+      "c": "#ffffff",
+      "l": [
+       "Capitales, espaces ;",
+       "pas de point."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 208,
+      "y": 322,
+      "w": 146,
+      "h": 64,
+      "c": "#ffffff",
+      "l": [
+       "Travailler « eau » :",
+       "gâteau, bateau."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M97 104 V131"
+     },
+     {
+      "d": "M97 198 V225"
+     },
+     {
+      "d": "M97 292 V319"
+     },
+     {
+      "d": "M188 72 H208",
+      "sans": 1
+     },
+     {
+      "d": "M188 166 H208",
+      "sans": 1
+     },
+     {
+      "d": "M188 260 H208",
+      "sans": 1
+     },
+     {
+      "d": "M188 354 H208",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 97,
+      "y": 24,
+      "t": "Ce qu’on fait",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 281,
+      "y": 24,
+      "t": "L’exemple",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "Le stade, la preuve tirée de la trace, une remarque sur les codes extra-alphabétiques, puis une piste qui répond à une difficulté observée.",
+   "source": "cours 09, d. 50-53 ; séminaire 09, d. 24-25 ; bloc, rubrique 3.1.8. Trace et analyse construites pour l’entraînement."
+  },
+  {
    "id": "e8",
    "type": "guidee",
    "notion": "Méthode d’analyse des écrits émergents",
@@ -365,6 +756,57 @@
    ],
    "retenir": "Stade dominant ; argument et exemple ; codes extra-alphabétiques ; difficulté et piste.",
    "source": "cours 09, d. 43 et 50-55 ; séminaire 09, d. 14 ; bloc, rubrique 3.1.8. Trace construite, corrigé proposé."
+  },
+  {
+   "id": "e41",
+   "type": "guidee",
+   "notion": "Analyser un écrit au stade orthographique",
+   "bloc": "rubrique 3.1.8",
+   "situation": "En 3P, Mathéo écrit : « Mon chien et très gentil. Il court vite dans les champs, puis il dort. » On lui avait dit : « Écris comme tu penses. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cet écrit d’élève et propose de quoi le faire progresser.",
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Un autre argument tiré de la trace (le « t » de « court »), ou une autre remarque sur la présentation (les espaces entre les mots)."
+    ],
+    [
+     "Attention",
+     "Une erreur isolée ne change pas le stade : on cherche ce qui **domine** dans la trace."
+    ]
+   ],
+   "etapes": [
+    [
+     "Quel stade domine (Frith) ?",
+     "**Orthographique**."
+    ],
+    [
+     "Donne un argument et un exemple.",
+     [
+      "Argument : il écrit des lettres qui ne s’entendent pas.",
+      "Exemples : le « l » de « gentil », le « p » et le « s » de « champs »."
+     ]
+    ],
+    [
+     "Fais une remarque sur les codes extra-alphabétiques.",
+     "Par exemple : majuscules, points et virgule sont bien placés (code textuel)."
+    ],
+    [
+     "Relève une difficulté et propose une piste.",
+     [
+      "Difficulté : il écrit « et » pour « est » (homophones).",
+      "Piste : remplacer par « était » pour choisir ; s’entrainer sur quelques phrases ; le faire vérifier dans ses prochains textes."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai nommé le **stade dominant**.",
+    "J’ai donné un argument **et** un exemple tiré de la trace.",
+    "J’ai fait une remarque sur les **codes extra-alphabétiques**.",
+    "Ma **piste** vise la difficulté relevée."
+   ],
+   "retenir": "Des lettres muettes bien placées montrent le stade orthographique, même s’il reste une erreur entre homophones.",
+   "source": "cours 09, d. 41, 50 et 53 ; corrigé de l’exercice de révision 1 ; bloc, rubrique 3.1.8. Trace construite, corrigé proposé."
   },
   {
    "id": "e9",
@@ -594,6 +1036,55 @@
    "source": "séminaire 09, d. 3 et 29 ; exercices de révision 2 et 3 ; bloc, rubrique 3.1.7. Échange construit, corrigé proposé."
   },
   {
+   "id": "e42",
+   "type": "guidee",
+   "notion": "Analyser un échange : l’élève écrit seul",
+   "bloc": "rubrique 3.1.7",
+   "situation": "En 2P, Aylin a dessiné sa visite chez le dentiste. 1. Ens : « Qu’est-ce que tu veux écrire ? » 2. Aylin : « Je suis pas tombée du fauteuil. » 3. Ens : « D’accord. Écris-le comme tu penses. » 4. Aylin : « Je sais pas écrire fauteuil. » 5. Ens : « Dis-le doucement. Qu’est-ce que tu entends au début ? » 6. Aylin : « [f]… le F ! » Elle l’écrit.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cet échange : quel dispositif, à quels indices, que cherche l’enseignante au tour 5, et qu’est-ce que l’élève y gagne ?",
+   "reponse": [
+    [
+     "À ne pas confondre",
+     "Dans la dictée à l’adulte, l’enseignante aurait fait passer « je suis pas tombée » à une phrase écrivable, puis l’aurait écrite elle-même."
+    ]
+   ],
+   "etapes": [
+    [
+     "Nomme le dispositif.",
+     "L’**écriture émergente provisoire**."
+    ],
+    [
+     "Relève les indices dans l’échange.",
+     [
+      "La phrase caractéristique : « Écris-le comme tu penses » (tour 3).",
+      "C’est l’élève qui écrit (tour 6).",
+      "Son projet est dit avant d’écrire (tours 1 et 2)."
+     ]
+    ],
+    [
+     "Que cherche l’enseignante au tour 5 ?",
+     "Elle ne donne pas le mot : elle amène Aylin à relier un **son** entendu à une **lettre** qu’elle connait."
+    ],
+    [
+     "Donne les apports pour l’élève.",
+     [
+      "Prendre confiance : **oser écrire**.",
+      "Apprendre la **symbolique de l’écriture**.",
+      "**Percevoir ses progrès** : utiliser des lettres, les relier aux sons."
+     ]
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** le dispositif.",
+    "J’ai cité la **phrase** qui le montre et un autre indice.",
+    "J’ai dit ce que l’enseignante **cherche**.",
+    "J’ai donné les **apports** pour l’élève."
+   ],
+   "retenir": "« Écris comme tu penses » : l’élève écrit seul, et l’enseignant·e le questionne sans donner le mot.",
+   "source": "exercice de révision 2 et son corrigé ; cours 09, d. 47-48 et 56 ; bloc, rubriques 3.1.5 et 3.1.7. Échange construit, corrigé proposé."
+  },
+  {
    "id": "e12",
    "type": "situation",
    "notion": "Points sensibles de la dictée à l’adulte",
@@ -786,6 +1277,35 @@
    },
    "retenir": "La visée de fin de cycle 1 : un texte entier, avec ou sans références, en travaillant le genre et l’orthographe. On fait écrire souvent (activités ritualisées et activités plus longues).",
    "source": "cours 10, d. 8, 29 et 52 ; séminaire 10, d. 28 ; bloc, rubrique 3.1.5. Redessiné à partir de la figure du cours 10."
+  },
+  {
+   "id": "e43",
+   "type": "situation",
+   "notion": "Présenter les dispositifs du cycle 1",
+   "bloc": "rubrique 3.1.5",
+   "situation": "Une collègue débute en 3P. Elle te dit : « Je ne sais pas comment faire écrire des textes à mes élèves, ni où ils doivent arriver. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Présente-lui les dispositifs du cycle 1 : ce que fait l’élève, à quels degrés, et à quoi chacun sert. Dis-lui aussi ce qu’on vise à la fin de la 4P.",
+   "reponse": [
+    [
+     "Écriture émergente provisoire, 1P-2P",
+     "L’élève **écrit seul, comme il pense**. Il entre dans le rôle de lecteur et de scripteur. En 3P, on dit « écriture provisoire »."
+    ],
+    [
+     "Dictée à l’adulte, 1P à 4P",
+     "L’élève **dit**, l’adulte **écrit**. Il prend conscience des différences entre l’oral et l’écrit et produit un **oral écrivable**."
+    ],
+    [
+     "Production avec des références, 1P à 4P",
+     "L’élève **écrit avec des appuis** : mots, phrases ou textes. Il prend en charge l’**écriture normée** des mots."
+    ],
+    [
+     "La visée, en 3P-4P",
+     "La **production textuelle orthographique** : l’élève écrit lui-même un texte entier, avec ou sans références, en soignant le genre et l’orthographe."
+    ]
+   ],
+   "retenir": "Des dispositifs différents selon ce que l’élève prend en charge, et une visée : un texte entier, écrit par lui, orthographe comprise.",
+   "source": "cours 10, d. 8 et 29 ; RNE, p. 4.1 ; bloc, rubrique 3.1.5"
   },
   {
    "id": "e32",
@@ -1000,6 +1520,98 @@
    ],
    "retenir": "Un récit organise des évènements (cohérence) et marque leurs liens (cohésion).",
    "source": "cours 09, d. 59 ; Tabourdeau 2024, p. 69 ; cours 02, d. 49 ; cours 04, d. 35 ; bloc, rubrique 3.1.4"
+  },
+  {
+   "id": "e37",
+   "type": "schema",
+   "notion": "Vers un récit cohérent : cinq étapes",
+   "bloc": "rubrique 3.1.4",
+   "question": "Comment évolue le récit qu’un élève dicte ? Remets les étapes dans l’ordre, de haut en bas.",
+   "schema": {
+    "nom": "Schéma des cinq étapes vers un texte narratif cohérent en dictée à l’adulte",
+    "h": 434,
+    "mots": [
+     "Effet de liste",
+     "Diversité et maitrise de la cohésion",
+     "Peu cohérent",
+     "Surabondance de connecteurs",
+     "Cohérent mais court"
+    ],
+    "boites": [
+     {
+      "x": 58,
+      "y": 8,
+      "w": 244,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Peu cohérent",
+       "pas encore de récit"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 94,
+      "w": 244,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Cohérent mais court",
+       "on suit, en peu de mots"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 180,
+      "w": 244,
+      "h": 60,
+      "c": "#fff0c9",
+      "l": [
+       "#Effet de liste"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 266,
+      "w": 244,
+      "h": 60,
+      "c": "#fbe2cf",
+      "l": [
+       "#Surabondance",
+       "#de connecteurs"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 352,
+      "w": 244,
+      "h": 76,
+      "c": "#eeeeee",
+      "l": [
+       "#Diversité et maitrise",
+       "#de la cohésion",
+       "procédés variés"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 68 V91"
+     },
+     {
+      "d": "M180 154 V177"
+     },
+     {
+      "d": "M180 240 V263"
+     },
+     {
+      "d": "M180 326 V349"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Le texte devient d’abord cohérent ; puis les connecteurs abondent, avant d’être variés et maitrisés.",
+   "source": "Tabourdeau 2024, p. 69 (d’après Tabourdeau et Vergez-Couret) ; cours 09, d. 59 ; bloc, rubrique 3.1.4. Dernier titre abrégé ; lignes de détail proposées pour ces cartes."
   },
   {
    "id": "e19",
@@ -1440,6 +2052,113 @@
    ],
    "retenir": "Un enseignement quasi quotidien, avec un modèle du mouvement et des retours, vaut mieux que des pointillés une fois par semaine.",
    "source": "cours 11, p. 53-55 et 91-106 ; séminaire 11, d. 24 ; FAQ et notes du cours 11 ; bloc, rubrique 3.2.4"
+  },
+  {
+   "id": "e39",
+   "type": "schema",
+   "notion": "Enseigner le programme moteur d’une lettre",
+   "bloc": "rubrique 3.2.4",
+   "question": "Tu enseignes une nouvelle lettre cursive. Remets les étapes dans l’ordre, de haut en bas.",
+   "schema": {
+    "nom": "Schéma des six étapes pour enseigner le programme moteur d’une lettre",
+    "h": 470,
+    "mots": [
+     "Retours explicatifs",
+     "Papier ligné",
+     "Modèle avec flèches",
+     "Variations du geste",
+     "Modèle animé",
+     "Essais sur feuille blanche"
+    ],
+    "boites": [
+     {
+      "x": 52,
+      "y": 8,
+      "w": 256,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Modèle animé",
+       "on voit la lettre se tracer"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 88,
+      "w": 256,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Modèle avec flèches",
+       "le sens du mouvement"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 168,
+      "w": 256,
+      "h": 56,
+      "c": "#fff0c9",
+      "l": [
+       "#Essais sur feuille blanche",
+       "et sur d’autres supports"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 248,
+      "w": 256,
+      "h": 56,
+      "c": "#fbe2cf",
+      "l": [
+       "#Retours explicatifs",
+       "dire ce qui va, quoi changer"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 328,
+      "w": 256,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Variations du geste",
+       "vitesse, amplitude, force"
+      ]
+     },
+     {
+      "x": 52,
+      "y": 408,
+      "w": 256,
+      "h": 56,
+      "c": "#eeeeee",
+      "l": [
+       "#Papier ligné",
+       "une série, forme acquise"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 64 V85"
+     },
+     {
+      "d": "M180 144 V165"
+     },
+     {
+      "d": "M180 224 V245"
+     },
+     {
+      "d": "M180 304 V325"
+     },
+     {
+      "d": "M180 384 V405"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On montre le mouvement, on fait essayer sans lignes avec des retours, on varie une fois la forme comprise ; le papier ligné vient quand elle est acquise.",
+   "source": "séminaire 11, d. 24 (d’après Grothuis) ; cours 11, p. 92-98 ; bloc, rubrique 3.2.4. Dessin fait pour ces cartes à partir de la liste du cours."
   },
   {
    "id": "e29",

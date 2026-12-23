@@ -2,7 +2,7 @@
   "matieres": [
     { "id": "shs", "titre": "Sciences humaines et sociales", "paquets": ["shs-histoire", "shs-geographie", "shs-ecr"],
       "qcm": { "id": "shs-qcm-s1", "banque": "data/qcm-shs.json", "page": "qcm-shs.html" } },
-    { "id": "dev", "titre": "Développement", "paquets": ["dev-uf2"],
+    { "id": "dev", "titre": "Développement", "paquets": ["dev-uf1", "dev-uf2"],
       "qcm": [{ "id": "dev-qcm-uf1", "banque": "data/qcm-dev.json", "page": "qcm-dev.html", "nom": "QCM de l’UF1" },
               { "id": "dev-qcm-uf2", "banque": "data/qcm-dev-uf2.json", "page": "qcm-dev-uf2.html", "nom": "QCM de l’UF2" }] },
     { "id": "cla", "titre": "Organisation de la classe", "paquets": ["cla"],

@@ -2215,7 +2215,7 @@
             }
           ],
           "requiresContext": false,
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "attenteId": "L7.1"
         },
@@ -9444,7 +9444,7 @@
               "explanation": "Les phrases complexes relèvent d'un autre axe de la progression de Boisseau, celui des complexités."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N152",
           "attenteId": "L7.1",
@@ -18137,6 +18137,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "ORAL-P-F55",
+      "stepId": "Q4"
+    },
+    {
       "exerciseId": "ORAL-P-F114",
       "stepId": "Q1"
     },
@@ -18314,6 +18318,10 @@
     },
     {
       "exerciseId": "ORAL-P-F105",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "FRA-ORAL-F13-V1",
       "stepId": "Q1"
     },
     {
@@ -18531,10 +18539,6 @@
     {
       "exerciseId": "ORAL-P-F115",
       "stepId": "Q2"
-    },
-    {
-      "exerciseId": "ORAL-P-F55",
-      "stepId": "Q4"
     },
     {
       "exerciseId": "ORAL-P-F114",
@@ -18986,10 +18990,6 @@
     },
     {
       "exerciseId": "FRA-ORAL-F12-V1",
-      "stepId": "Q1"
-    },
-    {
-      "exerciseId": "FRA-ORAL-F13-V1",
       "stepId": "Q1"
     },
     {
@@ -19762,5 +19762,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v21"
   },
-  "bankRevision": "9d8d78d6b5f2"
+  "bankRevision": "e219262a7a1a"
 }

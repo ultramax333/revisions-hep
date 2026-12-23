@@ -464,6 +464,66 @@
       "course": "C05"
     },
     {
+      "id": "CLA-C-F201",
+      "title": "Les trois fins de la sanction (Prairat) : à quoi sert chacune",
+      "course": "C05"
+    },
+    {
+      "id": "CLA-C-F202",
+      "title": "Règle légale et règle essentielle : ce qui les distingue",
+      "course": "C04"
+    },
+    {
+      "id": "CLA-C-F203",
+      "title": "Une même pratique, aidante ou problématique selon la manière",
+      "course": "CAS"
+    },
+    {
+      "id": "CLA-C-F204",
+      "title": "Les trois objectifs du cadre (Blin et Gallais) dans une classe",
+      "course": "C04"
+    },
+    {
+      "id": "CLA-C-F205",
+      "title": "Formuler une pratique problématique",
+      "course": "CAS"
+    },
+    {
+      "id": "CLA-C-F206",
+      "title": "Les trois règles de la sanction (Prairat) dans un cas",
+      "course": "C05"
+    },
+    {
+      "id": "CLA-C-F207",
+      "title": "Établir les règles de vie avec les élèves",
+      "course": "C04"
+    },
+    {
+      "id": "CLA-C-F208",
+      "title": "Les cinq principes de la classe flexible (Laquerre) dans un cas",
+      "course": "C02"
+    },
+    {
+      "id": "CLA-C-F209",
+      "title": "Les coins ne suffisent pas : le rôle de l'adulte (Dupuis Brouillette et Saint-Jean)",
+      "course": "C02"
+    },
+    {
+      "id": "CLA-C-F210",
+      "title": "La dimension contradictoire du travail en éducation (Prairat)",
+      "course": "CAS"
+    },
+    {
+      "id": "CLA-C-F211",
+      "title": "La classe flexible selon Herz et al. : choisir son assise à certains moments",
+      "course": "C02"
+    },
+    {
+      "id": "CLA-C-F212",
+      "title": "La zone d'action (Adams et Biddle)",
+      "course": "C02"
+    },
+    {
       "id": "CLA-S-F02",
       "title": "Les six composantes de la gestion de classe (Gaudreau, 2024)",
       "course": "S01"
@@ -822,7 +882,7 @@
               "explanation": "La simultanéité désigne plusieurs événements au même moment. Un seul événement est décrit, et il s'écarte de ce qui était prévu."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "S1-N06",
           "attenteId": "CL11"
@@ -4059,7 +4119,7 @@
               "explanation": "Le temps d'engagement est une composante du temps scolaire, non une durée ressentie."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N511",
           "attenteId": "CL40"
@@ -7496,6 +7556,746 @@
       "qcmRevision": "2e9ea0ccb22d5824"
     },
     {
+      "id": "CLA-C-F201",
+      "familyId": "CLA-C-F201",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Chaque fin regarde autre chose : le groupe et ses règles, l'élève et son acte, ou l'élève et les autres.",
+        "Les trois fins (Prairat, 2003, 2020) : la fin politique rappelle la loi, pour préserver l'identité et la cohésion du groupe ; la fin éthique responsabilise l'élève ; la fin sociale le réinscrit parmi les autres et reconstruit le lien, avec la réparation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "5.2 La sanction éducative"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Prairat, une sanction éducative vise trois fins. À quoi sert la fin politique ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rendre l'élève responsable de ce qu'il a fait.",
+              "explanation": "C'est la fin éthique : la sanction aide l'élève à devenir responsable de ses actes."
+            },
+            {
+              "id": "b",
+              "text": "Rappeler la règle commune et garder le groupe uni.",
+              "explanation": "La fin politique consiste à rappeler la loi, c'est-à-dire les règles que le groupe s'est données, pour préserver l'identité et la cohésion du groupe. Il faut pour cela qu'un véritable cadre soit posé."
+            },
+            {
+              "id": "c",
+              "text": "Montrer à la classe que l'adulte garde le pouvoir.",
+              "explanation": "Prairat l'écarte : une sanction éducative ne sert pas à rétablir le pouvoir de l'adulte. S'en servir ainsi, c'est punir."
+            },
+            {
+              "id": "d",
+              "text": "Refaire le lien entre l'élève et les autres.",
+              "explanation": "C'est la fin sociale : l'élève retrouve sa place dans le groupe, avec une réparation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N616",
+          "attenteId": "CL66"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Lina a déchiré un dessin. L'enseignant l'écoute, puis lui dit : « C'est toi qui l'as fait, personne d'autre. À toi d'en répondre. » Quelle fin de la sanction ces mots servent-ils surtout ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La fin éthique",
+              "explanation": "La fin éthique est une fonction de responsabilisation : ces mots font de Lina l'autrice de son acte. L'enfant a droit à l'erreur ; on le sanctionne pour qu'il devienne un sujet responsable."
+            },
+            {
+              "id": "b",
+              "text": "La fin politique",
+              "explanation": "La fin politique rappelle la règle commune, pour garder le groupe uni. Ici, l'enseignant ne parle pas de la règle, mais de l'acte de Lina."
+            },
+            {
+              "id": "c",
+              "text": "La fin sociale",
+              "explanation": "La fin sociale refait le lien avec les autres et passe par la réparation. Ici, rien n'est encore fait pour l'élève dont le dessin est déchiré."
+            },
+            {
+              "id": "d",
+              "text": "La sérénité",
+              "explanation": "La sérénité est une des trois règles de la sanction, avec la proportionnalité et la gradation : elle dit comment sanctionner, pas dans quel but."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N616",
+          "attenteId": "CL66"
+        }
+      ],
+      "qcmRevision": "0bda5ccdf76e708c"
+    },
+    {
+      "id": "CLA-C-F202",
+      "familyId": "CLA-C-F202",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi d'où vient chacune de ces deux règles.",
+        "Règles essentielles : fondamentales, non négociables et relativement universelles. Règles légales : non négociables aussi, elles découlent des lois (à l'école, la LEO et le RLEO) et changent selon le contexte."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "4.6 Les règles de vie, précision du forum"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "« On ne frappe pas » et « les notes vont de 1 à 6 » : dans une école vaudoise, aucune de ces deux règles ne se négocie. Qu'est-ce qui les distingue ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La première organise la vie du groupe ; la seconde fixe une routine.",
+              "explanation": "Cela décrirait une règle normative et une règle pratique. Ne pas frapper est plus fondamental, et les notes ne sont pas une routine de la classe."
+            },
+            {
+              "id": "b",
+              "text": "La première dit une valeur ; la seconde dit un comportement.",
+              "explanation": "« On ne frappe pas » dit déjà un comportement. La valeur derrière cette règle, c'est le respect."
+            },
+            {
+              "id": "c",
+              "text": "La première vient de l'enseignant ; la seconde vient de l'établissement.",
+              "explanation": "Aucune des deux n'est un choix de l'enseignant ou de l'établissement. L'échelle des notes vient de la loi cantonale."
+            },
+            {
+              "id": "d",
+              "text": "La première vaut presque partout ; la seconde change selon le lieu.",
+              "explanation": "« On ne frappe pas » est une règle essentielle : fondamentale et relativement universelle. L'échelle des notes est une règle légale : elle vient de la loi vaudoise sur l'enseignement obligatoire (LEO, article 109) et peut différer dans un autre canton."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N617",
+          "attenteId": "CL71"
+        }
+      ],
+      "qcmRevision": "406ac3b859e10353"
+    },
+    {
+      "id": "CLA-C-F203",
+      "familyId": "CLA-C-F203",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "CAS",
+      "referenceId": "CAS",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Analyser un cas · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Relève ce que l'enseignante fait et ce qu'elle dit, puis pense à la définition d'une pratique problématique.",
+        "Une même pratique peut être efficace et problématique selon le contexte (cours 06). Une pratique est problématique quand elle entrave les apprentissages, le bien-être ou le plein potentiel des élèves (Joinel Alvarez et Siné, 2024)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "0.3 Une même pratique, selon le contexte"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 5P, Malo a de la peine à écrire. L'enseignante lui donne un texte à trous et dit devant tous : « Pour toi, j'ai fait plus facile. » Que retient ton analyse ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le texte à trous freine Malo ; la remarque le rassure.",
+              "explanation": "C'est l'inverse : adapter la tâche pour un élève qui en a besoin n'est pas problématique en soi, et la remarque dite devant tous ne le rassure pas."
+            },
+            {
+              "id": "b",
+              "text": "Le texte à trous l'aide ; la remarque ne change rien.",
+              "explanation": "C'est vrai pour la tâche, mais l'analyse s'arrête trop tôt : la remarque dite devant tous touche son bien-être."
+            },
+            {
+              "id": "c",
+              "text": "Le texte à trous se défend ; la remarque pose problème.",
+              "explanation": "Selon tes notes du cours 06, une adaptation n'est pas problématique en soi, mais la manière de la faire peut l'être. Ici, annoncer devant tous que c'est « plus facile » touche le bien-être de Malo."
+            },
+            {
+              "id": "d",
+              "text": "La remarque est claire ; le texte à trous le met à part.",
+              "explanation": "C'est la remarque dite devant tous qui le met à part : adapter la tâche n'est pas problématique en soi."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N618",
+          "attenteId": "CL62"
+        }
+      ],
+      "qcmRevision": "2157405bf005fdf5"
+    },
+    {
+      "id": "CLA-C-F204",
+      "familyId": "CLA-C-F204",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Reviens aux trois objectifs : que dit chacun de ce que l'élève vit ou acquiert ?",
+        "Trois objectifs (Blin et Gallais, 2001) : sécuriser, pour que l'élève puisse apprendre ; structurer, l'élève acquiert la maîtrise d'un certain nombre de règles ; socialiser, l'élève intériorise des règles et des valeurs pour que le collectif fonctionne."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "4.2 Les 3 objectifs de l'établissement d'un cadre"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 3P, les élèves attendent leur tour même quand l'enseignant sort un instant : ils trouvent cela juste et y tiennent. Quel objectif du cadre (Blin et Gallais) cela montre-t-il surtout ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Structurer",
+              "explanation": "Structurer, c'est apprendre à comprendre et à appliquer des règles. Ces élèves sont allés plus loin : ils ont fait la règle leur."
+            },
+            {
+              "id": "b",
+              "text": "Socialiser",
+              "explanation": "Socialiser : l'élève intériorise des règles et des valeurs, il les fait siennes, pour que le collectif de la classe puisse fonctionner. Ici, la règle tient sans l'adulte."
+            },
+            {
+              "id": "c",
+              "text": "Sécuriser",
+              "explanation": "Sécuriser, c'est permettre à chacun de se sentir en sécurité pour apprendre. Le fait relevé porte sur la règle que les élèves suivent d'eux-mêmes."
+            },
+            {
+              "id": "d",
+              "text": "Responsabiliser",
+              "explanation": "C'est ce que vise la fin éthique de la sanction, chez Prairat. Ce n'est pas un des trois objectifs du cadre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N619",
+          "attenteId": "CL43"
+        }
+      ],
+      "qcmRevision": "72486f85a2853c08"
+    },
+    {
+      "id": "CLA-C-F205",
+      "familyId": "CLA-C-F205",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "CAS",
+      "referenceId": "CAS",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Analyser un cas · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde de qui parle chaque phrase, et si elle dit un fait ou un avis.",
+        "Une pratique problématique est celle de l'enseignant·e : des comportements observables (postures, gestes, communications) ou des stratégies qui entravent les apprentissages, le bien-être ou le plein potentiel des élèves (Joinel Alvarez et Siné, 2024)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "0.2 et 0.5 : pratique problématique, démarche"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Théo et Malik chuchotent. Mme Lutz s'arrête en pleine consigne et les gronde longuement ; la classe attend. Quelle phrase formule une pratique problématique ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Reprendre deux élèves en arrêtant toute la classe.",
+              "explanation": "La phrase nomme ce que fait l'enseignante, à partir des faits, sans la juger. L'explication vient ensuite : un écart mineur se traite sans troubler l'activité de la classe (Papillon ; Bissonnette et Gauthier)."
+            },
+            {
+              "id": "b",
+              "text": "Bavarder pendant la consigne de l'enseignante.",
+              "explanation": "C'est le comportement des élèves. Le cas demande d'analyser la pratique de l'enseignante."
+            },
+            {
+              "id": "c",
+              "text": "Manquer de patience avec les élèves de sa classe.",
+              "explanation": "C'est un jugement sur la personne. On nomme ce qu'elle fait, pas son caractère."
+            },
+            {
+              "id": "d",
+              "text": "Reprendre des élèves qui bavardent pendant une consigne.",
+              "explanation": "Reprendre des élèves n'entrave rien en soi. Ici, ce qui pose problème, c'est que cela dure et arrête toute la classe."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N620",
+          "attenteId": "CL61"
+        }
+      ],
+      "qcmRevision": "eea2b7aeddd5bcc0"
+    },
+    {
+      "id": "CLA-C-F206",
+      "familyId": "CLA-C-F206",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Rappelle-toi les trois règles, puis cherche dans le texte ce que chacune demande.",
+        "Les trois règles de la sanction (Prairat, 2020) : la proportionnalité, à la mesure de la faute ; la gradation, par étapes ; la sérénité, dans le calme."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "5.2 La sanction éducative"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève de 6P lance une gomme, encore une fois malgré un rappel. Furieux, l'enseignant lui crie qu'il ramassera sa gomme et la remettra à sa place. Quelle règle de la sanction (Prairat) oublie-t-il ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La proportionnalité",
+              "explanation": "La mesure reste petite et en lien avec le geste : ramasser sa gomme et la remettre à sa place. Elle est à la mesure de la faute."
+            },
+            {
+              "id": "b",
+              "text": "La gradation",
+              "explanation": "La gradation est là : un rappel est venu d'abord, la sanction ensuite."
+            },
+            {
+              "id": "c",
+              "text": "La sérénité",
+              "explanation": "Les trois règles sont la proportionnalité, la gradation et la sérénité. La sanction se donne dans le calme : l'enseignant retrouve d'abord le sien, puis il l'annonce."
+            },
+            {
+              "id": "d",
+              "text": "L'objectivation",
+              "explanation": "L'objectivation est un des quatre principes de la sanction éducative, pas une des trois règles. Elle demande de sanctionner l'acte, et c'est ce qu'il fait."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N621",
+          "attenteId": "CL67"
+        }
+      ],
+      "qcmRevision": "896de4acca33d2e7"
+    },
+    {
+      "id": "CLA-C-F207",
+      "familyId": "CLA-C-F207",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à ce que des élèves de 2P peuvent retenir, et à ce qui se discute ou non.",
+        "Pistes du cours pour établir les règles : expérimenter, faire verbaliser, démontrer, débattre si c'est possible, hiérarchiser, laisser du temps, afficher, faire évoluer."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "4.6 Les règles de vie : établir les règles"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 2P, une enseignante prépare la rentrée. Quelle manière d'établir les règles de vie suit les pistes du cours ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Afficher dès le premier jour les règles de l'année.",
+              "explanation": "L'affichage aide, mais les petits commencent par des règles faciles et peu nombreuses. Trop de règles d'un coup, au même niveau, « tuent » les règles (Guérin)."
+            },
+            {
+              "id": "b",
+              "text": "Faire voter la classe sur chaque règle, une par une.",
+              "explanation": "On peut débattre de certaines règles, pas de toutes : les règles essentielles et légales ne se négocient pas."
+            },
+            {
+              "id": "c",
+              "text": "Attendre un premier conflit pour parler des règles.",
+              "explanation": "Les attentes claires se posent avant : c'est de la prévention, qui occupe la plus grande place chez Gaudreau."
+            },
+            {
+              "id": "d",
+              "text": "Vivre d'abord quelques règles faciles, puis en ajouter.",
+              "explanation": "Le cours propose de faire expérimenter les règles, de les hiérarchiser, de laisser du temps et de les faire évoluer. Avec les petits, on met d'abord les règles faciles, puis peu à peu les plus complexes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N622",
+          "attenteId": "CL52"
+        }
+      ],
+      "qcmRevision": "f5a0cff9e35d6ca2"
+    },
+    {
+      "id": "CLA-C-F208",
+      "familyId": "CLA-C-F208",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C02",
+      "referenceId": "C02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Fais correspondre chaque fait du texte à un principe : lequel reste sans fait ?",
+        "Cinq principes (Laquerre, 2018, dans Gaudreau, 2024) : le choix, le mouvement, le confort, la vie en communauté, la coopération."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "2.6 Principes de la classe flexible"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 5P, chacun choisit sa place, s'installe sur des coussins, peut travailler debout ou au sol et partage les coins avec les autres. Mais tout le travail se fait seul. Quel principe de la classe flexible (Laquerre) manque ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le choix",
+              "explanation": "Il est là : chacun choisit sa place."
+            },
+            {
+              "id": "b",
+              "text": "La coopération",
+              "explanation": "La coopération, c'est travailler à plusieurs : ici, tout se fait seul. Les cinq principes sont le choix, le mouvement, le confort, la vie en communauté et la coopération."
+            },
+            {
+              "id": "c",
+              "text": "La vie en communauté",
+              "explanation": "Elle est là : les élèves partagent les coins de la classe. La coopération demande plus : faire un travail à plusieurs."
+            },
+            {
+              "id": "d",
+              "text": "Le mouvement",
+              "explanation": "Il est là : l'élève peut changer de posture, debout ou au sol."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N623",
+          "attenteId": "CL29"
+        }
+      ],
+      "qcmRevision": "14005acde48da425"
+    },
+    {
+      "id": "CLA-C-F209",
+      "familyId": "CLA-C-F209",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C02",
+      "referenceId": "C02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à la place de l'enfant et à celle de l'adulte pendant un jeu dans un coin.",
+        "Selon Dupuis Brouillette et Saint-Jean (2020), l'accompagnement de l'adulte est incontournable : il observe, guide et accompagne, questionne, en laissant à l'enfant une place centrale."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "section 2, « Dupuis Brouillette et Saint-Jean »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 1P, des enfants jouent au bac d'eau. Selon Dupuis Brouillette et Saint-Jean, comment l'enseignante les accompagne-t-elle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle montre le bon geste, puis le fait répéter",
+              "explanation": "L'approche exploratoire part des initiatives des enfants : l'adulte ne leur impose pas un geste à répéter."
+            },
+            {
+              "id": "b",
+              "text": "Elle observe, puis questionne sans diriger le jeu",
+              "explanation": "L'enfant garde une place centrale : l'enseignante observe ce qu'il fait, puis accompagne et questionne, par exemple « Pourquoi certains objets flottent-ils ? » (p. 33 à 35)."
+            },
+            {
+              "id": "c",
+              "text": "Elle fixe le but du jeu et vérifie qu'il est atteint",
+              "explanation": "Ce serait diriger le jeu : ici, les initiatives des enfants sont le moteur de l'activité."
+            },
+            {
+              "id": "d",
+              "text": "Elle les laisse seuls pour préserver leur initiative",
+              "explanation": "Respecter l'initiative ne veut pas dire s'absenter : l'accompagnement de l'adulte est incontournable."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N624",
+          "attenteId": "CL30"
+        }
+      ],
+      "qcmRevision": "3d36d147a1f113e9"
+    },
+    {
+      "id": "CLA-C-F210",
+      "familyId": "CLA-C-F210",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "CAS",
+      "referenceId": "CAS",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Analyser un cas · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à ce que l'éducation demande à l'élève, et à ce qu'elle veut lui apporter.",
+        "Dimension contradictoire (Prairat, 2020) : une tension qui fait partie de l'éducation. On amène l'élève à se conformer aux règles du groupe, et on veut aussi l'émanciper, c'est-à-dire le rendre libre."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "section 1, « Prairat : la dimension contradictoire du travail en éducation »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Prairat, citant Meirieu, voit une tension au cœur de l'éducation. Entre quels buts ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Aider chacun et traiter tous pareil",
+              "explanation": "C'est une vraie difficulté du métier, mais ce n'est pas la tension que Prairat cite."
+            },
+            {
+              "id": "b",
+              "text": "Protéger l'élève et le laisser essayer",
+              "explanation": "La question se pose en classe, mais la tension citée porte sur les règles du groupe et la liberté."
+            },
+            {
+              "id": "c",
+              "text": "Faire suivre les règles et rendre libre",
+              "explanation": "Pour Prairat, qui cite Meirieu, éduquer, c'est tenir les deux : « conformiser » (amener à suivre les règles du groupe) et « émanciper » (rendre libre)."
+            },
+            {
+              "id": "d",
+              "text": "Transmettre des savoirs et éduquer la personne",
+              "explanation": "Ce sont deux missions de l'école, mais la tension citée est entre « conformiser » et « émanciper »."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N625",
+          "attenteId": "CL62"
+        }
+      ],
+      "qcmRevision": "4d757d1bfe23e5fb"
+    },
+    {
+      "id": "CLA-C-F211",
+      "familyId": "CLA-C-F211",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C02",
+      "referenceId": "C02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Retrouve d'abord la définition de la classe flexible, puis compare-la à chaque raison proposée.",
+        "Classe flexible (Herz et al., 2023) : pratique qui permet aux élèves, à certains moments et pour certaines activités, de choisir librement leur assise ; elle leur apporte confort et liberté de mouvement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "section 2, « Herz et al. : choisir librement son assise »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 4P, chacun a sa place fixe. Pour la lecture individuelle seulement, on s'installe où l'on veut : chaise, coussin ou table haute. Est-ce une classe flexible, selon Herz et ses collègues ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : pour lire, chacun choisit son siège",
+              "explanation": "C'est leur définition : le choix libre de l'assise, à certains moments et pour certaines activités. La lecture en est une."
+            },
+            {
+              "id": "b",
+              "text": "Oui : il y a trois sortes de sièges",
+              "explanation": "Des sièges variés ne suffisent pas. Si l'enseignant imposait à chacun son siège, il manquerait le choix."
+            },
+            {
+              "id": "c",
+              "text": "Non : hors de la lecture, chacun garde sa place",
+              "explanation": "Herz et ses collègues parlent de certains moments et de certaines activités : la place peut rester fixe le reste du temps."
+            },
+            {
+              "id": "d",
+              "text": "Non : pendant la lecture, chacun travaille seul",
+              "explanation": "La classe flexible facilite l'entraide, mais le travail de groupe n'est pas son premier but. On peut choisir son assise pour lire seul."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N626",
+          "attenteId": "CL28"
+        }
+      ],
+      "qcmRevision": "9f7f31449c1f76b5"
+    },
+    {
+      "id": "CLA-C-F212",
+      "familyId": "CLA-C-F212",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C02",
+      "referenceId": "C02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à la place des élèves qui participent le plus quand les tables sont en rangées.",
+        "Zone d'action (Adams et Biddle) : le centre et l'avant de la classe, où l'enseignant·e interagit le plus souvent. Les élèves qui y sont assis participent, questionnent et commentent plus que les autres."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "section 2, « Adams et Biddle : la zone d'action »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Selon Adams et Biddle, qu'est-ce que la zone d'action ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La distance sociale entre l'adulte et l'élève",
+              "explanation": "La distance entre deux personnes relève de la proxémie (Moles et Rohmer)."
+            },
+            {
+              "id": "b",
+              "text": "L'espace où les élèves travaillent en groupe",
+              "explanation": "La zone d'action ne désigne pas un coin de travail, mais une région de la classe où les échanges avec l'enseignant·e sont plus fréquents."
+            },
+            {
+              "id": "c",
+              "text": "Les allées où l'enseignant·e peut circuler",
+              "explanation": "Circuler aide à interagir avec tous, mais la zone d'action se définit par les élèves avec qui l'enseignant·e interagit le plus."
+            },
+            {
+              "id": "d",
+              "text": "Le centre et l'avant, où l'enseignant·e interagit le plus",
+              "explanation": "Les élèves placés dans cette région participent, questionnent et commentent plus que les autres. Il faut faire l'effort d'interagir avec tous, quelle que soit leur place."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N627",
+          "attenteId": "CL72"
+        }
+      ],
+      "qcmRevision": "16ba2755b34488dc"
+    },
+    {
       "id": "CLA-S-F02",
       "familyId": "CLA-S-F02",
       "module": "BP1-18CLA",
@@ -9074,7 +9874,7 @@
               "explanation": "Maîtriser le programme est la première étape de l'utilisation du temps, mais la leçon déborde ici parce que le planning ne compte que les activités."
             }
           ],
-          "level": "essentiel-approfondi",
+          "level": "essentiel",
           "sansChoix": true,
           "notionId": "N501",
           "attenteId": "CL32"
@@ -9280,6 +10080,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F03",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-S-F02",
       "stepId": "Q2"
     },
@@ -9342,6 +10146,18 @@
     {
       "exerciseId": "CLA-C-F190",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F210",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F203",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F205",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-S-F29",
@@ -9408,6 +10224,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F212",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F194",
       "stepId": "Q2"
     },
@@ -9417,6 +10237,22 @@
     },
     {
       "exerciseId": "CLA-C-F29",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F211",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F208",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F209",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-S-F140",
       "stepId": "Q1"
     },
     {
@@ -9464,11 +10300,19 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F36",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F48",
       "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F170",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F204",
       "stepId": "Q1"
     },
     {
@@ -9504,7 +10348,15 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F202",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F181",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F207",
       "stepId": "Q1"
     },
     {
@@ -9532,6 +10384,18 @@
       "stepId": "Q2"
     },
     {
+      "exerciseId": "CLA-C-F201",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F201",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F206",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F200",
       "stepId": "Q1"
     },
@@ -9546,10 +10410,6 @@
     {
       "exerciseId": "CLA-C-F02",
       "stepId": "Q1"
-    },
-    {
-      "exerciseId": "CLA-C-F03",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F03",
@@ -9696,10 +10556,6 @@
       "stepId": "Q1"
     },
     {
-      "exerciseId": "CLA-S-F140",
-      "stepId": "Q1"
-    },
-    {
       "exerciseId": "CLA-C-F37",
       "stepId": "Q1"
     },
@@ -9766,10 +10622,6 @@
     {
       "exerciseId": "CLA-S-F141",
       "stepId": "Q3"
-    },
-    {
-      "exerciseId": "CLA-C-F36",
-      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F171",
@@ -10115,7 +10967,7 @@
       "label": "Définition de la classe flexible (Connac, 2022)",
       "operation": "définir",
       "weight": 2,
-      "savoir": "Classe flexible : Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. Herz et al. (2023) observent qu'elle facilite l'entraide entre pairs et la prise de conscience des besoins des autres. Elle n'est pas un déterminant essentiel des apprentissages (Gaudreau, 2024)."
+      "savoir": "Classe flexible : Aménagement pensé selon une logique pédagogique centrée sur l’élève et son confort, sans modèle prédéfini : il prend différentes formes selon les besoins des enseignants et leurs styles pédagogiques. Herz et al. (2023) observent qu'elle facilite l'entraide entre pairs et la prise de conscience des besoins des autres. Elle n'est pas un déterminant essentiel des apprentissages (Gaudreau, 2024). Herz et al. : les élèves choisissent leur assise à certains moments et pour certaines activités."
     },
     {
       "id": "CL29",
@@ -10325,6 +11177,13 @@
       "operation": "reconnaître le modèle théâtral et l'organisation en périodes négociables et non négociables",
       "weight": 3,
       "savoir": "Caron (1994) décrit le modèle théâtral : un aménagement conçu en fonction de l'enseignant, avec un espace devant, son bureau au centre, et derrière, en rangées, les places des élèves. Il présente aussi une organisation du temps qui distingue des périodes non négociables (moment fixé par l'enseignant pour une activité commune ou une tâche obligatoire) et des périodes négociables (l'élève gère lui-même son temps), avec des appuis comme l'enseignement en sous-groupes, la table d'exploration et de manipulation ou le tableau d'enrichissement."
+    },
+    {
+      "id": "CL72",
+      "label": "La zone d'action (Adams et Biddle, 1970)",
+      "operation": "définir la zone d'action",
+      "weight": 2,
+      "savoir": "Zone d'action (Adams et Biddle) : le centre et l'avant de la classe, où l'enseignant·e interagit le plus ; les élèves qui y sont participent davantage."
     },
     {
       "id": "CL01",
@@ -10581,7 +11440,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18CLA_S1",
-    "version": "v12"
+    "version": "v14"
   },
-  "bankRevision": "e551a0fc840c758c"
+  "bankRevision": "6fd53d41f3442246"
 }

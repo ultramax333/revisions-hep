@@ -1912,6 +1912,643 @@
    "retenir": "La mémoire va vers l’histoire quand elle dépasse l’individu et que le passé est analysé, non sacralisé. Les deux s’imbriquent souvent.",
    "source": "question H35 ; corrigé du devoir 2, 2.2 ; Frank, 1992, p. 66 et 68-69. Dessin fait pour ces cartes, d’après le raisonnement du corrigé.",
    "bloc": "rubrique 2.2"
+  },
+  {
+   "id": "h44",
+   "type": "schema",
+   "notion": "Démarche historienne et méthode historique",
+   "question": "Comment l’historien mène-t-il son enquête ? À gauche, remets les étapes dans l’ordre, de haut en bas. À droite, place chaque pilier en face de sa part de l’enquête.",
+   "schema": {
+    "nom": "L’enquête de l’historien et ses deux piliers",
+    "h": 432,
+    "mots": [
+     "Interpréter",
+     "Critique des sources",
+     "Collecter",
+     "Problématisation",
+     "Analyser",
+     "Questionner"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 28,
+      "w": 150,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#Questionner",
+       "depuis son présent"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 28,
+      "w": 166,
+      "h": 72,
+      "c": "#fff0c9",
+      "l": [
+       "#Problématisation",
+       "formuler une question de",
+       "recherche"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 124,
+      "w": 150,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Collecter",
+       "des traces du passé"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 206,
+      "w": 150,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#Analyser",
+       "ces sources"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 206,
+      "w": 166,
+      "h": 154,
+      "c": "#fff0c9",
+      "l": [
+       "#Critique",
+       "#des sources",
+       "un examen rigoureux"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 302,
+      "w": 150,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Interpréter",
+       "les résultats"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 384,
+      "w": 344,
+      "h": 40,
+      "c": "#dbe7f4",
+      "l": [
+       "#Une explication du passé"
+      ],
+      "donne": true
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M83 100 V121"
+     },
+     {
+      "d": "M83 182 V203"
+     },
+     {
+      "d": "M83 278 V299"
+     },
+     {
+      "d": "M83 360 V381"
+     },
+     {
+      "d": "M186 64 H161"
+     },
+     {
+      "d": "M186 242 H161"
+     },
+     {
+      "d": "M186 331 H161"
+     }
+    ],
+    "textes": [
+     {
+      "x": 83,
+      "y": 18,
+      "t": "l’enquête",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 269,
+      "y": 18,
+      "t": "ses deux piliers",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "L’enquête entière",
+     "C’est la **démarche historienne** : questionner, collecter, analyser les sources, puis interpréter pour construire une explication."
+    ],
+    [
+     "Les deux piliers",
+     "Ce sont les deux procédures de la **méthode historique** : la problématique, qui guide, et la critique des sources."
+    ],
+    [
+     "Un mot, deux sens",
+     "Ici, problématiser, c’est formuler la question. Chez Mével et Tutiaux-Guillon, la problématisation est **tout le processus**."
+    ]
+   ],
+   "retenir": "L’historien questionne, collecte, analyse, puis interprète ; la question (problématisation) guide l’enquête, la critique des sources porte l’analyse et l’interprétation.",
+   "source": "question H03 ; exercice en ligne du cours 02, Q1 et Q2 (définition G) ; cours 01, d. 5. Dessin fait pour ces cartes ; les flèches des piliers aussi.",
+   "bloc": "rubrique 1.1"
+  },
+  {
+   "id": "h45",
+   "type": "schema",
+   "notion": "De la chronologie à la période (Prost)",
+   "question": "Avec Prost, comment passe-t-on des faits aux périodes, et que deviennent ces périodes ? Commence en haut ; en bas, lis ce qui est écrit sur chaque flèche.",
+   "schema": {
+    "nom": "De la chronologie à la période",
+    "h": 394,
+    "mots": [
+     "Périodes",
+     "Carcan",
+     "Ruptures",
+     "Interprétation",
+     "Chronologie"
+    ],
+    "boites": [
+     {
+      "x": 60,
+      "y": 8,
+      "w": 240,
+      "h": 60,
+      "c": "#e0eedb",
+      "l": [
+       "#Chronologie",
+       "ranger les faits dans l’ordre"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 96,
+      "w": 240,
+      "h": 60,
+      "c": "#fff0c9",
+      "l": [
+       "#Ruptures",
+       "repérer ce qui change, le dater"
+      ]
+     },
+     {
+      "x": 60,
+      "y": 184,
+      "w": 240,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Périodes",
+       "une unité dans chacune"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 316,
+      "w": 164,
+      "h": 70,
+      "c": "#f8dade",
+      "l": [
+       "#Carcan",
+       "qui déforme",
+       "la réalité"
+      ]
+     },
+     {
+      "x": 188,
+      "y": 316,
+      "w": 164,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Interprétation",
+       "l’histoire devient",
+       "pensable"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 68 V93"
+     },
+     {
+      "d": "M180 156 V181"
+     },
+     {
+      "d": "M130 244 V256 H70 V313",
+      "t": [
+       "reçues",
+       "toutes faites"
+      ],
+      "x": 78,
+      "y": 280,
+      "a": "start"
+     },
+     {
+      "d": "M230 244 V256 H290 V313",
+      "t": [
+       "construites",
+       "et justifiées"
+      ],
+      "x": 282,
+      "y": 280,
+      "a": "end"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "Deux travaux",
+     "Ranger les faits est le **premier** travail de l’historien ; découper en périodes est le **second**. En pratique, les deux se mêlent souvent."
+    ],
+    [
+     "Périodiser",
+     "Repérer des **ruptures**, prendre parti sur ce qui change et le dater : continuité à l’intérieur des périodes, ruptures entre elles."
+    ],
+    [
+     "En classe",
+     "Une frise toute faite donne aux périodes une évidence qu’elles n’ont pas. Les élèves construisent la leur et **justifient** leurs coupures."
+    ]
+   ],
+   "retenir": "On range les faits, puis on découpe là où quelque chose change (en pratique, les deux se mêlent) ; une période reçue toute faite devient un carcan.",
+   "source": "question H27 ; Prost, 2010, p. 114-116 ; corrigé des questions de révision, p. 4 et 7 ; notes du cours 03, d. 27. Dessin fait pour ces cartes.",
+   "bloc": "rubrique 3.2"
+  },
+  {
+   "id": "h46",
+   "type": "schema",
+   "notion": "Les concepts de Martineau autour d’un événement",
+   "question": "La gare d’un village a fermé en 1992. À gauche, ce que des élèves étudient. Place à droite le concept de Martineau que chaque recherche travaille.",
+   "schema": {
+    "nom": "Cinq concepts autour d’un événement",
+    "h": 438,
+    "mots": [
+     "Continuité",
+     "Occurrence",
+     "Changement",
+     "Causalité",
+     "Incidence"
+    ],
+    "boites": [
+     {
+      "x": 192,
+      "y": 8,
+      "w": 160,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Causalité",
+       "les causes"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 98,
+      "w": 160,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#Occurrence",
+       "les circonstances"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 188,
+      "w": 160,
+      "h": 62,
+      "c": "#dbe7f4",
+      "l": [
+       "#Incidence",
+       "les conséquences"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 290,
+      "w": 160,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Changement",
+       "ce qui se modifie"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 368,
+      "w": 160,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Continuité",
+       "ce qui demeure"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M272 70 V95"
+     },
+     {
+      "d": "M272 160 V185"
+     }
+    ],
+    "textes": [
+     {
+      "x": 6,
+      "y": 36,
+      "t": "Qu’est-ce qui a conduit",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 52,
+      "t": "à la fermer ?",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 118,
+      "t": "Que s’est-il passé en",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 134,
+      "t": "1992 : qui a décidé,",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 150,
+      "t": "comment ?",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 208,
+      "t": "Qu’est-ce que cette",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 224,
+      "t": "fermeture a entraîné",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 240,
+      "t": "pour le café d’en face ?",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 276,
+      "t": "La vie au village, en 1950 et aujourd’hui",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 318,
+      "t": "En quoi se déplace-t-on",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 334,
+      "t": "autrement ?",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 388,
+      "t": "Qu’est-ce qui rassemble",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 404,
+      "t": "toujours les habitants",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 6,
+      "y": 420,
+      "t": "sur la place ?",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Autour de l’événement",
+     "Avant : ses causes. Pendant : ses circonstances. Après : ses conséquences."
+    ],
+    [
+     "Entre deux époques",
+     "On cherche ce qui **se modifie** et ce qui **demeure**."
+    ],
+    [
+     "Dans une copie",
+     "Nomme le concept, puis cite le mot de l’activité qui le montre."
+    ]
+   ],
+   "retenir": "Pourquoi : causalité. Que s’est-il passé : occurrence. Ce que cela entraîne : incidence. Ce qui se modifie : changement. Ce qui demeure : continuité.",
+   "source": "questions H29 et H30 ; cours 03, d. 20-21 (Martineau, 1999) ; corrigé du devoir 3, p. 1. Dessin fait pour ces cartes ; cinq concepts sur dix.",
+   "bloc": "rubrique 3.3",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h47",
+   "type": "situation",
+   "notion": "Construire le passé avec l’oral ou avec l’écrit",
+   "bloc": "rubrique 1.1",
+   "situation": "Dans le documentaire du cours, des élèves inuits du Nunavut montrent à des aînés des photos anciennes de leur communauté, sans noms. Les aînés ne reconnaissent pas une personne isolée : ils disent « c’est le père de… », « la fille de… ».",
+   "question": "En quoi cette façon de construire l’histoire diffère-t-elle de notre manière habituelle ? Appuie-toi sur la situation.",
+   "reponse": [
+    [
+     "Qui entre dans l’histoire",
+     "On identifie quelqu’un par ses **liens familiaux**. L’histoire a un caractère **collectif**, non individuel."
+    ],
+    [
+     "Avec quelles sources",
+     [
+      "chez les Inuits du Nunavut : surtout l’**histoire orale** et les **témoignages** de la communauté",
+      "chez nous : habituellement des **documents** et des **textes écrits**"
+     ]
+    ],
+    [
+     "La nuance",
+     "« Habituellement » compte : chez nous aussi, un témoignage peut servir de source, à condition de le traiter avec une méthode adaptée (la mémoire-source de Frank)."
+    ]
+   ],
+   "retenir": "Là-bas, une histoire collective, surtout orale ; chez nous, une histoire qui s’appuie d’habitude sur l’écrit.",
+   "source": "question H02 (autre forme) ; corrigé du devoir 2, p. 3 (question 2.1) ; Frank, 1992, p. 65 (la nuance).",
+   "origine": "Exemple du documentaire « Derrière chaque image, une histoire », travaillé dans les devoirs du cours. La nuance est ajoutée, elle n’est pas dans le corrigé."
+  },
+  {
+   "id": "h48",
+   "type": "situation",
+   "notion": "Proposer une activité pour un concept de Martineau",
+   "bloc": "rubrique 3.3",
+   "situation": "Ta classe de 7P étudie l’arrivée de l’électricité dans le village, vers 1910. Elle a des photos de plusieurs époques, des articles de journal, le procès-verbal d’une assemblée et des lettres d’habitants inquiets.",
+   "question": "Propose une activité pour chacun de ces concepts de Martineau : occurrence, incidence, empathie historique, diachronie. Dis à chaque fois ce qui la rattache au concept.",
+   "reponse": [
+    [
+     "Occurrence",
+     "Avec le procès-verbal et les articles, répondre à : que s’est-il passé, qui, quand, où, comment ? On examine les **circonstances**."
+    ],
+    [
+     "Incidence",
+     "Chercher ce que l’électricité a entraîné pour l’atelier ou la ferme. On étudie les **conséquences**."
+    ],
+    [
+     "Empathie historique",
+     "À partir des lettres, reconstituer les craintes et les raisons des habitants : leurs **idées et points de vue**, compris par le **contexte** de 1910, sans les juger du haut de ce qu’on sait aujourd’hui."
+    ],
+    [
+     "Diachronie",
+     "Suivre l’éclairage des maisons à travers **plusieurs époques** : avant 1910, vers 1950, aujourd’hui. On relie des situations d’époques différentes."
+    ],
+    [
+     "Se défend aussi",
+     "Toute autre activité, si tu montres le mot de la définition qui la justifie."
+    ]
+   ],
+   "retenir": "Une activité, puis le mot de la définition qui la rattache au concept : circonstances, conséquences, points de vue, époques reliées.",
+   "source": "question H30 (autre forme) ; corrigé du devoir 3, p. 1 (un exemple par concept) ; cours 03, d. 20-21. Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "h49",
+   "type": "situation",
+   "notion": "Le langage et le temps (Tartas)",
+   "bloc": "rubrique 3.1",
+   "situation": "a) Mia, 5 ans, raconte : « Je mets mes bottes, après on va au parc, après je goûte. » b) Tom, 2 ans et demi, est rentré de vacances il y a deux mois. Il dit : « Hier, j’étais à la mer. » c) En 4P, des élèves cherchent sur le calendrier si la course d’école vient avant ou après les vacances, et dans combien de semaines.",
+   "question": "D’après Tartas, le temps se construit avec le langage. Quel aspect du temps chaque moment montre-t-il ? Justifie.",
+   "reponse": [
+    [
+     "a)",
+     "L’**ordre immédiat** des événements : « après » met les actions à la suite. C’est un **script**, la première construction temporelle dans le langage."
+    ],
+    [
+     "b)",
+     "La **localisation dans le temps** : avec « hier », Tom place l’événement dans le **passé**. Mais il ne distingue pas encore le passé proche du passé lointain."
+    ],
+    [
+     "c)",
+     "L’ordre construit avec un **outil culturel**, le calendrier : c’est l’âge scolaire et le **temps conventionnel**."
+    ],
+    [
+     "Le lien avec les autres",
+     "Ces repères sont des « élaborations médiatisées par le langage et par les autres »."
+    ]
+   ],
+   "retenir": "Le langage aide à dire l’ordre (avant, après), puis le moment (hier, demain) ; ensuite viennent le calendrier et l’horloge.",
+   "source": "question H21 ; Tartas, 2010, p. 20 (Nelson, 2001), p. 21 (Weist, 1989) et p. 22 ; corrigé des questions de révision, p. 2-3. Corrigé proposé.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "rep-h7",
+   "type": "guidee",
+   "notion": "Proposer une périodisation",
+   "bloc": "rubrique 3.2",
+   "situation": "Une classe de 6P étudie l’école de son village. Elle a relevé, dans des registres et sur des photos : 1961, un nouveau bâtiment, avec une classe par âge ; 1868, l’école ouvre, une seule classe pour tous les âges ; 1974, une salle de gymnastique ; 1905, une deuxième classe, les âges restent mélangés ; 2008, l’école ferme, les élèves prennent le bus pour le bourg ; 1932, un nouveau poêle.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Propose une chronologie, puis une périodisation de cette école. Justifie tes coupures avec Prost.",
+   "etapes": [
+    [
+     "Fais d’abord la chronologie.",
+     "1868, 1905, 1932, 1961, 1974, 2008 : les faits **rangés dans l’ordre**. Ce n’est pas encore une périodisation."
+    ],
+    [
+     "Rappelle ce qu’est périodiser, pour Prost.",
+     "Identifier des **ruptures**, prendre parti sur **ce qui change** et le dater. On pense à la fois la continuité (dans la période) et la rupture (entre deux périodes)."
+    ],
+    [
+     "Choisis la question qui guide ton découpage.",
+     "Par exemple : comment les élèves sont-ils regroupés ? Le temps n’est pas donné tout découpé : c’est la **question** de l’enquête qui dit quels changements comptent."
+    ],
+    [
+     "Découpe, nomme les périodes et justifie les ruptures.",
+     [
+      "**1868-1961, les âges mélangés**",
+      "**1961-2008, une classe par âge** : rupture, on ne regroupe plus les élèves de la même façon",
+      "**depuis 2008, l’école au bourg** : rupture, les élèves du village sont regroupés avec ceux du bourg"
+     ]
+    ],
+    [
+     "Montre la continuité à l’intérieur d’une période.",
+     "En 1905, une classe s’ajoute, mais les âges restent mélangés. Le poêle et la salle de gymnastique ne changent rien au regroupement : pas de coupure là."
+    ],
+    [
+     "Dis les limites de ton découpage.",
+     "C’est un choix. Avec une autre question (le bâtiment, le trajet des élèves), les coupures bougeraient. Prise comme une évidence, la période devient un **carcan**."
+    ]
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Un autre découpage, si sa question est dite et ses ruptures justifiées. Mais pas un découpage par siècle, écarté par le corrigé du devoir 3 : aucune rupture ne tombe ici sur un changement de siècle."
+    ]
+   ],
+   "coche": [
+    "J’ai rangé les faits avant de découper.",
+    "J’ai dit quelle question guide mon découpage.",
+    "J’ai justifié chaque coupure par une rupture.",
+    "J’ai montré ce qui reste pareil dans une période.",
+    "J’ai dit que d’autres découpages sont possibles."
+   ],
+   "retenir": "Une question, des ruptures justifiées, une continuité dans chaque période : un découpage se construit, il n’est pas donné.",
+   "source": "Bloc histoire 3.2 ; question H27 (autre forme) ; corrigé du devoir 3, p. 1-2 (question 2) ; Prost, 2010, p. 114-116. Les étapes ne sont pas un barème."
   }
  ]
 }

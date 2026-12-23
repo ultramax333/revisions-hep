@@ -49,13 +49,13 @@
 
   // CLA : la banque et le paquet servent les deux blocs. Auteurs = apports hors feuille (attentes « Auteurs » de la
   // grille des savoirs) et cartes qui font retrouver un auteur, comptées aussi dans Cas ; tout le reste est dans Cas.
-  const CLA_HORS_FEUILLE = { attentes: ['CL27', 'CL30', 'CL32', 'CL70'], cartes: ['e4', 't6'] };
-  // Rangés sous Cas ET sous Auteurs : le schéma n2 et les QCM où un apport de la feuille est dans la question ou dans la
+  const CLA_HORS_FEUILLE = { attentes: ['CL27', 'CL30', 'CL32', 'CL70', 'CL72'], cartes: ['e4', 't6', 'cb1', 'cb5'] };
+  // Rangés sous Cas ET sous Auteurs : les schémas n2 et ca3 à ca7, les cartes cb3 et cb6, et les QCM où un apport de la feuille est dans la question ou dans la
   // bonne réponse. Par savoir quand tous ses QCM s'y prêtent, sinon un par un. Ils comptent une fois dans l'examen.
   const CLA_DEUX_BLOCS = {
     attentes: ['CL18', 'CL21', 'CL38', 'CL47', 'CL64', 'CL65', 'CL67', 'CL68'],
-    qcm: ['CLA-S-F07#Q4', 'CLA-A-F04#Q1', 'CLA-A-F04#Q3', 'CLA-A-F07#Q1', 'CLA-S-F30#Q3', 'CLA-C-F193#Q1', 'CLA-C-F194#Q2', 'CLA-C-F196#Q1', 'CLA-C-F197#Q1'],
-    cartes: ['n2'],
+    qcm: ['CLA-S-F07#Q4', 'CLA-A-F04#Q1', 'CLA-A-F04#Q3', 'CLA-A-F07#Q1', 'CLA-S-F30#Q3', 'CLA-C-F193#Q1', 'CLA-C-F194#Q2', 'CLA-C-F196#Q1', 'CLA-C-F197#Q1', 'CLA-S-F10#Q2', 'CLA-C-F210#Q1', 'CLA-C-F211#Q1'],
+    cartes: ['n2', 'ca3', 'ca4', 'ca5', 'ca6', 'ca7', 'cb3', 'cb6'],
   };
   function blocsCla(x) {
     if (x.t === 'q' ? CLA_HORS_FEUILLE.attentes.includes(x.attente) : CLA_HORS_FEUILLE.cartes.includes(x.i)) return ['auteurs'];
@@ -73,7 +73,8 @@
       { id: 'ecr', titre: 'Éthique et cultures religieuses', court: 'ECR', paquet: 'shs-ecr', banque: 'shs-qcm-s1', bloc: 'ecr' }],
       liens: [['qcm-shs.html', 'Tous les QCM, par cours']] },
     { id: 'dev', titre: 'Développement', parties: [
-      { id: 'uf1', titre: 'UF1 · les QCM', court: 'UF1', liens: ['qcm-dev.html'], banque: 'dev-qcm-uf1' },
+      // UF1 est examinée en QCM : ses séries en gardent trois quarts, les schémas viennent un pour trois QCM (`dose`).
+      { id: 'uf1', titre: 'UF1 · QCM et schémas', court: 'UF1', liens: ['qcm-dev.html'], paquet: 'dev-uf1', banque: 'dev-qcm-uf1', qcm: 3 / 4, dose: 3 },
       { id: 'uf2', titre: 'UF2 · concepts', court: 'UF2', liens: ['qcm-dev-uf2.html'], paquet: 'dev-uf2', banque: 'dev-qcm-uf2', qcm: 1 / 4, ecrit: true }],
       liens: [['qcm-dev.html', 'Tous les QCM de l’UF1, par cours'], ['qcm-dev-uf2.html', 'Tous les QCM de l’UF2, par cours']] },
     { id: 'cla', titre: 'Organisation de la classe', blocsDe: blocsCla, parties: [
@@ -226,10 +227,16 @@
   // ---------- Composition d'une série ----------
   const parDate = (a, b) => a.dernier.localeCompare(b.dernier);
   // Alterne les parties et les types, pour ne pas enchaîner cinq schémas ou une seule discipline.
-  function varie(list) {
-    const groupes = new Map();
-    for (const x of list) { const k = x.partie + '|' + (x.t === 'q' ? 'qcm' : x.type); if (!groupes.has(k)) groupes.set(k, []); groupes.get(k).push(x); }
-    const out = [], files = shuffled([...groupes.values()]);
+  // Un bloc `dose` (examen en QCM) compte pour un seul groupe : n QCM, puis un schéma.
+  function doser(list, n) {
+    const q = list.filter(x => x.t === 'q'), autres = list.filter(x => x.t !== 'q'), out = [];
+    while (q.length || autres.length) { out.push(...q.splice(0, n)); if (autres.length) out.push(autres.shift()); }
+    return out;
+  }
+  function varie(list, parties = []) {
+    const groupes = new Map(), dose = id => parties.find(p => p.id === id)?.dose;
+    for (const x of list) { const k = dose(x.partie) ? x.partie : x.partie + '|' + (x.t === 'q' ? 'qcm' : x.type); if (!groupes.has(k)) groupes.set(k, []); groupes.get(k).push(x); }
+    const out = [], files = shuffled([...groupes].map(([k, l]) => dose(k) ? doser(l, dose(k)) : l));
     while (files.some(f => f.length)) for (const f of files) if (f.length) out.push(f.shift());
     return out;
   }
@@ -246,7 +253,7 @@
     if (genre === 'tout' || genre === 'complet' || taille === Infinity) {
       const tout = genre === 'complet' || genre === 'anciens' ? list : list.filter(compte);
       const nouveaux = shuffled(tout.filter(x => x.etat === 'nouveau')).sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
-      return [...revoir, ...tout.filter(x => x.etat === 'encours' && x.du).sort(parDate), ...varie(nouveaux.filter(x => x.base)), ...varie(nouveaux.filter(x => !x.base)),
+      return [...revoir, ...tout.filter(x => x.etat === 'encours' && x.du).sort(parDate), ...varie(nouveaux.filter(x => x.base), m.parties), ...varie(nouveaux.filter(x => !x.base), m.parties),
         ...tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate), ...tout.filter(x => x.etat === 'acquis').sort(parDate)];
     }
     const neuf = [...shuffled(base.filter(x => x.etat === 'nouveau'))].sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
@@ -264,11 +271,13 @@
         neufs.q = neufs.q.filter(x => !siens.includes(x)); prend(siens, taille);
       }
     } else prend(neufs.q, quota(sansOuvertes ? Math.max(p?.qcm ?? epreuve.qcm, 2 / 3) : p?.qcm ?? epreuve.qcm, pris)); // sans les questions ouvertes : surtout des QCM, plus rapides que les schémas
-    prend(neufs.c, taille); prend(neufs.q, taille); prend(dus, taille);
+    // Examen entier : les schémas d'un bloc `dose` ne prennent pas la place des cartes de l'autre bloc.
+    if (!bloc) prend(neufs.c.filter(x => !m.parties.find(y => y.id === x.partie)?.dose), taille);
+    prend(neufs.c.filter(x => !pris.includes(x)), taille); prend(neufs.q, taille); prend(dus, taille);
     if (pris.length < taille) prend([...base.filter(x => x.etat === 'encours' && !x.du && !x.vuAujourdhui).sort(parDate), ...base.filter(x => x.etat === 'acquis' && !x.vuAujourdhui).sort(parDate)], taille);
     // Rien d'autre à proposer dans un choix précis (par exemple les schémas) : on refait ce qui a été vu aujourd'hui.
     if (!pris.length) prend([...base].sort(parDate), taille);
-    return varie(shuffled(pris));
+    return varie(shuffled(pris), m.parties);
   }
   async function start(id, mode, taille = SERIE) {
     const m = matiere(id); if (!m) return;
@@ -331,7 +340,7 @@
   function ligneOuvertes(m, p, enTrain) {
     const list = duBloc(m, p).filter(compte), tout = list.length, toucher = list.filter(aToucher).length;
     const rien = !toucher, que = toucher === tout, oui = rien || !que && !sansOuvertes;
-    const mot = rien ? 'Ce bloc n’a que des questions ouvertes.' : que ? 'Ce bloc n’a que des QCM.' : enTrain ? 'Pour la prochaine série' : !oui && toucher < SERIE ? `Il ne reste que ${pl(toucher, 'question')}.` : '';
+    const mot = rien ? 'Ce bloc n’a que des questions ouvertes.' : que ? 'Ce bloc n’a pas de questions ouvertes.' : enTrain ? 'Pour la prochaine série' : !oui && toucher < SERIE ? `Il ne reste que ${pl(toucher, 'question')}.` : '';
     return `<button type="button" class="ouvertes" role="switch" aria-checked="${oui}" data-a="ouvertes"${rien || que ? ' disabled' : ''}><span>Avec les questions ouvertes${mot ? `<small>${mot}</small>` : ''}</span><span class="piste" aria-hidden="true"><i></i></span></button>`;
   }
   // Barre du bas : l'interrupteur et les deux boutons, à la même place à l'accueil, sur un examen et sur un bloc.
@@ -825,7 +834,7 @@
   function schemaView(c) {
     const fini = schemaDone(c);
     return `<div class="boite schema"><div class="etat-schema"><p role="status" id="schema-status" tabindex="-1">${schemaStatus(c)}</p>${ui.zoom ? bt('Vue entière', 'data-a="zoom"', 'nu') : bt('Options', 'data-a="options"', 'nu')}</div><div class="papier${ui.zoom ? ' zoom' : ''}" id="schema-paper"></div></div>
-      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${boite(retenir(c.card) + ligneAvis())}</section>` : ''}`;
+      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${boite(blocs(c.card.reponse || []) + retenir(c.card) + ligneAvis())}</section>` : ''}`;
   }
   const touchesSchema = c => Object.keys(ui.placed).length > 0 || ui.shown.size > givenBoxes(c.card.schema.boites).size;
   function options() {

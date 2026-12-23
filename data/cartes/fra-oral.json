@@ -88,6 +88,183 @@
    "source": "cours 08, d. 65 ; forum du 17.12.2026 (R. Gagnon, d’après Martinand, 1989) ; corrigé « Éléments généraux de didactique »"
   },
   {
+   "id": "o40",
+   "type": "schema",
+   "notion": "La transposition didactique, du débat politique à la classe",
+   "bloc": "rubrique A1",
+   "question": "Suis le débat, de la télévision à la classe : place les étapes de la transposition didactique. Commence en haut.",
+   "schema": {
+    "nom": "La transposition didactique",
+    "h": 470,
+    "mots": [
+     "Contenus d’enseignement",
+     "Contenus à enseigner",
+     "Pratiques sociales de référence",
+     "Contenus appris",
+     "Savoirs savants"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 24,
+      "w": 166,
+      "h": 92,
+      "c": "#e9e0f4",
+      "l": [
+       "#Savoirs savants",
+       "la recherche"
+      ],
+      "r": 9
+     },
+     {
+      "x": 188,
+      "y": 24,
+      "w": 166,
+      "h": 92,
+      "c": "#f8dade",
+      "l": [
+       "#Pratiques sociales",
+       "#de référence",
+       "hors de l’école"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 158,
+      "w": 200,
+      "h": 86,
+      "c": "#fff0c9",
+      "l": [
+       "#Contenus à enseigner",
+       "savoir à enseigner"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 268,
+      "w": 200,
+      "h": 86,
+      "c": "#dbe7f4",
+      "l": [
+       "#Contenus",
+       "#d’enseignement",
+       "savoir enseigné"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 378,
+      "w": 200,
+      "h": 86,
+      "c": "#e0eedb",
+      "l": [
+       "#Contenus appris",
+       "savoir appris"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M80 116 V155"
+     },
+     {
+      "d": "M271 116 V136 H140 V155"
+     },
+     {
+      "d": "M106 244 V265"
+     },
+     {
+      "d": "M106 354 V375"
+     }
+    ],
+    "textes": [
+     {
+      "x": 89,
+      "y": 16,
+      "t": "ce que la recherche sait",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 271,
+      "y": 16,
+      "t": "le débat à la télévision",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 198,
+      "t": "le débat dans le PER",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 214,
+      "t": "et les MER",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 300,
+      "t": "en classe : écouter,",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 316,
+      "t": "reformuler l’avis",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 332,
+      "t": "d’un camarade",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 418,
+      "t": "ce que l’élève sait",
+      "a": "start",
+      "s": 12.5
+     },
+     {
+      "x": 214,
+      "y": 434,
+      "t": "faire à la fin",
+      "a": "start",
+      "s": 12.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "D’un débat à l’autre",
+     "Au débat politique, on veut **récolter des votes**. Au débat scolaire, on vise l’**écoute**, la prise en compte de l’avis de l’autre, la reformulation."
+    ],
+    [
+     "Le genre didactisé",
+     "C’est le genre **après** la transposition : on choisit ce que les élèves produiront, selon ce qu’on veut qu’ils apprennent en français."
+    ],
+    [
+     "Deux noms",
+     "Le corrigé de l’équipe dit savoir à enseigner, savoir enseigné, savoir appris : ce sont les mêmes étapes."
+    ]
+   ],
+   "retenir": "On part de savoirs et d’une pratique hors de l’école ; le contenu est ensuite à enseigner, enseigné, puis appris.",
+   "source": "cours 08, d. 65 (d’après Schneuwly, 1991) ; corrigé « Éléments généraux de didactique », p. 1-2 ; cours 04, d. 19-20 ; forum du 17.12.2026 (R. Gagnon). Le cours applique le schéma à la lecture ; l’application au débat est proposée. Dessin refait pour ces cartes."
+  },
+  {
    "id": "o03",
    "type": "notion",
    "notion": "Triangle didactique et médiation didactique",
@@ -436,6 +613,186 @@
    "source": "cours 02, d. 55-58 ; Abdelilah-Bauer (2015)"
   },
   {
+   "id": "o38",
+   "type": "schema",
+   "notion": "Trois situations de bilinguisme, quatre étapes",
+   "bloc": "rubrique B10",
+   "question": "À gauche, nomme chaque situation selon l’âge du premier contact avec la seconde langue. À droite, remets dans l’ordre les étapes que traverse souvent l’élève allophone. Commence en haut.",
+   "schema": {
+    "nom": "Bilinguisme : situations et étapes",
+    "h": 448,
+    "mots": [
+     "Production de phrases",
+     "Langage télégraphique",
+     "Phase muette",
+     "Langue 1",
+     "Précoce consécutif",
+     "Précoce simultané",
+     "Tardif"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 46,
+      "w": 150,
+      "h": 98,
+      "c": "#e0eedb",
+      "l": [
+       "#Précoce",
+       "#simultané",
+       "deux langues tôt"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 194,
+      "w": 150,
+      "h": 98,
+      "c": "#dbe7f4",
+      "l": [
+       "#Précoce",
+       "#consécutif",
+       "la 2e langue après"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 342,
+      "w": 150,
+      "h": 98,
+      "c": "#f8dade",
+      "l": [
+       "#Tardif",
+       "l’écrit entre en jeu"
+      ],
+      "r": 9
+     },
+     {
+      "x": 204,
+      "y": 46,
+      "w": 150,
+      "h": 82,
+      "c": "#fff0c9",
+      "l": [
+       "#Langue 1",
+       "il parle encore la sienne"
+      ],
+      "r": 9
+     },
+     {
+      "x": 204,
+      "y": 150,
+      "w": 150,
+      "h": 82,
+      "c": "#fff0c9",
+      "l": [
+       "#Phase muette",
+       "il parle peu ou pas"
+      ],
+      "r": 9
+     },
+     {
+      "x": 204,
+      "y": 254,
+      "w": 150,
+      "h": 82,
+      "c": "#fff0c9",
+      "l": [
+       "#Langage",
+       "#télégraphique",
+       "« moi ballon »"
+      ],
+      "r": 9
+     },
+     {
+      "x": 204,
+      "y": 358,
+      "w": 150,
+      "h": 82,
+      "c": "#fff0c9",
+      "l": [
+       "#Production",
+       "#de phrases",
+       "« je veux le ballon »"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M156 243 H180 V87 H201"
+     },
+     {
+      "d": "M279 128 V147"
+     },
+     {
+      "d": "M279 232 V251"
+     },
+     {
+      "d": "M279 336 V355"
+     }
+    ],
+    "textes": [
+     {
+      "x": 81,
+      "y": 38,
+      "t": "de 0 à 3 ans",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 81,
+      "y": 186,
+      "t": "de 3 à 6 ans",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 81,
+      "y": 334,
+      "t": "après 6 ans",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 279,
+      "y": 20,
+      "t": "Étapes fréquentes de",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 279,
+      "y": 36,
+      "t": "l’élève allophone",
+      "a": "middle",
+      "s": 12.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "À gauche",
+     "Trois **situations**, pas trois étapes : elles se distinguent par l’âge du premier contact."
+    ],
+    [
+     "À droite",
+     "Quatre étapes (Tabors), données au cours pour le bilinguisme **précoce consécutif**. Un élève qui se tait peut être en phase muette : on regarde d’abord ce qu’il **comprend**."
+    ],
+    [
+     "Deux repères",
+     "Pour le simultané, le cours donne 0 à 3 ans ; Abdelilah-Bauer dit « dès la naissance ». Pour classer un élève, prends les âges du cours."
+    ]
+   ],
+   "retenir": "L’âge du premier contact donne la situation ; ce que l’élève fait donne l’étape.",
+   "source": "cours 02, d. 55 et 57 (Tabors, 2008), d. 58 ; Abdelilah-Bauer (2015), p. 34. Exemples « ballon » construits pour l’entraînement. Dessin fait pour ces cartes : le cours ne relie pas les deux listes par un schéma."
+  },
+  {
    "id": "o18",
    "type": "paire",
    "notion": "Oral outil, oral objet, domaine du français",
@@ -461,6 +818,35 @@
    ],
    "retenir": "Enseigner l’oral comme objet réduit les inégalités.",
    "source": "cours 03, d. 26-37 ; cours 01, d. 7 ; forum du 16.10.2026"
+  },
+  {
+   "id": "o43",
+   "type": "situation",
+   "notion": "Rapport à l’oral et régulation émotionnelle",
+   "bloc": "rubrique C3",
+   "situation": "Avant de présenter son objet à la classe, Élio, 4P, dit : « Moi, je suis nul pour parler devant les autres. » Puis il parle très vite, tout bas, en regardant ses pieds.",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Que montre sa phrase sur la façon dont il voit l’oral ? Quelle capacité est en jeu quand il parle vite et tout bas ? Nomme-la et définis-la. Puis dis comment tu l’aiderais.",
+   "reponse": [
+    [
+     "Rapport à l’oral",
+     "Les **croyances** qu’une personne se fait sur l’oral au fil de sa vie. Élio se croit « nul » : cette croyance pèse sur sa prise de parole."
+    ],
+    [
+     "Régulation émotionnelle",
+     "**Gérer les émotions** que suscite la prise de parole, notamment par le corps, la voix (paraverbal) et le non-verbal. C’est une partie de la compétence à communiquer à l’oral."
+    ],
+    [
+     "L’aider à réguler",
+     "Nommer le stress et l’accepter ; **préparer** et s’exercer, d’abord en petit groupe (proposition) ; ralentir le débit, parler plus fort, stabiliser sa posture ; **s’exposer** aux situations et en faire une **occasion d’apprendre**."
+    ],
+    [
+     "Changer son rapport",
+     "Lui faire **prendre conscience** de ce qu’il croit et de ce qu’il réussit, et lui donner d’autres occasions de parler dans un climat de confiance."
+    ]
+   ],
+   "retenir": "Le rapport à l’oral : ce que je pense et ressens de l’oral. La régulation : ce que je fais de mon émotion quand je parle.",
+   "source": "cours 03, d. 11-15 (Colognesi et al., 2024) ; notes du cours 03 (sécurité, voix et stress). La définition du cours porte sur le rapport au savoir ; elle est appliquée ici à l’oral. Réponse proposée."
   },
   {
    "id": "o19",
@@ -515,6 +901,215 @@
    ],
    "retenir": "Les mots, la voix, le corps.",
    "source": "cours 04, d. 24-27"
+  },
+  {
+   "id": "o39",
+   "type": "schema",
+   "notion": "L’oralité : ce qui contient quoi",
+   "bloc": "rubrique C5",
+   "question": "Une élève raconte sa promenade à la classe. Reconstruis l’arbre à partir de ce que tu observes. Commence en haut.",
+   "schema": {
+    "nom": "Ce qui se passe quand on parle",
+    "h": 446,
+    "mots": [
+     "Paraverbal",
+     "Diction",
+     "Non-verbal",
+     "Verbal",
+     "Oralité",
+     "Faits prosodiques",
+     "Co-verbal"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 76,
+      "w": 158,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "#Verbal",
+       "les mots, les phrases"
+      ],
+      "r": 9
+     },
+     {
+      "x": 196,
+      "y": 76,
+      "w": 158,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Oralité",
+       "la voix et le corps"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 204,
+      "w": 158,
+      "h": 64,
+      "c": "#dbe7f4",
+      "l": [
+       "#Paraverbal",
+       "la voix"
+      ],
+      "r": 9
+     },
+     {
+      "x": 196,
+      "y": 204,
+      "w": 158,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Non-verbal",
+       "le corps"
+      ],
+      "r": 9
+     },
+     {
+      "x": 4,
+      "y": 314,
+      "w": 114,
+      "h": 84,
+      "c": "#dbe7f4",
+      "l": [
+       "#Diction",
+       "prononcer"
+      ],
+      "r": 9
+     },
+     {
+      "x": 123,
+      "y": 314,
+      "w": 114,
+      "h": 84,
+      "c": "#dbe7f4",
+      "l": [
+       "#Faits",
+       "#prosodiques",
+       "volume, rythme"
+      ],
+      "r": 9
+     },
+     {
+      "x": 242,
+      "y": 314,
+      "w": 114,
+      "h": 84,
+      "c": "#e0eedb",
+      "l": [
+       "#Co-verbal",
+       "geste + parole"
+      ],
+      "r": 9
+     },
+     {
+      "x": 50,
+      "y": 6,
+      "w": 260,
+      "h": 38,
+      "c": "#ffffff",
+      "l": [
+       "#Une élève raconte"
+      ],
+      "r": 9,
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M110 44 L88 73"
+     },
+     {
+      "d": "M250 44 L272 73"
+     },
+     {
+      "d": "M275 140 V201"
+     },
+     {
+      "d": "M235 140 V180 H85 V201"
+     },
+     {
+      "d": "M61 268 V311"
+     },
+     {
+      "d": "M120 268 L172 311"
+     },
+     {
+      "d": "M285 268 L299 311"
+     }
+    ],
+    "textes": [
+     {
+      "x": 85,
+      "y": 158,
+      "t": "« il y avait un renard »",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 61,
+      "y": 414,
+      "t": "elle articule",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 61,
+      "y": 429,
+      "t": "chaque son",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 180,
+      "y": 414,
+      "t": "elle parle",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 180,
+      "y": 429,
+      "t": "plus fort",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 299,
+      "y": 414,
+      "t": "elle dit « grand »",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 299,
+      "y": 429,
+      "t": "et écarte les bras",
+      "a": "middle",
+      "s": 12.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Oralité",
+     "La **voix** (paraverbal) et le **corps** (non-verbal). Les mots, eux, relèvent du verbal."
+    ],
+    [
+     "La voix",
+     "La **diction** (prononciation, articulation) et les **faits prosodiques** (accentuation, rythme, volume)."
+    ],
+    [
+     "Le corps",
+     "Expressions du visage, regards, distance aux autres, posture, gestes. Le geste **co-verbal** n’en est qu’une partie : il accompagne la parole."
+    ]
+   ],
+   "retenir": "Les mots sont le verbal ; l’oralité, c’est la voix (paraverbal) et le corps (non-verbal), dont le geste co-verbal.",
+   "source": "cours 04, d. 26 et 27 ; notes du cours 04 (gestes co-verbaux). Scène construite pour l’entraînement. Dessin fait pour ces cartes : il réunit deux diapositives."
   },
   {
    "id": "o21",
@@ -1103,6 +1698,207 @@
    "source": "TP Langage (cours 01-02), corrigé de l’équipe ; suite proposée"
   },
   {
+   "id": "o41",
+   "type": "schema",
+   "notion": "Analyser une production : quatre plans, trois points",
+   "bloc": "rubrique E1",
+   "situation": "Nino, 5 ans, parle de son chien à la classe : « Hier, au lac, mon sien il a prendu un bâton. Après, il a fait la nage. Et après, il s’est secoué. »",
+   "origine": "Production inventée pour l’entraînement.",
+   "question": "Range chaque observation : en haut, les quatre plans de l’analyse ; en bas, les trois points à regarder dans le récit.",
+   "schema": {
+    "nom": "Que regarder dans une production ?",
+    "h": 412,
+    "mots": [
+     "Articulation",
+     "Lexique",
+     "Construction du récit",
+     "Type de récit",
+     "Cohérence",
+     "Cohésion",
+     "Syntaxe"
+    ],
+    "boites": [
+     {
+      "x": 6,
+      "y": 30,
+      "w": 166,
+      "h": 88,
+      "c": "#f8dade",
+      "l": [
+       "#Articulation",
+       "un son remplacé"
+      ],
+      "r": 9
+     },
+     {
+      "x": 188,
+      "y": 30,
+      "w": 166,
+      "h": 88,
+      "c": "#fff0c9",
+      "l": [
+       "#Lexique",
+       "le choix des mots"
+      ],
+      "r": 9
+     },
+     {
+      "x": 6,
+      "y": 150,
+      "w": 166,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Syntaxe",
+       "ici, les temps"
+      ],
+      "r": 9
+     },
+     {
+      "x": 188,
+      "y": 150,
+      "w": 166,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Construction",
+       "#du récit",
+       "ou pragmatique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 4,
+      "y": 310,
+      "w": 114,
+      "h": 96,
+      "c": "#e0eedb",
+      "l": [
+       "#Type de récit",
+       "ici, du quotidien"
+      ],
+      "r": 9
+     },
+     {
+      "x": 123,
+      "y": 310,
+      "w": 114,
+      "h": 96,
+      "c": "#e0eedb",
+      "l": [
+       "#Cohérence",
+       "l’ordre logique"
+      ],
+      "r": 9
+     },
+     {
+      "x": 242,
+      "y": 310,
+      "w": 114,
+      "h": 96,
+      "c": "#e0eedb",
+      "l": [
+       "#Cohésion",
+       "les mots qui relient"
+      ],
+      "r": 9
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M271 238 V256 H61 V269"
+     },
+     {
+      "d": "M180 256 V269"
+     },
+     {
+      "d": "M271 256 H299 V269"
+     }
+    ],
+    "textes": [
+     {
+      "x": 89,
+      "y": 23,
+      "t": "« sien » pour « chien »",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 271,
+      "y": 23,
+      "t": "« il a fait la nage »",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 89,
+      "y": 143,
+      "t": "« il a prendu »",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 61,
+      "y": 286,
+      "t": "sortie,",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 61,
+      "y": 301,
+      "t": "sans problème",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 180,
+      "y": 286,
+      "t": "tout est",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 180,
+      "y": 301,
+      "t": "dans l’ordre",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 299,
+      "y": 286,
+      "t": "« après »,",
+      "a": "middle",
+      "s": 12.5
+     },
+     {
+      "x": 299,
+      "y": 301,
+      "t": "« et après »",
+      "a": "middle",
+      "s": 12.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Ce que Nino sait faire",
+     "Il raconte un moment passé, dans l’**ordre**, avec des **connecteurs**. « Mon chien, il… » est normal à l’oral."
+    ],
+    [
+     "En cours d’apprentissage",
+     "« Prendu » pour « pris » (**syntaxe**, le temps du verbe) ; « fait la nage » pour « nagé » (**lexique**) ; « sien » pour « chien » (**articulation**) : « ch » vient tard, après « s » ; une seule fois ne suffit pas pour conclure."
+    ],
+    [
+     "Une reformulation (proposée)",
+     "« Ah, ton chien a pris un bâton, et puis il a nagé ! » : l’adulte répond au message et fait entendre les formes justes."
+    ]
+   ],
+   "retenir": "Quatre plans ; pour le récit : le type, la cohérence, la cohésion. Un exemple cité pour chaque constat.",
+   "source": "séminaire 02, d. 17 et 29 ; cours 02, d. 49-50 et ordre des consonnes ; TP Langage (corrigé de l’équipe) pour les axes ; Boisseau, p. 183 pour la reformulation. Analyse proposée. Dessin fait pour ces cartes."
+  },
+  {
    "id": "o31",
    "type": "guidee",
    "notion": "Analyser un étayage",
@@ -1143,6 +1939,39 @@
    ],
    "retenir": "Nommer l’intervention, dire le plan, dire ce qui est intéressant.",
    "source": "cours 01, d. 64 ; séminaire 01. L’analyse est celle que propose le bloc oral (E2)."
+  },
+  {
+   "id": "o42",
+   "type": "situation",
+   "notion": "Analyser une interaction en collectif",
+   "bloc": "rubriques E2 et E4",
+   "situation": "Classe de 2P, album écho : on regarde ensemble la photo de Lou au toboggan.\n1 Enseignante : « Lou, raconte-nous ce moment. »\n2 Lou : « Je glisse. »\n3 Enseignante : « Oui, tu glissais. Et juste avant ? »\n4 Lou : « Avant, j’avais monté l’échelle, j’avais peur. »\n5 Enseignante : « Sami, qu’est-ce que Lou vient de raconter ? »\n6 Sami : « Elle avait peur sur l’échelle. Moi aussi, j’avais peur ! »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Analyse cette interaction : relie chaque aide de l’enseignante à ce qu’elle produit chez les élèves. Puis dis ce que l’échange fait travailler, et ce que tu ferais ensuite.",
+   "reponse": [
+    [
+     "Aide 1 (tour 1)",
+     "Une demande **ouverte**, sur la construction du récit. « Je glisse » : Lou dit ce qu’elle voit sur la photo, comme si c’était maintenant."
+    ],
+    [
+     "Aide 2 (tour 3)",
+     "« Oui, tu glissais » : **reformulation sans extension**, sur la syntaxe (le temps). Puis une **relance** : « Et juste avant ? ». Lou parle plus longtemps et emploie le plus-que-parfait et l’imparfait."
+    ],
+    [
+     "Aide 3 (tour 5)",
+     "Elle fait **redire** par un camarade, sur le récit et l’écoute entre élèves. Sami reprend l’idée de Lou et ajoute la sienne : écoute **marquée**."
+    ],
+    [
+     "Ce qui se travaille",
+     "Le passage au langage d’**évocation**, les **temps** du passé, l’ordre du récit, l’**écoute** entre élèves."
+    ],
+    [
+     "Ensuite",
+     "Laisser les élèves se répondre sans passer par l’adulte : « Qui veut poser une question à Lou ? »"
+    ]
+   ],
+   "retenir": "Pour chaque aide : la nommer, dire le plan, citer ce que l’élève en fait. En collectif, ajouter : qui écoute qui ?",
+   "source": "séminaire 02, d. 17-18 et 29 ; cours 02, d. 40-43 (album écho) ; niveaux d’écoute : cours 02 et forum du 16.10.2026 ; bloc oral E2 et E4. Réponse proposée : pas de corrigé de l’équipe pour ces analyses."
   },
   {
    "id": "o32",

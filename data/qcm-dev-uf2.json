@@ -97,6 +97,56 @@
       "id": "DEV2-P10",
       "title": "Familles de processus d’apprentissage",
       "course": "C01"
+    },
+    {
+      "id": "DEV2-P11",
+      "title": "Pointage et guidage",
+      "course": "C05"
+    },
+    {
+      "id": "DEV2-P12",
+      "title": "Approche historico-culturelle : le rôle de l’expert",
+      "course": "C03"
+    },
+    {
+      "id": "DEV2-P13",
+      "title": "Imitation intellectuelle",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P14",
+      "title": "Autorégulation et étayage en classe",
+      "course": "C05"
+    },
+    {
+      "id": "DEV2-P15",
+      "title": "Favoriser la métacognition",
+      "course": "C06"
+    },
+    {
+      "id": "DEV2-P16",
+      "title": "Langage pour apprendre",
+      "course": "C03"
+    },
+    {
+      "id": "DEV2-P17",
+      "title": "Enseigner l’imagination",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P18",
+      "title": "Processus affectifs",
+      "course": "C01"
+    },
+    {
+      "id": "DEV2-P19",
+      "title": "Démarche clinique",
+      "course": "C01"
+    },
+    {
+      "id": "DEV2-P20",
+      "title": "Processus cognitifs : la taxonomie",
+      "course": "C01"
     }
   ],
   "assessmentConditions": {
@@ -1013,6 +1063,682 @@
         }
       ],
       "qcmRevision": "1a2723f65af86264"
+    },
+    {
+      "id": "DEV2-P11",
+      "familyId": "DEV2-P11",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que l’enseignante apporte aux élèves à ce moment précis, et ce qu’elle leur laisse à faire.",
+        "Les six médiations du cours sont des gestes professionnels : régulations inter-psychiques (hétéro-régulations), guidage, pointage, questionnement, questionnement métacognitif et étayage. Chacune apporte autre chose à l’élève."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 6.4"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 4P, la classe apprend à accorder les verbes. Quelle parole de l’enseignante est un pointage ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« D’abord, vous lisez ; ensuite, vous cherchez le verbe. »",
+              "explanation": "Elle organise les étapes du travail : c’est un guidage, car elle prend en charge la planification de l’activité."
+            },
+            {
+              "id": "b",
+              "text": "« Comment avez-vous fait pour trouver le verbe ? »",
+              "explanation": "Elle interroge les élèves sur leur démarche : c’est un questionnement métacognitif."
+            },
+            {
+              "id": "c",
+              "text": "« Regardez la fin du verbe : c’est là que ça change. »",
+              "explanation": "Le pointage est une médiation qui désigne aux élèves les caractéristiques essentielles d’un savoir, pour rendre visibles les éléments qui comptent. Ici, l’élément qui compte est la fin du verbe."
+            },
+            {
+              "id": "d",
+              "text": "« Je vous lis la phrase, et vous cherchez le verbe. »",
+              "explanation": "Elle se charge d’une partie de la tâche pour que l’élève se concentre sur le reste : c’est un étayage."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N11",
+          "attenteId": "EN19"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans le guidage, que prend en charge l’enseignant ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La planification de l’activité",
+              "explanation": "Guider, c’est prendre en charge la planification de l’activité. Exemple du cours : « Vous vous rappelez la dernière fois, je vous ai lu une histoire ». L’enseignante relie la séance à la précédente et organise la suite du travail."
+            },
+            {
+              "id": "b",
+              "text": "Le bilan de la démarche de l’élève",
+              "explanation": "Faire revenir l’élève sur sa démarche passe par des questions : c’est le questionnement métacognitif."
+            },
+            {
+              "id": "c",
+              "text": "La partie trop difficile de la tâche",
+              "explanation": "Prendre en charge ce qui dépasse encore l’élève, c’est l’étayage."
+            },
+            {
+              "id": "d",
+              "text": "Le soutien quand l’élève se décourage",
+              "explanation": "Encourager l’élève quand c’est difficile, c’est le soutien des processus affectifs, une autre médiation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N11",
+          "attenteId": "EN19"
+        }
+      ],
+      "qcmRevision": "74671e975cfdafc1"
+    },
+    {
+      "id": "DEV2-P12",
+      "familyId": "DEV2-P12",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi d’où vient ce qu’on apprend à l’école.",
+        "Dans cette approche, apprendre, c’est s’approprier l’usage d’outils matériels ou symboliques construits par les générations précédentes."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 0.1"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans l’approche historico-culturelle, pourquoi l’élève a-t-il besoin de quelqu’un de plus expert pour apprendre ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un désaccord avec lui oblige l’élève à revoir ses idées",
+              "explanation": "C’est l’idée du socio-constructivisme : les conflits socio-cognitifs font avancer. Mais ils ont lieu entre pairs, et l’enseignant reste en retrait."
+            },
+            {
+              "id": "b",
+              "text": "Une bonne réponse dure quand quelqu’un la récompense",
+              "explanation": "C’est l’idée du béhaviorisme : l’enseignement repose sur la stimulation, dont le renforcement."
+            },
+            {
+              "id": "c",
+              "text": "Le voir réussir montre à l’élève qu’il peut réussir aussi",
+              "explanation": "C’est l’idée de l’approche socio-cognitive : on observe quelqu’un qui réussit, et on se sent soi-même plus capable."
+            },
+            {
+              "id": "d",
+              "text": "Les outils existent avant l’élève : on les lui transmet",
+              "explanation": "L’apprentissage est l’appropriation de l’usage d’outils matériels ou symboliques construits par les générations précédentes. Comme ces outils sont situés dans une culture, on n’en acquiert la maîtrise qu’avec l’aide de quelqu’un de plus expert."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N12",
+          "attenteId": "EN01"
+        }
+      ],
+      "qcmRevision": "7df3588013003cbd"
+    },
+    {
+      "id": "DEV2-P13",
+      "familyId": "DEV2-P13",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à ce qu’il faut déjà savoir pour réussir à imiter quelqu’un.",
+        "Dans le schéma des étapes, l’imitation intellectuelle vient avant « faire avec » : l’élève rencontre la forme finale, c’est-à-dire ce qu’il saura faire au bout du compte."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 4.2"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante de 3P montre une technique, puis observe ce que ses élèves imitent. Que lui apprend ce qu’un élève réussit à imiter ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ce qu’il savait déjà faire avant la leçon",
+              "explanation": "Ce que l’élève fait seul, sans modèle, renseigne sur son niveau actuel. L’imitation va plus loin : elle montre ce qu’il réussit avec quelqu’un."
+            },
+            {
+              "id": "b",
+              "text": "Ce qui est à sa portée, avec de l’aide",
+              "explanation": "L’imitation intellectuelle n’est pas une copie mécanique : selon Vygotski, l’enfant ne peut imiter que ce qui est dans la zone de ses propres possibilités intellectuelles. Montrer, puis observer ce que l’élève imite, aide donc à trouver où enseigner."
+            },
+            {
+              "id": "c",
+              "text": "Ce qu’il recopie, qu’il ait compris ou non",
+              "explanation": "C’est l’idée que Vygotski juge fausse : on pourrait imiter tout ce qu’on veut. Qui ne sait pas jouer aux échecs ne saura pas jouer une partie, même si un excellent joueur la lui montre."
+            },
+            {
+              "id": "d",
+              "text": "Ce qu’il a intériorisé, et refera sans modèle",
+              "explanation": "L’imitation intellectuelle est la première étape. « Faire seul » vient plus loin, après « faire avec » et l’exercice."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N13",
+          "attenteId": "EN10"
+        }
+      ],
+      "qcmRevision": "2fc537b4d56aa80d"
+    },
+    {
+      "id": "DEV2-P14",
+      "familyId": "DEV2-P14",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi qui décide et qui vérifie : l’élève, ou quelqu’un d’autre.",
+        "Dans l’étayage de Bruner, l’expert se charge de ce qui dépasse encore le débutant. Le cours cite six fonctions : l’enrôlement, la réduction des degrés de liberté, le maintien de l’orientation, la signalisation des caractéristiques déterminantes, le contrôle de la frustration et la démonstration."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 8"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 6P, Elif prépare un exposé. Quel fait montre qu’elle s’autorégule ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle travaille sans aide, en recopiant un ancien exposé",
+              "explanation": "Travailler sans aide ne suffit pas : rien ne montre qu’elle compare son travail à un but, ni qu’elle l’ajuste."
+            },
+            {
+              "id": "b",
+              "text": "Elle raccourcit son texte, car la maîtresse le trouve long",
+              "explanation": "C’est la maîtresse qui évalue le résultat : la régulation est prise en charge par autrui. C’est une hétéro-régulation."
+            },
+            {
+              "id": "c",
+              "text": "Elle relit son but, puis change l’ordre de ses parties",
+              "explanation": "Une personne qui s’autorégule, en référence à un objectif fixé, planifie et anticipe ses actions en explorant les moyens à disposition ; elle contrôle ses actions, son attention et sa motivation ; elle évalue les effets de ses actions et les ajuste. Ici, Elif compare son travail à son but, puis l’ajuste."
+            },
+            {
+              "id": "d",
+              "text": "Elle suit le plan de travail que la maîtresse lui rappelle",
+              "explanation": "La maîtresse garde en main l’objectif et les étapes : c’est encore une hétéro-régulation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N14",
+          "attenteId": "EN24"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 5P, les élèves résolvent un long problème de maths. Par quel geste l’enseignant réduit-il les degrés de liberté ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il lit et explique lui-même la consigne",
+              "explanation": "Dans le cours, c’est un geste de réduction des degrés de liberté : l’enseignante prend en charge la lecture et l’explication de la consigne. L’élève peut se concentrer sur ce qui est à sa portée."
+            },
+            {
+              "id": "b",
+              "text": "Il encourage un élève qui veut abandonner",
+              "explanation": "Il aide l’élève à supporter la difficulté : c’est le contrôle de la frustration."
+            },
+            {
+              "id": "c",
+              "text": "Il rappelle, avant de commencer, ce qu’on a appris",
+              "explanation": "Il fait entrer les élèves dans la tâche : le cours classe ce rappel dans l’enrôlement, et aussi dans la démonstration."
+            },
+            {
+              "id": "d",
+              "text": "Il résout devant la classe un problème semblable",
+              "explanation": "Il montre comment on s’y prend : c’est la démonstration."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N14",
+          "attenteId": "EN26"
+        }
+      ],
+      "qcmRevision": "98b4b62ff08543fd"
+    },
+    {
+      "id": "DEV2-P15",
+      "familyId": "DEV2-P15",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 6 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche de quoi parle chaque phrase : du texte, de ce que les élèves doivent faire, ou de la façon de penser de quelqu’un. De qui ?",
+        "L’enseignant médiateur favorise la métacognition de deux façons au moins : il verbalise sa propre pensée, et il fait expliciter la leur aux élèves."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 9.3"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante lit un texte à voix haute devant ses élèves de 5P. Quelle phrase rend visibles ses propres processus métacognitifs ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Comment savez-vous que vous avez compris ce passage ? »",
+              "explanation": "Cette question porte sur la démarche des élèves : c’est un questionnement métacognitif. Il favorise aussi la métacognition, mais la leur."
+            },
+            {
+              "id": "b",
+              "text": "« J’ai lu que les oiseaux partent à cause du froid. »",
+              "explanation": "Elle parle du contenu du texte : c’est de la cognition, pas de la métacognition."
+            },
+            {
+              "id": "c",
+              "text": "« Je voudrais que vous souligniez le mot important. »",
+              "explanation": "Elle dit quoi faire, sans montrer comment elle pense."
+            },
+            {
+              "id": "d",
+              "text": "« Je relis, car je ne suis pas sûre d’avoir compris. »",
+              "explanation": "L’enseignante dit tout haut comment elle surveille sa compréhension et ce qu’elle décide. C’est du modelage : exécuter la tâche devant les élèves en verbalisant tout son dialogue intérieur, ses questions et ses allers-retours pour planifier, surveiller et évaluer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N15",
+          "attenteId": "EN32"
+        }
+      ],
+      "qcmRevision": "fbb75b52158734cd"
+    },
+    {
+      "id": "DEV2-P16",
+      "familyId": "DEV2-P16",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Compare parler d’une expérience avec un ami et en parler pour en tirer une leçon.",
+        "Le langage pour apprendre est le langage de l’école, un apprentissage fondateur de la scolarité. Il privilégie un rapport scriptural au langage, proche de l’écrit."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 1.2"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui distingue le langage pour apprendre de l’apprentissage de la langue ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il aide à mieux s’exprimer et à communiquer",
+              "explanation": "C’est ce que vise l’apprentissage de la langue : développer les capacités d’expression et de communication."
+            },
+            {
+              "id": "b",
+              "text": "Il aide à prendre du recul sur ce qu’on vit",
+              "explanation": "Le langage pour apprendre est le langage de l’école, un apprentissage fondateur de la scolarité des élèves, distinct de l’apprentissage de la langue ; il privilégie un rapport scriptural au langage. Il permet de se détacher de l’expérience concrète pour en faire un objet de pensée."
+            },
+            {
+              "id": "c",
+              "text": "Il vient de lui-même, à force de parler en classe",
+              "explanation": "Il ne se développe pas spontanément. L’élève l’apprend parce que l’enseignant le parle, et explicite sa pensée et celle des élèves."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N16",
+          "attenteId": "EN04"
+        }
+      ],
+      "qcmRevision": "8fad32abfdd5953d"
+    },
+    {
+      "id": "DEV2-P17",
+      "familyId": "DEV2-P17",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi avec quoi l’élève va construire son idée nouvelle.",
+        "Imaginer, c’est se rappeler, combiner et transformer nos expériences en quelque chose de nouveau. C’est une fonction psychique supérieure."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 3"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Des élèves de 3P vont inventer une histoire qui se passe dans la forêt. Quel choix de l’enseignante les aide le plus à imaginer ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les emmener d’abord en forêt, et noter ce qu’ils observent",
+              "explanation": "L’imagination est ancrée dans le réel et l’expérience ; elle combine et transforme ce qu’on a vécu."
+            },
+            {
+              "id": "b",
+              "text": "Leur donner une feuille blanche, pour ne pas les influencer",
+              "explanation": "Le cours réfute cette idée : l’imagination n’est pas un acte spontané. Elle combine des expériences, et elle s’enseigne."
+            },
+            {
+              "id": "c",
+              "text": "Attendre qu’ils grandissent, car ils imaginent encore peu",
+              "explanation": "Le cours dit que l’imagination est très pauvre chez les enfants, mais aussi qu’elle doit être enseignée tout au long de l’école. On n’attend donc pas."
+            },
+            {
+              "id": "d",
+              "text": "Leur faire apprendre une histoire de forêt, mot à mot",
+              "explanation": "Ils la mémorisent sans la transformer : c’est la mémoire volontaire qui travaille."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N17",
+          "attenteId": "EN08"
+        }
+      ],
+      "qcmRevision": "d8b629f90619e73c"
+    },
+    {
+      "id": "DEV2-P18",
+      "familyId": "DEV2-P18",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche ce que chaque parole aide à faire : penser, se surveiller, garder l’envie, ou trouver des moyens.",
+        "Les six familles : processus cognitifs, affectifs et motivationnels, métacognitifs, moteurs, sociaux, et de gestion des ressources."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 10.3"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 6P, Yann bloque sur un problème d’angles. Quelle parole de l’enseignant soutient surtout un processus affectif ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Rappelle-toi ce que veut dire “angle droit”. »",
+              "explanation": "Il fait chercher un savoir en mémoire : c’est un processus cognitif."
+            },
+            {
+              "id": "b",
+              "text": "« Relis tes étapes : à quel moment ça se complique ? »",
+              "explanation": "Il fait contrôler la démarche : c’est un processus métacognitif."
+            },
+            {
+              "id": "c",
+              "text": "« C’est dur, mais tu as réussi la première partie. »",
+              "explanation": "Les processus affectifs et motivationnels : se motiver, se mettre en projet, déployer des efforts, se concentrer, apprécier, négocier avec ses émotions. Ici, l’enseignant aide Yann à garder courage."
+            },
+            {
+              "id": "d",
+              "text": "« Va demander à Zoé, elle a fini ce problème. »",
+              "explanation": "Il fait chercher de l’aide auprès d’un pair : c’est la gestion des ressources."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N18",
+          "attenteId": "EN35"
+        }
+      ],
+      "qcmRevision": "3c2d2a2e77a899b4"
+    },
+    {
+      "id": "DEV2-P19",
+      "familyId": "DEV2-P19",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pense à ce qui arrive à un plan de leçon quand les élèves réagissent autrement que prévu.",
+        "La démarche clinique est un cycle continu : observer et recueillir des données, analyser et formuler des hypothèses, planifier l’action, mettre en œuvre et ajuster."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 10.2"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans une démarche clinique, quelle place a la planification d’une leçon ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un cadre à tenir, ajusté à la leçon d’après",
+              "explanation": "On n’attend pas la leçon suivante : pendant la leçon, chaque événement peut relancer le cycle."
+            },
+            {
+              "id": "b",
+              "text": "Une hypothèse à tester, puis à ajuster",
+              "explanation": "La démarche clinique consiste à chercher à comprendre les réactions des élèves aux situations d’apprentissage, afin d’adapter son action à leurs besoins. La planification part d’une hypothèse tirée de l’analyse. Pendant la leçon, chaque événement peut relancer le cycle : « n événements = n cycles »."
+            },
+            {
+              "id": "c",
+              "text": "La réponse établie par l’analyse des données",
+              "explanation": "L’analyse ne donne que des hypothèses, et la planification en est une aussi : on observe ses effets, puis on ajuste."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N19",
+          "attenteId": "EN34"
+        }
+      ],
+      "qcmRevision": "30ae1892787e17e5"
+    },
+    {
+      "id": "DEV2-P20",
+      "familyId": "DEV2-P20",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que l’élève doit faire de l’information, une fois qu’il l’a lue ou entendue.",
+        "Anderson et Krathwohl distinguent six niveaux : restituer (ou mémoriser), comprendre, appliquer, analyser, évaluer, créer."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 10.3"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Après une leçon de 6P sur le cycle de l’eau, quelle tâche correspond au niveau « comprendre » d’Anderson et Krathwohl ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Réciter la définition de l’évaporation apprise hier",
+              "explanation": "L’élève extrait une connaissance de sa mémoire : c’est restituer. On ne sait pas s’il l’a comprise."
+            },
+            {
+              "id": "b",
+              "text": "Relever la pluie avec l’appareil, comme on l’a appris",
+              "explanation": "L’élève exécute une procédure connue : c’est appliquer."
+            },
+            {
+              "id": "c",
+              "text": "Inventer une expérience pour voir l’eau s’évaporer",
+              "explanation": "L’élève réunit des éléments pour former quelque chose de nouveau : c’est créer."
+            },
+            {
+              "id": "d",
+              "text": "Expliquer pourquoi une flaque disparaît au soleil",
+              "explanation": "Comprendre, c’est construire des liens entre toutes les informations reçues. Expliquer une cause et son effet en fait partie : l’élève relie la leçon à une flaque dont on n’a pas parlé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N20",
+          "attenteId": "EN41"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 7P, les élèves lisent l’énoncé d’un problème de maths. Quelle tâche correspond au niveau « analyser » d’Anderson et Krathwohl ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Séparer les données utiles des données inutiles",
+              "explanation": "Analyser, c’est déconstruire un objet en ses parties constitutives et déterminer comment elles sont reliées entre elles. Distinguer, dans un énoncé, les nombres pertinents des autres est l’exemple du document du module."
+            },
+            {
+              "id": "b",
+              "text": "Raconter l’énoncé avec ses propres mots",
+              "explanation": "Passer d’une formulation à une autre montre que l’élève a compris l’énoncé : c’est comprendre."
+            },
+            {
+              "id": "c",
+              "text": "Poser le calcul prévu et trouver le résultat",
+              "explanation": "L’élève exécute une procédure pour résoudre la situation : c’est appliquer."
+            },
+            {
+              "id": "d",
+              "text": "Juger laquelle de deux méthodes est la meilleure",
+              "explanation": "L’élève porte un jugement selon des critères : c’est évaluer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N20",
+          "attenteId": "EN41"
+        }
+      ],
+      "qcmRevision": "9980f48f37a0be64"
     }
   ],
   "attentes": [
@@ -1020,7 +1746,8 @@
       "id": "EN01",
       "label": "Approche historico-culturelle : apprendre, c'est s'approprier des outils culturels",
       "operation": "définir, expliquer, justifier sur une situation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Apprendre : s’approprier des outils construits par les générations précédentes. Leur usage vient d’une culture : il se transmet, avec l’aide de quelqu’un de plus expert."
     },
     {
       "id": "EN02",
@@ -1080,7 +1807,8 @@
       "id": "EN10",
       "label": "Le schéma des étapes : de l'imitation intellectuelle à faire sien",
       "operation": "connaître les étapes, appliquer, dire le rôle de l'enseignant",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Les étapes : imitation intellectuelle, faire avec, s’exercer à faire seul, faire seul, faire sien. On n’imite que ce qui est à sa portée."
     },
     {
       "id": "EN11",
@@ -1141,7 +1869,8 @@
       "id": "EN19",
       "label": "Repérer médiations et hétéro-régulations dans une pratique (gestes du cours 05)",
       "operation": "repérer, nommer, analyser avec les concepts historico-culturels",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Six médiations, qui sont des gestes professionnels : hétéro-régulations, guidage (planifier l’activité), pointage (désigner l’essentiel), questionnement, questionnement métacognitif, étayage."
     },
     {
       "id": "EN20",
@@ -1230,7 +1959,8 @@
       "id": "EN32",
       "label": "Favoriser la métacognition : le rôle de l'enseignant",
       "operation": "proposer des gestes, justifier",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Favoriser la métacognition : dire tout haut sa propre pensée, faire expliciter celle des élèves, leur apprendre à planifier, contrôler et réguler, leur donner des outils."
     },
     {
       "id": "EN33",
@@ -1242,7 +1972,8 @@
       "id": "EN34",
       "label": "L'enseignement, une démarche clinique",
       "operation": "décrire le cycle, l'appliquer à une situation",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Démarche clinique : observer et recueillir des données, analyser et formuler des hypothèses, planifier, mettre en œuvre et ajuster. La planification est aussi une hypothèse."
     },
     {
       "id": "EN35",
@@ -1255,7 +1986,8 @@
       "id": "EN41",
       "label": "Processus cognitifs : la taxonomie d'Anderson et Krathwohl",
       "operation": "nommer les six niveaux, classer des tâches, distinguer cognitif et métacognitif",
-      "weight": 1
+      "weight": 1,
+      "savoir": "Taxonomie d’Anderson et Krathwohl : restituer (mémoriser), comprendre, appliquer, analyser, évaluer, créer."
     },
     {
       "id": "EN36",
@@ -1286,5 +2018,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF2",
     "version": "v03"
   },
-  "bankRevision": "15f0253565400272"
+  "bankRevision": "e96208c187efa1e0"
 }

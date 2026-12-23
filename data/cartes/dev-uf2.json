@@ -428,6 +428,203 @@
    "origine": "Situation construite pour l’entraînement (liste de questions du bloc)."
   },
   {
+   "id": "d15",
+   "type": "schema",
+   "notion": "Fonctions psychiques élémentaires et supérieures",
+   "bloc": "rubrique 2.1",
+   "question": "Milo, élève de 3P (cas inventé). Sous chaque fait, quelle fonction psychique ? Va de gauche à droite : à droite, la fonction s’est transformée.",
+   "schema": {
+    "nom": "Des fonctions élémentaires aux fonctions supérieures",
+    "h": 424,
+    "mots": [
+     "mémoire volontaire",
+     "attention réactive",
+     "raisonnement logique",
+     "mémoire spontanée",
+     "attention sélective",
+     "intelligence sensori-motrice"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 100,
+      "w": 158,
+      "h": 64,
+      "c": "#f8dade",
+      "l": [
+       "#Attention",
+       "#réactive"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 100,
+      "w": 158,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Attention",
+       "#sélective"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 226,
+      "w": 158,
+      "h": 64,
+      "c": "#f8dade",
+      "l": [
+       "#Mémoire",
+       "#spontanée"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 226,
+      "w": 158,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Mémoire",
+       "#volontaire"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 352,
+      "w": 158,
+      "h": 64,
+      "c": "#f8dade",
+      "l": [
+       "#Intelligence",
+       "#sensori-motrice"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 352,
+      "w": 158,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Raisonnement",
+       "#logique"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 56,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Un bruit :",
+       "il tourne la tête."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 192,
+      "y": 56,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Il écoute la consigne",
+       "malgré le bruit."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 182,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Une odeur lui rappelle",
+       "ses vacances."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 192,
+      "y": 182,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Il se répète la liste",
+       "pour la retenir."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 308,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Il essaie les pièces",
+       "jusqu’à ce que ça entre."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 192,
+      "y": 308,
+      "w": 158,
+      "h": 40,
+      "c": "#eeeeee",
+      "l": [
+       "Il explique pourquoi",
+       "la pièce entre ici."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M162 132 H189"
+     },
+     {
+      "d": "M162 258 H189"
+     },
+     {
+      "d": "M162 384 H189"
+     }
+    ],
+    "textes": [
+     {
+      "x": 84,
+      "y": 16,
+      "t": "Élémentaires",
+      "b": 1
+     },
+     {
+      "x": 271,
+      "y": 16,
+      "t": "Supérieures",
+      "b": 1
+     },
+     {
+      "x": 84,
+      "y": 33,
+      "t": "innées, maturation"
+     },
+     {
+      "x": 271,
+      "y": 33,
+      "t": "volontaires, par des outils"
+     }
+    ]
+   },
+   "retenir": "Les fonctions élémentaires se transforment en fonctions supérieures grâce aux outils : l’élève s’en sert alors volontairement.",
+   "source": "question EN05 ; cours UF2 04, p. 8 ; notes du cours UF2 04. Faits construits.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
    "id": "n2",
    "type": "paire",
    "notion": "Outil matériel et outil sémiotique",
@@ -672,6 +869,39 @@
    },
    "retenir": "L’aide est forte au début, puis elle diminue. « Faire sien » vient après « faire seul ». Les mots des deux colonnes se rapprochent, sans être identiques.",
    "source": "cours UF2 04, p. 13 ; cours UF2 05, p. 14 (schéma du cours, remis en colonne pour le téléphone)"
+  },
+  {
+   "id": "n20",
+   "type": "notion",
+   "notion": "Étapes de l’apprentissage",
+   "bloc": "rubrique 4.2",
+   "question": "En 6P, un élève lit un résumé réussi avec son enseignante. Des mois plus tard, il résume à sa façon, quand il en a besoin. Décris les étapes entre les deux, et ce que fait l’enseignante.",
+   "reponse": [
+    [
+     "Le chemin de l’élève",
+     [
+      "**Imitation intellectuelle** : il rencontre la forme finale, un résumé réussi.",
+      "**Faire avec** : il résume avec l’enseignante (inter-psychique).",
+      "**S’exercer à faire seul** : l’aide diminue, il s’approprie l’outil.",
+      "**Faire seul** : il résume sans aide (intra-psychique).",
+      "**Faire sien** : il prend conscience de sa façon de faire et résume à sa façon, quand il le décide."
+     ]
+    ],
+    [
+     "Ce que fait l’enseignante",
+     "Elle **montre** et déplie sa pensée, elle **fait avec**, puis elle **retire l’aide** peu à peu."
+    ],
+    [
+     "Une bonne copie",
+     "Elle donne les étapes **dans l’ordre** et rattache **chacune** au résumé."
+    ],
+    [
+     "Les mots proches (sciences cognitives)",
+     "Hétéro-régulation et étayage, puis désétayage, puis autorégulation."
+    ]
+   ],
+   "retenir": "Imiter, faire avec, s’exercer, faire seul, faire sien.",
+   "source": "question EN10 ; cours UF2 04, p. 7 et 13 ; cours UF2 05, p. 14 ; cours UF2 03, p. 14. « Faire sien » n’a pas de définition dans le cours : l’exemple est construit."
   },
   {
    "id": "n3",
@@ -1558,6 +1788,140 @@
    "source": "question EN09 ; cours UF2 02, p. 21-28 ; cours UF2 03, p. 11"
   },
   {
+   "id": "d16",
+   "type": "schema",
+   "notion": "Piaget et Vygotski : apprendre et se développer",
+   "bloc": "rubriques 4.1 et 10.4",
+   "question": "Deux approches répondent aux mêmes trois questions. Remplis chaque ligne, de gauche à droite.",
+   "schema": {
+    "nom": "Apprendre et se développer : deux approches",
+    "h": 372,
+    "mots": [
+     "guider",
+     "s’approprier",
+     "développement",
+     "ne pas entraver",
+     "apprentissage",
+     "s’adapter"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 70,
+      "w": 166,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#Développement",
+       "l’apprentissage suit"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 70,
+      "w": 166,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#Apprentissage",
+       "il provoque",
+       "le développement"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 176,
+      "w": 166,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#S’adapter",
+       "par assimilation",
+       "ou accommodation"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 176,
+      "w": 166,
+      "h": 70,
+      "c": "#e0eedb",
+      "l": [
+       "#S’approprier",
+       "des outils construits",
+       "avant nous"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 282,
+      "w": 166,
+      "h": 82,
+      "c": "#dbe7f4",
+      "l": [
+       "#Ne pas entraver",
+       "le développement",
+       "interne"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 282,
+      "w": 166,
+      "h": 82,
+      "c": "#e0eedb",
+      "l": [
+       "#Guider",
+       "l’élève vers l’usage",
+       "des outils"
+      ]
+     }
+    ],
+    "fleches": [],
+    "textes": [
+     {
+      "x": 87,
+      "y": 14,
+      "t": "Constructivisme",
+      "b": 1
+     },
+     {
+      "x": 87,
+      "y": 31,
+      "t": "Piaget"
+     },
+     {
+      "x": 267,
+      "y": 14,
+      "t": "Historico-culturelle",
+      "b": 1
+     },
+     {
+      "x": 267,
+      "y": 31,
+      "t": "Vygotski"
+     },
+     {
+      "x": 180,
+      "y": 60,
+      "t": "Qu’est-ce qui vient d’abord ?"
+     },
+     {
+      "x": 180,
+      "y": 166,
+      "t": "Apprendre, c’est…"
+     },
+     {
+      "x": 180,
+      "y": 272,
+      "t": "Le rôle de l’enseignant"
+     }
+    ]
+   },
+   "retenir": "Pour Piaget, l’apprentissage suit le développement ; pour Vygotski, il le précède et le provoque, avec un expert qui guide.",
+   "source": "questions EN01 et EN09 ; cours UF2 02, p. 21, 23, 28 et 29 ; cours UF2 03, p. 11. Tableau fait à partir de ces pages : ce n’est pas un schéma du cours."
+  },
+  {
    "id": "g2",
    "type": "guidee",
    "notion": "Relier plusieurs concepts",
@@ -2188,6 +2552,28 @@
    "source": "question EN13 ; séminaire 05 (question donnée en exemple) ; séminaire 04, p. 4-5 ; cours UF2 03, p. 15"
   },
   {
+   "id": "c2",
+   "type": "copie",
+   "notion": "Outil de la pensée",
+   "bloc": "rubrique 5",
+   "question": "La consigne était : « Définissez le concept et justifiez votre réponse en regard de cette situation. » Que faut-il corriger dans cette copie ? Écris la phrase.",
+   "situation": "En 5P, Sven prépare ses exposés avec une carte mentale, d’abord remplie avec la maîtresse, puis seul. En juin, il range ses idées dans sa tête, sans dessiner la carte.",
+   "origine": "Situation construite pour l’entraînement : elle n’est ni dans ton bloc ni dans sa liste de questions.",
+   "copie": "Le concept d’outil de la pensée explique cette situation. C’est un intermédiaire entre l’homme et sa pensée, qui augmente ses capacités de pensée. Il devient intérieur avec le temps. Il est donc très utile à l’école.",
+   "reponse": [
+    [
+     "Le défaut",
+     "Le concept et sa définition sont justes, mais **aucun fait** de la situation ne les justifie. Cette copie irait avec n’importe quel cas."
+    ],
+    [
+     "La phrase à ajouter",
+     "« Ici, la carte est d’abord un outil **extérieur**, que Sven remplit avec la maîtresse. En juin, il range ses idées sans elle : il l’a **intériorisée**. »"
+    ]
+   ],
+   "retenir": "Nommer, définir, puis citer un fait : sans le fait, la réponse n’est pas justifiée.",
+   "source": "question EN13 ; séminaire 05, d. 6-8 (consigne et modèles de Lina) ; maître, « Outil de la pensée »"
+  },
+  {
    "id": "g3",
    "type": "guidee",
    "notion": "Pictogrammes : trois concepts",
@@ -2806,6 +3192,32 @@
    "origine": "Situation construite pour l’entraînement."
   },
   {
+   "id": "c3",
+   "type": "copie",
+   "notion": "Les mots de l’approche historico-culturelle",
+   "bloc": "rubriques 6.4 et 8.2",
+   "question": "La consigne demandait un concept de l’approche **historico-culturelle**. Que faut-il corriger dans cette copie ? Récris-la en deux phrases.",
+   "situation": "En 2P, la maîtresse dit à voix haute chaque étape du rangement, avec Théo. Quelques semaines plus tard, Théo se dit les étapes tout bas et range sans elle.",
+   "origine": "Situation construite pour l’entraînement : elle n’est ni dans ton bloc ni dans sa liste de questions.",
+   "copie": "Cette situation montre l’hétéro-régulation. La maîtresse prend en charge la régulation du rangement. Ensuite, Théo range sans elle : il s’autorégule.",
+   "reponse": [
+    [
+     "Le défaut",
+     "La situation est bien comprise, mais **hétéro-régulation** et **autorégulation** sont des mots des **sciences cognitives**."
+    ],
+    [
+     "Une version juste",
+     "« C’est la **double formation**. Le rangement est d’abord guidé par la maîtresse, entre elle et Théo (**inter-psychique**) ; ensuite, Théo se guide lui-même (**intra-psychique**). »"
+    ],
+    [
+     "À savoir",
+     "Ces concepts se rapprochent. Tu peux citer les deux, si tu dis de quelle approche vient chacun."
+    ]
+   ],
+   "retenir": "Approche historico-culturelle : inter- et intra-psychique. Sciences cognitives : hétéro- et autorégulation.",
+   "source": "questions EN06 et EN24 ; forum du 17.12.2026 (L. Mauroux) ; cours UF2 05, p. 14 ; cours UF2 04, p. 11"
+  },
+  {
    "id": "s10",
    "type": "situation",
    "notion": "Étayer puis désétayer",
@@ -2833,6 +3245,46 @@
    ],
    "retenir": "« L’autorégulation est l’intériorisation des médiations/hétéro-régulations. »",
    "source": "question EN25 ; cours UF2 05, p. 14 et 16-17 ; cours UF2 06, p. 4"
+  },
+  {
+   "id": "s13",
+   "type": "situation",
+   "notion": "Étayage sans désétayage",
+   "bloc": "rubrique 8.3",
+   "question": "Explique ce qui s’est passé avec au moins deux concepts du cours. Que changerais-tu ?",
+   "situation": "En 5P, depuis trois mois, l’enseignante lit chaque problème avec Rayan, souligne les données et écrit le début du calcul. Avec elle, il réussit. Pendant le test, sans elle, il ne sait pas par où commencer.",
+   "origine": "Situation construite pour l’entraînement.",
+   "reponse": [
+    [
+     "Ce qu’on voit",
+     "De l’**étayage** : l’enseignante prend en charge ce qui dépasse Rayan (trouver les données, commencer le calcul)."
+    ],
+    [
+     "Ce qui manque",
+     "Le **désétayage**. L’aide est restée la même pendant trois mois : Rayan ne s’est pas exercé à commencer sans elle."
+    ],
+    [
+     "Le résultat",
+     "La régulation est restée une **hétéro-régulation**. Elle n’a pas été intériorisée, donc il n’y a pas encore d’**autorégulation**."
+    ],
+    [
+     "Ce que je changerais",
+     [
+      "Dire tout haut comment je repère les données.",
+      "Lui laisser ensuite une étape de plus à chaque fois.",
+      "Lui donner un outil qui prend le relais, par exemple une liste de questions."
+     ]
+    ],
+    [
+     "Se défend aussi",
+     [
+      "Avec les mots historico-culturels : on est resté dans l’**inter-psychique**, à « faire avec ».",
+      "La **ZPD** : Rayan réussit avec elle, pas seul ; l’aide devait ensuite diminuer."
+     ]
+    ]
+   ],
+   "retenir": "Une aide qui ne diminue pas ne mène pas à l’autonomie.",
+   "source": "questions EN24, EN25 et EN26 ; cours UF2 05, p. 14, 17 et 28 ; cours UF2 03, p. 14"
   },
   {
    "id": "s11",
@@ -3500,6 +3952,67 @@
    ],
    "retenir": "« Le problème ne vient pas toujours du côté de l’élève. »",
    "source": "questions EN27, EN28 et EN34 ; cours UF2 01, p. 14-16 ; cours UF2 06, p. 31-33 ; séminaire 01, p. 12"
+  },
+  {
+   "id": "g13",
+   "type": "guidee",
+   "notion": "Analyser une situation : une élève qui aide un élève",
+   "bloc": "rubriques 5.3, 6.1 et 7",
+   "question": "Analyse cette situation avec au moins trois concepts de l’approche historico-culturelle, et justifie ta réponse.",
+   "situation": "En 3P, Nora sait lire l’heure, Amir pas encore. Elle lui montre les aiguilles sur la grande horloge et dit à voix haute ce qu’elle regarde d’abord, puis ensuite. Avec elle, Amir trouve l’heure. Une semaine plus tard, il la lit seul, en se disant tout bas : « D’abord la petite aiguille. »",
+   "origine": "Situation construite pour l’entraînement : elle n’est ni dans ton bloc ni dans sa liste de questions.",
+   "etapes": [
+    [
+     "Relève les faits utiles.",
+     [
+      "Seul, Amir ne sait pas lire l’heure ; avec Nora, il y arrive.",
+      "Nora montre et dit ce qu’elle regarde.",
+      "Plus tard, il se parle tout bas et lit l’heure seul."
+     ]
+    ],
+    [
+     "Choisis au moins trois concepts et relie chacun à un fait.",
+     [
+      "Nora montre et dit sa pensée : la **médiation**.",
+      "Seul, puis avec Nora : la **ZPD**.",
+      "Il refait seul ce qu’ils faisaient à deux : l’**intériorisation** d’un **outil sémiotique**."
+     ]
+    ],
+    [
+     "Définis chaque concept en une phrase.",
+     [
+      "Médiation : un expert donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée.",
+      "ZPD : la différence entre ce que l’élève résout seul et ce qu’il résout guidé par un adulte ou avec des pairs plus experts.",
+      "Intériorisation : ce qui se faisait à l’extérieur est reconstruit à l’intérieur de soi."
+     ]
+    ],
+    [
+     "Conclus en revenant à la situation.",
+     "L’aide de Nora n’a pas seulement servi ce jour-là : elle est devenue une façon de penser d’Amir."
+    ]
+   ],
+   "coche": [
+    "J’ai **nommé** trois concepts de cette approche.",
+    "J’ai **défini** chacun en une phrase.",
+    "J’ai relié **chacun à un fait**.",
+    "J’ai **conclu** sur la situation."
+   ],
+   "reponse": [
+    [
+     "Une ouverture possible",
+     "« Cette situation montre comment un outil de la culture, lire l’heure, passe d’une élève plus experte à la pensée d’Amir. »"
+    ],
+    [
+     "Se défend aussi",
+     "La **double formation** : lire l’heure se fait d’abord à deux (inter-psychique), puis dans la tête d’Amir (intra-psychique)."
+    ],
+    [
+     "Le piège",
+     "Ne parle pas de conflit socio-cognitif : ils ne sont pas en désaccord. Ici, Nora est **plus experte** : la médiation demande cette asymétrie."
+    ]
+   ],
+   "retenir": "L’expert n’est pas toujours l’enseignant : un pair plus expert peut être médiateur.",
+   "source": "questions EN14, EN16, EN21 et EN06 ; cours UF2 03, p. 14-16 ; cours UF2 04, p. 5-6 et 11 ; maître, « Expert » et « Médiation » ; conflits socio-cognitifs : cours UF2 02, p. 26"
   }
  ]
 }

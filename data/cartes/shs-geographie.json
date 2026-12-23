@@ -217,6 +217,166 @@
    "source": "cours 01, d. 11 et 13-15 ; forum, 13.10"
   },
   {
+   "id": "s10",
+   "type": "schema",
+   "notion": "Les cinq paradigmes, rangés par méthode",
+   "bloc": "rubrique 2.1",
+   "question": "Les cinq paradigmes de la géographie (Mérenne-Schoumaker), rangés selon leur méthode dominante. Nomme chacun à partir de ce dont il part.",
+   "schema": {
+    "nom": "Cinq paradigmes, par méthode",
+    "h": 546,
+    "boites": [
+     {
+      "x": 8,
+      "y": 80,
+      "w": 168,
+      "h": 82,
+      "c": "#dbe7f4",
+      "l": [
+       "#Vidalien",
+       "ce qui est propre",
+       "à un lieu"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 80,
+      "w": 168,
+      "h": 82,
+      "c": "#e0eedb",
+      "l": [
+       "#Structuraliste",
+       "des règles et des lois"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 200,
+      "w": 168,
+      "h": 82,
+      "c": "#f8dade",
+      "l": [
+       "#Sociopolitique",
+       "facteurs",
+       "socioéconomiques"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 320,
+      "w": 168,
+      "h": 82,
+      "c": "#fff0c9",
+      "l": [
+       "#Culturel",
+       "cultures, traditions"
+      ]
+     },
+     {
+      "x": 50,
+      "y": 458,
+      "w": 260,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Environnementaliste",
+       "systémique : effets en retour"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 414 H352",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 92,
+      "y": 16,
+      "t": "Méthode inductive :",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 92,
+      "y": 32,
+      "t": "on part de cas",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 16,
+      "t": "Hypothético-déductive :",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 268,
+      "y": 32,
+      "t": "on part d’hypothèses",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 92,
+      "y": 72,
+      "t": "part d’un paysage",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 56,
+      "t": "part des points forts",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 268,
+      "y": 72,
+      "t": "d’un espace",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 92,
+      "y": 192,
+      "t": "part de conflits spatiaux",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 92,
+      "y": 312,
+      "t": "part de représentations",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 432,
+      "t": "L’une ou l’autre méthode",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 450,
+      "t": "part des liens entre société et nature",
+      "a": "middle",
+      "s": 13
+     }
+    ]
+   },
+   "retenir": "Le vidalien cherche ce qui est propre à un lieu ; le structuraliste, des lois ; l’environnementaliste étudie un système, société et nature.",
+   "source": "cours 01, d. 7 (Mérenne-Schoumaker, 2012), redessiné : au cours, c’est un tableau. Le classement par méthode reprend sa ligne « Méthode dominante »."
+  },
+  {
    "id": "s1",
    "type": "schema",
    "notion": "Trois manières de faire de la géographie",
@@ -332,6 +492,34 @@
    "source": "cours 01, d. 18 (Retaillé, 2000 ; Varcher, 2008), redessiné : au cours, ce sont des cadres emboîtés"
   },
   {
+   "id": "g41",
+   "type": "situation",
+   "notion": "Changer de manière de faire de la géographie",
+   "bloc": "rubrique 2.2",
+   "situation": "En 6H, une enseignante veut travailler sur le marché du samedi. Elle écrit : « Décrivez la place du marché : les étals, les maisons, la fontaine. »",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Quelle manière de faire de la géographie à l’école est-ce ? Garde le même sujet et invente une tâche pour chacune des deux autres. Laquelle mène à la géographie des processus ?",
+   "reponse": [
+    [
+     "Sa tâche",
+     "Manière **descriptive** (idiographique) : on décrit un lieu précis."
+    ],
+    [
+     "Les deux autres (proposées)",
+     [
+      "**analytique** (nomothétique) : « Comparez les plans de trois marchés de la région. Qu’est-ce qui revient ? Qu’est-ce qui change ? »",
+      "**actorielle** (herméneutique) : « Interrogez une marchande, un client et une voisine. Que fait chacun de cette place, et pourquoi ? »"
+     ]
+    ],
+    [
+     "Vers les processus",
+     "L’**actorielle** : on enquête sur ce que des acteurs font de l’espace, puis on interprète. Les deux premières forment la géographie des **produits**."
+    ]
+   ],
+   "retenir": "Décrire un lieu, comparer des lieux, comprendre ce que des acteurs en font.",
+   "source": "cours 01, d. 18-21 (Retaillé, 2000 ; Varcher, 2008). Corrigé proposé."
+  },
+  {
    "id": "g19",
    "type": "notion",
    "notion": "Espaces des cycles 1 et 2",
@@ -362,6 +550,171 @@
    ],
    "retenir": "Du familier vécu au lointain documenté, à plusieurs échelles.",
    "source": "cours 01, d. 24-25"
+  },
+  {
+   "id": "s11",
+   "type": "schema",
+   "notion": "Espaces et compétences, cycles 1 et 2",
+   "bloc": "rubrique 2.3",
+   "question": "Quels espaces étudie-t-on de la 1re à la 8e (Hertig) ? À droite, place les compétences que Hertig ne cite que dans un des deux tableaux, puis en bas celles qu’il cite dans les deux.",
+   "schema": {
+    "nom": "Espaces travaillés aux cycles 1 et 2",
+    "h": 580,
+    "boites": [
+     {
+      "x": 8,
+      "y": 48,
+      "w": 180,
+      "h": 78,
+      "c": "#dbe7f4",
+      "l": [
+       "#Familier et vécu",
+       "classe, maison, cour"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 48,
+      "w": 148,
+      "h": 186,
+      "c": "#dbe7f4",
+      "l": [
+       "#Percevoir,",
+       "#décrire, classer"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 156,
+      "w": 180,
+      "h": 78,
+      "c": "#dbe7f4",
+      "l": [
+       "#Quartier",
+       "#ou village",
+       "où l’on va parfois"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 294,
+      "w": 180,
+      "h": 78,
+      "c": "#e0eedb",
+      "l": [
+       "#Région proche",
+       "et des liens au lointain"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 294,
+      "w": 148,
+      "h": 186,
+      "c": "#e0eedb",
+      "l": [
+       "#S’informer"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 402,
+      "w": 180,
+      "h": 78,
+      "c": "#e0eedb",
+      "l": [
+       "#Suisse et voisins",
+       "liens région – pays"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 512,
+      "w": 344,
+      "h": 62,
+      "c": "#fff0c9",
+      "l": [
+       "#Se repérer, se questionner, analyser"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 252 H352",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 16,
+      "t": "Cycle 1",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 98,
+      "y": 40,
+      "t": "1re-2e",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 40,
+      "t": "cité au cycle 1 seul",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 98,
+      "y": 149,
+      "t": "3e-4e : en plus",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 270,
+      "t": "Cycle 2 : sur place ou par des documents",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 98,
+      "y": 287,
+      "t": "5e-6e",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 278,
+      "y": 287,
+      "t": "cité au cycle 2 seul",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 98,
+      "y": 395,
+      "t": "7e-8e",
+      "a": "middle",
+      "s": 13
+     },
+     {
+      "x": 180,
+      "y": 503,
+      "t": "Aux deux cycles",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "L’élève part de l’espace familier et vécu ; au cycle 2, les espaces s’élargissent et les acquis du cycle 1 se consolident.",
+   "source": "cours 01, d. 24-25 (Hertig, 2013) ; Hertig, 2013, p. 3 ; redessiné : au cours, deux tableaux ; la comparaison entre les deux est la nôtre"
   },
   {
    "id": "s2",
@@ -808,6 +1161,36 @@
    "source": "cours 02, d. 8 (Leininger-Frézal et al., 2020), redessiné : au cours, les phases forment un cercle"
   },
   {
+   "id": "g42",
+   "type": "situation",
+   "notion": "Les 4I, avec un exemple",
+   "bloc": "rubrique 3.2",
+   "situation": "Tu prépares, en 5H, un travail sur la place du village avec la démarche des 4I (Leininger-Frézal et al.).",
+   "origine": "Situation construite pour l’entraînement.",
+   "question": "Nomme les quatre phases et dis, pour chacune, ce que font tes élèves. Que se passe-t-il après la dernière ?",
+   "reponse": [
+    [
+     "Les quatre phases (exemple proposé)",
+     [
+      "**immersion** : ils racontent ce qu’ils font sur la place, puis écoutent une commerçante et un habitant âgé",
+      "**interaction** : ils comparent ces usages entre eux et les placent sur un plan pour les analyser",
+      "**institutionnalisation** : avec toi, ils définissent ce qu’ils ont trouvé, par exemple « acteur » et « organisation de l’espace »",
+      "**implémentation** : plus tard, ils s’en servent pour un autre lieu, comme la gare"
+     ]
+    ],
+    [
+     "Après la dernière",
+     "On repart : les phases forment une **boucle**. Une nouvelle expérience s’appuie sur ce qu’on a appris."
+    ],
+    [
+     "À ne pas réduire",
+     "L’immersion n’est pas une simple sortie : elle porte sur des **pratiques de l’espace**. L’institutionnalisation n’est pas que la trace écrite."
+    ]
+   ],
+   "retenir": "Vivre ou écouter, comparer avec des outils, définir, réutiliser ; puis on recommence.",
+   "source": "cours 02, d. 8 (tes notes : préciser chaque phase et donner un exemple) ; Leininger-Frézal et al. (2020), p. 107-109. Corrigé proposé."
+  },
+  {
    "id": "g4",
    "type": "situation",
    "notion": "Modes de pensée spontanés et scientifiques",
@@ -840,6 +1223,222 @@
    "retenir": "On part de ce que dit l’élève, puis on élargit : le temps, les attributs, les autres.",
    "source": "cours 02, d. 11 ; notes du cours 02. Corrigé proposé.",
    "origine": "a) et b) : exemples notés au cours ; c) : phrase construite."
+  },
+  {
+   "id": "s12",
+   "type": "schema",
+   "notion": "Des modes de pensée spontanés aux scientifiques",
+   "bloc": "rubrique 3.3",
+   "question": "À gauche, sept modes de pensée spontanés des élèves (CIIP). À droite, place le mode de pensée scientifique à développer pour chacun.",
+   "schema": {
+    "nom": "Modes de pensée : du spontané au scientifique",
+    "h": 532,
+    "boites": [
+     {
+      "x": 186,
+      "y": 28,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Des critères",
+       "pour observer"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 100,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Des concepts",
+       "définis par des attributs"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 172,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#D’autres vécus",
+       "que le sien"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 244,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Des enquêtes",
+       "pour expliquer"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 316,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Décisions",
+       "#complexes"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 388,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Espace",
+       "#qui évolue"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 460,
+      "w": 170,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Des durées",
+       "temps court, moyen, long"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 28,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Observation",
+       "subjective"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 100,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Mots-étiquettes"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 172,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Espace vécu,",
+       "temps vécu"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 244,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Explications égocentriques",
+       "et symboliques"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 316,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Conception mécaniste",
+       "des actions humaines"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 388,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Vision figée",
+       "de l’espace"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 460,
+      "w": 160,
+      "h": 62,
+      "c": "#eef0f3",
+      "l": [
+       "Le présent domine",
+       "(« présentisme »)"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M164 59 H183"
+     },
+     {
+      "d": "M164 131 H183"
+     },
+     {
+      "d": "M164 203 H183"
+     },
+     {
+      "d": "M164 275 H183"
+     },
+     {
+      "d": "M164 347 H183"
+     },
+     {
+      "d": "M164 419 H183"
+     },
+     {
+      "d": "M164 491 H183"
+     }
+    ],
+    "textes": [
+     {
+      "x": 84,
+      "y": 16,
+      "t": "Pensée spontanée",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 271,
+      "y": 16,
+      "t": "Pensée scientifique",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "D’un côté, on pense depuis son vécu ; de l’autre, on met ce vécu à distance : critères, concepts, enquêtes, autres points de vue, durées.",
+   "source": "cours 02, d. 11 (Guide Géo-histoire-sciences 3e-4e, CIIP, 2014, p. 30), formulations raccourcies"
   },
   {
    "id": "s5",
@@ -1171,6 +1770,55 @@
    },
    "retenir": "Amorce : un problème ou une question d’élève, expression libre, écoute.",
    "source": "cours 02, d. 23-25 (Guide CIIP 3e-4e, p. 34-39), redessiné"
+  },
+  {
+   "id": "g43",
+   "type": "guidee",
+   "notion": "Mener une enquête avec le modèle CIIP 1-4H",
+   "bloc": "rubrique 3.6",
+   "situation": "En 4H, pendant une sortie dans le quartier, Malo demande : « Pourquoi la boulangerie est là, et pas à côté de chez moi ? »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé, pas un corrigé officiel.",
+   "question": "Pars de sa question et déroule une enquête avec le modèle CIIP 1-4H.",
+   "etapes": [
+    [
+     "Comment commences-tu avec sa question ?",
+     "**Amorce** : tu la poses à toute la classe. Chacun réfléchit un moment, puis dit ses idées **librement** et fait des hypothèses : « il y a plus de monde », « le magasin était vide ». Tu écoutes, tu fais respecter chaque idée et tu notes."
+    ],
+    [
+     "Que fais-tu ensuite de leurs idées ?",
+     "**Organisation du questionnement** : avec les élèves, tu classes ces idées et vous choisissez ce qu’on va vérifier : « Pourquoi la boulangerie est-elle à cet endroit ? »"
+    ],
+    [
+     "Comment cherchent-ils la réponse ?",
+     "**Démarche de vérification** : observations, interviews, documents. Par exemple compter les passants, interroger la boulangère, situer les commerces sur un plan."
+    ],
+    [
+     "Que faites-vous de ce qu’ils rapportent ?",
+     "**Mise en commun** : les groupes partagent leurs découvertes et reviennent à la question. **Bilan ou synthèse** : on dit ce qu’on a compris, on compare avec les idées du début ; tu complètes si besoin."
+    ],
+    [
+     "Comment finis-tu ?",
+     "**Relance** : on revient aux idées de l’amorce et on choisit une nouvelle question, par exemple « Et notre école, pourquoi est-elle là ? »"
+    ]
+   ],
+   "reponse": [
+    [
+     "Le concept travaillé",
+     "La **localisation** : où ? pourquoi là ? pourquoi pas ailleurs ?"
+    ],
+    [
+     "À citer",
+     "Le modèle : CIIP (2014), guide 3e-4e."
+    ]
+   ],
+   "coche": [
+    "J’ai nommé les six étapes dans l’ordre.",
+    "Dans l’amorce, les élèves s’expriment librement et je les écoute.",
+    "La vérification répond à la question choisie.",
+    "J’ai fini par une nouvelle question."
+   ],
+   "retenir": "Amorce, organisation du questionnement, vérification, mise en commun, bilan ou synthèse, relance.",
+   "source": "cours 02, d. 23-25 ; CIIP (2014), Guide 3e-4e, p. 34-39 ; cours d’introduction, d. 17. Les étapes ne sont pas un barème."
   },
   {
    "id": "g6",
@@ -1547,6 +2195,44 @@
    },
    "retenir": "L’écart entre un modèle explicatif et un fait crée l’énigme. Exemple : Charmey, grand domaine skiable, prête à tourner le dos au ski.",
    "source": "cours 02, d. 28-29 (Fabre, 2011, formalisé par Honoré, 2020), simplifié et redessiné de haut en bas"
+  },
+  {
+   "id": "g44",
+   "type": "situation",
+   "notion": "Créer une énigme avec le modèle de Fabre",
+   "bloc": "rubrique 3.9",
+   "situation": "Tu as deux documents sur Charmey, en Gruyère. Un manuel : en 2015, la station a le plus grand domaine skiable du canton de Fribourg. Un titre de journal, en novembre 2018 : « Charmey prête à tourner le dos au ski ».",
+   "origine": "Exemple du cours, résumé.",
+   "question": "Lance une enquête avec le modèle de Fabre : quel modèle explicatif, quel écart, quelle énigme ? Continue avec une hypothèse et les indices à chercher.",
+   "reponse": [
+    [
+     "Préparation",
+     [
+      "**modèle explicatif** (proposé) : si une station a un grand domaine skiable, alors elle vit du ski",
+      "**donnée empirique** : elle s’apprête à y renoncer",
+      "l’**écart** entre les deux crée l’**énigme** : pourquoi renoncer au ski avec un si grand domaine ?"
+     ]
+    ],
+    [
+     "Réalisation (proposée)",
+     [
+      "une **question générale** : pourquoi Charmey abandonnerait-elle le ski ?",
+      "une **hypothèse** : la neige manque trop souvent",
+      "une **question spécifique** : combien de jours les pistes ont-elles ouvert chaque hiver ?",
+      "des **indices** : relevés de neige, comptes de la station, articles, interviews"
+     ]
+    ],
+    [
+     "Au bout",
+     "Un **savoir de niveau supérieur**, avec lequel on revient corriger le modèle de départ : un grand domaine ne suffit peut-être pas."
+    ],
+    [
+     "Se défend aussi",
+     "un autre « si… alors » que le titre de 2018 contredit."
+    ]
+   ],
+   "retenir": "Un modèle « si… alors », un fait qui ne colle pas : l’écart fait l’énigme.",
+   "source": "cours 02, d. 28-29 (Fabre, 2011, formalisé par Honoré, 2020) ; tes notes du cours 02. Corrigé proposé : le cours donne les deux documents, pas la suite de l’enquête."
   },
   {
    "id": "g25",

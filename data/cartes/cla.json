@@ -1860,6 +1860,1544 @@
    ],
    "retenir": "Écart mineur : les deux premiers niveaux. Écart majeur : les deux suivants. Danger ou acte illégal : le cinquième, directement.",
    "source": "question CL68 ; séminaire 05, p. 9 (adapté de Papillon, 2003, tableau 26) et p. 11 à 17 (d’après Papillon ; Gaudreau ; Bissonnette et Gauthier). Schéma redessiné : les niveaux sont ceux du cours ; les liens avec l’écart, à gauche, viennent des p. 16-17."
+  },
+  {
+   "id": "ca1",
+   "type": "schema",
+   "notion": "La démarche d’analyse d’un cas",
+   "bloc": "modèle d’analyse",
+   "question": "Tu analyses un cas : remets la démarche en place, de haut en bas. La piste ne répond qu’à une des deux analyses.",
+   "schema": {
+    "nom": "La démarche d’analyse d’un cas",
+    "h": 424,
+    "mots": [
+     "Lire et souligner",
+     "Pratique efficace",
+     "Un apport",
+     "Pratique problématique",
+     "Un apport",
+     "Piste d’action",
+     "Avantage, inconvénient"
+    ],
+    "boites": [
+     {
+      "x": 60,
+      "y": 8,
+      "w": 240,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Lire et souligner",
+       "ce que l’enseignant·e fait ou dit"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 90,
+      "w": 148,
+      "h": 74,
+      "c": "#fff0c9",
+      "l": [
+       "#Pratique",
+       "#efficace",
+       "à partir des faits"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 90,
+      "w": 148,
+      "h": 74,
+      "c": "#fff0c9",
+      "l": [
+       "#Un apport",
+       "et son auteur·e :",
+       "pourquoi elle aide"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 194,
+      "w": 148,
+      "h": 74,
+      "c": "#fbe2cf",
+      "l": [
+       "#Pratique",
+       "#problématique",
+       "à partir des faits"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 194,
+      "w": 148,
+      "h": 74,
+      "c": "#fbe2cf",
+      "l": [
+       "#Un apport",
+       "et son auteur·e :",
+       "pourquoi elle freine"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 298,
+      "w": 252,
+      "h": 50,
+      "c": "#f8dade",
+      "l": [
+       "#Piste d’action",
+       "concrète, justifiée par un apport"
+      ]
+     },
+     {
+      "x": 100,
+      "y": 370,
+      "w": 252,
+      "h": 48,
+      "c": "#f8dade",
+      "l": [
+       "#Avantage, inconvénient",
+       "liés à cette piste"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M60 35 H14 V127 H27"
+     },
+     {
+      "d": "M14 127 V231 H27"
+     },
+     {
+      "d": "M178 127 H201"
+     },
+     {
+      "d": "M178 231 H201"
+     },
+     {
+      "d": "M278 268 V295"
+     },
+     {
+      "d": "M226 348 V367"
+     }
+    ],
+    "textes": []
+   },
+   "reponse": [
+    [
+     "À ne pas oublier",
+     "Le **nom de l’auteur·e** avec l’apport, et l’effet **sur les élèves**. Un avis sur l’enseignant·e n’explique rien."
+    ],
+    [
+     "La piste",
+     "Elle répond à la pratique **problématique**, pas à l’efficace."
+    ]
+   ],
+   "retenir": "Deux fois un fait, une pratique et un apport avec son nom ; puis une piste, avec ce qu’elle apporte et ce qu’elle coûte.",
+   "source": "question CL58 ; séminaire 06, d. 5, 6, 8, 9 et 11. Schéma fait pour l’entraînement : le séminaire donne ces étapes en texte."
+  },
+  {
+   "id": "ca2",
+   "type": "schema",
+   "notion": "Alternative ou régulation, avantage et inconvénient",
+   "bloc": "modèle d’analyse",
+   "question": "Une enseignante punit trois élèves qui parlent. Voici deux pistes. Laquelle est l’alternative, laquelle la régulation ? Puis donne à chacune son avantage et son inconvénient.",
+   "schema": {
+    "nom": "Alternative ou régulation, avec avantage et inconvénient",
+    "h": 424,
+    "mots": [
+     "Alternative",
+     "Régulation",
+     "Pouvoir arrêter",
+     "Un repère",
+     "La leçon s’arrête",
+     "On ne le lit plus"
+    ],
+    "boites": [
+     {
+      "x": 40,
+      "y": 8,
+      "w": 280,
+      "h": 48,
+      "c": "#e0eedb",
+      "l": [
+       "#Elle punit trois élèves",
+       "qui parlent, sans les avoir prévenus"
+      ],
+      "donne": true
+     },
+     {
+      "x": 8,
+      "y": 84,
+      "w": 166,
+      "h": 50,
+      "c": "#e0eedb",
+      "l": [
+       "#Un rappel clair",
+       "avant de punir"
+      ],
+      "donne": true
+     },
+     {
+      "x": 186,
+      "y": 84,
+      "w": 166,
+      "h": 50,
+      "c": "#e0eedb",
+      "l": [
+       "#Un panneau affiché",
+       "parler ou chuchoter ?"
+      ],
+      "donne": true
+     },
+     {
+      "x": 8,
+      "y": 160,
+      "w": 166,
+      "h": 58,
+      "c": "#fff0c9",
+      "l": [
+       "#Alternative",
+       "à la place de la pratique"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 160,
+      "w": 166,
+      "h": 58,
+      "c": "#fff0c9",
+      "l": [
+       "#Régulation",
+       "à la suite de la pratique"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 250,
+      "w": 166,
+      "h": 66,
+      "c": "#fbe2cf",
+      "l": [
+       "#Pouvoir arrêter",
+       "sans être puni"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 250,
+      "w": 166,
+      "h": 66,
+      "c": "#fbe2cf",
+      "l": [
+       "#Un repère",
+       "que l’élève relit seul"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 350,
+      "w": 166,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#La leçon s’arrête",
+       "à chaque rappel"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 350,
+      "w": 166,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#On ne le lit plus",
+       "à la longue, il lasse"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M91 56 V81"
+     },
+     {
+      "d": "M269 56 V81"
+     },
+     {
+      "d": "M91 134 V157"
+     },
+     {
+      "d": "M269 134 V157"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 242,
+      "t": "avantage",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 342,
+      "t": "inconvénient",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Le bon inconvénient",
+     "Il dit un effet **de cette piste** sur la classe. « Cela demande du travail à l’enseignant·e » n’en est pas un."
+    ],
+    [
+     "Les apports possibles",
+     "Le rappel : l’**appel direct** (Gaudreau) ou la **gradation** (règle de Prairat, ou niveaux de Papillon : une seule des deux). Le panneau : un **médiateur externe** (Bodrova et Leong)."
+    ]
+   ],
+   "retenir": "Alternative : autre chose à la place. Régulation : quelque chose qui vient après. L’inconvénient est celui de la piste choisie.",
+   "source": "questions CL05 et CL06 ; séminaire 06, d. 10 et 11 ; exemple oral du cours 06, diapositive 9 (tes notes) ; panneau : cours 03, d. 45 ; rappel qui coupe l’activité : Galand, 2014, p. 30. Corrigé proposé."
+  },
+  {
+   "id": "ca3",
+   "type": "schema",
+   "notion": "Les rythmes de la journée",
+   "bloc": "séance 3",
+   "question": "Quelle activité pour quel moment ? Suis la journée de haut en bas, avec ce que le cours dit de l’attention.",
+   "schema": {
+    "nom": "Les rythmes de la journée",
+    "h": 372,
+    "mots": [
+     "Rituels",
+     "Notions nouvelles",
+     "Arts, chant, jeux",
+     "Révision"
+    ],
+    "boites": [
+     {
+      "x": 112,
+      "y": 8,
+      "w": 240,
+      "h": 68,
+      "c": "#fff0c9",
+      "l": [
+       "#Rituels",
+       "et rappel de notions :",
+       "performances encore faibles"
+      ]
+     },
+     {
+      "x": 112,
+      "y": 104,
+      "w": 240,
+      "h": 68,
+      "c": "#e0eedb",
+      "l": [
+       "#Notions nouvelles",
+       "attention au plus haut,",
+       "agitation vers 10 h 30"
+      ]
+     },
+     {
+      "x": 112,
+      "y": 200,
+      "w": 240,
+      "h": 68,
+      "c": "#f8dade",
+      "l": [
+       "#Arts, chant, jeux",
+       "la vigilance baisse :",
+       "pas de tâche complexe"
+      ]
+     },
+     {
+      "x": 112,
+      "y": 296,
+      "w": 240,
+      "h": 68,
+      "c": "#fbe2cf",
+      "l": [
+       "#Révision",
+       "l’attention remonte :",
+       "fixer ce qui est appris"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M232 76 V101"
+     },
+     {
+      "d": "M232 172 V197"
+     },
+     {
+      "d": "M232 268 V293"
+     }
+    ],
+    "textes": [
+     {
+      "x": 6,
+      "y": 38,
+      "t": "8 h 30",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 56,
+      "t": "à 9 h",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 134,
+      "t": "9 h",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 152,
+      "t": "à 11 h 30",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 230,
+      "t": "midi et",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 248,
+      "t": "après-repas",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 326,
+      "t": "15 h",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 344,
+      "t": "à 17 h",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "L’apport à citer",
+     "**Chronobiologie et chronopsychologie** (Revaz, 2003) : la disponibilité pour apprendre n’est pas la même à tous les moments."
+    ],
+    [
+     "Dans la semaine",
+     "Lundi : ni évaluation, ni notion nouvelle complexe. Mardi et jeudi : les apprentissages exigeants."
+    ]
+   ],
+   "retenir": "Le nouveau quand l’attention est haute ; les arts et les jeux quand elle baisse ; la révision en fin d’après-midi.",
+   "source": "question CL34 ; cours 03, d. 15, 17 et 18 (tableaux « inspirés de Margot et al., 1984 ») ; feuille, ligne 3.2"
+  },
+  {
+   "id": "ca4",
+   "type": "schema",
+   "notion": "Collectif, individuel, groupe (Rey)",
+   "bloc": "séance 3",
+   "question": "Pour chaque modalité de travail : à quoi sert-elle surtout, et que faut-il surveiller ?",
+   "schema": {
+    "nom": "Les trois modalités de travail",
+    "h": 378,
+    "mots": [
+     "Lancer et conclure",
+     "Durée et parole",
+     "S’entraîner",
+     "La consigne",
+     "Confronter",
+     "Les rôles"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 50,
+      "w": 166,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Lancer et conclure",
+       "consignes, mise en commun"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 50,
+      "w": 166,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Durée et parole",
+       "qui parle, et combien",
+       "de temps"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 170,
+      "w": 166,
+      "h": 80,
+      "c": "#fff0c9",
+      "l": [
+       "#S’entraîner",
+       "et chercher, sans",
+       "l’influence des autres"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 170,
+      "w": 166,
+      "h": 80,
+      "c": "#fff0c9",
+      "l": [
+       "#La consigne",
+       "comprise,",
+       "et chacun au travail"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 290,
+      "w": 166,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Confronter",
+       "ses idées : un désaccord",
+       "peut faire progresser"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 290,
+      "w": 166,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Les rôles",
+       "un pour chacun, sinon",
+       "un seul travaille"
+      ]
+     }
+    ],
+    "fleches": [],
+    "textes": [
+     {
+      "x": 91,
+      "y": 16,
+      "t": "utile pour…",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 269,
+      "y": 16,
+      "t": "à surveiller",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 42,
+      "t": "Travail collectif",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 162,
+      "t": "Travail individuel",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 282,
+      "t": "Travail de groupe",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Pour choisir",
+     "On part du **but de la tâche** : lancer ou faire le point ensemble, s’exercer seul, ou discuter un vrai problème à plusieurs."
+    ],
+    [
+     "Le mot à savoir",
+     "Le désaccord entre élèves qui fait progresser : le **conflit sociocognitif**."
+    ]
+   ],
+   "retenir": "Collectif : lancer et conclure. Individuel : s’entraîner et chercher. Groupe : confronter ses idées.",
+   "source": "question CL38 ; cours 03, d. 34 à 38 ; Rey, 2016, p. 78 à 84 ; feuille, ligne 3.5"
+  },
+  {
+   "id": "ca5",
+   "type": "schema",
+   "notion": "La boucle de l’habitude (Harper et al.)",
+   "bloc": "séance 3",
+   "question": "Une routine tient grâce à trois parties. Lesquelles, dans l’ordre ? À droite, place le raté qui touche chaque partie.",
+   "schema": {
+    "nom": "La boucle de l’habitude",
+    "h": 364,
+    "mots": [
+     "Signal",
+     "Routine",
+     "Récompense",
+     "Cloche peu audible",
+     "Étapes floues",
+     "Bénéfice flou"
+    ],
+    "boites": [
+     {
+      "x": 34,
+      "y": 34,
+      "w": 142,
+      "h": 78,
+      "c": "#e0eedb",
+      "l": [
+       "#Signal",
+       "il fait démarrer"
+      ]
+     },
+     {
+      "x": 34,
+      "y": 156,
+      "w": 142,
+      "h": 78,
+      "c": "#fff0c9",
+      "l": [
+       "#Routine",
+       "la suite de gestes"
+      ]
+     },
+     {
+      "x": 34,
+      "y": 278,
+      "w": 142,
+      "h": 78,
+      "c": "#fbe2cf",
+      "l": [
+       "#Récompense",
+       "ce que l’élève y gagne"
+      ]
+     },
+     {
+      "x": 200,
+      "y": 34,
+      "w": 152,
+      "h": 78,
+      "c": "#e0eedb",
+      "l": [
+       "#Cloche peu audible",
+       "personne ne commence"
+      ]
+     },
+     {
+      "x": 200,
+      "y": 156,
+      "w": 152,
+      "h": 78,
+      "c": "#fff0c9",
+      "l": [
+       "#Étapes floues",
+       "le brouillon n’est pas",
+       "corrigé"
+      ]
+     },
+     {
+      "x": 200,
+      "y": 278,
+      "w": 152,
+      "h": 78,
+      "c": "#fbe2cf",
+      "l": [
+       "#Bénéfice flou",
+       "les pupitres restent",
+       "en désordre"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M105 112 V153",
+      "t": [
+       "déclenche"
+      ],
+      "x": 112,
+      "y": 138,
+      "a": "start"
+     },
+     {
+      "d": "M105 234 V275",
+      "t": [
+       "conduit à"
+      ],
+      "x": 112,
+      "y": 260,
+      "a": "start"
+     },
+     {
+      "d": "M34 317 H14 V73 H31"
+     },
+     {
+      "d": "M176 73 H197",
+      "sans": true
+     },
+     {
+      "d": "M176 195 H197",
+      "sans": true
+     },
+     {
+      "d": "M176 317 H197",
+      "sans": true
+     }
+    ],
+    "textes": [
+     {
+      "x": 105,
+      "y": 22,
+      "t": "trois parties",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 276,
+      "y": 22,
+      "t": "elle échoue si…",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "À quoi cela sert dans un cas",
+     "Une routine échoue : on cherche **la partie en cause** et on change celle-là, au lieu de tout changer."
+    ],
+    [
+     "La récompense",
+     "Elle peut être **interne** : par exemple un espace de travail propre et organisé."
+    ]
+   ],
+   "retenir": "Un signal, une routine, une récompense : si l’habitude ne prend pas, l’une des trois n’est pas claire.",
+   "source": "question CL37 ; Harper et al., 2017, p. 5 (la boucle et les trois exemples) ; feuille, ligne 3.4. Schéma redessiné : dans le livre, la boucle est un cercle."
+  },
+  {
+   "id": "ca6",
+   "type": "schema",
+   "notion": "Potestas, auctoritas et autorité éducative",
+   "bloc": "séance 4",
+   "question": "Nomme les deux sources de l’autorité (cases 1 et 5), puis place les trois façons d’exercer l’autorité entre elles.",
+   "schema": {
+    "nom": "Les deux sources de l’autorité",
+    "h": 392,
+    "mots": [
+     "Potestas",
+     "Autoritarisme",
+     "Autorité éducative",
+     "Permissivité",
+     "Auctoritas"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 8,
+      "w": 124,
+      "h": 46,
+      "c": "#e0eedb",
+      "l": [
+       "#Potestas"
+      ]
+     },
+     {
+      "x": 48,
+      "y": 76,
+      "w": 150,
+      "h": 68,
+      "c": "#fbe2cf",
+      "l": [
+       "#Autoritarisme",
+       "surtout le statut"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 148,
+      "w": 148,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Autorité",
+       "#éducative",
+       "surtout l’influence"
+      ]
+     },
+     {
+      "x": 48,
+      "y": 226,
+      "w": 150,
+      "h": 68,
+      "c": "#fbe2cf",
+      "l": [
+       "#Permissivité",
+       "peu de l’un",
+       "et de l’autre"
+      ]
+     },
+     {
+      "x": 204,
+      "y": 336,
+      "w": 148,
+      "h": 46,
+      "c": "#e0eedb",
+      "l": [
+       "#Auctoritas"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M28 312 V58"
+     },
+     {
+      "d": "M28 312 H350"
+     }
+    ],
+    "textes": [
+     {
+      "x": 140,
+      "y": 28,
+      "t": "le pouvoir du statut",
+      "a": "start",
+      "s": 13.5,
+      "b": 0
+     },
+     {
+      "x": 140,
+      "y": 45,
+      "t": "(l’axe qui monte)",
+      "a": "start",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 354,
+      "t": "l’ascendant,",
+      "a": "end",
+      "s": 13.5,
+      "b": 0
+     },
+     {
+      "x": 196,
+      "y": 371,
+      "t": "l’influence de la personne",
+      "a": "end",
+      "s": 13.5,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Lire le schéma",
+     "Plus on monte, plus l’adulte s’appuie sur son **statut**. Plus on va à droite, plus il est écouté pour **ce qu’il est**."
+    ],
+    [
+     "Ce que le cours en dit",
+     "L’autorité éducative se tient **entre** l’autoritarisme et la permissivité, avec plus d’auctoritas que les deux."
+    ]
+   ],
+   "retenir": "Potestas : le statut. Auctoritas : l’influence de la personne. L’autorité éducative s’appuie surtout sur la seconde.",
+   "source": "question CL47 ; cours 04, d. 17 (repères clairs, Guérin) ; tes notes du cours 04. Schéma redessiné : « surtout » et « peu » sont lus d’après la place des bulles, le cours ne gradue pas les axes."
+  },
+  {
+   "id": "ca7",
+   "type": "schema",
+   "notion": "Punition ou sanction éducative",
+   "bloc": "séance 5",
+   "question": "Compare ligne par ligne : que vise chacune, sur quoi s’appuie-t-elle, qu’apporte-t-elle ?",
+   "schema": {
+    "nom": "Punition ou sanction éducative",
+    "h": 360,
+    "mots": [
+     "La personne",
+     "Un acte",
+     "Le pouvoir",
+     "Une règle",
+     "Un arrêt",
+     "Une réparation"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 50,
+      "w": 166,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#La personne",
+       "« tu es insupportable »"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 50,
+      "w": 166,
+      "h": 66,
+      "c": "#e0eedb",
+      "l": [
+       "#Un acte",
+       "« ce que tu as fait »"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 154,
+      "w": 166,
+      "h": 80,
+      "c": "#f8dade",
+      "l": [
+       "#Le pouvoir",
+       "de l’adulte : du fort",
+       "sur le faible"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 154,
+      "w": 166,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Une règle",
+       "connue et acceptée",
+       "d’avance"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 274,
+      "w": 166,
+      "h": 80,
+      "c": "#f8dade",
+      "l": [
+       "#Un arrêt",
+       "parfois, sans apprendre",
+       "à faire autrement"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 274,
+      "w": 166,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Une réparation",
+       "pour revenir et",
+       "recommencer autrement"
+      ]
+     }
+    ],
+    "fleches": [],
+    "textes": [
+     {
+      "x": 91,
+      "y": 16,
+      "t": "Punition",
+      "a": "middle",
+      "s": 14.5,
+      "b": 1
+     },
+     {
+      "x": 269,
+      "y": 16,
+      "t": "Sanction éducative",
+      "a": "middle",
+      "s": 14.5,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 42,
+      "t": "elle vise",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 146,
+      "t": "elle s’appuie sur",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 266,
+      "t": "elle apporte",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Pour trancher dans un cas",
+     [
+      "le geste, ou la personne ?",
+      "a-t-il pu parler, lui ai-je expliqué ?",
+      "y a-t-il un lien avec l’acte, et une fin annoncée ?",
+      "qu’est-ce que cela apprend à long terme ?"
+     ]
+    ],
+    [
+     "Attention",
+     "Le **même fait** peut donner une punition ou une sanction : la manière d’intervenir décide."
+    ]
+   ],
+   "retenir": "La punition réprime la personne ; la sanction éducative répond à un acte, avec une règle connue, et fait réparer.",
+   "source": "question CL65 ; cours 05, d. 12 et 19 (Blin et Gallais ; Galand ; Prairat) ; séminaire 05, d. 21 et 22 ; Galand, 2014, p. 30 ; feuille, ligne 5.2"
+  },
+  {
+   "id": "ca9",
+   "type": "guidee",
+   "notion": "Deux pratiques efficaces, deux auteurs",
+   "bloc": "modèle d’analyse",
+   "question": "Relève **deux** pratiques efficaces. Explique chacune avec un apport d’un auteur ou d’une autrice différente, et l’effet sur les élèves.",
+   "situation": "En 1P, Mme Girard attend les élèves à la porte et dit à chacun un mot, avec son prénom. Elle retourne un sablier : « Quand le sable est en bas, on se retrouve au tapis. » Vers 10 h, les élèves ne tiennent plus en place : elle leur fait faire deux minutes de mouvements, debout, puis reprend l’histoire.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
+   "etapes": [
+    [
+     "Une première pratique efficace",
+     "Accueillir chaque élève à la porte, par son prénom."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "L’**accueil** (Staquet, 1999) soigne la relation et prépare l’entrée dans le travail. L’élève se sent attendu ; avec les semaines, il prend confiance dans la classe."
+    ],
+    [
+     "Une seconde pratique efficace",
+     "Rendre visible, avec un sablier, le temps laissé pour s’installer."
+    ],
+    [
+     "Pourquoi elle est efficace",
+     "C’est un **médiateur externe** (Bodrova et Leong, 2012) : il soutient pour un temps la mémoire et l’action. À cet âge, « cinq minutes » ne dit pas grand-chose ; ici l’élève voit le temps passer et apprend peu à peu à s’organiser seul."
+    ]
+   ],
+   "coche": [
+    "J’ai cité deux faits du texte.",
+    "J’ai nommé deux auteurs **différents**.",
+    "J’ai dit ce que chaque pratique change pour les élèves, tout de suite et avec le temps.",
+    "Je n’ai pas seulement écrit « c’est bien »."
+   ],
+   "reponse": [
+    [
+     "Se défend aussi",
+     "Les deux minutes de mouvements : une **pause active** (Dubé), qui aide ensuite à être attentif. Le sablier : le **temps subjectif** de l’enfant (Droit-Volet)."
+    ]
+   ],
+   "retenir": "Une pratique, un apport, un nom, un effet : deux fois, sans reprendre le même auteur.",
+   "source": "question CL60 ; séminaire 06, d. 4 à 6 ; cours 06, d. 6 (tes notes : effet à court et à long terme) et d. 10 (tes notes : ne pas citer deux fois le même auteur) ; feuille, lignes 1.5, 3.6, 3.7 et 3.8"
+  },
+  {
+   "id": "ca10",
+   "type": "situation",
+   "notion": "Une alternative et une régulation",
+   "bloc": "modèle d’analyse",
+   "question": "Dis en une phrase pourquoi cette pratique est problématique. Propose ensuite une **alternative** et une **régulation**, chacune avec un apport, un avantage et un inconvénient.",
+   "situation": "En 4P, trois élèves se bousculent au coin bibliothèque et font tomber des livres. Mme Nicolet ferme le coin à toute la classe pour la semaine.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "Pourquoi elle est problématique",
+     "Toute la classe perd le coin pour le geste de trois élèves : une sanction éducative est **individuelle** (Prairat). Ceux qui n’ont rien fait perdent un lieu de lecture : cela touche les apprentissages et le bien-être."
+    ],
+    [
+     "Une alternative (à la place)",
+     [
+      "Faire ranger les livres aux trois élèves : une **conséquence logique** (Gaudreau).",
+      "Avantage : ils réparent, et les autres gardent le coin.",
+      "Inconvénient : si rien ne change dans le coin, la bousculade peut revenir."
+     ]
+    ],
+    [
+     "Une régulation (à la suite)",
+     [
+      "Rouvrir le coin avec une règle trouvée en classe, par exemple quatre élèves à la fois : la **négociation** (Moner).",
+      "Avantage : les élèves savent pourquoi la règle existe et la suivent plus volontiers.",
+      "Inconvénient : un élève qui a besoin de calme peut trouver le coin complet."
+     ]
+    ]
+   ],
+   "retenir": "Alternative : autre chose à la place. Régulation : ce qu’on ajoute après. Chaque inconvénient appartient à sa piste.",
+   "source": "questions CL05 et CL06 ; séminaire 06, d. 10 et 11 ; cours 05, d. 21 ; feuille, lignes 4.4, 5.1 et 5.2"
+  },
+  {
+   "id": "ca11",
+   "type": "notion",
+   "notion": "Les quatre idées de la conclusion du module",
+   "bloc": "modèle d’analyse",
+   "question": "Le module se termine sur quatre idées. Lesquelles ? Relie chacune à un apport de la feuille.",
+   "reponse": [
+    [
+     "1. Donner des repères",
+     "Dans l’organisation et dans la relation. Par exemple les **repères clairs** (Guérin) ou les **médiateurs externes** (Bodrova et Leong)."
+    ],
+    [
+     "2. Créer des rituels",
+     "Les **routines** et les rituels (Harper et al.)."
+    ],
+    [
+     "3. Faire expérimenter et co-construire",
+     "La démocratie et la coopération : la **négociation** des règles (Moner)."
+    ],
+    [
+     "4. Prendre ses responsabilités d’adulte",
+     "Pour que les élèves fassent un usage constructif de leur liberté : le **cadre stable** (Robbes)."
+    ],
+    [
+     "Les liens avec les auteurs",
+     "Ils sont proposés pour t’entraîner : la diapositive donne les quatre idées sans nom."
+    ]
+   ],
+   "retenir": "Des repères, des rituels, des élèves qui construisent avec toi, un adulte qui tient son rôle.",
+   "source": "question CL63 ; cours 06, d. 24 et tes notes ; feuille, lignes 3.4, 3.8, 4.3, 4.4 et 4.5"
+  },
+  {
+   "id": "ca12",
+   "type": "copie",
+   "notion": "Un avis à la place d’une explication",
+   "bloc": "modèle d’analyse",
+   "question": "Cette réponse inventée a **un** défaut. Lequel ? Écris la phrase juste.",
+   "copie": "Pratique efficace : chaque matin, Corentin fait mettre les élèves en cortège par deux, avec des duos et des rôles fixés pour la semaine. C’est une routine (Harper et al., 2017). Elle est efficace parce que Corentin est très organisé et que j’aime beaucoup sa manière de faire.",
+   "reponse": [
+    [
+     "Le défaut",
+     "L’explication est un **avis sur l’enseignant**. Elle ne dit pas ce que la routine change pour les élèves."
+    ],
+    [
+     "La phrase juste",
+     "Elle est efficace parce qu’elle donne de la **stabilité** : chaque élève sait à quoi s’attendre et se place sans nouvelle consigne."
+    ]
+   ],
+   "retenir": "On explique par l’apport et son effet sur les élèves, pas par ce qu’on pense de l’enseignant·e.",
+   "source": "questions CL60 et CL37 ; séminaire 06, d. 6 (« distinguer les opinions, les jugements de valeur ») et situation de Corentin ; feuille, ligne 3.4"
+  },
+  {
+   "id": "cb1",
+   "type": "schema",
+   "notion": "Disposer les tables (Gaudreau)",
+   "bloc": "séance 2",
+   "question": "Trois activités : quelle disposition des tables pour chacune, et quelle est sa limite ?",
+   "schema": {
+    "nom": "Disposer les tables selon l’activité",
+    "h": 392,
+    "mots": [
+     "Îlots",
+     "Peu de passage",
+     "Rangées",
+     "Coopération difficile",
+     "Cercle",
+     "Pas de vue d’ensemble"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 56,
+      "w": 160,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Îlots",
+       "ils aident à coopérer"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 56,
+      "w": 160,
+      "h": 80,
+      "c": "#e0eedb",
+      "l": [
+       "#Peu de passage",
+       "dans un petit local"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 180,
+      "w": 160,
+      "h": 80,
+      "c": "#fff0c9",
+      "l": [
+       "#Rangées",
+       "elles aident à",
+       "se concentrer"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 180,
+      "w": 160,
+      "h": 80,
+      "c": "#fff0c9",
+      "l": [
+       "#Coopération",
+       "#difficile",
+       "les discussions aussi"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 304,
+      "w": 160,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Cercle",
+       "chacun voit les autres"
+      ]
+     },
+     {
+      "x": 192,
+      "y": 304,
+      "w": 160,
+      "h": 80,
+      "c": "#fbe2cf",
+      "l": [
+       "#Pas de vue",
+       "#d’ensemble",
+       "et plus de disputes"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M168 96 H189"
+     },
+     {
+      "d": "M168 220 H189"
+     },
+     {
+      "d": "M168 344 H189"
+     }
+    ],
+    "textes": [
+     {
+      "x": 88,
+      "y": 16,
+      "t": "la disposition",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 272,
+      "y": 16,
+      "t": "sa limite",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 46,
+      "t": "Résoudre un problème à quatre",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 170,
+      "t": "Faire un exercice seul",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 294,
+      "t": "Discuter avec toute la classe",
+      "a": "middle",
+      "s": 14,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Comment choisir",
+     "On part de l’**activité**, puis on vérifie la place et la circulation. Le plan est provisoire : on le change quand l’activité change."
+    ],
+    [
+     "Dans une copie",
+     "Le fait (l’activité et la disposition), l’apport (Gaudreau), puis une piste avec sa limite : c’est la colonne de droite."
+    ]
+   ],
+   "retenir": "Aucune disposition n’est bonne pour tout : elle aide une activité et en gêne une autre.",
+   "source": "question CL27 ; lecture 5, Gaudreau (2024), p. 67 à 69, tableau 4.1. Trois des dispositions du tableau ; schéma fait pour l’entraînement."
+  },
+  {
+   "id": "cb3",
+   "type": "schema",
+   "notion": "Le conflit sociocognitif",
+   "bloc": "séance 3",
+   "question": "Comment un désaccord fait-il progresser ? À gauche, l’enfant est seul ; à droite, il travaille avec d’autres.",
+   "schema": {
+    "nom": "Du désaccord au progrès",
+    "h": 490,
+    "mots": [
+     "Chercher",
+     "Comparer",
+     "Conflit cognitif",
+     "Conflit sociocognitif",
+     "Déséquilibre",
+     "Progrès"
+    ],
+    "boites": [
+     {
+      "x": 186,
+      "y": 28,
+      "w": 166,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Chercher",
+       "chacun de son côté"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 116,
+      "w": 166,
+      "h": 62,
+      "c": "#e0eedb",
+      "l": [
+       "#Comparer",
+       "en petit groupe"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 206,
+      "w": 166,
+      "h": 84,
+      "c": "#fff0c9",
+      "l": [
+       "#Conflit cognitif",
+       "je me contredis",
+       "moi-même (Piaget)"
+      ]
+     },
+     {
+      "x": 186,
+      "y": 206,
+      "w": 166,
+      "h": 84,
+      "c": "#fff0c9",
+      "l": [
+       "#Conflit",
+       "#sociocognitif",
+       "un pair me contredit"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 328,
+      "w": 200,
+      "h": 62,
+      "c": "#fbe2cf",
+      "l": [
+       "#Déséquilibre",
+       "mon idée ne suffit plus"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 420,
+      "w": 200,
+      "h": 62,
+      "c": "#f8dade",
+      "l": [
+       "#Progrès",
+       "je change ma façon de voir"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 98,
+      "w": 166,
+      "h": 80,
+      "c": "#eef1f4",
+      "l": [
+       "Eau versée dans un verre",
+       "étroit : « il y en a plus »,",
+       "puis « il y en a moins »"
+      ],
+      "donne": true
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M269 90 V113"
+     },
+     {
+      "d": "M269 178 V203"
+     },
+     {
+      "d": "M91 178 V203"
+     },
+     {
+      "d": "M91 290 V308 H150 V325"
+     },
+     {
+      "d": "M269 290 V308 H210 V325"
+     },
+     {
+      "d": "M180 390 V417"
+     }
+    ],
+    "textes": [
+     {
+      "x": 91,
+      "y": 18,
+      "t": "un enfant seul",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     },
+     {
+      "x": 269,
+      "y": 18,
+      "t": "avec d’autres",
+      "a": "middle",
+      "s": 14,
+      "b": 0
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les auteurs",
+     "**Doise et Mugny** (1981), **Perret-Clermont et Nicolet** (1988), présentés par **Rey** (2016). Ils partent du conflit cognitif de **Piaget**."
+    ],
+    [
+     "Pourquoi à plusieurs",
+     "Le désaccord avec un pair paraît **plus efficace** : les deux avis sont là en même temps. Seul, l’enfant passe d’une idée à l’autre."
+    ],
+    [
+     "Ce que fait l’enseignant·e",
+     "Laisser les élèves comparer leurs solutions avant de donner la bonne."
+    ]
+   ],
+   "retenir": "Un pair qui n’est pas d’accord peut amener à revoir son idée : c’est ce qui justifie le travail en petits groupes.",
+   "source": "question CL38 ; lecture 8, Rey (2016), p. 83 ; recherche individuelle avant le groupe : cours 03, conditions du travail de groupe. Schéma fait pour l’entraînement : Rey l’explique en texte."
+  },
+  {
+   "id": "cb5",
+   "type": "situation",
+   "notion": "L’espace et le temps selon Caron",
+   "bloc": "séances 2 et 3",
+   "question": "Que disent l’espace et le temps de cette classe ? Appuie-toi sur **Caron**, puis propose une piste avec son avantage et son inconvénient.",
+   "situation": "En 5P, le bureau de l’enseignant est au centre, devant, et les tables sont en rangées. Toute la semaine, c’est lui qui dit quoi faire et quand. Quand il s’absente un moment, les élèves ne savent pas par quoi commencer.",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "L’espace",
+     "C’est le **modèle théâtral** : tout est tourné vers l’enseignant. Les élèves écoutent ; ils échangent et se déplacent peu (p. 189). Pour Caron, un espace n’est **jamais neutre** : il montre la pédagogie de celui qui l’a organisé."
+    ],
+    [
+     "Le temps",
+     "Il n’y a que des périodes **non négociables**, bloquées par l’enseignant. Les élèves n’apprennent pas à s’organiser."
+    ],
+    [
+     "Une piste",
+     [
+      "Ajouter chaque jour une période **négociable** : l’élève choisit l’ordre de deux ou trois travaux.",
+      "Avantage : il apprend à gérer son temps.",
+      "Inconvénient : au début, certains remettent à plus tard le travail difficile."
+     ]
+    ]
+   ],
+   "retenir": "Caron : l’espace montre la pédagogie ; partager le temps apprend aux élèves à s’organiser.",
+   "source": "question CL70 ; Caron (1994), p. 189 à 193, texte joint à la lecture 7 ; bloc Auteurs, « Caron »"
+  },
+  {
+   "id": "cb6",
+   "type": "situation",
+   "notion": "Un désaccord entre élèves",
+   "bloc": "séance 3",
+   "question": "Pourquoi cette pratique est-elle problématique ? Explique avec un apport, puis propose une piste, son avantage et son inconvénient.",
+   "situation": "En 6P, Lou et Milan trouvent deux résultats différents au même problème et commencent à en discuter. M. Favre les arrête : « Pas de dispute. La réponse est 24, recopiez. »",
+   "origine": "Situation construite pour l’entraînement. Corrigé proposé.",
+   "reponse": [
+    [
+     "Pourquoi elle est problématique",
+     "Il coupe le désaccord et donne la réponse : les élèves recopient sans revoir leur raisonnement. Cela freine leurs apprentissages."
+    ],
+    [
+     "L’apport",
+     "Le **conflit sociocognitif** (Doise et Mugny, présentés par **Rey**, 2016) : un pair qui voit les choses autrement peut amener à revoir son idée, et ainsi à progresser."
+    ],
+    [
+     "Une piste",
+     [
+      "Demander à chacun d’expliquer sa démarche à l’autre avant de corriger.",
+      "Avantage : ils cherchent d’où vient l’écart et comprennent leur erreur.",
+      "Inconvénient : un élève sûr de lui peut imposer sa réponse, même fausse."
+     ]
+    ],
+    [
+     "Se défend aussi",
+     "Le **travail en petits groupes** (Rey) : confronter les solutions trouvées."
+    ]
+   ],
+   "retenir": "Un désaccord sur une solution n’est pas une dispute : c’est une occasion d’apprendre.",
+   "source": "question CL38 ; lecture 8, Rey (2016), p. 83 ; bloc Auteurs, « Le conflit sociocognitif »"
   }
  ]
 }

@@ -1,0 +1,1424 @@
+{
+ "format": "hep-cartes/1",
+ "id": "dev-uf1-v1",
+ "titre": "DEV UF1 : développement de l’enfant",
+ "intro": [
+  "Des schémas à reconstruire, pour revoir les liens et l’ordre des idées. L’examen, lui, est un QCM : 15 questions, sans document."
+ ],
+ "types": {
+  "schema": {
+   "nom": "Un schéma à reconstruire",
+   "menu": "Reconstruire un schéma"
+  }
+ },
+ "pied": [
+  "Les schémas partent des supports du cours. Quand le dessin n’est pas celui du cours, ou le modifie, la source le dit."
+ ],
+ "cartes": [
+  {
+   "id": "d1",
+   "type": "schema",
+   "notion": "Homéostasie, allostasie, charge allostatique",
+   "bloc": "rubrique A6",
+   "question": "Un enfant vit un stress. Que se passe-t-il ? Suis les flèches, de haut en bas.",
+   "schema": {
+    "nom": "Le corps face au stress",
+    "h": 434,
+    "mots": [
+     "charge allostatique",
+     "homéostasie",
+     "co-régulation",
+     "allostasie"
+    ],
+    "boites": [
+     {
+      "x": 80,
+      "y": 78,
+      "w": 200,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Homéostasie",
+       "garder l’équilibre"
+      ]
+     },
+     {
+      "x": 62,
+      "y": 246,
+      "w": 236,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Allostasie",
+       "la stabilité par le changement"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 354,
+      "w": 166,
+      "h": 72,
+      "c": "#fff0c9",
+      "l": [
+       "#Co-régulation",
+       "pour éviter l’usure"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 354,
+      "w": 166,
+      "h": 72,
+      "c": "#f8dade",
+      "l": [
+       "#Charge",
+       "#allostatique",
+       "l’usure s’accumule"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 8,
+      "w": 352,
+      "h": 46,
+      "c": "#eeeeee",
+      "l": [
+       "Température, sucre dans le sang : le corps",
+       "les garde stables, même si tout bouge autour."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 176,
+      "w": 352,
+      "h": 46,
+      "c": "#eeeeee",
+      "l": [
+       "Une sirène retentit. Le cœur s’accélère,",
+       "l’enfant se met en alerte."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 54 V75"
+     },
+     {
+      "d": "M180 134 V173",
+      "t": [
+       "puis un stress arrive"
+      ],
+      "x": 190,
+      "y": 158,
+      "a": "start"
+     },
+     {
+      "d": "M180 222 V243"
+     },
+     {
+      "d": "M130 302 V312 H62 V351",
+      "t": [
+       "l’adulte l’aide",
+       "à redescendre"
+      ],
+      "x": 71,
+      "y": 329,
+      "a": "start"
+     },
+     {
+      "d": "M230 302 V312 H298 V351",
+      "t": [
+       "trop fort ou",
+       "trop longtemps"
+      ],
+      "x": 289,
+      "y": 329,
+      "a": "end"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "L’allostasie aide à s’adapter ; trop forte ou trop longue, elle use l’enfant : c’est la charge allostatique.",
+   "source": "question D06 ; cours UF1 01-02, d. 23, 25 et 27. Dessin fait pour l’entraînement : ce n’est pas un schéma du cours."
+  },
+  {
+   "id": "d2",
+   "type": "schema",
+   "notion": "Approche écosystémique (Bronfenbrenner)",
+   "bloc": "rubrique A9",
+   "question": "L’enfant grandit au milieu de cadres emboîtés. Quel nom porte chacun, du plus large au plus proche ? Et la flèche du bas ?",
+   "schema": {
+    "nom": "Les systèmes de Bronfenbrenner",
+    "h": 442,
+    "mots": [
+     "microsystème",
+     "chronosystème",
+     "exosystème",
+     "macrosystème",
+     "mésosystème"
+    ],
+    "boites": [
+     {
+      "x": 14,
+      "y": 14,
+      "w": 156,
+      "h": 46,
+      "c": "#e9e0f4",
+      "l": [
+       "#Macrosystème"
+      ]
+     },
+     {
+      "x": 26,
+      "y": 82,
+      "w": 150,
+      "h": 46,
+      "c": "#dbe7f4",
+      "l": [
+       "#Exosystème"
+      ]
+     },
+     {
+      "x": 38,
+      "y": 150,
+      "w": 150,
+      "h": 46,
+      "c": "#fff0c9",
+      "l": [
+       "#Mésosystème"
+      ]
+     },
+     {
+      "x": 50,
+      "y": 218,
+      "w": 150,
+      "h": 46,
+      "c": "#e0eedb",
+      "l": [
+       "#Microsystème"
+      ]
+     },
+     {
+      "x": 90,
+      "y": 388,
+      "w": 180,
+      "h": 46,
+      "c": "#f8dade",
+      "l": [
+       "#Chronosystème"
+      ]
+     },
+     {
+      "x": 120,
+      "y": 282,
+      "w": 120,
+      "h": 34,
+      "c": "#eeeeee",
+      "l": [
+       "#L’enfant"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M4 4 H356 V368 H4 Z",
+      "sans": 1
+     },
+     {
+      "d": "M16 72 H344 V358 H16 Z",
+      "sans": 1
+     },
+     {
+      "d": "M28 140 H332 V348 H28 Z",
+      "sans": 1
+     },
+     {
+      "d": "M40 208 H320 V338 H40 Z",
+      "sans": 1
+     },
+     {
+      "d": "M4 411 H86",
+      "sans": 1
+     },
+     {
+      "d": "M274 411 H353"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 33,
+      "t": "attitudes et idéologies",
+      "a": "start"
+     },
+     {
+      "x": 180,
+      "y": 49,
+      "t": "de la culture",
+      "a": "start"
+     },
+     {
+      "x": 185,
+      "y": 101,
+      "t": "voisins, médias,",
+      "a": "start"
+     },
+     {
+      "x": 185,
+      "y": 117,
+      "t": "services sociaux",
+      "a": "start"
+     },
+     {
+      "x": 197,
+      "y": 169,
+      "t": "liens entre la",
+      "a": "start"
+     },
+     {
+      "x": 197,
+      "y": 185,
+      "t": "famille et l’école",
+      "a": "start"
+     },
+     {
+      "x": 208,
+      "y": 237,
+      "t": "famille, école,",
+      "a": "start"
+     },
+     {
+      "x": 208,
+      "y": 253,
+      "t": "garderie, pairs",
+      "a": "start"
+     },
+     {
+      "x": 180,
+      "y": 384,
+      "t": "le temps qui passe"
+     }
+    ]
+   },
+   "retenir": "Pour comprendre une difficulté, on regarde aussi les milieux de l’enfant, les liens entre eux et son histoire.",
+   "source": "question D09 ; cours UF1 01-02, d. 32 (figure du cours, simplifiée et redessinée à plat pour le téléphone)"
+  },
+  {
+   "id": "d3",
+   "type": "schema",
+   "notion": "De l’attachement au modèle opérationnel interne",
+   "bloc": "rubriques C2 et C4",
+   "question": "Lou a 18 mois (cas inventé). Quelle notion va avec chaque moment ?",
+   "schema": {
+    "nom": "L’histoire de Lou, 18 mois",
+    "h": 560,
+    "mots": [
+     "base de sécurité",
+     "attachement",
+     "exploration",
+     "conduite d’attachement",
+     "modèle opérationnel interne"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 8,
+      "w": 166,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Attachement",
+       "il est durable"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 112,
+      "w": 166,
+      "h": 72,
+      "c": "#dbe7f4",
+      "l": [
+       "#Conduite",
+       "#d’attachement",
+       "ce qu’on observe"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 224,
+      "w": 166,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Base de sécurité",
+       "un point d’appui"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 328,
+      "w": 166,
+      "h": 64,
+      "c": "#e9e0f4",
+      "l": [
+       "#Exploration",
+       "découvrir, apprendre"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 446,
+      "w": 166,
+      "h": 106,
+      "c": "#f8dade",
+      "l": [
+       "#Modèle",
+       "#opérationnel interne",
+       "une idée de soi,",
+       "des autres, de ce",
+       "qu’on peut attendre"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 8,
+      "w": 166,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "Lou a un lien fort",
+       "avec son père.",
+       "Ce lien reste."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 112,
+      "w": 166,
+      "h": 72,
+      "c": "#eeeeee",
+      "l": [
+       "Un chien aboie.",
+       "Lou pleure et tend",
+       "les bras vers lui."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 224,
+      "w": 166,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "Il la console, comme",
+       "chaque fois. Elle se",
+       "sent protégée."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 328,
+      "w": 166,
+      "h": 64,
+      "c": "#eeeeee",
+      "l": [
+       "Lou repart voir ce",
+       "qu’il y a derrière",
+       "le banc."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 446,
+      "w": 166,
+      "h": 106,
+      "c": "#eeeeee",
+      "l": [
+       "Plus tard, quand un",
+       "adulte lui dit « Viens",
+       "me voir », elle pense :",
+       "« Il veut m’aider. »"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M87 72 V109",
+      "t": [
+       "en cas de stress, on voit"
+      ],
+      "x": 95,
+      "y": 95,
+      "a": "start"
+     },
+     {
+      "d": "M87 184 V221",
+      "t": [
+       "le père répond : il devient une"
+      ],
+      "x": 95,
+      "y": 207,
+      "a": "start"
+     },
+     {
+      "d": "M87 288 V325",
+      "t": [
+       "rassurée, elle ose"
+      ],
+      "x": 95,
+      "y": 311,
+      "a": "start"
+     },
+     {
+      "d": "M87 392 V443",
+      "t": [
+       "ces moments avec lui se répètent",
+       "et construisent peu à peu"
+      ],
+      "x": 95,
+      "y": 413,
+      "a": "start"
+     },
+     {
+      "d": "M170 40 H190",
+      "sans": 1
+     },
+     {
+      "d": "M170 148 H190",
+      "sans": 1
+     },
+     {
+      "d": "M170 256 H190",
+      "sans": 1
+     },
+     {
+      "d": "M170 360 H190",
+      "sans": 1
+     },
+     {
+      "d": "M170 499 H190",
+      "sans": 1
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Plus l’enfant se sent en sécurité, plus il ose explorer, et ses expériences répétées avec les autres lui servent à prévoir.",
+   "source": "questions D16 et D18 ; cours UF1 05, d. 13-14, 17-18, 27, 29 et 30. Ordre d’après la d. 27 (sécurité, exploration, expériences, représentations) ; dessin et cas construits pour l’entraînement.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "d4",
+   "type": "schema",
+   "notion": "Émotions auto-évaluatives (Lewis)",
+   "bloc": "rubrique C6",
+   "question": "Après un échec ou une réussite, que se dit l’enfant ? Trouve d’abord les deux façons de l’expliquer, puis les quatre émotions.",
+   "schema": {
+    "nom": "Les émotions auto-évaluatives, selon Lewis",
+    "h": 446,
+    "mots": [
+     "fierté",
+     "attribution globale",
+     "culpabilité",
+     "honte",
+     "attribution spécifique",
+     "orgueil"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 104,
+      "w": 166,
+      "h": 74,
+      "c": "#dbe7f4",
+      "l": [
+       "#Attribution",
+       "#globale",
+       "toute sa personne"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 104,
+      "w": 166,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Attribution",
+       "#spécifique",
+       "son action"
+      ]
+     },
+     {
+      "x": 24,
+      "y": 232,
+      "w": 146,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Honte"
+      ]
+     },
+     {
+      "x": 210,
+      "y": 232,
+      "w": 146,
+      "h": 66,
+      "c": "#fff0c9",
+      "l": [
+       "#Culpabilité"
+      ]
+     },
+     {
+      "x": 24,
+      "y": 352,
+      "w": 146,
+      "h": 66,
+      "c": "#f8dade",
+      "l": [
+       "#Orgueil"
+      ]
+     },
+     {
+      "x": 210,
+      "y": 352,
+      "w": 146,
+      "h": 66,
+      "c": "#fff0c9",
+      "l": [
+       "#Fierté"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 6,
+      "w": 352,
+      "h": 46,
+      "c": "#eeeeee",
+      "l": [
+       "L’enfant compare le résultat à ses normes,",
+       "règles et objectifs. Puis il l’explique."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M87 52 V101"
+     },
+     {
+      "d": "M273 52 V101"
+     },
+     {
+      "d": "M12 178 V385 H21"
+     },
+     {
+      "d": "M12 265 H21"
+     },
+     {
+      "d": "M198 178 V385 H207"
+     },
+     {
+      "d": "M198 265 H207"
+     }
+    ],
+    "textes": [
+     {
+      "x": 95,
+      "y": 82,
+      "t": "« Je suis… »",
+      "a": "start"
+     },
+     {
+      "x": 281,
+      "y": 82,
+      "t": "« J’ai fait… »",
+      "a": "start"
+     },
+     {
+      "x": 97,
+      "y": 202,
+      "t": "échec :"
+     },
+     {
+      "x": 97,
+      "y": 218,
+      "t": "« Je suis nul. »"
+     },
+     {
+      "x": 283,
+      "y": 202,
+      "t": "échec :"
+     },
+     {
+      "x": 283,
+      "y": 218,
+      "t": "« J’ai mal agi. »"
+     },
+     {
+      "x": 97,
+      "y": 322,
+      "t": "réussite : « Je"
+     },
+     {
+      "x": 97,
+      "y": 338,
+      "t": "suis la meilleure. »"
+     },
+     {
+      "x": 283,
+      "y": 322,
+      "t": "réussite : « J’ai"
+     },
+     {
+      "x": 283,
+      "y": 338,
+      "t": "bien travaillé. »"
+     }
+    ]
+   },
+   "retenir": "« Je suis » mène à la honte ou à l’orgueil, « j’ai fait » à la culpabilité ou à la fierté, et c’est « j’ai fait » qui aide à apprendre.",
+   "source": "question D21 ; cours UF1 05, d. 22-23 et 32 (modèle de Lewis, réduit à ses deux dernières étapes ; le type d’attribution est placé ici avant l’échec ou la réussite)"
+  },
+  {
+   "id": "d5",
+   "type": "schema",
+   "notion": "Du stade préopératoire aux opérations concrètes",
+   "bloc": "rubriques D2 et D3",
+   "question": "On aplatit une boule de pâte devant deux enfants (cas inventé). Qu’est-ce qui explique chaque réponse ?",
+   "schema": {
+    "nom": "Du stade préopératoire aux opérations concrètes",
+    "h": 460,
+    "mots": [
+     "réversibilité",
+     "centration",
+     "conservation",
+     "irréversibilité",
+     "décentration"
+    ],
+    "boites": [
+     {
+      "x": 4,
+      "y": 148,
+      "w": 166,
+      "h": 56,
+      "c": "#f8dade",
+      "l": [
+       "#Centration",
+       "un seul aspect"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 148,
+      "w": 166,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Décentration",
+       "plusieurs aspects"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 284,
+      "w": 166,
+      "h": 56,
+      "c": "#f8dade",
+      "l": [
+       "#Irréversibilité",
+       "pas de retour en pensée"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 284,
+      "w": 166,
+      "h": 56,
+      "c": "#e0eedb",
+      "l": [
+       "#Réversibilité",
+       "retour en pensée"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 396,
+      "w": 166,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Conservation",
+       "même quantité"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 6,
+      "w": 166,
+      "h": 52,
+      "c": "#eeeeee",
+      "l": [
+       "#Préopératoire",
+       "2 à 7 ans"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 6,
+      "w": 166,
+      "h": 52,
+      "c": "#eeeeee",
+      "l": [
+       "#Opérations concrètes",
+       "7 à 12 ans"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 4,
+      "y": 396,
+      "w": 166,
+      "h": 56,
+      "c": "#eeeeee",
+      "l": [
+       "Pour lui, la quantité",
+       "a changé."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M170 32 H187"
+     },
+     {
+      "d": "M87 58 V84"
+     },
+     {
+      "d": "M273 58 V84"
+     },
+     {
+      "d": "M87 126 V145"
+     },
+     {
+      "d": "M273 126 V145"
+     },
+     {
+      "d": "M87 204 V222",
+      "sans": 1
+     },
+     {
+      "d": "M273 204 V222",
+      "sans": 1
+     },
+     {
+      "d": "M87 262 V281"
+     },
+     {
+      "d": "M273 262 V281"
+     },
+     {
+      "d": "M87 340 V393",
+      "t": [
+       "donc"
+      ],
+      "x": 95,
+      "y": 370,
+      "a": "start"
+     },
+     {
+      "d": "M273 340 V393",
+      "t": [
+       "rendent possible la"
+      ],
+      "x": 265,
+      "y": 370,
+      "a": "end"
+     }
+    ],
+    "textes": [
+     {
+      "x": 87,
+      "y": 102,
+      "t": "« Il y a plus de pâte :"
+     },
+     {
+      "x": 87,
+      "y": 118,
+      "t": "c’est plus large ! »"
+     },
+     {
+      "x": 273,
+      "y": 102,
+      "t": "« C’est plus large,"
+     },
+     {
+      "x": 273,
+      "y": 118,
+      "t": "mais plus mince. »"
+     },
+     {
+      "x": 87,
+      "y": 238,
+      "t": "Il ne repense pas"
+     },
+     {
+      "x": 87,
+      "y": 254,
+      "t": "à la boule du début."
+     },
+     {
+      "x": 273,
+      "y": 238,
+      "t": "« En pensée, je refais"
+     },
+     {
+      "x": 273,
+      "y": 254,
+      "t": "la boule : c’est autant. »"
+     }
+    ]
+   },
+   "retenir": "Tenir compte de plusieurs aspects et revenir en pensée au point de départ rendent possible la conservation, à propos de situations concrètes.",
+   "source": "questions D29 et D30 ; cours UF1 07, d. 9, 11, 14 et 28. Paroles et dessin construits pour l’entraînement.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "d6",
+   "type": "schema",
+   "notion": "Heuristique, résistance cognitive, stratégie logique",
+   "bloc": "rubriques D4 et D5",
+   "question": "Deux rangées de six jetons, l’une plus étalée. « Y en a-t-il plus dans une rangée ? » Quelle notion va avec chaque étape de la réponse ?",
+   "schema": {
+    "nom": "Deux réponses à la même question",
+    "h": 518,
+    "mots": [
+     "performance",
+     "stratégie logique",
+     "résistance cognitive",
+     "compétence",
+     "heuristique"
+    ],
+    "boites": [
+     {
+      "x": 80,
+      "y": 56,
+      "w": 200,
+      "h": 60,
+      "c": "#f8dade",
+      "l": [
+       "#Heuristique",
+       "rapide, automatique"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 164,
+      "w": 166,
+      "h": 74,
+      "c": "#fff0c9",
+      "l": [
+       "#Résistance",
+       "#cognitive",
+       "freiner le raccourci"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 282,
+      "w": 166,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Stratégie",
+       "#logique",
+       "contrôlée, coûteuse"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 296,
+      "w": 166,
+      "h": 60,
+      "c": "#e9e0f4",
+      "l": [
+       "#Performance",
+       "ce qu’il a fait ici"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 446,
+      "w": 166,
+      "h": 60,
+      "c": "#dbe7f4",
+      "l": [
+       "#Compétence",
+       "ce dont il est capable"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 164,
+      "w": 166,
+      "h": 60,
+      "c": "#eeeeee",
+      "l": [
+       "« Oui, dans la plus",
+       "longue ! » C’est faux."
+      ],
+      "donne": 1
+     },
+     {
+      "x": 190,
+      "y": 396,
+      "w": 166,
+      "h": 60,
+      "c": "#eeeeee",
+      "l": [
+       "« Non, c’est pareil. »",
+       "C’est juste."
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 40 V53"
+     },
+     {
+      "d": "M130 116 V126 H87 V161",
+      "t": [
+       "il la suit"
+      ],
+      "x": 81,
+      "y": 148,
+      "a": "end"
+     },
+     {
+      "d": "M230 116 V126 H273 V161",
+      "t": [
+       "il se retient"
+      ],
+      "x": 279,
+      "y": 148,
+      "a": "start"
+     },
+     {
+      "d": "M273 238 V279",
+      "t": [
+       "et utilise une"
+      ],
+      "x": 265,
+      "y": 263,
+      "a": "end"
+     },
+     {
+      "d": "M273 356 V393"
+     },
+     {
+      "d": "M87 224 V293",
+      "t": [
+       "cette réponse",
+       "est une"
+      ],
+      "x": 95,
+      "y": 256,
+      "a": "start"
+     },
+     {
+      "d": "M87 356 V443",
+      "t": [
+       "elle ne reflète",
+       "pas toujours sa"
+      ],
+      "x": 95,
+      "y": 394,
+      "a": "start"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 18,
+      "t": "Une idée vient toute seule :"
+     },
+     {
+      "x": 180,
+      "y": 34,
+      "t": "« plus long, donc plus nombreux »"
+     }
+    ]
+   },
+   "retenir": "Une erreur peut venir d’un raccourci qu’on n’a pas freiné : elle ne prouve pas que l’enfant est incapable.",
+   "source": "questions D31 et D32 ; cours UF1 07, d. 10, 17, 21, 22, 29 et 30. Le cours ne définit ni la performance ni la compétence : la distinction est celle du bloc. Dessin fait pour l’entraînement : ce n’est pas un schéma du cours.",
+   "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "d7",
+   "type": "schema",
+   "notion": "Le trajet d’une information en mémoire",
+   "bloc": "rubriques E1 et E3",
+   "question": "Une information entre, est retenue, puis revient. Remplis son trajet : la flèche de droite remonte.",
+   "schema": {
+    "nom": "Le trajet d’une information en mémoire",
+    "h": 470,
+    "mots": [
+     "encodage",
+     "mémoire à long terme",
+     "mémoire sensorielle",
+     "récupération",
+     "mémoire de travail"
+    ],
+    "boites": [
+     {
+      "x": 62,
+      "y": 60,
+      "w": 236,
+      "h": 54,
+      "c": "#fff0c9",
+      "l": [
+       "#Mémoire sensorielle",
+       "maintien très bref"
+      ]
+     },
+     {
+      "x": 62,
+      "y": 160,
+      "w": 236,
+      "h": 56,
+      "c": "#dbe7f4",
+      "l": [
+       "#Mémoire de travail",
+       "capacité limitée"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 278,
+      "w": 156,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Encodage",
+       "former une trace"
+      ]
+     },
+     {
+      "x": 62,
+      "y": 402,
+      "w": 236,
+      "h": 60,
+      "c": "#f8dade",
+      "l": [
+       "#Mémoire à long terme",
+       "le stockage durable"
+      ]
+     },
+     {
+      "x": 200,
+      "y": 278,
+      "w": 156,
+      "h": 58,
+      "c": "#e0eedb",
+      "l": [
+       "#Récupération",
+       "accéder à la trace"
+      ]
+     },
+     {
+      "x": 80,
+      "y": 4,
+      "w": 200,
+      "h": 30,
+      "c": "#eeeeee",
+      "l": [
+       "Des sons, des images"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 34 V57"
+     },
+     {
+      "d": "M180 114 V157",
+      "t": [
+       "puis l’information",
+       "passe en"
+      ],
+      "x": 188,
+      "y": 132,
+      "a": "start"
+     },
+     {
+      "d": "M110 216 V275",
+      "t": [
+       "l’information",
+       "est transformée"
+      ],
+      "x": 102,
+      "y": 242,
+      "a": "end"
+     },
+     {
+      "d": "M110 336 V399",
+      "t": [
+       "et peut être",
+       "conservée"
+      ],
+      "x": 102,
+      "y": 362,
+      "a": "end"
+     },
+     {
+      "d": "M250 399 V339",
+      "t": [
+       "on va la",
+       "rechercher"
+      ],
+      "x": 258,
+      "y": 362,
+      "a": "start"
+     },
+     {
+      "d": "M250 275 V219",
+      "t": [
+       "elle ressert",
+       "maintenant"
+      ],
+      "x": 258,
+      "y": 242,
+      "a": "start"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "Encoder, stocker, récupérer : une information peut être en mémoire sans qu’on la retrouve tout de suite.",
+   "source": "questions D35 et D37 ; cours UF1 08, d. 7, 10, 12 et 21-28 (modèle du cours, simplifié : sans les sous-systèmes)"
+  },
+  {
+   "id": "d8",
+   "type": "schema",
+   "notion": "Contrôle exécutif, attention, fonctions exécutives",
+   "bloc": "rubriques F1, F5 et F6",
+   "question": "Comment s’appellent l’ensemble du haut et ses deux parties ? En bas, quelle fonction chaque élève mobilise-t-il surtout ?",
+   "schema": {
+    "nom": "Régler son activité : l’ensemble et ses parties",
+    "h": 574,
+    "mots": [
+     "planification",
+     "capacités attentionnelles",
+     "flexibilité cognitive",
+     "contrôle exécutif",
+     "mise à jour",
+     "fonctions exécutives",
+     "inhibition"
+    ],
+    "boites": [
+     {
+      "x": 62,
+      "y": 42,
+      "w": 236,
+      "h": 54,
+      "c": "#e9e0f4",
+      "l": [
+       "#Contrôle exécutif"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 154,
+      "w": 166,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Capacités",
+       "#attentionnelles"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 154,
+      "w": 166,
+      "h": 64,
+      "c": "#dbe7f4",
+      "l": [
+       "#Fonctions",
+       "#exécutives"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 356,
+      "w": 166,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Inhibition",
+       "freiner"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 356,
+      "w": 166,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Flexibilité",
+       "#cognitive"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 494,
+      "w": 166,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Mise à jour",
+       "de la mémoire",
+       "de travail"
+      ]
+     },
+     {
+      "x": 190,
+      "y": 494,
+      "w": 166,
+      "h": 74,
+      "c": "#e0eedb",
+      "l": [
+       "#Planification",
+       "prévoir, ordonner"
+      ]
+     },
+     {
+      "x": 4,
+      "y": 238,
+      "w": 166,
+      "h": 46,
+      "c": "#eeeeee",
+      "l": [
+       "soutenue, sélective",
+       "ou divisée"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M120 96 V104 H87 V112",
+      "sans": 1
+     },
+     {
+      "d": "M240 96 V104 H273 V112",
+      "sans": 1
+     },
+     {
+      "d": "M87 218 V238",
+      "sans": 1
+     },
+     {
+      "d": "M273 218 V288"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 16,
+      "t": "l’ensemble : orienter, réguler et adapter"
+     },
+     {
+      "x": 180,
+      "y": 32,
+      "t": "son activité selon son but"
+     },
+     {
+      "x": 87,
+      "y": 127,
+      "t": "choisir les informations"
+     },
+     {
+      "x": 87,
+      "y": 143,
+      "t": "et mobiliser ses ressources"
+     },
+     {
+      "x": 273,
+      "y": 127,
+      "t": "résister, changer,"
+     },
+     {
+      "x": 273,
+      "y": 143,
+      "t": "organiser"
+     },
+     {
+      "x": 180,
+      "y": 306,
+      "t": "Ses quatre fonctions, chez quatre élèves :",
+      "b": 1
+     },
+     {
+      "x": 87,
+      "y": 330,
+      "t": "Il ne dit pas trop vite"
+     },
+     {
+      "x": 87,
+      "y": 346,
+      "t": "que 1,654 dépasse 1,7."
+     },
+     {
+      "x": 273,
+      "y": 330,
+      "t": "Son calcul bloque : il"
+     },
+     {
+      "x": 273,
+      "y": 346,
+      "t": "essaie autrement."
+     },
+     {
+      "x": 87,
+      "y": 452,
+      "t": "En calcul mental, il"
+     },
+     {
+      "x": 87,
+      "y": 468,
+      "t": "remplace l’ancien"
+     },
+     {
+      "x": 87,
+      "y": 484,
+      "t": "résultat par le nouveau."
+     },
+     {
+      "x": 273,
+      "y": 468,
+      "t": "Avant d’écrire son récit,"
+     },
+     {
+      "x": 273,
+      "y": 484,
+      "t": "il met ses idées en ordre."
+     }
+    ]
+   },
+   "retenir": "Le contrôle exécutif réunit l’attention et les fonctions exécutives ; une même tâche en mobilise souvent plusieurs.",
+   "source": "questions D43, D47 et D48 ; cours UF1 10, d. 6, 27 et 28 ; cours UF1 11, d. 6, 8, 10 à 16 et 30 (deux schémas du cours réunis). Exemples du cours, reformulés."
+  }
+ ]
+}

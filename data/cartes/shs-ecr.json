@@ -111,6 +111,147 @@
    "source": "questions EC04 et EC05 ; cours 02, d. 12-15"
   },
   {
+   "id": "n32",
+   "type": "schema",
+   "notion": "Laïcité ou neutralité confessionnelle",
+   "bloc": "EC04",
+   "question": "Qu’est-ce qui sépare la laïcité de la neutralité confessionnelle ? Remplis le tableau, ligne par ligne.",
+   "schema": {
+    "nom": "Laïcité et neutralité confessionnelle",
+    "h": 380,
+    "mots": [
+     "Paix confessionnelle",
+     "Exclusion",
+     "Plus faible",
+     "Liberté d’expression",
+     "Prise en compte",
+     "Plus forte"
+    ],
+    "boites": [
+     {
+      "x": 8,
+      "y": 84,
+      "w": 168,
+      "h": 72,
+      "c": "#dbe7f4",
+      "l": [
+       "#Plus forte",
+       "séparation radicale"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 84,
+      "w": 168,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#Plus faible",
+       "moins radicale"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 188,
+      "w": 168,
+      "h": 76,
+      "c": "#dbe7f4",
+      "l": [
+       "#Exclusion",
+       "du religieux"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 188,
+      "w": 168,
+      "h": 76,
+      "c": "#e0eedb",
+      "l": [
+       "#Prise en compte",
+       "du religieux,",
+       "sans parti pris"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 296,
+      "w": 168,
+      "h": 76,
+      "c": "#dbe7f4",
+      "l": [
+       "#Liberté",
+       "#d’expression",
+       "et ordre public"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 296,
+      "w": 168,
+      "h": 76,
+      "c": "#e0eedb",
+      "l": [
+       "#Paix",
+       "#confessionnelle"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 6,
+      "w": 168,
+      "h": 46,
+      "c": "#eef0f3",
+      "l": [
+       "#Laïcité"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 184,
+      "y": 6,
+      "w": 168,
+      "h": 46,
+      "c": "#eef0f3",
+      "l": [
+       "#Neutralité",
+       "#confessionnelle"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [],
+    "textes": [
+     {
+      "x": 180,
+      "y": 74,
+      "t": "la mise à distance du politique et du religieux",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 178,
+      "t": "le rapport au religieux",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 180,
+      "y": 286,
+      "t": "la finalité",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "Les deux mettent à distance le politique et le religieux et posent l’égalité politique des citoyens ; la laïcité exclut le religieux et vise la liberté d’expression, la neutralité confessionnelle le prend en compte et vise la paix confessionnelle.",
+   "source": "question EC04 ; cours 02, d. 13-15 (« et ordre public » : d. 15). Dessin construit : la liste « Commun / Différent » de la d. 14, mise en tableau."
+  },
+  {
    "id": "n2",
    "type": "situation",
    "notion": "La neutralité confessionnelle dans la vie scolaire",
@@ -138,6 +279,35 @@
    "retenir": "Les élèves peuvent montrer leur religion ; l’enseignant dans sa fonction, non.",
    "source": "question EC06 ; cours 02, d. 16 ; corrigé du quiz 02",
    "origine": "Situation construite pour l’entraînement."
+  },
+  {
+   "id": "n35",
+   "type": "situation",
+   "notion": "La neutralité du côté de l’enseignant",
+   "bloc": "EC05 et EC06",
+   "situation": "En 5P, Mme Rey visite une église avec sa classe. À la fin, elle dit : « Maintenant, chacun allume un cierge pour sa famille. » Son collègue, M. Favre, raconte aux élèves qu’il va prier le dimanche : « C’est formidable, venez essayer avec vos parents ! »",
+   "question": "Au regard de la neutralité confessionnelle, que penses-tu de ce que font ces deux enseignants ? Que proposes-tu à chacun ?",
+   "reponse": [
+    [
+     "Mme Rey",
+     [
+      "La **visite** convient : on peut, et on doit, enseigner le fait religieux.",
+      "Le **cierge pour tous** ne convient pas : nul ne peut être **contraint** d’accomplir un acte religieux (Constitution fédérale, art. 15). L’enseignement est **neutre**.",
+      "À la place : observer les cierges et chercher leur **sens pour les fidèles**."
+     ]
+    ],
+    [
+     "M. Favre",
+     [
+      "Il cherche à attirer les élèves vers sa religion : c’est du **prosélytisme**, interdit à l’école.",
+      "Il manque aussi à sa **posture de neutralité** : détachement, distance, devoir d’abstention.",
+      "À la place : expliquer ce que ce culte veut dire pour ceux qui y vont, sans inviter à y aller."
+     ]
+    ]
+   ],
+   "retenir": "On enseigne le fait religieux, mais on ne fait pas pratiquer et on ne cherche pas à convaincre.",
+   "source": "questions EC05 et EC06 ; cours 02, d. 9, 12 et 16 ; corrigé du quiz 02",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
   },
   {
    "id": "e2",
@@ -396,6 +566,31 @@
    "retenir": "Le degré donne l’objectif ; les mots de la composante doivent se retrouver dans ce que font les élèves.",
    "source": "questions EC17 à EC19 ; cours 02, d. 29 et 36 ; bilan, d. 17",
    "origine": "Tâche d’analyse du 03.12 sur le manuel « Un monde en couleurs », résumée. Réponses du bilan du 17.12.2026."
+  },
+  {
+   "id": "n36",
+   "type": "situation",
+   "notion": "Relier une situation à une composante (5P à 8P)",
+   "bloc": "EC17 et EC18",
+   "situation": "a) En 6P, la classe lit des épisodes de la vie du Bouddha.\nb) En 8P, elle découvre comment se déroule un mariage juif.\nc) En 5P, après une tricherie, elle discute de ce que veut dire être honnête.\nSous tes yeux, les composantes :\n1. En s’appropriant des principes éthiques élémentaires.\n2. En approchant les principales religions à travers leurs personnages importants.\n3. En découvrant les rites et pratiques des principales religions.",
+   "question": "Quel objectif vaut pour les trois classes ? Relie chaque situation à une composante et dis ce qui te le montre.",
+   "reponse": [
+    [
+     "L’objectif",
+     "De la 5P à la 8P, c’est le **cycle 2** : **SHS 25**, éveiller aux sens des valeurs humanistes et religieuses et identifier le fait religieux. Il suffit de dire : l’objectif du cycle 2."
+    ],
+    [
+     "Les composantes",
+     [
+      "a) **2** : le Bouddha est un **personnage important** d’une religion",
+      "b) **3** : un mariage religieux est un **rite**",
+      "c) **1** : l’honnêteté est un **principe éthique** ; c’est la composante propre à l’éthique"
+     ]
+    ]
+   ],
+   "retenir": "Le degré donne l’objectif ; ce que font les élèves donne la composante.",
+   "source": "questions EC17 et EC18 ; cours 02, d. 29 et 36",
+   "origine": "Situations construites pour l’entraînement ; corrigé proposé à partir du tableau du cours."
   },
   {
    "id": "n8",
@@ -810,6 +1005,132 @@
    "origine": "Tâche d’analyse du 24.09, résumée ; le formateur propose des réponses correctes, pas un corrigé unique."
   },
   {
+   "id": "n33",
+   "type": "schema",
+   "notion": "De la mise à distance à la pensée compréhensive",
+   "bloc": "EC36 à EC38",
+   "question": "En cultures religieuses, comment ces cinq idées tiennent-elles ensemble ? Suis les flèches, en commençant en haut.",
+   "schema": {
+    "nom": "De la mise à distance à la pensée compréhensive",
+    "h": 420,
+    "mots": [
+     "Pensée compréhensive",
+     "Étique",
+     "Problématisation",
+     "Émique",
+     "Mise à distance"
+    ],
+    "boites": [
+     {
+      "x": 40,
+      "y": 6,
+      "w": 280,
+      "h": 72,
+      "c": "#fff0c9",
+      "l": [
+       "#Mise à distance",
+       "se rapprocher pour voir dedans,",
+       "s’éloigner pour voir autour"
+      ]
+     },
+     {
+      "x": 40,
+      "y": 112,
+      "w": 280,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Problématisation",
+       "questionner le sens et",
+       "les relations de sens"
+      ]
+     },
+     {
+      "x": 40,
+      "y": 218,
+      "w": 280,
+      "h": 72,
+      "c": "#e0eedb",
+      "l": [
+       "#Pensée compréhensive",
+       "chercher le sens d’un",
+       "phénomène religieux"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 344,
+      "w": 168,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#Émique",
+       "ex. : les croyants"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 344,
+      "w": 168,
+      "h": 70,
+      "c": "#dbe7f4",
+      "l": [
+       "#Étique",
+       "ex. : les chercheurs"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 78 V109",
+      "t": [
+       "est la condition de"
+      ],
+      "x": 188,
+      "y": 99,
+      "a": "start"
+     },
+     {
+      "d": "M180 184 V215",
+      "t": [
+       "met au travail"
+      ],
+      "x": 188,
+      "y": 205,
+      "a": "start"
+     },
+     {
+      "d": "M120 290 V306 H92 V324",
+      "sans": 1
+     },
+     {
+      "d": "M240 290 V306 H268 V324",
+      "sans": 1
+     }
+    ],
+    "textes": [
+     {
+      "x": 92,
+      "y": 338,
+      "t": "le sens vu du dedans",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     },
+     {
+      "x": 268,
+      "y": 338,
+      "t": "le sens vu du dehors",
+      "a": "middle",
+      "s": 13,
+      "b": 0
+     }
+    ]
+   },
+   "retenir": "La mise à distance permet de problématiser, et problématiser met au travail la pensée compréhensive, qui cherche le sens du dedans et du dehors.",
+   "source": "questions EC36 à EC38 ; cours 01, d. 11, 13, 16 et 17. Dessin construit : le cours donne ces liens en phrases, sur des diapositives séparées."
+  },
+  {
    "id": "n17",
    "type": "schema",
    "notion": "Les étapes de l’enquête en classe",
@@ -1163,6 +1484,239 @@
    "retenir": "Problématiser, c’est questionner la question jusqu’au problème qu’elle recouvre.",
    "source": "question EC49 ; cours 01, d. 25 et 29 ; retour sur la tâche du 24.09, partie B",
    "origine": "Tâche du 24.09, partie B ; réponse modèle du formateur, résumée."
+  },
+  {
+   "id": "n34",
+   "type": "schema",
+   "notion": "Problématiser une question philosophique",
+   "bloc": "EC49",
+   "question": "Une classe problématise « Peut-on pardonner sans oublier ? » (Tozzi). À gauche, ce qu’elle a trouvé. Dis chaque fois ce que c’est.",
+   "schema": {
+    "nom": "Une question philosophique, opération par opération",
+    "h": 470,
+    "mots": [
+     "Champ",
+     "Notion-clé",
+     "Problème",
+     "Embrayeur",
+     "Présupposé",
+     "Notion secondaire"
+    ],
+    "boites": [
+     {
+      "x": 184,
+      "y": 76,
+      "w": 168,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Embrayeur",
+       "possible ? légitime ?"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 138,
+      "w": 168,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Notion-clé",
+       "au centre de la question"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 200,
+      "w": 168,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Notion secondaire",
+       "vient compléter la notion-clé"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 286,
+      "w": 168,
+      "h": 54,
+      "c": "#fbe2cf",
+      "l": [
+       "#Présupposé",
+       "tenu d’avance pour vrai"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 348,
+      "w": 168,
+      "h": 54,
+      "c": "#fbe2cf",
+      "l": [
+       "#Champ",
+       "le domaine en jeu"
+      ]
+     },
+     {
+      "x": 184,
+      "y": 410,
+      "w": 168,
+      "h": 54,
+      "c": "#fbe2cf",
+      "l": [
+       "#Problème",
+       "sous la question"
+      ]
+     },
+     {
+      "x": 8,
+      "y": 6,
+      "w": 344,
+      "h": 40,
+      "c": "#eef0f3",
+      "l": [
+       "#« Peut-on pardonner sans oublier ? »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 76,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "« Peut-on »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 138,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "« pardonner »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 200,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "« oublier »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 286,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "« Pardonner et",
+       "oublier diffèrent. »"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 348,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "éthique, surtout"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 8,
+      "y": 410,
+      "w": 144,
+      "h": 54,
+      "c": "#eef0f3",
+      "l": [
+       "« Qu’est-ce que",
+       "pardonner ? »"
+      ],
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M152 103 H181"
+     },
+     {
+      "d": "M152 165 H181"
+     },
+     {
+      "d": "M152 227 H181"
+     },
+     {
+      "d": "M152 313 H181"
+     },
+     {
+      "d": "M152 375 H181"
+     },
+     {
+      "d": "M152 437 H181"
+     }
+    ],
+    "textes": [
+     {
+      "x": 180,
+      "y": 66,
+      "t": "les mots de la question",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 180,
+      "y": 276,
+      "t": "ce qu’il y a derrière elle",
+      "a": "middle",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "retenir": "On analyse les mots (embrayeur, notion-clé, notion secondaire), et on cherche le présupposé, le champ et le problème sous la question ; l’ordre n’est pas à réciter.",
+   "source": "question EC49 ; cours 01, d. 25-29 (Tozzi) ; retour sur la tâche du 24.09, partie B ; corrigé du quiz 01. Question et analyse construites pour l’entraînement ; dessin construit."
+  },
+  {
+   "id": "n37",
+   "type": "situation",
+   "notion": "Problématiser : en cultures religieuses ou en philosophie",
+   "bloc": "EC37 et EC49",
+   "situation": "Deux classes travaillent sur le partage. Classe A : « Que veut dire l’aumône pour des musulmans, et cela a-t-il changé ? » Classe B : « Faut-il toujours partager ? »",
+   "question": "Les deux classes problématisent, mais pas de la même façon. Explique la différence, puis dis ce que chaque classe va chercher.",
+   "reponse": [
+    [
+     "Classe A : histoire et sciences des religions",
+     [
+      "On questionne le **sens d’un phénomène religieux**, vu du dedans (émique) et du dehors (étique), et son **évolution**.",
+      "Elle va **confronter des sources** : témoignages, textes, travaux de chercheurs."
+     ]
+    ],
+    [
+     "Classe B : philosophie (Tozzi)",
+     [
+      "On **questionne la question** pour trouver le problème qu’elle recouvre.",
+      "Elle va analyser « Faut-il », définir « partager », chercher les **présupposés**, le **champ** (surtout éthique) et le **problème**, par exemple « Qu’est-ce qu’un partage juste ? »"
+     ]
+    ]
+   ],
+   "retenir": "En cultures religieuses, on questionne le sens d’un phénomène ; en philosophie, on questionne une question.",
+   "source": "questions EC37 et EC49 ; cours 01, d. 16 et 25-29 ; bloc, « À ne pas confondre »",
+   "origine": "Situation construite pour l’entraînement ; corrigé proposé à partir du cours."
   },
   {
    "id": "n25",
