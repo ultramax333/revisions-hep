@@ -57,7 +57,13 @@
     qcm: ['CLA-S-F07#Q4', 'CLA-A-F04#Q1', 'CLA-A-F04#Q3', 'CLA-A-F07#Q1', 'CLA-S-F30#Q3', 'CLA-C-F193#Q1', 'CLA-C-F194#Q2', 'CLA-C-F196#Q1', 'CLA-C-F197#Q1', 'CLA-S-F10#Q2', 'CLA-C-F210#Q1', 'CLA-C-F211#Q1'],
     cartes: ['n2', 'ca3', 'ca4', 'ca5', 'ca6', 'ca7', 'cb3', 'cb6'],
   };
+  // QCM « auteur ↔ idée » (F301 et suivantes, F401 et suivantes ; règle CLA 10) : ils ne se lancent que par leur partie
+  // au choix du bloc Auteurs, un sens à la fois, pour que le corrigé de l'un ne livre pas la clé de l'autre. Ils n'entrent
+  // dans aucune autre série ni dans ses comptes ; leurs erreurs reviennent en premier dans leur partie.
+  const SENS = { 'idee-auteur': ['De l’idée à l’auteur', /^CLA-C-F3\d\d$/], 'auteur-idee': ['De l’auteur à l’idée', /^CLA-C-F4\d\d$/] };
+  const sensDe = x => x.t === 'q' ? Object.keys(SENS).find(k => SENS[k][1].test(x.e)) : undefined;
   function blocsCla(x) {
+    if (sensDe(x)) return ['auteurs'];
     if (x.t === 'q' ? CLA_HORS_FEUILLE.attentes.includes(x.attente) : CLA_HORS_FEUILLE.cartes.includes(x.i)) return ['auteurs'];
     const deux = x.t === 'q' ? CLA_DEUX_BLOCS.attentes.includes(x.attente) || CLA_DEUX_BLOCS.qcm.includes(x.e + '#' + x.s)
       : x.type === 'auteur' || /^au\d+$/.test(x.i) || CLA_DEUX_BLOCS.cartes.includes(x.i);
@@ -107,7 +113,7 @@
   const blocDuMode = mode => /^partie:/.test(mode || '') ? mode.split(':')[1] : '';
   const blocDe = s => matiere(s.m)?.parties.find(p => p.id === blocDuMode(s.mode));
   const nomSerie = s => blocDe(s) ? nomBloc(blocDe(s)) : nomCourt(matiere(s.m));
-  const duBloc = (m, p) => p ? questions(m).filter(x => x.blocs.includes(p.id)) : questions(m);
+  const duBloc = (m, p) => questions(m).filter(x => !x.sens && (!p || x.blocs.includes(p.id)));
 
   // ---------- Avec ou sans les questions ouvertes ----------
   // « Ouvertes » : tout ce à quoi on répond avec ses mots. « À toucher » : les QCM et les schémas.
@@ -170,7 +176,7 @@
       // État au réveil : sert au but du jour, qui ne bouge plus dans la journée.
       const avant = e.vuAujourdhui ? M.etat(tentatives.filter(t => !t.at || Date.parse(t.at) < +minuit), { delai }).etat : e.etat;
       const blocs = m.blocsDe ? m.blocsDe(x) : [x.partie];
-      out.push({ ...x, blocs, partie: blocs[0], ...e, avant });
+      out.push({ ...x, blocs, partie: blocs[0], sens: sensDe(x), ...e, avant });
     };
     for (const p of m.parties) {
       for (const [id, type, rev] of (p.paquet && index.paquets[p.paquet]) || []) {
@@ -242,7 +248,7 @@
   }
   function composer(m, mode, taille) {
     const epreuve = EPREUVES[m.id], bloc = blocDuMode(mode), [genre = 'serie', valeur] = mode.split(':').slice(bloc ? 2 : 0);
-    let list = visiblesDe(m, bloc && { id: bloc });
+    let list = genre === 'sens' ? questions(m).filter(x => x.sens === valeur) : visiblesDe(m, bloc && { id: bloc });
     if (genre === 'type') list = list.filter(x => x.type === valeur);
     if (genre === 'anciens') list = list.filter(x => x.ancien);
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
@@ -250,8 +256,8 @@
     if (genre === 'revoir') return revoir.slice(0, taille);
     // « Tout faire » et les choix précis d'un examen ou d'un bloc : tout, d'un coup. L'ordre fait la reprise : erreurs et
     // rappels d'abord, puis ce qui n'a pas encore été vu, puis ce qui est déjà réussi.
-    if (genre === 'tout' || genre === 'complet' || taille === Infinity) {
-      const tout = genre === 'complet' || genre === 'anciens' ? list : list.filter(compte);
+    if (genre === 'tout' || genre === 'complet' || genre === 'sens' || taille === Infinity) {
+      const tout = genre === 'complet' || genre === 'anciens' || genre === 'sens' ? list : list.filter(compte);
       const nouveaux = shuffled(tout.filter(x => x.etat === 'nouveau')).sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
       return [...revoir, ...tout.filter(x => x.etat === 'encours' && x.du).sort(parDate), ...varie(nouveaux.filter(x => x.base), m.parties), ...varie(nouveaux.filter(x => !x.base), m.parties),
         ...tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate), ...tout.filter(x => x.etat === 'acquis').sort(parDate)];
@@ -494,7 +500,8 @@
     const liens = !p ? m.liens : m.liens.filter(([href]) => p.liens ? p.liens.includes(href) : p.banque || p.consignes);
     const haut = [list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
       ...liens.map(([href, titre, aide]) => ligne({ t: esc(titre), s: aide ? esc(aide) : '', href }))].filter(Boolean);
-    ouvrirFeuille('Choisir une partie', `${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
+    const sens = m.id === 'cla' && p?.id === 'auteurs' ? Object.entries(SENS).map(([k, [t]]) => [k, t, questions(m).filter(x => x.sens === k).length]).filter(([, , n]) => n) : [];
+    ouvrirFeuille('Choisir une partie', `${sens.length ? boite(`<h3 class="entete">Relier l’idée et l’auteur</h3>${liste(sens.map(([k, t, n]) => serie(t, 'sens:' + k, n)))}`) : ''}${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
       ${types.length ? boite(`<h3 class="entete">Un type de question</h3>${liste(types.map(([t, n]) => serie(TYPES[t], 'type:' + t, n)))}`) : ''}
       ${boite(pli('consignes-' + cible, 'Consignes et sources', '<p class="petit doux" role="status">Chargement…</p>', { attrs: `data-consignes="${cible}"` }))}`);
     feuille.querySelectorAll('details[data-consignes][open]').forEach(chargerConsignes);
@@ -739,11 +746,11 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet|sens:[a-z-]+)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
-      <div class="corps"><section class="score" tabindex="-1"><h1 class="chiffres">${ok} sur ${rep.length}</h1>${plein ? `<p class="fait">${ic('juste')}Programme ${suite.fini ? 'du jour' : 'de ' + esc(nomCourt(m))} terminé</p>` : ''}<p>${ko ? `${pl(ko, 'question')} à revoir : ${ko > 1 ? 'elles reviennent' : 'elle revient'} dès la prochaine série.` : 'Tout était su. Ces questions reviendront une fois, un autre jour, pour confirmer.'}</p></section>
+      <div class="corps"><section class="score" tabindex="-1"><h1 class="chiffres">${ok} sur ${rep.length}</h1>${plein ? `<p class="fait">${ic('juste')}Programme ${suite.fini ? 'du jour' : 'de ' + esc(nomCourt(m))} terminé</p>` : ''}<p>${ko ? `${pl(ko, 'question')} à revoir : ${ko > 1 ? 'elles reviennent' : 'elle revient'} ${/:sens:/.test(session.mode) ? 'en premier quand tu relances cette partie' : 'dès la prochaine série'}.` : 'Tout était su. Ces questions reviendront une fois, un autre jour, pour confirmer.'}</p></section>
       ${rates.size ? boite(`<h2 class="entete">À relire dans ton bloc</h2>${liste([...rates].map(([t, o]) => `<div class="info-ligne"><span>${t}<small>${[...o].join(' ; ')}</small></span></div>`))}`) : ''}</div>
       ${barre(bouton)}`;
     window.scrollTo(0, 0);

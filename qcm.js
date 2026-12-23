@@ -1267,6 +1267,15 @@
         const expected = new Set(bank.exercises.flatMap(q => q.steps.map(step => JSON.stringify([q.id, step.id]))));
         if (!Array.isArray(bank.navigationOrder) || bank.navigationOrder.length !== expected.size || new Set(bank.navigationOrder.map(ref => JSON.stringify([ref.exerciseId, ref.stepId]))).size !== expected.size || !bank.navigationOrder.every(ref => expected.has(JSON.stringify([ref.exerciseId, ref.stepId])))) throw new Error('Ordre de parcours incompatible.');
       }
+      // CLA, règle 10 des QCM : les deux séries « auteur ↔ idée » (F301 et suivantes, F401 et suivantes) ne se lancent que
+      // par leur partie au choix du bloc Auteurs (app.js), un sens à la fois. Elles ne sont donc sur aucun parcours de cette
+      // page : ni par cours, ni « Tout mélanger », ni erreurs.
+      if (SCOPE === 'cla-qcm-s1') {
+        const aPart = id => /^CLA-C-F[34]\d\d$/.test(id);
+        bank.exercises = bank.exercises.filter(q => !aPart(q.id));
+        bank.families = bank.families.filter(f => !aPart(f.id));
+        if (bank.navigationOrder) bank.navigationOrder = bank.navigationOrder.filter(ref => !aPart(ref.exerciseId));
+      }
       byId = new Map(bank.exercises.map(q => [q.id, q]));
       attenteById = new Map(Array.isArray(bank.attentes) ? bank.attentes.filter(a => a && typeof a.id === 'string' && typeof a.label === 'string' && typeof a.operation === 'string' && (a.weight === null || [1, 2, 3].includes(a.weight))).map(a => [a.id, a]) : []);
       const allLevels = bank.exercises.flatMap(q => q.steps.map(step => step.level));
