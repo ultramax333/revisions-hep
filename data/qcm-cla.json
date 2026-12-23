@@ -724,6 +724,16 @@
       "course": "C05"
     },
     {
+      "id": "CLA-C-F341",
+      "title": "De l'idée à l'auteur, séance 1",
+      "course": "C01"
+    },
+    {
+      "id": "CLA-C-F342",
+      "title": "De l'idée à l'auteur, séance 4",
+      "course": "C04"
+    },
+    {
       "id": "CLA-C-F401",
       "title": "De l'auteur à l'idée : Archambault et Chouinard (2003)",
       "course": "C01"
@@ -922,6 +932,16 @@
       "id": "CLA-C-F440",
       "title": "De l'auteur à l'idée : Fuchs et Fuchs (2006)",
       "course": "C05"
+    },
+    {
+      "id": "CLA-C-F441",
+      "title": "De l'auteur à l'idée : Doyle",
+      "course": "C01"
+    },
+    {
+      "id": "CLA-C-F442",
+      "title": "De l'auteur à l'idée : Glasser",
+      "course": "C04"
     },
     {
       "id": "CLA-S-F02",
@@ -10343,10 +10363,46 @@
           "sansChoix": false,
           "notionId": "N645",
           "attenteId": "CL36",
+          "appui": "Hors feuille, ligne 3.3 : les transitions (**Nault**).",
+          "compatibleRevisions": [
+            "83c2bfde7d0d6bd7"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Au retour de la gym, les élèves se poussent et se chamaillent pendant que l'enseignante distribue les cahiers un à un. Quel auteur a mesuré que les écarts montent à de tels moments ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Caron",
+              "explanation": "Caron, hors feuille, complète la ligne 2.5 : l'espace de la classe n'est jamais neutre."
+            },
+            {
+              "id": "b",
+              "text": "Nault",
+              "explanation": "Ce retour de gym est une transition : selon Nault, les comportements inacceptables y sont presque deux fois plus fréquents."
+            },
+            {
+              "id": "c",
+              "text": "Tartas",
+              "explanation": "Tartas, hors feuille, complète la ligne 3.7 : le jeune enfant se repère par la suite des événements."
+            },
+            {
+              "id": "d",
+              "text": "Le Gal",
+              "explanation": "Le Gal, hors feuille, complète la ligne 4.1 : des libertés avec des limites, dont l'adulte est garant."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N645",
+          "attenteId": "CL36",
           "appui": "Hors feuille, ligne 3.3 : les transitions (**Nault**)."
         }
       ],
-      "qcmRevision": "83c2bfde7d0d6bd7"
+      "qcmRevision": "e599380130543a7e"
     },
     {
       "id": "CLA-C-F319",
@@ -10682,10 +10738,46 @@
           "sansChoix": false,
           "notionId": "N649",
           "attenteId": "CL39",
+          "appui": "Ligne 3.6 : la pause active (**Chesnais et al. (2023)**).",
+          "compatibleRevisions": [
+            "38ff4ee1d923e949"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Après deux minutes de mouvement, l'enseignante note que le gain se voit surtout chez les deux élèves qui ont un trouble du comportement. Quel auteur avait relevé cela ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dubé (n.d.)",
+              "explanation": "Dubé parle de l'attention qui revient après le décrochage, sans viser un groupe d'élèves."
+            },
+            {
+              "id": "b",
+              "text": "Ruhland et Lang (2021)",
+              "explanation": "Ruhland et Lang font dépendre l'effet de la longueur et du contexte, pas d'un groupe d'élèves."
+            },
+            {
+              "id": "c",
+              "text": "Harper et al. (2017)",
+              "explanation": "Harper et al. traitent des routines (3.4), pas des effets de la pause active."
+            },
+            {
+              "id": "d",
+              "text": "Chesnais et al. (2023)",
+              "explanation": "Cette observation va dans le sens de Chesnais et al. : un effet particulièrement positif sur ces élèves."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N649",
+          "attenteId": "CL39",
           "appui": "Ligne 3.6 : la pause active (**Chesnais et al. (2023)**)."
         }
       ],
-      "qcmRevision": "38ff4ee1d923e949"
+      "qcmRevision": "55c4bcd57789147f"
     },
     {
       "id": "CLA-C-F323",
@@ -10742,10 +10834,46 @@
           "sansChoix": false,
           "notionId": "N650",
           "attenteId": "CL39",
+          "appui": "Ligne 3.6 : la pause active (**Ruhland et Lang (2021)**).",
+          "compatibleRevisions": [
+            "21d46564307e3fc1"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Une pause de deux minutes relance bien une classe ; la même, portée à quinze minutes, l'agite. Quel auteur aide à l'expliquer ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ruhland et Lang (2021)",
+              "explanation": "Pour Ruhland et Lang, les effets sont bénéfiques, mais tout dépend de la longueur de la pause et du contexte."
+            },
+            {
+              "id": "b",
+              "text": "Chesnais et al. (2023)",
+              "explanation": "Chesnais et al. disent chez quels élèves l'effet est le plus net, pas pour quelle durée."
+            },
+            {
+              "id": "c",
+              "text": "Dubé (n.d.)",
+              "explanation": "Dubé donne l'effet général sur l'attention, sans parler de la durée."
+            },
+            {
+              "id": "d",
+              "text": "Harper et al. (2017)",
+              "explanation": "Harper et al. traitent des routines (3.4), pas de la durée d'une pause."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N650",
+          "attenteId": "CL39",
           "appui": "Ligne 3.6 : la pause active (**Ruhland et Lang (2021)**)."
         }
       ],
-      "qcmRevision": "21d46564307e3fc1"
+      "qcmRevision": "08113456afafa954"
     },
     {
       "id": "CLA-C-F324",
@@ -11837,10 +11965,46 @@
           "sansChoix": false,
           "notionId": "N662",
           "attenteId": "CL64",
+          "appui": "Hors feuille (tableau des courants), ligne 5.1 : les stratégies réactives (**Skinner**).",
+          "compatibleRevisions": [
+            "606d5a753e412dfe"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Une classe gagne des points quand elle se met vite au travail et en perd quand elle chahute. Parmi les auteurs du tableau des courants, lequel citer ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lewin",
+              "explanation": "Lewin est rangé dans la psychologie sociale : relations entre élèves, collaboration et coopération."
+            },
+            {
+              "id": "b",
+              "text": "Gordon",
+              "explanation": "Gordon est rangé dans l'humanisme : autonomie et responsabilisation de l'élève."
+            },
+            {
+              "id": "c",
+              "text": "Skinner",
+              "explanation": "Un système de points et de punitions relève du behaviorisme, le courant de Skinner."
+            },
+            {
+              "id": "d",
+              "text": "Kounin",
+              "explanation": "Kounin est rangé dans l'efficacité de l'enseignement : prévenir les problèmes."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N662",
+          "attenteId": "CL64",
           "appui": "Hors feuille (tableau des courants), ligne 5.1 : les stratégies réactives (**Skinner**)."
         }
       ],
-      "qcmRevision": "606d5a753e412dfe"
+      "qcmRevision": "49762ecdb5cafe6a"
     },
     {
       "id": "CLA-C-F336",
@@ -12318,6 +12482,192 @@
         }
       ],
       "qcmRevision": "cc3e7aba751a4d93"
+    },
+    {
+      "id": "CLA-C-F341",
+      "familyId": "CLA-C-F341",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche parmi les auteurs de la séance 1, sur la feuille ou hors feuille.",
+        "L'auteur n'est pas imprimé à la ligne 1.1 ; c'est un autre nom pour les caractéristiques de la complexité de la classe."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "partie 1, ligne 1.1"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Archambault et Chouinard présentent six caractéristiques de la classe comme environnement complexe. D'après quel auteur le font-ils ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nault",
+              "explanation": "Nault, hors feuille, complète la ligne 3.3 : les écarts pendant les transitions."
+            },
+            {
+              "id": "b",
+              "text": "Doyle",
+              "explanation": "La synthèse le donne ainsi : Archambault et Chouinard (2003), d'après Doyle."
+            },
+            {
+              "id": "c",
+              "text": "Lewin",
+              "explanation": "Lewin est rangé dans la psychologie sociale, au tableau des courants."
+            },
+            {
+              "id": "d",
+              "text": "Skinner",
+              "explanation": "Skinner est rangé dans le behaviorisme, au tableau des courants."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N708",
+          "attenteId": "CL11",
+          "appui": "Hors feuille (autre nom), ligne 1.1 : les caractéristiques de la complexité de la classe (**Doyle**)."
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Pendant qu'une enseignante aide un élève, deux autres se disputent et un troisième renverse son matériel : rien de cela n'était prévu. Quel auteur citer ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Caron",
+              "explanation": "Caron, hors feuille, complète la ligne 2.5 : l'espace de la classe n'est jamais neutre."
+            },
+            {
+              "id": "b",
+              "text": "Tartas",
+              "explanation": "Tartas, hors feuille, complète la ligne 3.7 : les repères temporels de l'enfant."
+            },
+            {
+              "id": "c",
+              "text": "Doyle",
+              "explanation": "Tout arrive à la fois et sans prévenir : la simultanéité et l'imprévisibilité, caractéristiques reprises d'après Doyle."
+            },
+            {
+              "id": "d",
+              "text": "Le Gal",
+              "explanation": "Le Gal, hors feuille, complète la ligne 4.1 : les libertés de l'enfant et leurs limites."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N708",
+          "attenteId": "CL11",
+          "appui": "Hors feuille (autre nom), ligne 1.1 : les caractéristiques de la complexité de la classe (**Doyle**)."
+        }
+      ],
+      "qcmRevision": "a87e594823a9e4b9"
+    },
+    {
+      "id": "CLA-C-F342",
+      "familyId": "CLA-C-F342",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche parmi les auteurs de la séance 4, sur la feuille ou hors feuille.",
+        "L'auteur n'est pas imprimé sur la feuille ; il figure au tableau des cinq courants."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "partie 2, section 2, « Les cinq courants de la gestion de classe »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un courant vise l'autonomie et la responsabilisation de l'élève, par la communication et la résolution de problème. Quel auteur citer ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Glasser",
+              "explanation": "C'est l'humanisme, et Glasser est un de ses auteurs principaux au tableau des courants."
+            },
+            {
+              "id": "b",
+              "text": "Skinner",
+              "explanation": "Skinner est rangé dans le behaviorisme : contrôler et modifier les comportements."
+            },
+            {
+              "id": "c",
+              "text": "Lewin",
+              "explanation": "Lewin est rangé dans la psychologie sociale : relations positives et pouvoir d'agir du groupe."
+            },
+            {
+              "id": "d",
+              "text": "Kounin",
+              "explanation": "Kounin est rangé dans l'efficacité de l'enseignement : prévenir les problèmes."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N709",
+          "attenteId": "CL64",
+          "appui": "Hors feuille, tableau des courants : l'humanisme (**Glasser**). Sur la feuille « Quel auteur citer », Glasser est à la ligne 4.6."
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Un élève a abîmé l'affiche d'un camarade ; il décide avec l'enseignante comment la réparer. Parmi les auteurs du tableau des courants, lequel citer ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lewin",
+              "explanation": "Lewin est rangé dans la psychologie sociale : collaboration et coopération."
+            },
+            {
+              "id": "b",
+              "text": "Skinner",
+              "explanation": "Skinner est rangé dans le behaviorisme : renforcement, punition, modelage."
+            },
+            {
+              "id": "c",
+              "text": "Weber",
+              "explanation": "Weber est rangé dans l'efficacité de l'enseignement : prévenir les problèmes."
+            },
+            {
+              "id": "d",
+              "text": "Glasser",
+              "explanation": "Une réparation décidée avec l'élève relève de l'humanisme ; c'est au tableau des courants que Glasser y est rangé."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N709",
+          "attenteId": "CL64",
+          "appui": "Hors feuille, tableau des courants : l'humanisme (**Glasser**). Sur la feuille « Quel auteur citer », Glasser est à la ligne 4.6."
+        }
+      ],
+      "qcmRevision": "de7e33a0f6ff1331"
     },
     {
       "id": "CLA-C-F401",
@@ -13967,10 +14317,46 @@
           "sansChoix": false,
           "notionId": "N685",
           "attenteId": "CL36",
+          "appui": "Hors feuille, ligne 3.3 : les transitions (**Nault**).",
+          "compatibleRevisions": [
+            "0147ac8d0dc1c8b5"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. La mesure de Nault (ligne 3.3) porte sur un moment précis de la classe. Lequel de ces moments en est un ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "On relit la consigne au milieu d'un exercice",
+              "explanation": "La consigne appartient à une activité en cours : on ne passe pas d'une activité à une autre."
+            },
+            {
+              "id": "b",
+              "text": "On cherche à quatre la solution d’un problème",
+              "explanation": "C'est un travail de groupe, les modalités de Rey (3.5)."
+            },
+            {
+              "id": "c",
+              "text": "On range le français pour sortir les maths",
+              "explanation": "C'est le passage d'une activité à une autre : une transition, où les écarts sont presque deux fois plus fréquents."
+            },
+            {
+              "id": "d",
+              "text": "On écrit seul la réponse dans son cahier",
+              "explanation": "C'est un travail individuel, les modalités de Rey (3.5)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N685",
+          "attenteId": "CL36",
           "appui": "Hors feuille, ligne 3.3 : les transitions (**Nault**)."
         }
       ],
-      "qcmRevision": "0147ac8d0dc1c8b5"
+      "qcmRevision": "263708542bbd380c"
     },
     {
       "id": "CLA-C-F419",
@@ -14306,10 +14692,46 @@
           "sansChoix": false,
           "notionId": "N689",
           "attenteId": "CL39",
+          "appui": "Ligne 3.6 : la pause active (**Chesnais et al. (2023)**).",
+          "compatibleRevisions": [
+            "569ba2fe97347a73"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Une stagiaire veut justifier une piste avec Chesnais et al. (ligne 3.6). Laquelle de ces pistes s'appuie sur leur résultat ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une pause active, gardée courte selon le contexte",
+              "explanation": "La longueur et le contexte sont la précision de Ruhland et Lang."
+            },
+            {
+              "id": "b",
+              "text": "Une pause active, pour les troubles du comportement",
+              "explanation": "Leur résultat : un effet particulièrement positif sur les élèves qui ont des troubles du comportement."
+            },
+            {
+              "id": "c",
+              "text": "Une pause active, quand l'attention de tous baisse",
+              "explanation": "Le décrochage qui améliore l'attention est l'apport de Dubé."
+            },
+            {
+              "id": "d",
+              "text": "Une pause active, devenue une routine entraînée",
+              "explanation": "Présenter et entraîner une routine, c'est la démarche de Harper et al. (3.4)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N689",
+          "attenteId": "CL39",
           "appui": "Ligne 3.6 : la pause active (**Chesnais et al. (2023)**)."
         }
       ],
-      "qcmRevision": "569ba2fe97347a73"
+      "qcmRevision": "f3a8eee40b39e18f"
     },
     {
       "id": "CLA-C-F423",
@@ -14366,10 +14788,46 @@
           "sansChoix": false,
           "notionId": "N690",
           "attenteId": "CL39",
+          "appui": "Ligne 3.6 : la pause active (**Ruhland et Lang (2021)**).",
+          "compatibleRevisions": [
+            "109582b428d0f226"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Un collègue dit : « Ma pause active a marché, reprends-la telle quelle. » Que lui répondre avec Ruhland et Lang ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L'effet sera surtout net chez les élèves agités",
+              "explanation": "Le public le plus aidé est le résultat de Chesnais et al."
+            },
+            {
+              "id": "b",
+              "text": "L'effet vient du fait que l'on décroche",
+              "explanation": "Le décrochage qui améliore l'attention est l'apport de Dubé."
+            },
+            {
+              "id": "c",
+              "text": "L'effet demande un mois pour s'installer",
+              "explanation": "Les trente jours d'installation concernent les routines de Harper et al. (3.4)."
+            },
+            {
+              "id": "d",
+              "text": "L'effet dépend de la durée et de la classe",
+              "explanation": "Ruhland et Lang : tout dépend de la longueur de la pause et du contexte de la classe."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N690",
+          "attenteId": "CL39",
           "appui": "Ligne 3.6 : la pause active (**Ruhland et Lang (2021)**)."
         }
       ],
-      "qcmRevision": "109582b428d0f226"
+      "qcmRevision": "5fee3cf3b0d2c2eb"
     },
     {
       "id": "CLA-C-F424",
@@ -15461,10 +15919,46 @@
           "sansChoix": false,
           "notionId": "N702",
           "attenteId": "CL64",
+          "appui": "Hors feuille (tableau des courants), ligne 5.1 : les stratégies réactives (**Skinner**).",
+          "compatibleRevisions": [
+            "1e43121f32b4c3f7"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Un élève range son matériel dès le signal. Quelle réaction relève du courant de Skinner ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lui donner un point au tableau de la classe",
+              "explanation": "Récompenser le geste est un renforcement : le behaviorisme."
+            },
+            {
+              "id": "b",
+              "text": "Lui demander d'évaluer lui-même son rangement",
+              "explanation": "L'auto-évaluation est un outil de l'humanisme."
+            },
+            {
+              "id": "c",
+              "text": "Lui faire cocher sa grille d'autogestion",
+              "explanation": "La grille relève du cognitivisme, chez Archambault et Chouinard."
+            },
+            {
+              "id": "d",
+              "text": "Lui proposer de ranger avec un camarade",
+              "explanation": "La coopération relève de la psychologie sociale."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N702",
+          "attenteId": "CL64",
           "appui": "Hors feuille (tableau des courants), ligne 5.1 : les stratégies réactives (**Skinner**)."
         }
       ],
-      "qcmRevision": "1e43121f32b4c3f7"
+      "qcmRevision": "49a8dcbfc4bf01ae"
     },
     {
       "id": "CLA-C-F436",
@@ -15942,6 +16436,192 @@
         }
       ],
       "qcmRevision": "a74f9912a6fb67f2"
+    },
+    {
+      "id": "CLA-C-F441",
+      "familyId": "CLA-C-F441",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Relis le titre de la ligne 1.1 : les caractéristiques de la complexité de la classe.",
+        "Idée principale à relier à ce nom : dans la classe, les événements sont multiples, simultanés et imprévisibles."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "partie 1, ligne 1.1"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Doyle, autre nom pour la ligne 1.1 : quelle idée peut-on appuyer sur lui ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dans la classe, l'espace n'est jamais neutre",
+              "explanation": "C'est l'idée de Caron (hors feuille, ligne 2.5)."
+            },
+            {
+              "id": "b",
+              "text": "Dans la classe, les écarts suivent les transitions",
+              "explanation": "C'est la mesure de Nault (hors feuille, ligne 3.3)."
+            },
+            {
+              "id": "c",
+              "text": "Dans la classe, beaucoup se passe à la fois",
+              "explanation": "La multiplicité et la simultanéité, parmi les caractéristiques reprises d'après Doyle."
+            },
+            {
+              "id": "d",
+              "text": "Dans la classe, l'enfant a des libertés limitées",
+              "explanation": "C'est l'idée de Le Gal (hors feuille, ligne 4.1)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N710",
+          "attenteId": "CL11",
+          "appui": "Hors feuille (autre nom), ligne 1.1 : les caractéristiques de la complexité de la classe (**Doyle**)."
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Laquelle de ces scènes peut-on expliquer avec Doyle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les élèves assis au fond ne sont presque jamais interrogés",
+              "explanation": "C'est la zone d'action d'Adams et Biddle (hors feuille, ligne 2.1)."
+            },
+            {
+              "id": "b",
+              "text": "Une panne, deux disputes et une question arrivent ensemble",
+              "explanation": "Beaucoup arrive à la fois et sans prévenir : la classe complexe, caractéristiques reprises d'après Doyle."
+            },
+            {
+              "id": "c",
+              "text": "Les chamailleries reviennent à chaque retour de la gym",
+              "explanation": "Des écarts à une transition : la mesure de Nault (hors feuille, ligne 3.3)."
+            },
+            {
+              "id": "d",
+              "text": "Un élève de 1P ne sait pas situer « dix heures et quart »",
+              "explanation": "Les repères temporels de l'enfant : Tartas (hors feuille, ligne 3.7)."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N710",
+          "attenteId": "CL11",
+          "appui": "Hors feuille (autre nom), ligne 1.1 : les caractéristiques de la complexité de la classe (**Doyle**)."
+        }
+      ],
+      "qcmRevision": "45d767bb6d62489d"
+    },
+    {
+      "id": "CLA-C-F442",
+      "familyId": "CLA-C-F442",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Relis le tableau des cinq courants.",
+        "Idée principale à relier à ce nom : l'humanisme, qui vise l'autonomie et la responsabilisation de l'élève."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Auteurs.docx (v11)",
+          "location": "partie 2, section 2, « Les cinq courants de la gestion de classe »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Glasser, hors feuille, figure au tableau des courants. Quel objectif a le courant où il est rangé ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Modifier la conduite par le renforcement",
+              "explanation": "C'est le behaviorisme, le courant de Skinner."
+            },
+            {
+              "id": "b",
+              "text": "Prévenir les problèmes par l’organisation",
+              "explanation": "C'est l'efficacité de l'enseignement : Weber, Doyle, Kounin."
+            },
+            {
+              "id": "c",
+              "text": "Renforcer le pouvoir d’agir du groupe",
+              "explanation": "C'est la psychologie sociale : Lewin."
+            },
+            {
+              "id": "d",
+              "text": "Rendre l'élève autonome et responsable",
+              "explanation": "Au tableau des courants, Glasser est rangé dans l'humanisme : autonomie et responsabilisation de l'élève."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N711",
+          "attenteId": "CL64",
+          "appui": "Hors feuille, tableau des courants : l'humanisme (**Glasser**). Sur la feuille « Quel auteur citer », Glasser est à la ligne 4.6."
+        },
+        {
+          "id": "Q2",
+          "prompt": "Exemple construit. Deux élèves veulent le même ballon. Quelle réaction relève du courant de Glasser ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les amener à en parler et à trouver une solution",
+              "explanation": "La communication et la résolution de problème sont des outils de l'humanisme, le courant de Glasser au tableau des courants."
+            },
+            {
+              "id": "b",
+              "text": "Retirer un point à celui qui s'énerve",
+              "explanation": "Retirer un point est une punition : le behaviorisme."
+            },
+            {
+              "id": "c",
+              "text": "Les faire jouer en équipe pour les rapprocher",
+              "explanation": "La coopération relève de la psychologie sociale."
+            },
+            {
+              "id": "d",
+              "text": "Rappeler le tour de rôle affiché pour le ballon",
+              "explanation": "S'appuyer sur l'organisation prévue relève de l'efficacité de l'enseignement."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N711",
+          "attenteId": "CL64",
+          "appui": "Hors feuille, tableau des courants : l'humanisme (**Glasser**). Sur la feuille « Quel auteur citer », Glasser est à la ligne 4.6."
+        }
+      ],
+      "qcmRevision": "adb4658cf1ce944c"
     },
     {
       "id": "CLA-S-F02",
@@ -18492,6 +19172,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F318",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F319",
       "stepId": "Q1"
     },
@@ -18520,8 +19204,16 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F322",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F323",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F323",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F324",
@@ -18616,6 +19308,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F335",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F336",
       "stepId": "Q1"
     },
@@ -18653,6 +19349,22 @@
     },
     {
       "exerciseId": "CLA-C-F340",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F341",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F341",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F342",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F342",
       "stepId": "Q2"
     },
     {
@@ -18796,6 +19508,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F418",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F419",
       "stepId": "Q1"
     },
@@ -18824,8 +19540,16 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F422",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F423",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F423",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-C-F424",
@@ -18920,6 +19644,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F435",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "CLA-C-F436",
       "stepId": "Q1"
     },
@@ -18957,6 +19685,22 @@
     },
     {
       "exerciseId": "CLA-C-F440",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F441",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F441",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F442",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F442",
       "stepId": "Q2"
     },
     {
@@ -19698,5 +20442,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v14"
   },
-  "bankRevision": "b65fec6ba2f648b3"
+  "bankRevision": "4077580b640e6cbf"
 }
