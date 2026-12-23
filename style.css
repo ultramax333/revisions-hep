@@ -1,5 +1,5 @@
 /* Révisions HEP — v22, direction B « application de révision », conventions iPhone.
-   Thème clair par défaut, sombre selon le réglage de l'appareil.
+   Thème sombre par défaut ; clair si « Thème clair » est choisi.
    Couleur d'action (bleu) ≠ couleur d'état sélectionné (ambre) ; juste / faux portent ✓ / ✗ et un mot. */
 :root {
   color-scheme: light;
@@ -49,8 +49,7 @@
   line-height: 1.5;
   font-synthesis: none;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+:root:where(:not([data-theme="clair"])) {
     color-scheme: dark;
     --bg: #0f1319;
     --bg-card: #1b212b;
@@ -88,7 +87,6 @@
     --shadow: 0 1px 2px rgb(0 0 0 / 30%);
     --sheet-shadow: 0 -8px 30px rgb(0 0 0 / 50%);
   }
-}
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -571,9 +569,7 @@ pre.exercise-text { white-space: pre-wrap; overflow-wrap: anywhere; font: inheri
   box-shadow: 0 20px 60px rgb(0 0 0 / 30%);
 }
 .qcm-dialog::backdrop { background: rgb(15 20 30 / 45%); }
-@media (prefers-color-scheme: dark) {
-  .qcm-dialog::backdrop { background: rgb(0 0 0 / 62%); }
-}
+:where(:root:not([data-theme="clair"])) .qcm-dialog::backdrop { background: rgb(0 0 0 / 62%); }
 .qcm-dialog-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0 10px; background: var(--bg-card); }
 .qcm-dialog-head h2 { font-size: 1.1875rem; font-weight: 800; }
 .qcm-dialog-head .icon-button { font-size: 1.5rem; line-height: 1; }
@@ -684,13 +680,11 @@ pre.exercise-text { white-space: pre-wrap; overflow-wrap: anywhere; font: inheri
   --w2-bg: #d5f7ef; --w2-text: #0f4f4a; --w2-line: #0d9488;
   --w3-bg: #e8eaee; --w3-text: #374151; --w3-line: #6b7280;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+:root:where(:not([data-theme="clair"])) {
     --w1-bg: #2d1b4e; --w1-text: #e4d4ff; --w1-line: #a78bfa;
     --w2-bg: #0e3532; --w2-text: #a7f3e4; --w2-line: #2dd4bf;
     --w3-bg: #2a3240; --w3-text: #dde2ea; --w3-line: #9ca3af;
   }
-}
 .question-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 6px 0 14px; }
 .question-meta .exercise-origin { margin: 0; }
 .qcm-focus .question-meta { margin: 2px 0 10px; }
@@ -792,7 +786,7 @@ body:has(.qcm-oral-home, .qcm-focus) .app-version-bar { max-width: 800px; }
 .sc-response[readonly] { background: var(--bg-card-2); }
 /* ---------- v26 : trois étages en cadres imbriqués (maquette A), « Approfondir ce savoir » ---------- */
 :root { --tier-soft: #fff4d1; --tier-line: #9a6f00; }
-@media (prefers-color-scheme: dark) { :root { --tier-soft: #3a2f10; --tier-line: #ffc83d; } }
+:root:where(:not([data-theme="clair"])) { --tier-soft: #3a2f10; --tier-line: #ffc83d; }
 .tier-row { display: grid; gap: 6px; min-width: 0; }
 .tier-nest { border-radius: 16px; }
 .tier-outer { padding: 0 8px 8px; border: 2px solid var(--border-strong); background: var(--bg-card-2); }

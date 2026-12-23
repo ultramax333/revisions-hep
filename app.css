@@ -22,16 +22,16 @@
    COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
    OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
 
-:root { color-scheme: light dark;
+:root { color-scheme: light;
   --fond: #ffffff; --creux: #f6f8fa; --presse: #e9edf1; --encre: #1f2328; --doux: #59636e; --filet: #d1d9e0; --bord: #818b98;
   --accent: #0969da; --accent-fond: #ddf4ff; --bouton: #0969da; --bouton-presse: #0757b5;
   --juste: #116329; --juste-trait: #1a7f37; --juste-fond: #dafbe1; --faux: #b3202c; --faux-trait: #cf222e; --faux-fond: #ffebe9;
   --revoir: #855900; --revoir-trait: #bf8700; --revoir-fond: #fff8c5; --encours: #4ac26b; --piste: #d1d9e0; --j-acquis: #116329; --j-revoir: #9a6700; --sur-trait: #ffffff; }
-@media (prefers-color-scheme: dark) { :root {
+:root:where(:not([data-theme="clair"])) { color-scheme: dark;
   --fond: #0d1117; --creux: #151b23; --presse: #212830; --encre: #e6edf3; --doux: #9aa3ad; --filet: #30363d; --bord: #6e7681;
   --accent: #58a6ff; --accent-fond: #121d2f; --bouton: #1f6feb; --bouton-presse: #1a5fcc;
   --juste: #56d364; --juste-trait: #2ea043; --juste-fond: #10271a; --faux: #ff8078; --faux-trait: #f85149; --faux-fond: #2c1618;
-  --revoir: #e0a92e; --revoir-trait: #bb8009; --revoir-fond: #2b2111; --encours: #238636; --piste: #30363d; --j-acquis: #7ee787; --j-revoir: #e0a92e; --sur-trait: #0d1117; } }
+  --revoir: #e0a92e; --revoir-trait: #bb8009; --revoir-fond: #2b2111; --encours: #238636; --piste: #30363d; --j-acquis: #7ee787; --j-revoir: #e0a92e; --sur-trait: #0d1117; }
 
 /* ==== Socle ==== */
 * { box-sizing: border-box; }
@@ -228,7 +228,7 @@ button.choix:active { background: var(--presse); }
 .cite { padding: 8px 12px; background: var(--creux); border-radius: 6px; }
 .partie .champ textarea { min-height: 88px; }
 
-/* ==== Schéma : papier blanc dans les deux thèmes, bord à bord pour rester lisible ==== */
+/* ==== Schéma : suit le thème ; les cases remplies gardent leur couleur et leur texte foncé. Bord à bord. ==== */
 .schema { margin-inline: calc(-1 * var(--marge)); border-inline: 0; border-radius: 0; }
 .corps > .boite.schema { margin-top: 8px; }
 .etat-schema { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 46px; padding: 0 var(--marge); background: var(--creux); font-weight: 600; line-height: 1.4; }
@@ -237,6 +237,14 @@ button.choix:active { background: var(--presse); }
 .papier svg { display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto; fill: none; }
 .papier svg text { fill: #1f2328; }
 .papier.zoom { overflow: auto; max-height: 62vh; overscroll-behavior: contain; } .papier.zoom svg { width: 190%; max-width: none; }
+.papier svg text.toi { fill: #8a0c20; }
+:where(:root:not([data-theme="clair"])) .papier { background: var(--creux); }
+:where(:root:not([data-theme="clair"])) .papier svg > text { fill: var(--encre); }
+:where(:root:not([data-theme="clair"])) .papier svg > path { stroke: #9198a1; }
+:where(:root:not([data-theme="clair"])) .papier svg marker path { fill: #9198a1; }
+:where(:root:not([data-theme="clair"])) .papier .creuse .cadre-case { fill: #161b22; }
+:where(:root:not([data-theme="clair"])) .papier .creuse.choisie .cadre-case { fill: #0c2d6b; }
+:where(:root:not([data-theme="clair"])) .papier .creuse text:not(.toi) { fill: #f0f6fc; }
 .boite-s[data-box] { cursor: pointer; } .boite-s:focus-visible { outline: none; } .boite-s:focus-visible .cadre-case { stroke: #0969da; stroke-width: 4; }
 .barre.mots { padding-top: 10px; }
 .banque { display: flex; flex-wrap: wrap; gap: 8px; max-height: 32dvh; overflow-y: auto; }
@@ -261,7 +269,7 @@ button.choix:active { background: var(--presse); }
 dialog.feuille { position: fixed; inset: auto 0 0 0; width: 100%; max-width: 640px; max-height: min(88vh, 760px); max-height: min(88dvh, 760px); margin: 0 auto; padding: 0; border: 0; border-radius: 12px 12px 0 0; background: var(--fond); color: var(--encre); box-shadow: 0 0 0 1px var(--filet); animation: monte .18s ease-out; }
 dialog.feuille[open] { display: flex; flex-direction: column; }
 dialog.feuille::backdrop { background: rgb(31 35 40 / .45); }
-@media (prefers-color-scheme: dark) { dialog.feuille::backdrop { background: rgb(1 4 9 / .7); } }
+:where(:root:not([data-theme="clair"])) dialog.feuille::backdrop { background: rgb(1 4 9 / .7); }
 @keyframes monte { from { transform: translateY(24px); opacity: .5; } }
 .feuille-dedans { --marge: 16px; container-type: inline-size; display: flex; flex-direction: column; min-height: 0; flex: 1 1 auto; overflow-wrap: break-word; }
 .feuille header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 16px; border-bottom: 1px solid var(--filet); }

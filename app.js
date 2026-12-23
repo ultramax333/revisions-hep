@@ -381,6 +381,7 @@
         ${pli('fichier', 'Avec un fichier', `<p class="petit doux">Un fichier contient tout : séries, cartes, QCM, « Difficile », exercices rédigés et signalements. Le reprendre ajoute, sans rien effacer.</p>${duo(bt('Télécharger', 'data-a="backup"'), bt('Reprendre', 'data-a="import"'))}`)}
         ${Sauvegarde.essaiPresent() ? ligne({ t: 'Reprendre ce que j’ai fait dans la version d’essai', attrs: 'data-a="essai"', fleche: false }) : ''}</section>
       ${boite(liste([repriseQcm(), ligne({ t: 'Aide', href: 'aide.html' })]))}
+      <button type="button" class="ouvertes" role="switch" aria-checked="${!!window.Theme?.clair}" data-a="theme"><span>Thème clair</span><span class="piste" aria-hidden="true"><i></i></span></button>
       ${boite(pli('remarques', 'Mes avis et remarques', `${window.HEPFeedback.fields(true)}${n ? bt(`Copier mes remarques sur les cartes · ${n}`, 'data-a="remarques"', 'large') + '<div data-remarques role="status"></div>' : '<p class="petit doux">Aucune remarque sur les cartes pour le moment.</p>'}`, n ? { s: pl(n, 'remarque') + ' sur les cartes' } : {}))}
       ${boite(pli('anciennes', 'Anciennes pages', ligne({ t: 'Cartes à réponse cachée', href: 'cartes.html' }) + ligne({ t: 'Anciens essais', href: 'archives.html' })))}
       <p class="version">Version ${esc(window.CONFIG?.APP_VERSION)}</p></div>`;
@@ -772,7 +773,7 @@
     const k = Math.max(0.6, Math.min(1.2, (box.w - 9) / widest, (box.h - 6) / total));
     const cx = box.x + box.w / 2;
     let y = box.y + box.h / 2 - total * k / 2;
-    return lines.map(l => { y += size(l) * 1.18 * k; return `<text x="${cx}" y="${(y - size(l) * 0.28 * k).toFixed(1)}" font-size="${(size(l) * k).toFixed(1)}" font-weight="${l.bold ? 700 : 400}" text-anchor="middle">${esc(l.t)}</text>`; }).join('');
+    return lines.map(l => { y += size(l) * 1.18 * k; return `<text${l.toi ? ' class="toi"' : ''} x="${cx}" y="${(y - size(l) * 0.28 * k).toFixed(1)}" font-size="${(size(l) * k).toFixed(1)}" font-weight="${l.bold ? 700 : 400}" text-anchor="middle">${esc(l.t)}</text>`; }).join('');
   }
   function svg(schema) {
     let out = `<svg viewBox="0 0 360 ${+schema.h}" role="group" aria-label="${esc(schema.nom)}" style="font-family:${FONT.replace(/"/g, '&quot;')}"><defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#59636e"/></marker></defs>`;
@@ -786,12 +787,15 @@
       const stroke = ok === true ? '#1a7f37' : ok === false ? '#cf222e' : active || placed !== undefined && !shown ? '#0969da' : '#59636e';
       const fill = shown ? box.c : active ? '#ddf4ff' : '#ffffff';
       let inner;
-      if (shown) inner = boxText(box, box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }));
+      // Case fausse : la réponse attendue, et dessous ce qu'on avait mis (demande de Maxim, 23.12.2026).
+      const rate = ok === false && placed !== undefined;
+      if (shown) inner = boxText(box, [...box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }),
+        ...(rate ? wrap('Toi : ' + placed, box.w - 12, 13.5).map(l => ({ t: l.t, bold: false, toi: true })) : [])]);
       else if (placed !== undefined) inner = boxText(box, wrap(placed, box.w - 12, 14.5));
       else inner = `<text x="${box.x + box.w / 2}" y="${box.y + box.h / 2 + 8}" font-size="22" font-weight="700" text-anchor="middle">${i + 1}</text>`;
-      const label = 'Case ' + (i + 1) + (shown ? ' : ' + boxFull(box) : placed !== undefined ? ' : tu as placé ' + placed : ', vide') + (active ? ', choisie' : '') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
+      const label = 'Case ' + (i + 1) + (shown ? ' : ' + boxFull(box) + (rate ? ', tu avais mis ' + placed : '') : placed !== undefined ? ' : tu as placé ' + placed : ', vide') + (active ? ', choisie' : '') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
       // Le rectangle transparent élargit un peu la zone qui se touche.
-      out += box.donne ? `<g class="boite-s fixe" aria-label="${esc('Case donnée : ' + boxFull(box))}">` : `<g class="boite-s" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}"><rect x="${box.x - 3}" y="${box.y - 3}" width="${box.w + 6}" height="${box.h + 6}" fill="#fff" fill-opacity="0"/>`;
+      out += box.donne ? `<g class="boite-s fixe" aria-label="${esc('Case donnée : ' + boxFull(box))}">` : `<g class="boite-s${shown ? '' : active ? ' creuse choisie' : ' creuse'}" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}"><rect x="${box.x - 3}" y="${box.y - 3}" width="${box.w + 6}" height="${box.h + 6}" fill="#fff" fill-opacity="0"/>`;
       out += `<rect class="cadre-case" x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="${+(box.r || 6)}" fill="${esc(fill)}" stroke="${stroke}" stroke-width="${active || ok !== undefined ? 3 : 1.4}"${shown || active || placed !== undefined ? '' : ' stroke-dasharray="5 4"'}/>${inner}`;
       if (ok !== undefined) out += `<circle cx="${box.x + box.w - 5}" cy="${box.y + 5}" r="10" fill="${stroke}"/><path transform="translate(${box.x + box.w - 11.5} ${box.y - 1.5}) scale(.8125)" style="fill:#fff" d="${ICONES[ok ? 'juste' : 'faux']}"/>`;
       out += '</g>';
@@ -810,8 +814,8 @@
     const n = aPlacer(c), given = givenBoxes(c.card.schema.boites).size;
     if (ui.ok) {
       const good = Object.values(ui.ok).filter(Boolean).length;
-      const wrong = Object.entries(ui.placed).filter(([i]) => !ui.ok[i]).map(([i, label]) => `«\u00a0${esc(label)}\u00a0» en case ${+i + 1}`);
-      return `${good} sur ${n} bien placé${good > 1 ? 's' : ''}.${wrong.length && wrong.length < 3 ? ' Tu avais mis ' + wrong.join(' ; ') + '.' : ''}`;
+      const faux = Object.keys(ui.placed).some(i => !ui.ok[i]);
+      return `${good} sur ${n} bien placé${good > 1 ? 's' : ''}.${faux ? ' « Toi » : ce que tu avais mis.' : ''}`;
     }
     if (schemaDone(c)) return 'Schéma complet.';
     if (ui.mode === 'place') return ui.active === null ? 'Tout est placé. Touche une case pour la changer.' : `Case ${ui.active + 1} : touche le bon mot.`;
@@ -819,10 +823,9 @@
   }
   // Un seul bouton à côté de la consigne : agrandir, sans les mots, recommencer et le texte sont dans « Options ».
   function schemaView(c) {
-    const fini = schemaDone(c), fautes = ui.ok ? Object.values(ui.ok).filter(x => !x).length : 0;
-    const mes = fautes > 2 && Object.keys(ui.placed).length ? pli('mesrep-' + c.card.id, 'Mes réponses', `<ul class="puces">${Object.entries(ui.placed).map(([i, l]) => `<li>Case ${+i + 1} : ${esc(l)} ${ui.ok[i] ? '✓' : '✗'}</li>`).join('')}</ul>`) : '';
+    const fini = schemaDone(c);
     return `<div class="boite schema"><div class="etat-schema"><p role="status" id="schema-status" tabindex="-1">${schemaStatus(c)}</p>${ui.zoom ? bt('Vue entière', 'data-a="zoom"', 'nu') : bt('Options', 'data-a="options"', 'nu')}</div><div class="papier${ui.zoom ? ' zoom' : ''}" id="schema-paper"></div></div>
-      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${boite(mes + retenir(c.card) + ligneAvis())}</section>` : ''}`;
+      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${boite(retenir(c.card) + ligneAvis())}</section>` : ''}`;
   }
   const touchesSchema = c => Object.keys(ui.placed).length > 0 || ui.shown.size > givenBoxes(c.card.schema.boites).size;
   function options() {
@@ -940,6 +943,11 @@
       case 'fermer': return fermerFeuille();
       case 'accueil': return go('');
       case 'plus': return go('plus');
+      case 'theme': {
+        if (!window.Theme.basculer()) toast('Ce réglage ne peut pas être gardé sur cet appareil.');
+        button.setAttribute('aria-checked', String(window.Theme.clair));
+        return;
+      }
       case 'ouvertes': {
         basculerOuvertes();
         const y = window.scrollY; route().then(() => { window.scrollTo(0, y); app.querySelector('[data-a="ouvertes"]')?.focus({ preventScroll: true }); });
