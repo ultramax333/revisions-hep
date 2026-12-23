@@ -1148,7 +1148,7 @@
    "reponse": [
     [
      "Se défend aussi",
-     "La préparation : plus de **temps d’enseignement** (Elliott et al., 1996). La punition : le besoin de **justice** (Marsollier). Ne prends pas deux fois le même auteur."
+     "La préparation : plus de **temps d’enseignement** (Elliott et al., 1996). La punition : le besoin de **justice** (Marsollier). Un auteur : deux fois au maximum, avec deux concepts différents. Un concept : une seule fois. Au mieux, change d’auteur à chaque appui."
     ]
    ],
    "retenir": "Le fait, l’effet sur les élèves, l’apport avec son auteur, puis la piste critiquée.",
@@ -1194,7 +1194,7 @@
    "reponse": [
     [
      "Se défend aussi",
-     "La tâche qui pose problème à tous est aussi une condition de Rey : elle vaut comme pratique efficace. Pour le cri : le besoin de **sécurité** (Marsollier). Comme piste : des règles de volume trouvées avec la classe (Moner). Ne prends pas deux fois le même auteur."
+     "La tâche qui pose problème à tous est aussi une condition de Rey : elle vaut comme pratique efficace. Pour le cri : le besoin de **sécurité** (Marsollier). Comme piste : des règles de volume trouvées avec la classe (Moner). Un auteur : deux fois au maximum, avec deux concepts différents. Un concept : une seule fois. Au mieux, change d’auteur à chaque appui."
     ]
    ],
    "retenir": "Un fait, son effet, un apport avec son auteur ; la piste a ses deux faces.",
@@ -1290,7 +1290,7 @@
    "reponse": [
     [
      "Se défend aussi",
-     "Pour la routine : la fonction pédagogique de l’**accueil** (Staquet), l’entrée dans le travail. Pour le reproche : le **droit à l’erreur** et le respect (Marsollier). Ne prends pas deux fois le même auteur."
+     "Pour la routine : la fonction pédagogique de l’**accueil** (Staquet), l’entrée dans le travail. Pour le reproche : le **droit à l’erreur** et le respect (Marsollier). Un auteur : deux fois au maximum, avec deux concepts différents. Un concept : une seule fois. Au mieux, change d’auteur à chaque appui."
     ]
    ],
    "retenir": "Prévoir pour tous dès la préparation évite de rattraper les élèves un à un.",
@@ -2904,9 +2904,9 @@
   {
    "id": "ca9",
    "type": "guidee",
-   "notion": "Deux pratiques efficaces, deux auteurs",
+   "notion": "Deux pratiques efficaces, deux apports",
    "bloc": "modèle d’analyse",
-   "question": "Relève **deux** pratiques efficaces. Explique chacune avec un apport d’un auteur ou d’une autrice différente, et l’effet sur les élèves.",
+   "question": "Relève **deux** pratiques efficaces. Explique chacune avec un apport, son auteur ou son autrice (au mieux deux différents), et l’effet sur les élèves.",
    "situation": "En 1P, Mme Girard attend les élèves à la porte et dit à chacun un mot, avec son prénom. Elle retourne un sablier : « Quand le sable est en bas, on se retrouve au tapis. » Vers 10 h, les élèves ne tiennent plus en place : elle leur fait faire deux minutes de mouvements, debout, puis reprend l’histoire.",
    "origine": "Situation construite pour l’entraînement. Corrigé proposé : d’autres réponses se défendent.",
    "etapes": [
@@ -2929,7 +2929,7 @@
    ],
    "coche": [
     "J’ai cité deux faits du texte.",
-    "J’ai nommé deux auteurs **différents**.",
+    "J’ai pris deux concepts **différents** (au mieux, deux auteurs différents).",
     "J’ai dit ce que chaque pratique change pour les élèves, tout de suite et avec le temps.",
     "Je n’ai pas seulement écrit « c’est bien »."
    ],
@@ -2939,8 +2939,8 @@
      "Les deux minutes de mouvements : une **pause active** (Dubé), qui aide ensuite à être attentif. Le sablier : le **temps subjectif** de l’enfant (Droit-Volet)."
     ]
    ],
-   "retenir": "Une pratique, un apport, un nom, un effet : deux fois, sans reprendre le même auteur.",
-   "source": "question CL60 ; séminaire 06, d. 4 à 6 ; cours 06, d. 6 (tes notes : effet à court et à long terme) et d. 10 (tes notes : ne pas citer deux fois le même auteur) ; feuille, lignes 1.5, 3.6, 3.7 et 3.8"
+   "retenir": "Une pratique, un apport, un nom, un effet : à faire deux fois. Un auteur : deux fois au maximum, avec deux concepts différents. Un concept : une seule fois. Au mieux, change d’auteur à chaque appui.",
+   "source": "question CL60 ; séminaire 06, d. 4 à 6 ; cours 06, d. 6 (tes notes : effet à court et à long terme) et d. 10 (tes notes, à l’oral : ne pas citer deux fois le même auteur) ; forum du module, capture du 23.12 (à l’écrit, remplace l’oral : deux fois au maximum, avec deux concepts différents) ; feuille, lignes 1.5, 3.6, 3.7 et 3.8"
   },
   {
    "id": "ca10",

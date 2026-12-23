@@ -19869,7 +19869,7 @@
       "label": "Mobiliser un apport théorique : le nommer, le référencer, le redire",
       "operation": "expliquer ; référencer",
       "weight": 1,
-      "savoir": "Mobiliser un apport, c'est nommer le concept et son auteur·e, redire en une ou deux phrases ce qu'il dit et montrer ce qu'il explique de l'effet de la pratique sur les élèves. L'apport vient du module ; on ne cite pas deux fois le même auteur ni le même concept."
+      "savoir": "Mobiliser un apport, c'est nommer le concept et son auteur·e, redire en une ou deux phrases ce qu'il dit et montrer ce qu'il explique de l'effet de la pratique sur les élèves. L'apport vient du module. Un auteur : deux fois au maximum, avec deux concepts différents. Un concept : une seule fois. Au mieux, change d'auteur à chaque appui."
     },
     {
       "id": "CL07",
@@ -20442,5 +20442,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v14"
   },
-  "bankRevision": "4077580b640e6cbf"
+  "bankRevision": "b385f635026ee0d6"
 }
