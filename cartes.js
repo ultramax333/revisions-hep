@@ -73,7 +73,8 @@
         const revs = new Map(d.cartes.map(c => [c.id, S.fingerprint({ q: c.question, s: c.situation || '', r: c.reponse || null, h: c.schema || null, e: c.etapes || null, t: c.retenir || '', k: c.copie || null, o: c.coche || null })]));
         return { ...d, key, cards, revs };
       }));
-      return { ...m, decks, exam: window.HEPExamen(m.id) };
+      // Cette ancienne page mélange une seule banque par matière : la première quand l'index en donne plusieurs.
+      return { ...m, qcm: Array.isArray(m.qcm) ? m.qcm[0] : m.qcm, decks, exam: window.HEPExamen(m.id) };
     }));
     catalogue.sort((a, b) => (a.exam?.jours ?? 999) - (b.exam?.jours ?? 999));
   }

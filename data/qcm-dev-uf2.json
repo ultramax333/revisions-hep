@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 1,
+  "id": "dev-qcm-uf2",
+  "title": "Développement cognitif et socio-affectif · UF2",
+  "module": "BP1-18DEV",
+  "courseGroups": [
+    {
+      "key": "1",
+      "label": "Cours 1"
+    },
+    {
+      "key": "3",
+      "label": "Cours 3"
+    },
+    {
+      "key": "4",
+      "label": "Cours 4"
+    },
+    {
+      "key": "5",
+      "label": "Cours 5"
+    },
+    {
+      "key": "6",
+      "label": "Cours 6"
+    }
+  ],
+  "courseReferences": {
+    "C04": {
+      "label": "Cours 4",
+      "date": ""
+    },
+    "C03": {
+      "label": "Cours 3",
+      "date": ""
+    },
+    "C05": {
+      "label": "Cours 5",
+      "date": ""
+    },
+    "C06": {
+      "label": "Cours 6",
+      "date": ""
+    },
+    "C01": {
+      "label": "Cours 1",
+      "date": ""
+    }
+  },
+  "families": [
+    {
+      "id": "DEV2-P01",
+      "title": "Zone de potentiel développement (ZPD)",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P02",
+      "title": "Médiation et double médiation",
+      "course": "C03"
+    },
+    {
+      "id": "DEV2-P03",
+      "title": "Outil sémiotique, outil de la pensée, intériorisation",
+      "course": "C03"
+    },
+    {
+      "id": "DEV2-P04",
+      "title": "Fonctions psychiques supérieures et double formation",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P05",
+      "title": "Apprentissage et développement ; concepts quotidiens et scientifiques",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P06",
+      "title": "Hétéro-régulation, autorégulation, étayage",
+      "course": "C05"
+    },
+    {
+      "id": "DEV2-P07",
+      "title": "Métacognition",
+      "course": "C06"
+    },
+    {
+      "id": "DEV2-P08",
+      "title": "Langage et langage pour apprendre",
+      "course": "C03"
+    },
+    {
+      "id": "DEV2-P09",
+      "title": "Imagination",
+      "course": "C04"
+    },
+    {
+      "id": "DEV2-P10",
+      "title": "Familles de processus d’apprentissage",
+      "course": "C01"
+    }
+  ],
+  "assessmentConditions": {
+    "writingInstruction": "",
+    "learningInstruction": ""
+  },
+  "exercises": [
+    {
+      "id": "DEV2-P01",
+      "familyId": "DEV2-P01",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce qui est déjà acquis pour l’élève, et ce qui est à sa portée sans l’être encore.",
+        "La ZPD sépare deux niveaux de développement chez un même élève : le niveau actuel et le niveau potentiel. L’enseignement prend place entre les deux, et il précède le développement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 7"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Comment un enseignant repère-t-il la zone de potentiel développement (ZPD) d’un élève ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il compare ce que l’élève réussit et ce que réussit la classe",
+              "explanation": "On situe l’élève par rapport aux autres. On ne sait pas ce qu’il réussirait avec de l’aide."
+            },
+            {
+              "id": "b",
+              "text": "Il compare ce que l’élève réussit seul et ce qu’il réussit aidé",
+              "explanation": "La ZPD est la différence entre le niveau actuel de développement (la capacité de résoudre seul un problème) et le niveau potentiel (résoudre un problème guidé par un adulte ou en collaboration avec des pairs plus experts). Observer les deux, dans des situations de défi, c’est l’évaluation dynamique."
+            },
+            {
+              "id": "c",
+              "text": "Il compare ce que l’élève réussit et ce qu’on attend à son âge",
+              "explanation": "On situe l’élève par rapport à une norme d’âge. La ZPD se lit chez lui, entre ce qu’il fait seul et ce qu’il fait guidé."
+            },
+            {
+              "id": "d",
+              "text": "Il compare ce que l’élève réussit avant et après la leçon",
+              "explanation": "On mesure un progrès déjà fait. La ZPD concerne ce qui est à sa portée avec de l’aide, avant qu’il le fasse seul."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N01",
+          "attenteId": "EN21"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Comment enseigner dans la zone de potentiel développement (ZPD) des élèves ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Adapter la tâche à chacun, pour qu’il la réussisse sans aide",
+              "explanation": "Réussir sans aide, c’est le niveau actuel. Dans la ZPD, on ne simplifie pas la tâche : c’est l’aide qu’on adapte."
+            },
+            {
+              "id": "b",
+              "text": "Attendre qu’ils soient prêts, puis leur donner la tâche",
+              "explanation": "C’est la perspective attentiste, une dérive possible du constructivisme. Dans la ZPD, l’enseignement précède le développement et le provoque."
+            },
+            {
+              "id": "c",
+              "text": "Garder la même tâche, et adapter l’aide qu’on leur donne",
+              "explanation": "Dans la ZPD, on ne simplifie pas la tâche : on module et on adapte le soutien. L’aide diminue ensuite, et la responsabilité passe peu à peu à l’élève."
+            },
+            {
+              "id": "d",
+              "text": "Garder la même tâche, et donner la même aide jusqu’au bout",
+              "explanation": "La tâche est la bonne, mais l’aide se module : elle diminue pour transférer progressivement la responsabilité à l’élève."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N01",
+          "attenteId": "EN21"
+        }
+      ],
+      "qcmRevision": "b96b108edea201a5"
+    },
+    {
+      "id": "DEV2-P02",
+      "familyId": "DEV2-P02",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi par qui ou par quoi passe l’élève pour apprendre ou pour penser, et ce que l’enseignant lui rend visible.",
+        "Médiation : l’enseignant donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée. Double médiation : d’abord par l’expert, entre lui et moi ; puis par l’outil, entre moi et moi. Transcendante : qui va au-delà d’ici et maintenant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 6"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève de 3P ne sait pas encore lire un tableau à double entrée. Que fait l’enseignant quand il joue son rôle de médiateur ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il lit lui-même les réponses dans le tableau, puis il les dicte",
+              "explanation": "L’élève reçoit les réponses, pas la façon de lire le tableau. C’est la différence entre écrire un texte pour l’élève et lui enseigner à l’écrire."
+            },
+            {
+              "id": "b",
+              "text": "Il donne un tableau déjà rempli, à recopier case par case",
+              "explanation": "L’élève peut tout recopier sans comprendre comment le tableau se lit : le sens de l’outil n’est pas donné."
+            },
+            {
+              "id": "c",
+              "text": "Il laisse à l’élève le temps de découvrir seul comment on le lit",
+              "explanation": "Sans modèle ni guidage, il n’y a pas de médiation par l’enseignant : « On ne peut imiter que si on a un modèle, un médiateur »."
+            },
+            {
+              "id": "d",
+              "text": "Il suit une ligne du doigt, en disant ce qu’il cherche",
+              "explanation": "La médiation : l’enseignant est un modèle. Il donne accès à l’outil sémiotique par ses actions (gestes et parole), et à son sens en dépliant sa pensée, c’est-à-dire en montrant comment il raisonne."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N02",
+          "attenteId": "EN16"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Tim, en 2P, apprend à se servir du calendrier de la classe. Quel fait montre la seconde médiation de la double médiation ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tim pense au calendrier pour compter les jours qui restent",
+              "explanation": "Dans la seconde médiation, l’outil appris et intériorisé devient médiateur de la pensée, « entre moi et moi » : il permet à Tim de penser de manière plus efficace que s’il ne l’avait pas."
+            },
+            {
+              "id": "b",
+              "text": "La maîtresse montre à Tim comment on passe d’un jour au suivant",
+              "explanation": "C’est la première médiation : l’expert est médiateur de l’apprentissage, entre l’enseignant et l’élève, pour que celui-ci s’approprie l’outil."
+            },
+            {
+              "id": "c",
+              "text": "Un camarade plus avancé explique à Tim où trouver la date",
+              "explanation": "L’expert peut être un autre enfant : c’est encore la première médiation, entre deux personnes."
+            },
+            {
+              "id": "d",
+              "text": "Tim regarde les images du calendrier sans savoir à quoi il sert",
+              "explanation": "L’outil est là, mais il ne fait pas encore sens : il ne sert pas encore d’intermédiaire à la pensée de Tim."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N02",
+          "attenteId": "EN17"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une enseignante aide un élève de 6P à améliorer son récit. Quelle phrase montre que sa médiation est transcendante ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Toi et moi, nous voulons que le lecteur comprenne ton histoire. »",
+              "explanation": "Cette phrase pose un but partagé avec l’élève : c’est la qualité appelée intention réciproque."
+            },
+            {
+              "id": "b",
+              "text": "« Cette façon de relire te servira aussi pour tes lettres. »",
+              "explanation": "Une médiation transcendante va au-delà du situé ici et maintenant : ce que l’élève apprend est transférable à d’autres situations, ici à d’autres textes."
+            },
+            {
+              "id": "c",
+              "text": "« Je m’arrête sur ce “il”, car je me demande de qui tu parles. »",
+              "explanation": "L’enseignante déplie sa pensée : elle focalise l’attention de l’élève sur le sens."
+            },
+            {
+              "id": "d",
+              "text": "« Tu as trouvé des mots précis : tu sais décrire un personnage. »",
+              "explanation": "Cette phrase fait sentir à l’élève qu’il est capable : elle nourrit son sentiment de compétence."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N02",
+          "attenteId": "EN18"
+        }
+      ],
+      "qcmRevision": "935961c670925396"
+    },
+    {
+      "id": "DEV2-P03",
+      "familyId": "DEV2-P03",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi sur quoi l’outil agit, puis ce que l’élève en fait : avec quelqu’un, seul, ou dans sa tête.",
+        "L’outil matériel est tourné vers le monde à transformer ; l’outil sémiotique, vers soi et vers les autres. Il est d’abord présenté, puis utilisé avec un adulte, puis employé seul ; à la fin, l’enfant l’a intégré à sa manière de penser."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 5"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce qui fait d’une règle graduée un outil sémiotique, et non un outil matériel ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle permet de tracer un trait bien droit sur une feuille",
+              "explanation": "Ici, la règle agit sur la feuille, donc sur le monde : c’est ce que fait un outil matériel. Les deux sortes d’outils se recoupent souvent : on regarde sur quoi l’outil agit."
+            },
+            {
+              "id": "b",
+              "text": "Elle permet d’attraper un objet trop loin pour la main",
+              "explanation": "Atteindre plus loin, c’est augmenter nos capacités d’agir sur le monde, comme avec la force ou la vitesse : c’est le propre d’un outil matériel."
+            },
+            {
+              "id": "c",
+              "text": "Elle donne des unités communes pour parler des longueurs",
+              "explanation": "L’outil sémiotique est orienté vers soi et vers les autres : il modifie nos manières de penser et permet de communiquer. Ce qui compte, c’est l’orientation, pas le support : la règle est un objet, mais ses unités servent à penser et à dire une longueur."
+            },
+            {
+              "id": "d",
+              "text": "Elle a été inventée par les générations précédentes",
+              "explanation": "C’est vrai aussi du marteau : tous les outils culturels, matériels ou symboliques, viennent des générations précédentes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N03",
+          "attenteId": "EN12"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 1P, une bande numérique affichée au mur aide Idris à compter. Quel fait montre qu’il l’a intériorisée ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il va chercher tout seul sur la bande le nombre qui vient après 8",
+              "explanation": "Il emploie l’outil seul, sans l’adulte : c’est la troisième phase. Il en a encore besoin sous les yeux."
+            },
+            {
+              "id": "b",
+              "text": "Il avance le doigt sur la bande pendant que la maîtresse compte",
+              "explanation": "L’outil est utilisé avec l’aide de l’adulte : c’est la deuxième phase."
+            },
+            {
+              "id": "c",
+              "text": "Il aide Zoé à compter, en s’appuyant lui-même sur la bande",
+              "explanation": "Il sait s’en servir seul, et même devant une autre élève, mais il s’appuie encore dessus : c’est la troisième phase. À la dernière, l’outil n’est plus nécessaire."
+            },
+            {
+              "id": "d",
+              "text": "Il dit quel nombre vient après 8 même quand la bande est retirée",
+              "explanation": "À la dernière des quatre phases, l’outil n’est plus nécessaire, car l’enfant l’a intégré à sa manière de penser. Il est alors retiré, comme la suite des nombres ou le tableau de l’alphabet, ou il prend une autre forme."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N03",
+          "attenteId": "EN14"
+        },
+        {
+          "id": "Q3",
+          "prompt": "À court terme, un outil de la pensée aide l’élève à devenir autonome. Que permet-il à long terme ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le développement de fonctions psychiques supérieures",
+              "explanation": "L’outil de la pensée a deux fonctions : à court terme, l’autonomie dans la tâche ; à long terme, le développement des fonctions psychiques supérieures, par exemple la mémoire volontaire. C’est ainsi que l’apprentissage provoque le développement."
+            },
+            {
+              "id": "b",
+              "text": "L’apparition des fonctions psychiques élémentaires",
+              "explanation": "Les fonctions élémentaires sont innées : elles sont là avant l’outil. L’outil aide à les transformer en fonctions supérieures."
+            },
+            {
+              "id": "c",
+              "text": "L’augmentation de la force et de la vitesse d’action",
+              "explanation": "Agir sur le monde avec plus de force ou de vitesse, c’est ce qu’apporte un outil matériel. L’outil de la pensée augmente les capacités de penser."
+            },
+            {
+              "id": "d",
+              "text": "L’usage de l’outil dans toutes les tâches de l’élève",
+              "explanation": "C’est l’inverse : une fois intériorisé, l’outil n’est plus nécessaire sous cette forme. Il est retiré ou il évolue."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N03",
+          "attenteId": "EN13"
+        }
+      ],
+      "qcmRevision": "6e99140c5bbc6c68"
+    },
+    {
+      "id": "DEV2-P04",
+      "familyId": "DEV2-P04",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si l’enfant le fait exprès, avec quoi il s’aide, et si cela se passe entre des personnes ou en lui-même.",
+        "Fonctions élémentaires : innées, elles viennent sans qu’on le veuille. Fonctions supérieures : conscientes, volontaires, elles passent par des outils. Une fonction supérieure apparaît d’abord dans une activité à plusieurs, puis comme propriété de la pensée de l’enfant."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 2"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quel fait montre une mémoire volontaire, et non une fonction psychique élémentaire ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nina fredonne une chanson entendue le matin à la radio",
+              "explanation": "La chanson lui revient sans qu’elle ait cherché à la retenir : c’est la mémoire spontanée, une fonction élémentaire."
+            },
+            {
+              "id": "b",
+              "text": "Omar se rappelle sa chute en revoyant le même vélo",
+              "explanation": "Le souvenir revient par association, sans intention : c’est la mémoire spontanée, associative, une fonction élémentaire."
+            },
+            {
+              "id": "c",
+              "text": "Lou dessine les trois objets qu’elle doit apporter demain",
+              "explanation": "La mémoire volontaire est une fonction psychique supérieure : consciente et volontaire, elle passe par un outil. Lou veut se souvenir, et son dessin l’y aide."
+            },
+            {
+              "id": "d",
+              "text": "Paul tourne la tête au moment où la porte claque",
+              "explanation": "Il réagit à ce qui attire son attention : c’est l’attention réactive, une fonction élémentaire."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N04",
+          "attenteId": "EN05"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans la double formation, une fonction psychique supérieure passe de l’inter-psychique à l’intra-psychique. Par quoi se fait ce passage ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Par la maturation d’une capacité présente dès la naissance",
+              "explanation": "La maturation concerne les fonctions élémentaires, qui sont innées. Une fonction supérieure vient d’abord d’une activité avec d’autres."
+            },
+            {
+              "id": "b",
+              "text": "Par l’appropriation d’un outil, guidée par un expert",
+              "explanation": "La double formation : chaque fonction psychique supérieure apparaît d’abord entre les personnes, comme activité sociale (inter-psychique), puis dans l’enfant, comme propriété de sa pensée (intra-psychique). La médiation de l’expert permet ce passage : l’élève s’approprie l’outil et s’en sert ensuite pour lui-même."
+            },
+            {
+              "id": "c",
+              "text": "Par la répétition en groupe, jusqu’à l’automatisme",
+              "explanation": "L’automatisation rend une tâche plus rapide et moins coûteuse en attention. Elle ne dit pas comment une fonction passe des échanges à la pensée."
+            },
+            {
+              "id": "d",
+              "text": "Par la mémorisation d’une explication donnée en classe",
+              "explanation": "Retenir une explication ne suffit pas : l’élève doit s’approprier l’usage de l’outil, d’abord avec quelqu’un."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N04",
+          "attenteId": "EN06"
+        }
+      ],
+      "qcmRevision": "9ded9a49c4c1b7e2"
+    },
+    {
+      "id": "DEV2-P05",
+      "familyId": "DEV2-P05",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Sépare ce que l’élève s’approprie de ce qui change dans sa pensée ; sépare ce qu’il sait par son vécu de ce qu’il peut expliquer.",
+        "S’approprier un outil de sa culture, c’est apprendre. Un concept quotidien vient de l’expérience et s’emploie sans y penser ; un concept scientifique vient d’un apprentissage systématique, se définit et se relie à d’autres concepts."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 4"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans la perspective vygotskienne, en quoi consiste le développement, à la différence de l’apprentissage ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élève fait siens des outils de sa culture et apprend à s’en servir",
+              "explanation": "C’est l’apprentissage : l’appropriation des outils culturels. Il précède le développement et le provoque."
+            },
+            {
+              "id": "b",
+              "text": "L’élève ajuste ses idées pour s’adapter à une situation nouvelle",
+              "explanation": "C’est l’équilibration : la façon d’apprendre selon le constructivisme. Pour Vygotski, le développement touche les fonctions psychiques, et l’apprentissage le provoque."
+            },
+            {
+              "id": "c",
+              "text": "Le comportement observable de l’élève change de façon durable",
+              "explanation": "C’est ainsi que le béhaviorisme définit l’apprentissage. Vygotski s’intéresse aux fonctions psychiques."
+            },
+            {
+              "id": "d",
+              "text": "Des fonctions psychiques se transforment et de nouvelles apparaissent",
+              "explanation": "Le développement est la transformation et l’apparition de nouvelles fonctions psychiques. L’apprentissage, lui, est l’appropriation des outils culturels comme médiateurs : il précède le développement et le provoque."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N05",
+          "attenteId": "EN09"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Qu’est-ce qui montre que « poisson » est devenu un concept scientifique pour un élève de 6P ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il explique pourquoi la baleine n’en est pas un",
+              "explanation": "Un concept scientifique est abordé explicitement : l’élève peut le définir, l’emploie de façon consciente et le relie à d’autres concepts dans un système logique, ici celui de mammifère. Il va donc au-delà de ce que l’on voit."
+            },
+            {
+              "id": "b",
+              "text": "Il y range la baleine, parce qu’elle nage",
+              "explanation": "Il s’appuie sur ce qu’il voit, un trait concret, et non sur la définition : c’est encore un concept quotidien."
+            },
+            {
+              "id": "c",
+              "text": "Il nomme sans erreur dix poissons qu’il a vus au lac",
+              "explanation": "Il connaît beaucoup d’exemples tirés de son expérience : c’est la force du concept quotidien. Rien ne montre qu’il peut le définir."
+            },
+            {
+              "id": "d",
+              "text": "Il emploie le mot juste, sans pouvoir le définir",
+              "explanation": "Usage non conscient, sans définition verbale : c’est un concept quotidien."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N05",
+          "attenteId": "EN11"
+        }
+      ],
+      "qcmRevision": "f1461af1ec447242"
+    },
+    {
+      "id": "DEV2-P06",
+      "familyId": "DEV2-P06",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi à chaque fois qui s’occupe de quoi : l’élève, ou quelqu’un d’autre ? Et comment cela change avec le temps.",
+        "Réguler : garder un but, planifier, contrôler, évaluer, ajuster. Hétéro- : par autrui. Auto- : par soi-même. Étayer : l’expert se charge de ce qui dépasse encore le débutant, qui mène le reste à terme."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 8"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Quel lien y a-t-il entre l’hétéro-régulation et l’autorégulation ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élève s’autorégule d’abord, et l’hétéro-régulation corrige ses erreurs",
+              "explanation": "L’ordre est inverse : autrui prend d’abord la régulation en charge, l’élève la prend ensuite à son compte."
+            },
+            {
+              "id": "b",
+              "text": "L’élève intériorise l’hétéro-régulation, et elle devient autorégulation",
+              "explanation": "« L’autorégulation est toujours la conséquence d’une hétéro-régulation » : l’élève finit par garder le but, planifier, contrôler et ajuster lui-même, comme autrui le faisait avec lui."
+            },
+            {
+              "id": "c",
+              "text": "L’autorégulation vient avec l’âge, et l’hétéro-régulation permet d’attendre",
+              "explanation": "L’autorégulation ne vient pas seulement avec l’âge : elle vient des régulations d’autrui, que l’élève intériorise."
+            },
+            {
+              "id": "d",
+              "text": "L’hétéro-régulation vise un groupe, et l’autorégulation un seul élève",
+              "explanation": "« Avec autrui » et « seul » disent qui régule, pas combien d’élèves travaillent. Un adulte peut réguler le travail d’un seul élève."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N06",
+          "attenteId": "EN24"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Jade, en 5P, sait placer des mesures sur un graphique, mais pas encore tracer les axes. Que fait l’enseignant s’il étaye son travail ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il fait le graphique en entier, et Jade écrit la conclusion",
+              "explanation": "Il prend aussi en charge ce que Jade sait faire : elle ne mène plus à terme la partie qui est à sa portée."
+            },
+            {
+              "id": "b",
+              "text": "Il remplace le graphique par une liste, que Jade sait remplir",
+              "explanation": "La tâche a changé : Jade ne travaille plus le graphique. L’étayage aide à réussir la même tâche."
+            },
+            {
+              "id": "c",
+              "text": "Il trace les axes, et Jade place les mesures jusqu’au bout",
+              "explanation": "Dans l’étayage, l’expert prend en charge les éléments qui dépassent encore le débutant ; celui-ci concentre ses efforts sur ceux qui sont à sa portée et les mène à terme. L’étayage compte six points : l’enrôlement, la réduction des degrés de liberté, le maintien de l’orientation, la signalisation des caractéristiques déterminantes, le contrôle de la frustration, la démonstration."
+            },
+            {
+              "id": "d",
+              "text": "Il laisse Jade chercher comment tracer les axes, puis corrige",
+              "explanation": "Rien n’est pris en charge pendant le travail : Jade doit affronter seule ce qui la dépasse encore."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "DEV2-N06",
+          "attenteId": "EN26"
+        }
+      ],
+      "qcmRevision": "2d94e62a401c57bb"
+    },
+    {
+      "id": "DEV2-P07",
+      "familyId": "DEV2-P07",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C06",
+      "referenceId": "C06",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 6 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi sur quoi porte la pensée de l’élève : sur le problème lui-même, ou sur sa façon de s’y prendre ?",
+        "Cognition : elle porte sur des contenus. Métacognition : le regard qu’on porte sur sa démarche mentale, pour agir. Les processus affectifs, eux, touchent les émotions et la motivation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 9"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Léo, en 5P, résout un problème de maths. Laquelle de ses pensées est métacognitive ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« J’enlève 12, car il en reste moins qu’avant. »",
+              "explanation": "Il choisit une opération d’après l’énoncé : la pensée porte sur le contenu, c’est de la cognition."
+            },
+            {
+              "id": "b",
+              "text": "« J’ai trouvé 24, puisque 4 fois 6 font 24. »",
+              "explanation": "Il justifie un résultat par un calcul : la pensée porte sur les nombres, pas sur sa démarche."
+            },
+            {
+              "id": "c",
+              "text": "« J’aime bien les problèmes avec des trains. »",
+              "explanation": "Il dit ce qui lui plaît : c’est un processus affectif, qui touche la motivation."
+            },
+            {
+              "id": "d",
+              "text": "« J’ai lu trop vite, je reprends la question. »",
+              "explanation": "La métacognition est le regard qu’une personne porte sur sa démarche mentale, dans un but d’action : planifier, évaluer, ajuster et vérifier son processus d’apprentissage. Léo juge sa façon de lire et l’ajuste."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N07",
+          "attenteId": "EN29"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une élève de 6P n’arrive pas à trouver le verbe d’une phrase. Quelle question de l’enseignant est métacognitive ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Que veut dire le mot “jadis” dans la phrase ? »",
+              "explanation": "La question porte sur le sens d’un mot, donc sur le contenu : elle fait appel à la cognition."
+            },
+            {
+              "id": "b",
+              "text": "« Comment pourrais-tu t’y prendre autrement ? »",
+              "explanation": "La question porte sur la démarche de l’élève, pas sur la phrase : elle l’amène à regarder sa stratégie et à la changer. C’est un questionnement métacognitif en cours de tâche."
+            },
+            {
+              "id": "c",
+              "text": "« À quel temps cette phrase est-elle écrite ? »",
+              "explanation": "La question porte sur la phrase : elle aide peut-être à trouver le verbe, mais ne fait pas regarder la démarche."
+            },
+            {
+              "id": "d",
+              "text": "« As-tu envie de chercher encore un moment ? »",
+              "explanation": "La question porte sur l’envie de continuer : c’est la motivation, un processus affectif."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N07",
+          "attenteId": "EN31"
+        }
+      ],
+      "qcmRevision": "6867dcedfd5c58d8"
+    },
+    {
+      "id": "DEV2-P08",
+      "familyId": "DEV2-P08",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi à qui s’adresse la parole, et à quoi elle sert à ce moment.",
+        "Le langage pour apprendre met à distance ce que l’on vit ou ce que l’on fait, pour en faire un objet de pensée. L’apprentissage de la langue vise les capacités d’expression et de communication."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 1"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Maé, en 3P, trace une figure et parle en même temps. Quelle parole montre que le langage lui sert à agir sur elle-même ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Tao, tiens-moi la règle, elle bouge sans arrêt. »",
+              "explanation": "Maé cherche à faire agir quelqu’un : le langage lui sert ici à agir sur autrui."
+            },
+            {
+              "id": "b",
+              "text": "« J’ai fini, tu peux venir voir ma figure. »",
+              "explanation": "Maé donne une information et appelle quelqu’un : le langage sert à communiquer."
+            },
+            {
+              "id": "c",
+              "text": "« Doucement, je m’arrête au bout de la ligne. »",
+              "explanation": "Maé guide son propre geste avec des mots. Le langage est l’outil fondamental qui permet de construire des connaissances (savoirs et savoir-faire), d’agir sur nous-mêmes et sur autrui, et qui conduit à la construction d’autres outils."
+            },
+            {
+              "id": "d",
+              "text": "« Il est beau, le grand cercle bleu de Tao. »",
+              "explanation": "Maé dit ce qu’elle pense du dessin d’un autre : le langage sert à exprimer un avis."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N08",
+          "attenteId": "EN03"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 2P, quelle demande de l’enseignante développe surtout le langage pour apprendre ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Dis-nous comment tu as su que ces formes vont ensemble. »",
+              "explanation": "L’élève met en mots sa stratégie : il prend de la distance avec ce qu’il a fait, pour en faire un objet de pensée. C’est le langage pour apprendre, un apprentissage distinct de celui de la langue."
+            },
+            {
+              "id": "b",
+              "text": "« Dis-nous quel animal tu préfères, parmi ceux du livre. »",
+              "explanation": "L’élève exprime une préférence : cette demande vise l’expression, donc l’apprentissage de la langue."
+            },
+            {
+              "id": "c",
+              "text": "« Demande à ta voisine, poliment, de te passer la colle. »",
+              "explanation": "L’élève s’adresse à quelqu’un pour obtenir quelque chose : cette demande vise surtout la communication."
+            },
+            {
+              "id": "d",
+              "text": "« Répète après moi : un cheval, des chevaux, un journal. »",
+              "explanation": "L’élève s’exerce à une forme de la langue : elle n’est pas encore un moyen de penser ce qu’il fait."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N08",
+          "attenteId": "EN04"
+        }
+      ],
+      "qcmRevision": "a293a9b4aca9e274"
+    },
+    {
+      "id": "DEV2-P09",
+      "familyId": "DEV2-P09",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que l’élève fait de ce qu’il connaît déjà.",
+        "L’imagination est une fonction psychique supérieure, donc consciente et volontaire. Pense à ce qui la rapproche de la mémoire, et à ce qui l’en sépare."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 3"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 4P, quelle consigne fait surtout travailler l’imagination ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Dessine de mémoire la machine que tu as vue au musée. »",
+              "explanation": "L’élève rappelle ce qu’il a vu, sans le transformer : c’est surtout la mémoire volontaire."
+            },
+            {
+              "id": "b",
+              "text": "« Dessine la machine posée sur la table, comme tu la vois. »",
+              "explanation": "L’élève regarde avec attention ce qui est devant lui, pour le rendre fidèlement. Il ne le transforme pas."
+            },
+            {
+              "id": "c",
+              "text": "« Choisis la machine que tu préfères parmi ces photos. »",
+              "explanation": "L’élève donne une préférence : c’est apprécier, un processus affectif."
+            },
+            {
+              "id": "d",
+              "text": "« Dessine une machine faite de trois objets de ta maison. »",
+              "explanation": "L’imagination est une fonction psychique supérieure : c’est le processus de se rappeler, combiner et transformer nos expériences en quelque chose de nouveau. Ici, l’élève part d’objets connus et les combine. L’imagination doit être enseignée tout au long de l’école."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N09",
+          "attenteId": "EN08"
+        }
+      ],
+      "qcmRevision": "d515dc137032423f"
+    },
+    {
+      "id": "DEV2-P10",
+      "familyId": "DEV2-P10",
+      "module": "BP1-18DEV",
+      "collection": "dev-qcm-uf2",
+      "sourceBankId": "QCM_BP1-18DEV_S1_UF2",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour chaque fait, demande-toi ce que l’élève gère : le contenu, sa motivation, sa façon de penser, ou les moyens dont il dispose ?",
+        "Processus cognitifs : comprendre, appliquer, analyser… Affectifs : se motiver, apprécier… Métacognitifs : planifier, contrôler, réguler sa démarche. Gestion des ressources : l’aide, le temps, l’environnement, l’effort."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18DEV_S1_UF2.docx",
+          "location": "rubrique 10"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Lila, en 7P, apprend une leçon de géographie. Quel fait relève de la gestion des ressources ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle vérifie ce qu’elle a déjà retenu",
+              "explanation": "Elle contrôle où elle en est : c’est un processus métacognitif."
+            },
+            {
+              "id": "b",
+              "text": "Elle range sa table et coupe la musique",
+              "explanation": "Elle agit sur son environnement de travail. La gestion des ressources concerne la recherche d’aide, la gestion du temps, de l’environnement et de l’effort."
+            },
+            {
+              "id": "c",
+              "text": "Elle explique une carte avec ses mots",
+              "explanation": "Elle travaille le sens du contenu : c’est comprendre, un processus cognitif."
+            },
+            {
+              "id": "d",
+              "text": "Elle aime découvrir les pays de la leçon",
+              "explanation": "Elle prend plaisir à ce qu’elle apprend : c’est apprécier, un processus affectif."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "DEV2-N10",
+          "attenteId": "EN35"
+        }
+      ],
+      "qcmRevision": "1a2723f65af86264"
+    }
+  ],
+  "attentes": [
+    {
+      "id": "EN01",
+      "label": "Approche historico-culturelle : apprendre, c'est s'approprier des outils culturels",
+      "operation": "définir, expliquer, justifier sur une situation",
+      "weight": 1
+    },
+    {
+      "id": "EN02",
+      "label": "Mettre en lien les concepts du semestre (carte de synthèse des cours ENS)",
+      "operation": "mettre en lien des concepts, justifier sur une situation",
+      "weight": 1
+    },
+    {
+      "id": "EN03",
+      "label": "Rôle du langage dans l'apprentissage",
+      "operation": "expliquer, exemplifier par des gestes, justifier",
+      "weight": 1,
+      "savoir": "Le langage est l’outil fondamental : il permet de construire des connaissances, d’agir sur soi et sur autrui, et de construire d’autres outils."
+    },
+    {
+      "id": "EN04",
+      "label": "Langage scolaire : le langage pour apprendre",
+      "operation": "définir, distinguer, exemplifier par des gestes",
+      "weight": 1,
+      "savoir": "Langage pour apprendre : mettre à distance ce qu’on vit pour en faire un objet de pensée. Il est distinct de l’apprentissage de la langue."
+    },
+    {
+      "id": "EN05",
+      "label": "Fonctions psychiques élémentaires et supérieures",
+      "operation": "définir, distinguer, exemplifier",
+      "weight": 1,
+      "savoir": "Élémentaires : innées, elles relèvent de la maturation. Supérieures : conscientes et volontaires, médiatisées, intériorisées."
+    },
+    {
+      "id": "EN06",
+      "label": "Double formation : de l'inter- à l'intra-psychique",
+      "operation": "définir, appliquer à une situation, distinguer deux vocabulaires",
+      "weight": 1,
+      "savoir": "Double formation : chaque fonction psychique supérieure apparaît d’abord entre les personnes (inter-psychique), puis dans l’enfant (intra-psychique)."
+    },
+    {
+      "id": "EN07",
+      "label": "Systèmes de fonctions psychiques supérieures et âge",
+      "operation": "connaître, situer une classe",
+      "weight": 2
+    },
+    {
+      "id": "EN08",
+      "label": "L'imagination, fonction psychique supérieure qui s'enseigne",
+      "operation": "définir, réfuter une idée reçue, justifier",
+      "weight": 1,
+      "savoir": "Imaginer : se rappeler, combiner et transformer ses expériences en quelque chose de nouveau. Fonction psychique supérieure, elle s’enseigne."
+    },
+    {
+      "id": "EN09",
+      "label": "L'apprentissage précède et provoque le développement",
+      "operation": "expliquer, argumenter, justifier",
+      "weight": 1,
+      "savoir": "Apprendre : s’approprier les outils culturels. Se développer : des fonctions psychiques se transforment et d’autres apparaissent. L’apprentissage précède et provoque le développement."
+    },
+    {
+      "id": "EN10",
+      "label": "Le schéma des étapes : de l'imitation intellectuelle à faire sien",
+      "operation": "connaître les étapes, appliquer, dire le rôle de l'enseignant",
+      "weight": 1
+    },
+    {
+      "id": "EN11",
+      "label": "Concepts quotidiens et concepts scientifiques",
+      "operation": "définir, distinguer, analyser une difficulté, proposer un geste",
+      "weight": 1,
+      "savoir": "Concept quotidien : né de l’expérience, usage non conscient. Concept scientifique : né de l’apprentissage systématique, défini, relié à d’autres, usage conscient."
+    },
+    {
+      "id": "EN12",
+      "label": "Outil matériel et outil sémiotique",
+      "operation": "distinguer, classer, justifier",
+      "weight": 1,
+      "savoir": "L’outil matériel agit sur le monde ; l’outil sémiotique agit sur soi et sur les autres. L’orientation les sépare, pas le support."
+    },
+    {
+      "id": "EN13",
+      "label": "En quoi un outil de la pensée permet l'apprentissage",
+      "operation": "dire en quoi un outil de la pensée permet l'apprentissage et faire des liens",
+      "weight": 1,
+      "savoir": "L’outil de la pensée aide l’élève à devenir autonome (court terme) et développe ses fonctions psychiques supérieures (long terme)."
+    },
+    {
+      "id": "EN14",
+      "label": "Les quatre phases d'intériorisation de l'outil de la pensée",
+      "operation": "connaître la liste, appliquer à un cas, dire le sens du passage",
+      "weight": 1,
+      "savoir": "Présenté sans faire sens, utilisé avec l’adulte, employé seul, plus nécessaire : à la fin, l’outil fait partie de la pensée de l’enfant."
+    },
+    {
+      "id": "EN15",
+      "label": "Pictogrammes : le rôle des médiations dans le développement des fonctions psychiques supérieures (exemple de QROL corrigé)",
+      "operation": "analyser une situation en mobilisant au moins trois concepts, justifier",
+      "weight": 1
+    },
+    {
+      "id": "EN16",
+      "label": "Médiation : définition et ce que fait le médiateur",
+      "operation": "définir, exemplifier par des gestes, justifier",
+      "weight": 1,
+      "savoir": "Médiation : l’enseignant est un modèle. Il donne accès à l’outil par ses gestes et sa parole, et à son sens en dépliant sa pensée."
+    },
+    {
+      "id": "EN17",
+      "label": "Double médiation : par l'expert, puis par l'outil",
+      "operation": "définir, appliquer à une situation",
+      "weight": 1,
+      "savoir": "Double médiation : d’abord par l’expert, entre lui et moi, pour m’approprier l’outil ; puis par l’outil intériorisé, entre moi et moi, pour penser plus efficacement."
+    },
+    {
+      "id": "EN18",
+      "label": "Qualités et conditions de la médiation",
+      "operation": "connaître les listes, évaluer une intervention, proposer une alternative",
+      "weight": 1,
+      "savoir": "Une médiation a une intention réciproque, est transcendante (transférable), focalise l’attention sur le sens et nourrit le sentiment de compétence."
+    },
+    {
+      "id": "EN19",
+      "label": "Repérer médiations et hétéro-régulations dans une pratique (gestes du cours 05)",
+      "operation": "repérer, nommer, analyser avec les concepts historico-culturels",
+      "weight": 1
+    },
+    {
+      "id": "EN20",
+      "label": "Enseignant médiateur (Haywood)",
+      "operation": "connaître les six caractéristiques, les repérer dans une situation",
+      "weight": 2
+    },
+    {
+      "id": "EN40",
+      "label": "Interactions en classe : ce que fait l'enseignant médiateur",
+      "operation": "nommer des pistes, les illustrer, les relier aux concepts",
+      "weight": 2
+    },
+    {
+      "id": "EN21",
+      "label": "ZPD : définition, rôle de l'enseignement, comment la provoquer",
+      "operation": "définir, appliquer, proposer des gestes",
+      "weight": 1,
+      "savoir": "La ZPD : l’écart entre ce que l’élève résout seul et ce qu’il résout guidé par un adulte ou avec un pair plus expert. L’enseignement et l’apprentissage prennent place dans cet écart."
+    },
+    {
+      "id": "EN22",
+      "label": "ZPD inter-psychique et ZPD intra-psychique",
+      "operation": "distinguer, appliquer à une situation",
+      "weight": 2
+    },
+    {
+      "id": "EN23",
+      "label": "Évaluation dynamique",
+      "operation": "définir, relier à la ZPD, proposer",
+      "weight": 2
+    },
+    {
+      "id": "EN24",
+      "label": "Régulation, hétéro-régulation et autorégulation : définir et relier",
+      "operation": "définir, distinguer, expliquer un passage",
+      "weight": 1,
+      "savoir": "Hétéro-régulation : autrui prend la régulation en charge. Autorégulation : l’élève garde le but, planifie, contrôle, évalue et ajuste lui-même. La seconde est l’intériorisation de la première."
+    },
+    {
+      "id": "EN25",
+      "label": "Prévoir un étayage puis un désétayage progressif vers l'autorégulation",
+      "operation": "planifier des médiations, justifier",
+      "weight": 1
+    },
+    {
+      "id": "EN26",
+      "label": "Étayage (Bruner) : les six fonctions",
+      "operation": "définir, connaître la liste, repérer dans une situation",
+      "weight": 1,
+      "savoir": "Étayer : prendre en charge ce qui dépasse encore le débutant, pour qu’il mène à terme ce qui est à sa portée."
+    },
+    {
+      "id": "EN27",
+      "label": "Volition et apprentissage autorégulé",
+      "operation": "définir, distinguer motivation et volition, proposer des médiations",
+      "weight": 2
+    },
+    {
+      "id": "EN28",
+      "label": "Clarté cognitive",
+      "operation": "définir, repérer un manque, proposer des gestes",
+      "weight": 2
+    },
+    {
+      "id": "EN29",
+      "label": "Métacognition : définition, composantes, distinction avec la cognition",
+      "operation": "définir, distinguer, appliquer",
+      "weight": 1,
+      "savoir": "La cognition porte sur des contenus ; la métacognition, sur sa propre démarche mentale, pour planifier, évaluer, ajuster et vérifier."
+    },
+    {
+      "id": "EN30",
+      "label": "Connaissances et habiletés métacognitives, prise de conscience",
+      "operation": "distinguer, repérer dans une situation, exemplifier",
+      "weight": 1
+    },
+    {
+      "id": "EN31",
+      "label": "Formuler des questionnements métacognitifs (début, cours, fin de tâche)",
+      "operation": "formuler, juger si une question est métacognitive",
+      "weight": 1,
+      "savoir": "Une question métacognitive porte sur la démarche de l’élève (comment il s’y prend, ce qui marche, ce qu’il pourrait changer), pas sur le contenu."
+    },
+    {
+      "id": "EN32",
+      "label": "Favoriser la métacognition : le rôle de l'enseignant",
+      "operation": "proposer des gestes, justifier",
+      "weight": 1
+    },
+    {
+      "id": "EN33",
+      "label": "Se former à l'enseignement : impact de l'enseignant et savoirs en formation",
+      "operation": "expliquer, argumenter",
+      "weight": 2
+    },
+    {
+      "id": "EN34",
+      "label": "L'enseignement, une démarche clinique",
+      "operation": "décrire le cycle, l'appliquer à une situation",
+      "weight": 1
+    },
+    {
+      "id": "EN35",
+      "label": "Les six familles de processus d'apprentissage",
+      "operation": "nommer, exemplifier, dire l'implication pour l'enseignement",
+      "weight": 1,
+      "savoir": "Six familles de processus : cognitifs, affectifs, métacognitifs, moteurs, sociaux, gestion des ressources (aide, temps, environnement, effort)."
+    },
+    {
+      "id": "EN41",
+      "label": "Processus cognitifs : la taxonomie d'Anderson et Krathwohl",
+      "operation": "nommer les six niveaux, classer des tâches, distinguer cognitif et métacognitif",
+      "weight": 1
+    },
+    {
+      "id": "EN36",
+      "label": "Les six théories de l'apprentissage et leurs pratiques complémentaires",
+      "operation": "rattacher des pratiques à des théories, comparer",
+      "weight": 2
+    },
+    {
+      "id": "EN37",
+      "label": "Lina : choisir un concept, le définir, justifier en regard de la situation",
+      "operation": "sélectionner un concept, définir, justifier sur la situation",
+      "weight": 1
+    },
+    {
+      "id": "EN38",
+      "label": "Analyser une situation en mobilisant plusieurs concepts",
+      "operation": "analyser une petite situation, mobiliser au moins trois concepts, justifier",
+      "weight": 1
+    },
+    {
+      "id": "EN39",
+      "label": "Exemplifier un concept par des gestes professionnels",
+      "operation": "exemplifier par des gestes, relier geste et concept",
+      "weight": 1
+    }
+  ],
+  "attentesSource": {
+    "id": "GRILLE_BP1-18DEV_S1_UF2",
+    "version": "v03"
+  },
+  "bankRevision": "15f0253565400272"
+}

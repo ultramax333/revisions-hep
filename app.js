@@ -24,12 +24,13 @@
   const writeJSON = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (_) { toast('Enregistrement local indisponible : télécharge une sauvegarde.'); return false; } };
   let index = null, matieres = [], session = null, ui = null, origine = '', feuille = null;
   // Une ligne par examen : ce qu'il demande, et la place des QCM dans une série (« Validation » des fiches MODULE.md).
-  //  - DEV : 15 points de QCM (UF1) et 10 points de réponses ouvertes (UF2) → la moitié de QCM ;
+  //  - DEV : 15 points de QCM (UF1) et 10 points de réponses ouvertes (UF2) → une série qui mélange les deux prend une
+  //    moitié de QCM de l'UF1 ; dans l'autre moitié, comme dans une série de l'UF2 seule, un quart de QCM (`parts`, `qcm`) ;
   //  - SHS, CLA, FRA : réponses rédigées → un tiers ou un quart de QCM, repris « sans les choix » une fois réussis.
   // FRA : la date n'est dans aucune fiche. `plan` sert au rythme seulement et n'est jamais affiché comme une date d'examen.
   const EPREUVES = {
     shs: { court: 'SHS', forme: 'Réponses écrites sur le document. Une feuille A4 manuscrite autorisée.', qcm: 1 / 3, ecrit: true },
-    dev: { court: 'DEV', forme: '15 QCM (UF1) et 3 questions ouvertes (UF2). Sans document.', qcm: 1 / 2, ecrit: false },
+    dev: { court: 'DEV', forme: '15 QCM (UF1) et 3 questions ouvertes (UF2). Sans document.', qcm: 1 / 2, parts: { uf1: 1 / 2, uf2: 1 / 8 }, ecrit: false },
     cla: { court: 'CLA', forme: 'Analyse d’un cas en 2 h. La liste des apports et des lectures est fournie.', qcm: 1 / 4, ecrit: true },
     fra: { court: 'Français', forme: 'Écrit de 2 h : oral, lecture, écriture. Une feuille A4 manuscrite et un dictionnaire autorisés.', qcm: 1 / 3, ecrit: true },
   };
@@ -49,9 +50,18 @@
   // CLA : la banque et le paquet servent les deux blocs. Auteurs = apports hors feuille (attentes « Auteurs » de la
   // grille des savoirs) et cartes qui font retrouver un auteur, comptées aussi dans Cas ; tout le reste est dans Cas.
   const CLA_HORS_FEUILLE = { attentes: ['CL27', 'CL30', 'CL32', 'CL70'], cartes: ['e4', 't6'] };
+  // Rangés sous Cas ET sous Auteurs : le schéma n2 et les QCM où un apport de la feuille est dans la question ou dans la
+  // bonne réponse. Par savoir quand tous ses QCM s'y prêtent, sinon un par un. Ils comptent une fois dans l'examen.
+  const CLA_DEUX_BLOCS = {
+    attentes: ['CL18', 'CL21', 'CL38', 'CL47', 'CL64', 'CL65', 'CL67', 'CL68'],
+    qcm: ['CLA-S-F07#Q4', 'CLA-A-F04#Q1', 'CLA-A-F04#Q3', 'CLA-A-F07#Q1', 'CLA-S-F30#Q3', 'CLA-C-F193#Q1', 'CLA-C-F194#Q2', 'CLA-C-F196#Q1', 'CLA-C-F197#Q1'],
+    cartes: ['n2'],
+  };
   function blocsCla(x) {
     if (x.t === 'q' ? CLA_HORS_FEUILLE.attentes.includes(x.attente) : CLA_HORS_FEUILLE.cartes.includes(x.i)) return ['auteurs'];
-    return x.t === 'c' && (x.type === 'auteur' || /^au\d+$/.test(x.i)) ? ['cas', 'auteurs'] : ['cas'];
+    const deux = x.t === 'q' ? CLA_DEUX_BLOCS.attentes.includes(x.attente) || CLA_DEUX_BLOCS.qcm.includes(x.e + '#' + x.s)
+      : x.type === 'auteur' || /^au\d+$/.test(x.i) || CLA_DEUX_BLOCS.cartes.includes(x.i);
+    return deux ? ['cas', 'auteurs'] : ['cas'];
   }
 
   // ---------- Matières : une par examen, découpée comme les synthèses de bloc (« parties ») ----------
@@ -63,31 +73,31 @@
       { id: 'ecr', titre: 'Éthique et cultures religieuses', court: 'ECR', paquet: 'shs-ecr', banque: 'shs-qcm-s1', bloc: 'ecr' }],
       liens: [['qcm-shs.html', 'Tous les QCM, par cours']] },
     { id: 'dev', titre: 'Développement', parties: [
-      { id: 'uf1', titre: 'UF1 · les QCM', court: 'UF1', banque: 'dev-qcm-uf1' },
-      { id: 'uf2', titre: 'UF2 · questions ouvertes', court: 'UF2', paquet: 'dev-uf2' }],
-      liens: [['qcm-dev.html', 'Tous les QCM de l’UF1, par cours']] },
+      { id: 'uf1', titre: 'UF1 · les QCM', court: 'UF1', liens: ['qcm-dev.html'], banque: 'dev-qcm-uf1' },
+      { id: 'uf2', titre: 'UF2 · concepts', court: 'UF2', liens: ['qcm-dev-uf2.html'], paquet: 'dev-uf2', banque: 'dev-qcm-uf2', qcm: 1 / 4, ecrit: true }],
+      liens: [['qcm-dev.html', 'Tous les QCM de l’UF1, par cours'], ['qcm-dev-uf2.html', 'Tous les QCM de l’UF2, par cours']] },
     { id: 'cla', titre: 'Organisation de la classe', blocsDe: blocsCla, parties: [
       { id: 'cas', titre: 'Analyser un cas', court: 'Cas', paquet: 'cla', banque: 'cla-qcm-s1' },
-      { id: 'auteurs', titre: 'Auteurs et apports', court: 'Auteurs', consignes: 'cla', note: 'Les cartes qui font retrouver un auteur viennent des lignes de la feuille : elles sont aussi dans « Cas ».' }],
+      { id: 'auteurs', titre: 'Auteurs et apports', court: 'Auteurs', consignes: 'cla', note: 'Les cartes qui font retrouver un auteur et les QCM sur les apports de la feuille sont aussi dans « Cas » : une réponse donnée ici compte dans les deux.' }],
       liens: [['qcm-cla.html', 'Tous les QCM, par cours']] },
     { id: 'fra', titre: 'Français', parties: [
       { id: 'oral', titre: 'Oral', liens: ['qcm-oral.html', 'oral.html'], paquet: 'fra-oral', banque: 'fra-qcm-oral' },
       { id: 'lecture', titre: 'Lecture', liens: ['qcm-lecture.html'], paquet: 'fra-lecture', banque: 'fra-lecture-pilote' },
-      { id: 'ecriture', titre: 'Écriture', liens: [], paquet: 'fra-ecriture' }],
-      liens: [['qcm-oral.html', 'Tous les QCM de l’oral, par cours'], ['qcm-lecture.html', 'QCM de lecture (essai)', 'En cours de relecture : ils peuvent encore changer'], ['oral.html', 'Exercices rédigés de l’oral']] },
+      { id: 'ecriture', titre: 'Écriture', liens: ['qcm-ecriture.html'], paquet: 'fra-ecriture', banque: 'fra-qcm-ecriture' }],
+      liens: [['qcm-oral.html', 'Tous les QCM de l’oral, par cours'], ['qcm-lecture.html', 'QCM de lecture (essai)', 'En cours de relecture : ils peuvent encore changer'], ['qcm-ecriture.html', 'Tous les QCM de l’écriture, par cours'], ['oral.html', 'Exercices rédigés de l’oral']] },
   ];
   // config.js, COLLECTIONS_VISIBLES : une collection retirée de la liste disparaît aussi des séries.
-  const VISIBLE = { 'shs-qcm-s1': 'shs', 'dev-qcm-uf1': 'dev', 'cla-qcm-s1': 'cla', 'fra-qcm-oral': 'fra-oral', 'fra-lecture-pilote': 'lecture' };
+  const VISIBLE = { 'shs-qcm-s1': 'shs', 'dev-qcm-uf1': 'dev', 'cla-qcm-s1': 'cla', 'fra-qcm-oral': 'fra-oral', 'fra-lecture-pilote': 'lecture', 'dev-qcm-uf2': 'dev-uf2', 'fra-qcm-ecriture': 'ecriture' };
   const visibles = window.CONFIG?.COLLECTIONS_VISIBLES;
   if (Array.isArray(visibles)) {
     for (const m of MATIERES) {
       for (const p of m.parties) if (p.banque && !visibles.includes(VISIBLE[p.banque])) delete p.banque;
-      m.liens = m.liens.filter(([href]) => { const x = /^qcm-([a-z]+)\.html$/.exec(href); return !x || visibles.includes(x[1] === 'oral' ? 'fra-oral' : x[1]); });
+      m.liens = m.liens.filter(([href]) => { const x = /^qcm-([a-z0-9-]+)\.html$/.exec(href); return !x || visibles.includes(x[1] === 'oral' ? 'fra-oral' : x[1]); });
     }
   }
-  const BANQUES = { 'shs-qcm-s1': ['data/qcm-shs.json', 'qcm-shs.html'], 'dev-qcm-uf1': ['data/qcm-dev.json', 'qcm-dev.html'], 'cla-qcm-s1': ['data/qcm-cla.json', 'qcm-cla.html'], 'fra-qcm-oral': ['data/qcm-oral.json', 'qcm-oral.html'], 'fra-lecture-pilote': ['data/qcm-lecture.json', 'qcm-lecture.html'] };
+  const BANQUES = { 'shs-qcm-s1': ['data/qcm-shs.json', 'qcm-shs.html'], 'dev-qcm-uf1': ['data/qcm-dev.json', 'qcm-dev.html'], 'cla-qcm-s1': ['data/qcm-cla.json', 'qcm-cla.html'], 'fra-qcm-oral': ['data/qcm-oral.json', 'qcm-oral.html'], 'fra-lecture-pilote': ['data/qcm-lecture.json', 'qcm-lecture.html'], 'dev-qcm-uf2': ['data/qcm-dev-uf2.json', 'qcm-dev-uf2.html'], 'fra-qcm-ecriture': ['data/qcm-ecriture.json', 'qcm-ecriture.html'] };
   // v71 : le français avait trois entrées ; les adresses et la série en cours sont reprises.
-  const ANCIENS = { 'fra-oral': ['fra', 'fra-qcm-oral'], 'fra-lecture': ['fra', 'fra-lecture-pilote'], 'fra-ecriture': ['fra', null] };
+  const ANCIENS = { 'fra-oral': ['fra', 'fra-qcm-oral'], 'fra-lecture': ['fra', 'fra-lecture-pilote'], 'fra-ecriture': ['fra', 'fra-qcm-ecriture'] };
   const ANCIENNE_BANQUE = { shs: 'shs-qcm-s1', dev: 'dev-qcm-uf1', cla: 'cla-qcm-s1' };
   const matiere = id => matieres.find(m => m.id === id);
   const nomCourt = m => EPREUVES[m.id].court;
@@ -236,8 +246,16 @@
     const dus = [...revoir, ...rappel];
     // Deux tiers au plus de reprises tant qu'il reste du nouveau : les erreurs ne bloquent pas la découverte.
     prend(dus, neuf.length ? Math.ceil(taille * 2 / 3) : taille);
-    const place = taille - pris.length, qcm = Math.max(0, Math.round(taille * epreuve.qcm) - pris.filter(x => x.t === 'q').length);
-    prend(neufs.q, Math.min(place, qcm)); prend(neufs.c, taille); prend(neufs.q, taille); prend(dus, taille);
+    // Place des nouveaux QCM : la part du bloc, sinon celle de l'examen ; un examen qui mélange des blocs a une part par bloc.
+    const quota = (part, liste) => Math.max(0, Math.round(taille * part) - liste.filter(x => x.t === 'q').length);
+    const p = m.parties.find(x => x.id === bloc);
+    if (!bloc && epreuve.parts) {
+      for (const y of m.parties) {
+        const siens = neufs.q.filter(x => x.partie === y.id).slice(0, quota(epreuve.parts[y.id], pris.filter(x => x.partie === y.id)));
+        neufs.q = neufs.q.filter(x => !siens.includes(x)); prend(siens, taille);
+      }
+    } else prend(neufs.q, quota(sansOuvertes ? Math.max(p?.qcm ?? epreuve.qcm, 2 / 3) : p?.qcm ?? epreuve.qcm, pris)); // sans les questions ouvertes : surtout des QCM, plus rapides que les schémas
+    prend(neufs.c, taille); prend(neufs.q, taille); prend(dus, taille);
     if (pris.length < taille) prend([...base.filter(x => x.etat === 'encours' && !x.du && !x.vuAujourdhui).sort(parDate), ...base.filter(x => x.etat === 'acquis' && !x.vuAujourdhui).sort(parDate)], taille);
     // Rien d'autre à proposer dans un choix précis (par exemple les schémas) : on refait ce qui a été vu aujourd'hui.
     if (!pris.length) prend([...base].sort(parDate), taille);
@@ -249,7 +267,8 @@
     oublier();
     const list = composer(m, mode, taille);
     if (!list.length) { toast(mode.endsWith('revoir') ? 'Rien à revoir pour l’instant.' : 'Aucune question pour ce choix.'); return; }
-    const sansChoix = x => !sansOuvertes && EPREUVES[m.id].ecrit && x.sansChoix && (x.etat === 'encours' || x.etat === 'acquis' || x.confirmer);
+    const ecrit = x => m.parties.find(p => p.id === x.partie)?.ecrit ?? EPREUVES[m.id].ecrit;
+    const sansChoix = x => !sansOuvertes && ecrit(x) && x.sansChoix && (x.etat === 'encours' || x.etat === 'acquis' || x.confirmer);
     const items = list.map(x => x.t === 'c' ? { t: 'c', d: x.d, i: x.i, n: motif(x) } : { t: 'q', b: x.b, e: x.e, s: x.s, n: motif(x), ...(sansChoix(x) ? { sc: 1 } : {}) });
     const suite = { v: 1, m: id, mode, items, pos: 0, res: [] };
     try { await chargerSerie(suite); } catch (_) { toast('Contenu indisponible : reconnecte-toi, puis réessaie.'); return; }
@@ -337,7 +356,7 @@
   // Parcours laissé sur une page de QCM (noté par qcm.js) : une ligne pour y revenir.
   function repriseQcm() {
     const d = readJSON('hep-revisions-last-v1', null);
-    return d && typeof d.href === 'string' && /^qcm-[a-z]+\.html(#[^\s"<>]*)?$/.test(d.href) && typeof d.label === 'string' ? ligne({ t: 'Reprendre les QCM', s: esc(d.label), href: d.href, attrs: 'data-reprise' }) : '';
+    return d && typeof d.href === 'string' && /^qcm-[a-z0-9-]+\.html(#[^\s"<>]*)?$/.test(d.href) && typeof d.label === 'string' ? ligne({ t: 'Reprendre les QCM', s: esc(d.label), href: d.href, attrs: 'data-reprise' }) : '';
   }
   function pagePlus() {
     const drive = Sauvegarde.connecte(), etat = Sauvegarde.message(), n = remarques().length;

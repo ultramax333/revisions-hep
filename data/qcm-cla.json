@@ -21,6 +21,10 @@
       "label": "Cours 4"
     },
     {
+      "key": "6",
+      "label": "Cours 5"
+    },
+    {
       "key": "5",
       "label": "Analyser un cas"
     }
@@ -44,6 +48,10 @@
     },
     "C03": {
       "label": "Cours 3",
+      "date": ""
+    },
+    "C05": {
+      "label": "Cours 5",
       "date": ""
     },
     "S01": {
@@ -404,6 +412,56 @@
       "id": "CLA-C-F185",
       "title": "Enseigner explicitement les comportements attendus : trois temps, matrice, lien avec les attentes claires",
       "course": "C04"
+    },
+    {
+      "id": "CLA-C-F190",
+      "title": "Pratique efficace et pratique problématique : les deux définitions à connaître",
+      "course": "CAS"
+    },
+    {
+      "id": "CLA-C-F191",
+      "title": "Les besoins psychologiques (Marsollier) : distinguer l'aide de ses voisins",
+      "course": "C01"
+    },
+    {
+      "id": "CLA-C-F193",
+      "title": "L'accueil (Staquet) et les besoins (Marsollier) : ce que chacun explique",
+      "course": "C01"
+    },
+    {
+      "id": "CLA-C-F194",
+      "title": "Les apports sur l'espace : la question que chacun fait poser",
+      "course": "C02"
+    },
+    {
+      "id": "CLA-C-F195",
+      "title": "Individuel ou groupe : peser les avantages et les limites (Rey, 2016)",
+      "course": "C03"
+    },
+    {
+      "id": "CLA-C-F196",
+      "title": "Les apports sur le temps : quelle piste pour quel apport",
+      "course": "C03"
+    },
+    {
+      "id": "CLA-C-F197",
+      "title": "Les apports sur le cadre : l'idée propre à chacun",
+      "course": "C04"
+    },
+    {
+      "id": "CLA-C-F198",
+      "title": "Les stratégies réactives (Gaudreau) : quand et pour quoi",
+      "course": "C05"
+    },
+    {
+      "id": "CLA-C-F199",
+      "title": "Sanction éducative ou punition (Prairat ; Blin et Gallais ; Galand)",
+      "course": "C05"
+    },
+    {
+      "id": "CLA-C-F200",
+      "title": "La gradation des interventions (Papillon ; Bissonnette et Gauthier)",
+      "course": "C05"
     },
     {
       "id": "CLA-S-F02",
@@ -6672,6 +6730,772 @@
       "qcmRevision": "37f90a491f6f472d"
     },
     {
+      "id": "CLA-C-F190",
+      "familyId": "CLA-C-F190",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "CAS",
+      "referenceId": "CAS",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Analyser un cas · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde ce que la pratique produit chez les élèves, et sur quoi l'on s'appuie pour le dire. Un avis sur l'enseignant·e ne suffit pas.",
+        "Pratique efficace (Pulido et Allaire, 2023) : manière de faire, qui intègre objectifs, savoirs disciplinaires, stratégies et valeurs mobilisés pour décider d'agir, qui soutient la réussite éducative des élèves et qui est éprouvée par les résultats des recherches en sciences de l'éducation. Pratique problématique (Joinel Alvarez et Siné, 2024) : dans une situation donnée, elle se manifeste par des comportements observables (postures, gestes ou communications) ou des stratégies qui entravent les apprentissages, le bien-être et limitent l'expression du plein potentiel des élèves. Elle est mise en évidence par des preuves issues de la recherche en sciences de l'éducation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "0.1 « Pratique efficace » ; 0.2 « Pratique problématique »"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_06.docx",
+          "location": "Pratique efficace, pratique problématique"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans l'analyse d'un cas, qu'est-ce qui permet de dire qu'une pratique est efficace (Pulido et Allaire) ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle ramène vite le calme et laisse la leçon avancer.",
+              "explanation": "Obtenir le calme sur le moment ne suffit pas : humilier ou menacer n'est pas une pratique efficace, même si cela fonctionne tout de suite."
+            },
+            {
+              "id": "b",
+              "text": "Elle repose sur l'expérience de l'enseignant·e et sur ses valeurs.",
+              "explanation": "Les valeurs entrent bien dans la décision d'agir, mais elles ne prouvent rien à elles seules : il faut un effet sur la réussite des élèves, appuyé par la recherche."
+            },
+            {
+              "id": "c",
+              "text": "Elle soutient la réussite des élèves et est éprouvée par la recherche.",
+              "explanation": "Une pratique efficace est une manière de faire, qui intègre objectifs, savoirs disciplinaires, stratégies et valeurs mobilisés pour décider d'agir, qui soutient la réussite éducative des élèves et qui est éprouvée par les résultats des recherches en sciences de l'éducation. Dans un cas, on dit donc l'effet sur les élèves, puis l'apport qui l'explique."
+            },
+            {
+              "id": "d",
+              "text": "Elle tient compte des besoins de chaque élève, même des plus discrets.",
+              "explanation": "Répondre à un besoin (Marsollier) est une bonne raison d'agir, et on peut le citer pour justifier une piste. Mais la définition demande plus : un effet sur la réussite des élèves, éprouvé par la recherche."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N601",
+          "attenteId": "CL60"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 5P, l'enseignant n'interroge plus Nora : « Elle sait déjà tout. » La leçon avance dans le calme. Au sens de Joinel Alvarez et Siné, sa pratique est-elle problématique ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui, elle limite l'expression du plein potentiel de Nora.",
+              "explanation": "Une pratique problématique se manifeste, dans une situation donnée, par des comportements observables ou des stratégies qui entravent les apprentissages, le bien-être et limitent l'expression du plein potentiel des élèves. Elle est mise en évidence par des preuves issues de la recherche. Ici, ne plus interroger Nora s'observe, et la prive d'une occasion de montrer et de développer ce qu'elle peut. Au cours 06, la formatrice a précisé à l'oral qu'un seul de ces trois effets peut suffire."
+            },
+            {
+              "id": "b",
+              "text": "Oui, il montre qu'il préfère les élèves qui ont besoin de lui.",
+              "explanation": "C'est une intention prêtée à l'enseignant : le texte ne la dit pas. On part de ce qu'il fait et de l'effet sur l'élève, pas de ce qu'il ressent."
+            },
+            {
+              "id": "c",
+              "text": "Non, Nora a déjà appris ce que vise la leçon.",
+              "explanation": "Les apprentissages ne sont pas le seul critère : le bien-être et le plein potentiel de l'élève comptent aussi."
+            },
+            {
+              "id": "d",
+              "text": "Non, la leçon avance et personne ne la dérange.",
+              "explanation": "Le calme de la classe ne dit rien de l'effet sur Nora. Une pratique peut être problématique sans aucun désordre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N602",
+          "attenteId": "CL61"
+        }
+      ],
+      "qcmRevision": "f420be7f69dffd83"
+    },
+    {
+      "id": "CLA-C-F191",
+      "familyId": "CLA-C-F191",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "L'aide, la motivation, l'estime de soi et le droit à l'erreur sont quatre besoins différents. Dis d'abord ce que chacun demande.",
+        "Les besoins psychologiques (Marsollier, 2012) sont fondamentaux pour le bien-être des élèves et le fonctionnement pédagogique harmonieux d'une classe. Le cours en présente neuf : se sentir en sécurité ; se sentir motivé, stimulé ; éprouver des sentiments de justice et de respect ; se sentir aidé, guidé ; ressentir l'estime de soi ; se sentir reconnu, intégré, considéré ; disposer d'un droit à l'erreur ; se sentir libre d'exprimer ses opinions ; pouvoir conquérir son autonomie."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "1.3 « Les besoins psychologiques pour apprendre (Marsollier, 2012) »"
+        },
+        {
+          "file": "02_Marsollier_2012_Relation_pedagogique_pp013-020_063-071.pdf",
+          "location": "p. 19-20"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Chez Marsollier, à quoi tient le besoin psychologique de se sentir aidé et guidé ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pouvoir tâtonner et connaître l'origine de ses difficultés.",
+              "explanation": "C'est le droit à l'erreur. Il porte sur ce que l'élève peut faire de ses essais, pas sur le temps dont il dispose."
+            },
+            {
+              "id": "b",
+              "text": "Recevoir des encouragements et éprouver la réussite.",
+              "explanation": "C'est l'estime de soi : l'élève travaille en ayant confiance en ses aptitudes."
+            },
+            {
+              "id": "c",
+              "text": "Trouver du sens et du plaisir dans les activités.",
+              "explanation": "C'est le besoin de se sentir motivé, stimulé."
+            },
+            {
+              "id": "d",
+              "text": "Disposer de temps suffisant pour comprendre et apprendre.",
+              "explanation": "L'aide, chez Marsollier, c'est se sentir aidé, guidé et donc respecté dans ses rythmes d'apprentissage : disposer de temps suffisant pour comprendre et apprendre. Dans un cas, une tâche ramassée avant que tous aient compris touche ce besoin."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N603",
+          "attenteId": "CL18"
+        }
+      ],
+      "qcmRevision": "2fb685355f8b73a5"
+    },
+    {
+      "id": "CLA-C-F193",
+      "familyId": "CLA-C-F193",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C01",
+      "referenceId": "C01",
+      "courseGroupKey": "1",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Prends les deux gestes l'un après l'autre : que dit chaque apport de chacun ?",
+        "Fonctions de l'accueil (Staquet), en deux familles : relationnelles et affectives (sentiment d'appartenance à la classe et à l'établissement, cohésion de groupe, relation et climat de confiance, climat de sécurité par la familiarisation de l'environnement) ; pédagogiques (transition claire et explicite, entrée dans les apprentissages). Besoins psychologiques (Marsollier), par exemple : la sécurité (se sentir en confiance, avoir un cadre rassurant) ; l’appartenance au groupe (se sentir intégré et considéré)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "1.3 « Les besoins psychologiques pour apprendre (Marsollier, 2012) » ; 1.5 « L'accueil (Staquet, 1999) »"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_SEMINAIRE_01.docx",
+          "location": "Les fonctions de l'accueil"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Chaque matin, en 3P, une enseignante salue ses élèves un à un et affiche la première tâche. Qu'est-ce que l'accueil (Staquet) explique ici, et que les besoins de Marsollier n'expliquent pas ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Saluer chacun l'aide à se sentir membre de la classe.",
+              "explanation": "C'est vrai, mais les deux apports l'expliquent : l'appartenance au groupe est un besoin chez Marsollier, et favoriser le sentiment d'appartenance à la classe est une fonction de l'accueil."
+            },
+            {
+              "id": "b",
+              "text": "Saluer chacun l'aide à se sentir en confiance.",
+              "explanation": "C'est vrai, mais les deux apports l'expliquent : se sentir en confiance fait partie du besoin de sécurité (Marsollier), et le climat de confiance est une fonction de l'accueil."
+            },
+            {
+              "id": "c",
+              "text": "Afficher la tâche rassure les élèves inquiets de l'imprévu.",
+              "explanation": "C'est vrai, mais les deux apports l'expliquent : un cadre rassurant répond au besoin de sécurité (Marsollier), et construire un climat de sécurité est une fonction de l'accueil."
+            },
+            {
+              "id": "d",
+              "text": "Afficher la tâche marque clairement le passage au travail.",
+              "explanation": "C'est la fonction pédagogique de l'accueil : assurer une transition claire et explicite, et permettre une entrée dans les apprentissages. Aucun des besoins de Marsollier ne porte sur ce passage : ils disent ce qu'il faut à l'élève pour apprendre, et non comment on passe d'un moment à l'autre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N605",
+          "attenteId": "CL20"
+        }
+      ],
+      "qcmRevision": "5e250d4cbf4421a7"
+    },
+    {
+      "id": "CLA-C-F194",
+      "familyId": "CLA-C-F194",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C02",
+      "referenceId": "C02",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Chaque auteur regarde l'espace d'un point de vue : ce que le local assure, ce qui gêne, le type de lieu, ou la distance entre les personnes.",
+        "Six fonctions d'un local d'enseignement (Steele, 1973) : la sécurité physique et affective, le développement intellectuel, la socialisation, l'instrumentation, l'appartenance, le plaisir. Stresseurs de l'environnement (Morval, 2007) : surcharge environnementale, désordre, affichages, densité, bruit. Types d'espace (April et Vayer, 1997) : intime, de groupe, collectif. Proxémie (Moles et Rohmer, 1977) : relation entre l'individu et l'espace qui l'entoure, décrite par quatre zones de distance : intime, personnelle, sociale et publique. Ces distances varient selon des facteurs individuels, interpersonnels, situationnels et culturels."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "2.1 à 2.4 : Steele, Morval, April et Vayer, Moles et Rohmer"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_02.docx",
+          "location": "Les apports sur l'espace"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 5P, les ateliers sont bruyants. Avec Morval, on nomme déjà la gêne : le bruit. Qu'ajoute l'apport de Steele à cette analyse ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une zone, personnelle ou sociale, à garder entre les élèves.",
+              "explanation": "Les zones de distance entre les personnes viennent de la proxémie (Moles et Rohmer). Le cours cite aussi l'espace personnel chez Steele, dans la fonction de sécurité, mais sans zones de distance."
+            },
+            {
+              "id": "b",
+              "text": "D'autres gênes à chercher, comme le désordre ou la densité.",
+              "explanation": "Le désordre et la densité sont d'autres stresseurs : on reste dans l'apport de Morval."
+            },
+            {
+              "id": "c",
+              "text": "Ce que le local doit assurer, ici le confort et la sécurité.",
+              "explanation": "Steele décrit six fonctions qu'un local d'enseignement doit assurer. Le bruit touche la sécurité physique et affective, qui comprend le confort et l'environnement sonore. Morval dit ce qui gêne ; Steele dit ce que l'aménagement doit assurer, ce qui aide à justifier une piste."
+            },
+            {
+              "id": "d",
+              "text": "Le type de lieu où l'on travaille, ici un espace de groupe.",
+              "explanation": "Les types d'espace, intime, de groupe et collectif, viennent d'April et Vayer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N606",
+          "attenteId": "CL21"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 1P, une enseignante pose souvent la main sur l'épaule des élèves pour les calmer. Quelle question la proxémie (Moles et Rohmer) lui fait-elle poser ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Cette distance convient-elle à chacun, selon son âge ou sa culture ?",
+              "explanation": "La proxémie est la relation entre l'individu et l'espace qui l'entoure, décrite par quatre zones de distance : intime, personnelle, sociale et publique. Ces distances varient selon des facteurs individuels, interpersonnels, situationnels et culturels : le même geste peut aider un élève et en gêner un autre."
+            },
+            {
+              "id": "b",
+              "text": "Cet élève trouve-t-il dans la classe un coin calme, à l'écart des autres ?",
+              "explanation": "Un coin calme est un espace intime, au sens des types d'espace d'April et Vayer. Dans la proxémie, « intime » désigne une distance entre deux personnes."
+            },
+            {
+              "id": "c",
+              "text": "Ce geste suffit-il à arrêter le comportement, sans dire un mot ?",
+              "explanation": "C'est la question de l'intervention non verbale, une stratégie réactive (Gaudreau). La proxémie s'intéresse à la distance elle-même."
+            },
+            {
+              "id": "d",
+              "text": "Cet élève se sent-il intégré et reconnu par ses camarades ?",
+              "explanation": "C'est le besoin d'appartenance (Marsollier)."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N607",
+          "attenteId": "CL26"
+        }
+      ],
+      "qcmRevision": "18c728dff81c56e2"
+    },
+    {
+      "id": "CLA-C-F195",
+      "familyId": "CLA-C-F195",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pars de ce que la tâche demande : découvrir et discuter, ou s'exercer sur ce qu'on sait déjà ?",
+        "Travail individuel (Rey, 2016) : modalité de travail où chaque élève accomplit une tâche sans échange avec les autres. Travail de groupe : modalité de travail où les élèves collaborent à une tâche, par groupes de quatre ou cinq. Travail en collectif : modalité de travail où toute la classe collabore avec le maître. Condition du travail de groupe : une tâche qui soit pour tous un problème, car l'activité de groupe est surtout intéressante par les divergences de conceptions qui apparaissent entre les élèves."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "3.5 « Avantages et inconvénients du travail en groupe, en individuel et en collectif (Rey, 2016) »"
+        },
+        {
+          "file": "08_Rey_2016_Faire_classe_Modalites_travail_pp078-085.pdf",
+          "location": "p. 78-85"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 4P, les élèves savent déjà poser une soustraction. Pour les exercer, l'enseignant hésite entre travail individuel et travail de groupe. Qu'est-ce qui plaide pour l'individuel, selon Rey ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le savoir est mis en forme avec l'aide de toute la classe.",
+              "explanation": "Mettre le savoir en forme avec toute la classe est un avantage du travail en collectif."
+            },
+            {
+              "id": "b",
+              "text": "Chacun s'exerce, sans que le plus rapide fasse la tâche pour lui.",
+              "explanation": "L'entraînement se fait le plus souvent individuellement. Quand la procédure est connue, Rey ne voit plus bien l'intérêt de faire collaborer les élèves : dans le groupe, la tâche est souvent faite par le plus expert ou le plus rapide."
+            },
+            {
+              "id": "c",
+              "text": "Les élèves confrontent entre eux leurs façons de résoudre la tâche.",
+              "explanation": "Confronter des façons de faire est l'avantage du travail de groupe, à condition que la tâche soit un problème pour tous."
+            },
+            {
+              "id": "d",
+              "text": "L'enseignant relance toute la classe quand l'attention y baisse.",
+              "explanation": "Ramener à la tâche ceux qui décrochent, devant tous, fait partie de la conduite du travail en collectif."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N608",
+          "attenteId": "CL38"
+        }
+      ],
+      "qcmRevision": "939f39f759ffdb5a"
+    },
+    {
+      "id": "CLA-C-F196",
+      "familyId": "CLA-C-F196",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C03",
+      "referenceId": "C03",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Plusieurs apports du cours donnent une piste pour ce moment. Demande-toi de quel apport vient chaque piste qui te vient à l'esprit.",
+        "Routine (Harper et al., 2017) : suite de consignes établie pour effectuer une tâche. Transition (Gauthier et al., 2003) : la période entre deux activités ; elle gagne à être courte, flexible et facile à discerner. Chronopsychologie (Revaz, 2003) : elle a pour objet les variations périodiques du comportement, donc de l'attention. Médiateur externe (Bodrova et Leong, 2012) : ce qu'on peut utiliser pour soutenir temporairement la mémorisation et l'action des élèves, par exemple un sablier."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "3.2 à 3.4 et 3.8 : rythmes, transitions, routines, médiateurs externes"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_03.docx",
+          "location": "Planifier les transitions et les routines"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 1P, la fin de matinée traîne : ranger, s'habiller, se placer. L'enseignante veut que les élèves y arrivent sans qu'elle redise tout. Quelle piste s'appuie sur les routines (Harper et al.) ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Placer ce moment à une heure où les élèves sont plus attentifs.",
+              "explanation": "Tenir compte des moments d'attention relève de la chronopsychologie (Revaz). Cela ne dit pas aux élèves comment s'y prendre."
+            },
+            {
+              "id": "b",
+              "text": "Poser un sablier qui montre aux élèves le temps qui reste.",
+              "explanation": "Le sablier est un médiateur externe (Bodrova et Leong) : il soutient l'élève, mais ne lui apprend pas la suite des gestes. Il peut accompagner une routine."
+            },
+            {
+              "id": "c",
+              "text": "Montrer la suite des gestes, puis la faire pratiquer.",
+              "explanation": "Une routine est une suite de consignes établie pour effectuer une tâche. Pour l'installer, l'enseignant·e la présente, la modèle, puis y entraîne les élèves ; utilisée toujours de la même façon, elle les rend autonomes."
+            },
+            {
+              "id": "d",
+              "text": "Raccourcir ce moment, car les écarts de conduite y augmentent.",
+              "explanation": "Une transition gagne à être courte (Gauthier et al.). Cette piste réduit le moment ; elle n'apprend pas aux élèves à le mener seuls."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N609",
+          "attenteId": "CL37"
+        }
+      ],
+      "qcmRevision": "3b4e25fe45c9157c"
+    },
+    {
+      "id": "CLA-C-F197",
+      "familyId": "CLA-C-F197",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C04",
+      "referenceId": "C04",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 4 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Tous parlent de règles et de limites. Demande-toi si l'idée porte sur la façon de tenir, de dire, de classer la règle, ou sur ce que la loi protège.",
+        "Fonctions de la loi (Maheu, 2018) : sociale, psychologique, politique. Cadre stable (Robbes, 2022) : cadre éducatif suffisamment contenant et fiable, avec des limites sur lesquelles les élèves peuvent compter. Types d'action de l'enseignant·e (Moner, 2010) : manières de présenter les règles aux élèves : imposition, argumentation, négociation. Repères clairs (Guérin, 2023) : l'adulte fait connaître les règles, en explique le sens, les hiérarchise et les fait respecter ; il donne un cadre ordonné qui sécurise."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "4.1, 4.3, 4.4 et 4.5 : Maheu, Robbes, Moner, Guérin"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_04.docx",
+          "location": "Le cadre, les règles et l'autorité de l'adulte"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Guérin, Moner, Maheu et Robbes éclairent tous le cadre de la classe. Quelle idée vient de Robbes ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Protéger chacun de la loi du plus fort.",
+              "explanation": "C'est la fonction politique de la loi (Maheu)."
+            },
+            {
+              "id": "b",
+              "text": "Donner aux élèves le motif de chaque règle.",
+              "explanation": "C'est l'argumentation, une manière de présenter la règle (Moner). Guérin demande aussi d'expliquer le sens des règles."
+            },
+            {
+              "id": "c",
+              "text": "Faire ressortir les règles fondamentales.",
+              "explanation": "C'est hiérarchiser les règles, une des responsabilités de l'adulte chez Guérin."
+            },
+            {
+              "id": "d",
+              "text": "Tenir la même exigence sans devenir rigide.",
+              "explanation": "Un cadre stable est un cadre éducatif suffisamment contenant et fiable : constant dans l'exigence, rigoureux sans être rigide, à la fois ferme et souple. L'enseignant apprend à le poser et à le tenir en analysant ses gestes professionnels et son propre rapport au cadre et à l'autorité."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N610",
+          "attenteId": "CL44"
+        }
+      ],
+      "qcmRevision": "418a31084f235e84"
+    },
+    {
+      "id": "CLA-C-F198",
+      "familyId": "CLA-C-F198",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi à qui la stratégie s'adresse et ce qu'elle suppose que l'élève sait ou peut faire.",
+        "Cinq stratégies réactives du cours (Gaudreau). Intervention non verbale : l'enseignant communique par sa posture, son regard, ses gestes ou un code établi à l'avance. Appel direct : demande verbale claire qui signale à l'élève qu'il doit adopter le comportement attendu ou cesser un comportement inapproprié. Ignorance intentionnelle : choix d'ignorer intentionnellement le comportement inadéquat de l'élève, indiqué quand il cherche à attirer l'attention de manière inappropriée ou à tester les limites. Renforcement des comportements attendus : mesure à la fois préventive et réactive, verbale ou non verbale. Application de conséquences logiques et naturelles : elle nécessite un lien cohérent entre le geste posé par l'élève et la conséquence."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "5.1 « Les stratégies réactives (Gaudreau, 2024) »"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_05.docx",
+          "location": "Les stratégies réactives"
+        },
+        {
+          "file": "18_Gaudreau_2024_Gestion_classe_Strategies_reactives_pp135-146.pdf",
+          "location": "p. 135-138"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pendant une histoire, un élève de 2P fait des petits bruits en cherchant le regard de l'enseignante. Elle pense l'ignorer intentionnellement. Que doit-elle vérifier avant, selon Gaudreau ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "S'il connaît le signe convenu à l'avance avec elle.",
+              "explanation": "Le code établi à l'avance sert à l'intervention non verbale. Ignorer, c'est ne rien signaler."
+            },
+            {
+              "id": "b",
+              "text": "S'il voit le lien entre son geste et la conséquence.",
+              "explanation": "Le lien entre le geste et la conséquence est la condition des conséquences logiques. Ici, aucune conséquence n'est posée."
+            },
+            {
+              "id": "c",
+              "text": "S'il est capable de s'arrêter de lui-même.",
+              "explanation": "L'ignorance intentionnelle est indiquée quand l'élève cherche à attirer l'attention de manière inappropriée ou à tester les limites, à condition qu'il soit en mesure de cesser par lui-même. On l'évite si le comportement risque de gagner les autres ou si l'élève pourrait se sentir rejeté."
+            },
+            {
+              "id": "d",
+              "text": "S'il a déjà eu plusieurs interventions sans effet.",
+              "explanation": "C'est quand d'autres interventions n'ont pas eu d'effet et que le climat d'apprentissage en souffre que Gaudreau envisage le retrait."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N612",
+          "attenteId": "CL64"
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 3P, deux élèves bavardent au lieu de ranger. L'enseignante s'approche d'eux et dit à leur voisine : « Super, Inès, ton bureau est déjà rangé ! » Que fait cette phrase pour les deux élèves, selon Gaudreau ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle leur annonce la conséquence de leur bavardage.",
+              "explanation": "Aucune conséquence n'est posée : la phrase relève seulement ce qui est bien fait."
+            },
+            {
+              "id": "b",
+              "text": "Elle leur rappelle l'attente, sans s'adresser à eux.",
+              "explanation": "C'est le renforcement des comportements attendus, mesure à la fois préventive et réactive. Dit à voix haute, il a un double effet : il encourage Inès, qui fait ce qui est demandé, et sert de rappel aux deux autres."
+            },
+            {
+              "id": "c",
+              "text": "Elle leur retire l'attention qu'ils recherchent.",
+              "explanation": "Ce serait l'ignorance intentionnelle. Rien ne dit ici que les deux élèves cherchent l'attention, et l'enseignante s'approche d'eux."
+            },
+            {
+              "id": "d",
+              "text": "Elle leur demande clairement d'arrêter de bavarder.",
+              "explanation": "Ce serait un appel direct, adressé aux deux élèves. Ici, la phrase s'adresse à Inès."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N612",
+          "attenteId": "CL64"
+        }
+      ],
+      "qcmRevision": "14451718c7f05351"
+    },
+    {
+      "id": "CLA-C-F199",
+      "familyId": "CLA-C-F199",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Une sanction peut déplaire à l'élève et le priver de quelque chose. Cherche plutôt sur quoi la mesure porte et ce qu'elle permet ensuite.",
+        "Punition (Blin et Gallais, 2001 ; Galand, 2014) : dimension répressive qui concrétise le pouvoir du fort (l'adulte) sur le faible (l'enfant). Sanction (Prairat, 2003) : réaction prévisible d'une personne juridiquement responsable, ou d'une instance légitime, à un comportement qui porte atteinte aux normes, aux valeurs ou aux personnes d'un groupe constitué. Quatre principes de la sanction éducative (Prairat, 2020), sous le nom qu'il leur donne : signification, objectivation, privation, resocialisation."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "5.2 « La sanction éducative (Prairat, 2003, 2020 ; Galland, 2014) »"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_COURS_05.docx",
+          "location": "Punition et sanction ; la sanction éducative"
+        },
+        {
+          "file": "17_Prairat_2020_Sanction_en_education_pp025-036.pdf",
+          "location": "p. 29-32"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 6P, un élève a cassé les crayons d'un camarade. Qu'est-ce qui ferait de la mesure prise une punition, et non une sanction ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Qu'elle le prive d'un droit pendant un moment.",
+              "explanation": "Le cours dit bien qu'une punition prive généralement l'élève d'un droit. Mais une sanction peut le faire aussi : c'est un des quatre principes de Prairat. La privation ne départage donc pas les deux."
+            },
+            {
+              "id": "b",
+              "text": "Qu'elle le frustre, car il doit renoncer à quelque chose.",
+              "explanation": "Chez Prairat, la privation agit par la frustration, et non par l'humiliation. Une sanction peut donc déplaire et rester éducative."
+            },
+            {
+              "id": "c",
+              "text": "Qu'elle lui soit annoncée plus tard, une fois calmé.",
+              "explanation": "Le cours admet une annonce en différé, par exemple selon l'état émotionnel de l'élève. Le moment ne fait pas la punition."
+            },
+            {
+              "id": "d",
+              "text": "Qu'elle juge sa personne, et non ce qu'il a fait.",
+              "explanation": "La punition est une dimension répressive qui concrétise le pouvoir du fort (l'adulte) sur le faible (l'enfant) : l'adulte ne punit pas l'acte, mais la personne. La sanction, elle, porte sur l'acte et s'appuie sur des règles connues d'avance."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N613",
+          "attenteId": "CL65"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Pendant un jeu, un élève de 5P insulte un camarade. L'enseignante l'écoute, lui dit que cette insulte est interdite, puis l'écarte du jeu jusqu'à la fin de la partie. Que manque-t-il pour que les quatre principes de Prairat soient réunis ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un geste envers le camarade insulté, pour refaire le lien.",
+              "explanation": "C'est le principe de resocialisation : la sanction appelle un geste matériel ou symbolique à destination de la victime ou du groupe, par exemple un mot d'excuse. Au cours, c'est la procédure réparatoire. La privation seule ne suffit pas : l'élève doit aussi faire quelque chose."
+            },
+            {
+              "id": "b",
+              "text": "Une parole adressée à l'élève, pour donner sens à la mesure.",
+              "explanation": "C'est le principe de signification. Il est respecté : l'enseignante écoute l'élève et lui parle."
+            },
+            {
+              "id": "c",
+              "text": "Un droit dont il serait privé, pour marquer la limite.",
+              "explanation": "C'est le principe de privation. Il est respecté : l'élève n'a plus droit au jeu jusqu'à la fin de la partie."
+            },
+            {
+              "id": "d",
+              "text": "Une mesure qui porte sur l'insulte, sans juger l'élève.",
+              "explanation": "C'est le principe d'objectivation. Il est respecté : l'enseignante parle de l'insulte, pas de ce que serait l'élève."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N615",
+          "attenteId": "CL67"
+        }
+      ],
+      "qcmRevision": "1ef46691384925a3"
+    },
+    {
+      "id": "CLA-C-F200",
+      "familyId": "CLA-C-F200",
+      "module": "BP1-18CLA",
+      "collection": "cla-qcm-s1",
+      "sourceBankId": "QCM_BP1-18CLA_S1_COURS",
+      "course": "C05",
+      "referenceId": "C05",
+      "courseGroupKey": "6",
+      "hasWrittenExercise": false,
+      "title": "Cours 5 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche ce qui fixe le niveau d'intervention dans cette gradation.",
+        "Gradation des interventions (Papillon, 2003 ; Bissonnette et Gauthier, 2017) : cinq niveaux, dont le choix dépend du degré de l'écart de conduite. Écart mineur : manquement aux attentes comportementales préalablement enseignées qui ne nuit pas au bon fonctionnement de la classe ni à l'apprentissage des élèves, mais dérange l'élève lui-même ou quelques élèves autour de lui. Écart majeur : manquement qui nuit au bon fonctionnement de la classe, comportement dangereux, illégal ou illicite, ou écart mineur qui persiste malgré diverses interventions."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18CLA_S1_Cas.docx (v36)",
+          "location": "5.3 « La gradation des stratégies réactives : 5 niveaux (Papillon, 2003 ; Bissonnette & Gauthier, 2017) »"
+        },
+        {
+          "file": "SYNTHESE_BP1-18CLA_S1_SEMINAIRE_05.docx",
+          "location": "La gradation des interventions"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Hier, un élève de 4P a frappé un camarade et a eu une conséquence. Ce matin, il chuchote pendant la consigne ; seul son voisin est dérangé. Par quoi commencer, selon la gradation des interventions ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un signe discret, car l'écart de ce matin est mineur.",
+              "explanation": "Le niveau dépend du degré de l'écart, pas de l'élève : chuchoter ne dérange ici que son voisin, c'est un écart mineur, aux niveaux 1 ou 2. À chaque nouvelle situation, on repart du bas."
+            },
+            {
+              "id": "b",
+              "text": "Une conséquence plus légère, car hier compte encore.",
+              "explanation": "La conséquence d'hier répondait à un geste dangereux, et cette situation est close. Pour un écart mineur, poser d'emblée une conséquence, même légère, prive de tout ce qui précède."
+            },
+            {
+              "id": "c",
+              "text": "Un entretien après la classe, car c'est son deuxième écart.",
+              "explanation": "Hier et aujourd'hui sont deux situations différentes. Un écart mineur ne devient majeur que s'il persiste malgré plusieurs interventions. L'entretien après la classe convient à un écart majeur."
+            },
+            {
+              "id": "d",
+              "text": "Un rappel devant la classe, car tous ont vu le coup d'hier.",
+              "explanation": "Intervenir devant la classe convient à un écart majeur, qui nuit au fonctionnement de la classe. Ici, l'activité peut continuer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N614",
+          "attenteId": "CL68"
+        }
+      ],
+      "qcmRevision": "2e9ea0ccb22d5824"
+    },
+    {
       "id": "CLA-S-F02",
       "familyId": "CLA-S-F02",
       "module": "BP1-18CLA",
@@ -8484,6 +9308,10 @@
       "stepId": "Q2"
     },
     {
+      "exerciseId": "CLA-C-F191",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F17",
       "stepId": "Q1"
     },
@@ -8502,6 +9330,18 @@
     {
       "exerciseId": "CLA-S-F06",
       "stepId": "Q4"
+    },
+    {
+      "exerciseId": "CLA-C-F193",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F190",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F190",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "CLA-S-F29",
@@ -8568,6 +9408,14 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F194",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F194",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F29",
       "stepId": "Q1"
     },
@@ -8596,12 +9444,20 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F196",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-S-F141",
       "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F46",
       "stepId": "Q3"
+    },
+    {
+      "exerciseId": "CLA-C-F195",
+      "stepId": "Q1"
     },
     {
       "exerciseId": "CLA-C-F44",
@@ -8640,6 +9496,10 @@
       "stepId": "Q1"
     },
     {
+      "exerciseId": "CLA-C-F197",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "CLA-C-F179",
       "stepId": "Q1"
     },
@@ -8653,6 +9513,26 @@
     },
     {
       "exerciseId": "CLA-C-F185",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F198",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F198",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F199",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "CLA-C-F199",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "CLA-C-F200",
       "stepId": "Q1"
     },
     {
@@ -9703,5 +10583,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v12"
   },
-  "bankRevision": "95f4203662aab683"
+  "bankRevision": "e551a0fc840c758c"
 }

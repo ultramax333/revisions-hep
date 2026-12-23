@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "id": "fra-qcm-ecriture",
+  "title": "Écriture",
+  "module": "BP1-18FRA",
+  "courseGroups": [
+    {
+      "key": "9",
+      "label": "Cours 9"
+    },
+    {
+      "key": "10",
+      "label": "Cours 10"
+    },
+    {
+      "key": "11",
+      "label": "Cours 11"
+    }
+  ],
+  "courseReferences": {
+    "C09": {
+      "label": "Cours 9",
+      "date": ""
+    },
+    "C10": {
+      "label": "Cours 10",
+      "date": ""
+    },
+    "S10": {
+      "label": "Séminaire 10",
+      "date": ""
+    },
+    "S11": {
+      "label": "Séminaire 11",
+      "date": ""
+    },
+    "C11": {
+      "label": "Cours 11",
+      "date": ""
+    }
+  },
+  "families": [
+    {
+      "id": "FRE-P01",
+      "title": "Les stades de Frith",
+      "course": "C09"
+    },
+    {
+      "id": "FRE-P02",
+      "title": "L’écriture émergente provisoire",
+      "course": "C09"
+    },
+    {
+      "id": "FRE-P03",
+      "title": "La dictée à l’adulte et l’oral écrivable",
+      "course": "C09"
+    },
+    {
+      "id": "FRE-P04",
+      "title": "La production avec des références",
+      "course": "C10"
+    },
+    {
+      "id": "FRE-P05",
+      "title": "La nature de l’écrit",
+      "course": "C09"
+    },
+    {
+      "id": "FRE-P06",
+      "title": "La médiation didactique quand on écrit",
+      "course": "C10"
+    },
+    {
+      "id": "FRE-P07",
+      "title": "Analyser le récit d’un élève",
+      "course": "S10"
+    },
+    {
+      "id": "FRE-P08",
+      "title": "Du mouvement au tracé",
+      "course": "S11"
+    },
+    {
+      "id": "FRE-P09",
+      "title": "Débats et résultats de recherche sur le geste d’écriture",
+      "course": "C11"
+    }
+  ],
+  "assessmentConditions": {
+    "writingInstruction": "",
+    "learningInstruction": ""
+  },
+  "exercises": [
+    {
+      "id": "FRE-P01",
+      "familyId": "FRE-P01",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C09",
+      "referenceId": "C09",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde sur quoi l’enfant s’appuie pour écrire un mot : son allure, ce qu’il entend, ou des lettres que l’oreille ne donne pas.",
+        "Pour décider. Stade logographique : l’enfant traite le mot comme une image, sans passer par les sons. Stade alphabétique : il convertit les sons en lettres ou en groupes de lettres ; ses graphies sont plausibles mais non conventionnelles. Stade orthographique : il utilise les lettres muettes, marque le pluriel, distingue les homophones. On cherche le stade qui domine dans la trace."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.3 Les stades de développement de la conceptualisation de l’écrit"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.8 Appliquer une méthode d’analyse de traces"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Chez Frith, que sait faire de plus un enfant au stade orthographique qu’au stade alphabétique ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Écrire des lettres qui ne s’entendent pas dans le mot.",
+              "explanation": "Au stade orthographique, l’enfant utilise les lettres muettes (le « p » de « loup »), marque le pluriel des noms, distingue les homophones (« ver », « vert », « verre ») et produit des graphies conventionnelles. Au stade alphabétique, il s’en tient aux sons : « bato » pour « bateau »."
+            },
+            {
+              "id": "b",
+              "text": "Écrire chaque son par la lettre ou les lettres qui le notent.",
+              "explanation": "C’est ce qui définit déjà le stade alphabétique : convertir les sons en lettres ou en groupes de lettres. Il en sort des graphies plausibles, mais non conventionnelles."
+            },
+            {
+              "id": "c",
+              "text": "Écrire un mot familier en retrouvant son allure générale.",
+              "explanation": "C’est le stade logographique : l’enfant traite le mot comme une image, à partir d’indices visuels. Il reproduit son prénom, mais ne sait pas écrire un mot nouveau."
+            },
+            {
+              "id": "d",
+              "text": "Écrire en séparant les mots et en plaçant un point final.",
+              "explanation": "Les espaces et la ponctuation relèvent des codes extra-alphabétiques. On les commente à part : ils ne définissent pas un stade de Frith."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N01",
+          "attenteId": "E5"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Ilan, 2P, écrit sous son dessin : « MON FRER JOU O BALON ». Quel stade de Frith domine, et quel indice le montre ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Orthographique : les mots sont séparés par des espaces.",
+              "explanation": "Les espaces sont un code extra-alphabétique, à commenter à part. Pour le stade orthographique, il faudrait par exemple le « e » de « joue » ou les deux « l » de « ballon »."
+            },
+            {
+              "id": "b",
+              "text": "Alphabétique : les mots sont notés d’après leurs sons.",
+              "explanation": "Tous les sons sont là : « o » pour « au », « jou » pour « joue », « balon » pour « ballon ». Les graphies sont plausibles, mais non conventionnelles, et les lettres qui ne s’entendent pas manquent : le stade alphabétique domine."
+            },
+            {
+              "id": "c",
+              "text": "Logographique : les mots sont écrits en lettres capitales.",
+              "explanation": "Le choix des capitales relève du code typographique, extra-alphabétique. Au stade logographique, Ilan ne saurait pas écrire des mots nouveaux son par son."
+            },
+            {
+              "id": "d",
+              "text": "Orthographique : le mot « mon » est déjà bien orthographié.",
+              "explanation": "« Mon » s’écrit comme il s’entend : un « m », puis « on ». Ce mot juste ne prouve pas que l’enfant connait des lettres muettes, et les autres mots suivent les sons."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N01",
+          "attenteId": "E6"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Lina, 3P, écrit : « Il y a deux lapins gris devant la maison de mon pére. » Quel stade de Frith domine, et quel indice le montre ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Alphabétique : tous les sons de la phrase sont notés.",
+              "explanation": "C’est vrai, à l’accent de « pére » près, mais cela reste vrai au stade suivant. Lina note aussi des lettres qui ne s’entendent pas : le « x » de « deux », le « s » de « gris », le « t » de « devant »."
+            },
+            {
+              "id": "b",
+              "text": "Alphabétique : « pére » n’a pas l’accent qui convient.",
+              "explanation": "L’accent est à revoir, mais une erreur entre « é » et « è » n’exclut pas le stade orthographique : dans le corrigé du premier exercice des cours 9-10, l’élève y est placé avec cette même difficulté."
+            },
+            {
+              "id": "c",
+              "text": "Orthographique : la phrase a une majuscule et un point.",
+              "explanation": "Le stade est le bon, pas l’argument : majuscule et ponctuation sont des codes extra-alphabétiques. L’argument doit porter sur la façon d’écrire les mots."
+            },
+            {
+              "id": "d",
+              "text": "Orthographique : « lapins » est écrit avec un « s » final.",
+              "explanation": "Ce « s » marque le pluriel sans s’entendre. Lina note d’autres lettres muettes : le « x » de « deux », le « s » de « gris », le « t » de « devant », le « e » final de « pére ». Aucune ne manque. Lina est au stade orthographique, même si un accent est à revoir."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N01",
+          "attenteId": "E6"
+        }
+      ],
+      "qcmRevision": "8ff65389133750c4"
+    },
+    {
+      "id": "FRE-P02",
+      "familyId": "FRE-P02",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C09",
+      "referenceId": "C09",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi qui tient le crayon, et sur quoi l’élève s’appuie pour écrire.",
+        "Pour décider. Écriture émergente provisoire : l’élève écrit de manière autonome avec ses propres connaissances, puis commente ou relit son texte avec l’adulte. Dictée à l’adulte : l’élève élabore son texte oralement, l’adulte le transcrit. Production avec des références : l’élève écrit à l’aide de mots, de phrases ou de textes à disposition."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.5 Les dispositifs : l’écriture émergente provisoire"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Que se passe-t-il dans un moment d’écriture émergente provisoire ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élève compose son texte à voix haute, et l’adulte l’écrit.",
+              "explanation": "C’est la dictée à l’adulte : l’élève élabore le texte oralement, et l’enseignant·e le transcrit sous ses yeux."
+            },
+            {
+              "id": "b",
+              "text": "L’élève écrit son texte à l’aide des affichages de la classe.",
+              "explanation": "C’est la production avec des références : l’élève prend en charge l’écriture normée grâce à des mots, des phrases ou des textes à disposition."
+            },
+            {
+              "id": "c",
+              "text": "L’élève écrit son texte avec ce qu’il sait déjà de l’écrit.",
+              "explanation": "L’élève produit un texte de manière autonome, en prenant en compte la fonction communicative, en approchant les normes de l’écrit et en s’appuyant sur ses propres connaissances (dimensions de l’écrit, correspondances phonème-graphème, phrase, mot, syllabe, lettre). À la fin, il commente ou relit son texte avec l’aide de l’adulte."
+            },
+            {
+              "id": "d",
+              "text": "L’élève écrit un texte entier, orthographe et genre compris.",
+              "explanation": "C’est la production textuelle orthographique, visée de fin de cycle 1 (3P-4P) : l’élève prend en charge toute la production."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N02",
+          "attenteId": "E7"
+        },
+        {
+          "id": "Q3",
+          "prompt": "En 2P, Théo raconte par écrit sa sortie au lac et demande : « Comment ça s’écrit, canard ? » L’enseignante répond : « Écris-le à ton idée, on regardera ensemble après. » Que cherche-t-elle surtout ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Que Théo retienne l’orthographe du mot en la cherchant.",
+              "explanation": "L’orthographe exacte n’est pas demandée à ce moment : Théo approche la norme. L’enseignante lui montrera ensuite l’écart avec l’écriture habituelle."
+            },
+            {
+              "id": "b",
+              "text": "Que Théo trouve le mot dans les affichages de la classe.",
+              "explanation": "Elle le renverrait alors à une liste ou à un affichage : ce serait une production avec des références."
+            },
+            {
+              "id": "c",
+              "text": "Que Théo dise sa phrase d’une manière qui puisse s’écrire.",
+              "explanation": "Ce serait le but d’une dictée à l’adulte, où l’on travaille la formulation orale avant de transcrire."
+            },
+            {
+              "id": "d",
+              "text": "Que Théo montre comment il comprend l’écrit.",
+              "explanation": "« À ton idée » signale l’écriture émergente provisoire. Pour l’enseignante : voir où Théo en est dans sa conceptualisation de l’écrit. Pour lui : oser écrire, gagner en confiance, percevoir ses progrès. Elle pourra ensuite valoriser, interpréter et poser l’écart avec la norme."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N02",
+          "attenteId": "E10"
+        }
+      ],
+      "qcmRevision": "0928b894f677387b"
+    },
+    {
+      "id": "FRE-P03",
+      "familyId": "FRE-P03",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C09",
+      "referenceId": "C09",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que l’élève travaille pendant que l’adulte tient le crayon.",
+        "Pour décider. Dictée à l’adulte : l’élève élabore oralement un texte, qui est ensuite transcrit sous ses yeux. Marques fréquentes du français parlé, acceptables à l’oral : sujet repris par un pronom, négation incomplète, « y a » pour « il y a »."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.2 Différencier oral / écrit"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.5 Les dispositifs : la dictée à l’adulte (l’oral écrivable)"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans la dictée à l’adulte, qu’est-ce qu’un énoncé oral « écrivable » ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un énoncé que l’élève dit lentement, au rythme de la main.",
+              "explanation": "Ce ralentissement vient à la phase suivante : l’élève dicte mot à mot un énoncé déjà mis au point."
+            },
+            {
+              "id": "b",
+              "text": "Un énoncé que l’élève dit dans un français admis à l’écrit.",
+              "explanation": "L’oral écrivable (Lentin) est un langage oral formulé dans un français canoniquement acceptable à l’écrit : on parle avec des phrases qu’on pourrait écrire telles quelles. Exemple du cours : « La petite fille, elle a trouvé une clé » devient « La petite fille a trouvé une clé »."
+            },
+            {
+              "id": "c",
+              "text": "Un énoncé que l’adulte note tel que l’élève l’a prononcé.",
+              "explanation": "Ce serait une transcription de l’oral. Ici, l’énoncé est d’abord travaillé avec l’élève, puis transcrit."
+            },
+            {
+              "id": "d",
+              "text": "Un énoncé que l’adulte corrige, puis fait répéter à l’élève.",
+              "explanation": "C’est un point sensible relevé par Tabourdeau : l’enseignant·e transforme l’énoncé à la place de l’élève. La formulation se négocie avec lui."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N03",
+          "attenteId": "E8"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Pendant une dictée à l’adulte en 2P, Aline dit : « Nous, on a trouvé des coquillages, y en avait des cassés. » Après un échange, quelle formulation convient à l’oral comme à l’écrit ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Nous avons trouvé des coquillages, et certains étaient cassés. »",
+              "explanation": "Il ne reste ni reprise du sujet (« Nous, on… ») ni « y en avait ». Les deux idées sont reliées par « et » : Aline peut dicter cette phrase telle quelle."
+            },
+            {
+              "id": "b",
+              "text": "« Nous avons trouvé des coquillages, y en avait des cassés. »",
+              "explanation": "Le début est écrivable. « Y en avait », sans « il », reste une marque du français parlé, acceptable à l’oral."
+            },
+            {
+              "id": "c",
+              "text": "« Nous, on a trouvé des coquillages, et certains étaient cassés. »",
+              "explanation": "La fin est écrivable. Le sujet reste dit deux fois, « Nous, on » : c’est une dislocation, marque fréquente du français parlé."
+            },
+            {
+              "id": "d",
+              "text": "« Nous découvrîmes des coquillages, dont certains étaient brisés. »",
+              "explanation": "Cette phrase convient à l’écrit, mais une élève de 2P ne la dirait pas. Le cours distingue les variantes propres à l’oral, celles propres à l’écrit et celles qui fonctionnent dans les deux : ce sont ces dernières qu’on dit écrivables."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N03",
+          "attenteId": "E3"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Dans la dictée à l’adulte, pourquoi est-ce l’enseignant·e qui écrit ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour que l’élève voie comment tracer chaque lettre.",
+              "explanation": "L’élève observe l’acte d’écrire, y compris le tracé, mais ce n’est pas la raison de ce partage des rôles."
+            },
+            {
+              "id": "b",
+              "text": "Pour que le texte soit juste dès la première version.",
+              "explanation": "La qualité du texte final n’est pas l’enjeu central : le cours met en avant les interactions orales et le travail sur les énoncés."
+            },
+            {
+              "id": "c",
+              "text": "Pour que l’élève se consacre à la formulation du texte.",
+              "explanation": "Dégagé du tracé et de l’orthographe, l’élève peut chercher une formulation acceptable à l’écrit, repérer la segmentation des mots et observer les conventions que l’enseignant·e explicite."
+            },
+            {
+              "id": "d",
+              "text": "Pour que l’élève parle sans avoir à retoucher ses phrases.",
+              "explanation": "C’est l’inverse : il retravaille ses énoncés avec l’enseignant·e, qui l’aide à se remémorer, le recentre, amorce ou pointe une amélioration."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N03",
+          "attenteId": "E8"
+        }
+      ],
+      "qcmRevision": "3821d893748d72b7"
+    },
+    {
+      "id": "FRE-P04",
+      "familyId": "FRE-P04",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C10",
+      "referenceId": "C10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi à quoi le texte ou l’affichage sert pendant que l’élève écrit.",
+        "Pour décider. Production avec des références : l’élève prend en charge l’écriture normée en s’aidant de références. Trois sortes : des lettres et des mots (banque de mots, panneau de lettres), des formulations (tournures à réinvestir), des textes et des documents (autre texte, page de livre)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.5 Les dispositifs : le texte produit avec des références"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q2",
+          "prompt": "Nora, 3P, écrit une lettre à la bibliothécaire. Elle a ses idées, mais ne sait pas comment on commence et comment on termine. Quelle référence l’aide le mieux ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une liste de mots sur le thème des livres et de la lecture.",
+              "explanation": "Une banque de mots aide à écrire les mots du contenu. Nora sait ce qu’elle veut raconter ; il lui manque des tournures."
+            },
+            {
+              "id": "b",
+              "text": "Une affiche avec « Chère Madame, » et « Avec mes salutations ».",
+              "explanation": "Ce sont des formulations à réinvestir : elles donnent à Nora les tournures d’ouverture et de clôture qui lui manquent."
+            },
+            {
+              "id": "c",
+              "text": "Un panneau de lettres en cursive, avec un dessin pour chacune.",
+              "explanation": "Ce panneau aide à retrouver la forme d’une lettre. La difficulté de Nora n’est pas là."
+            },
+            {
+              "id": "d",
+              "text": "Une page de documentaire sur le travail en bibliothèque.",
+              "explanation": "Un document apporte des informations. Nora a déjà ses idées."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N04",
+          "attenteId": "E11"
+        }
+      ],
+      "qcmRevision": "13e639f8b4fd3b43"
+    },
+    {
+      "id": "FRE-P05",
+      "familyId": "FRE-P05",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C09",
+      "referenceId": "C09",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 9 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi de quoi parle la question : de ce qu’on fait quand on écrit, de ce qui sépare l’écrit de l’oral, ou des signes qu’on emploie.",
+        "Pour décider. Écrire a deux sens : rédiger un texte (L1 11-12) et tracer des lettres (L1 18). Double symbolisation : de la chose au mot oral, puis du mot oral au mot écrit. Codes, d’après Catach : l’alphabétique note du son, l’orthographique note du sens, les extra-alphabétiques concernent la forme des lettres, le support et la lisibilité."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.1 La nature de l’écrit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Le matin, des 3P s’exercent à tracer le « m » en cursive. L’après-midi, ils inventent une devinette et l’écrivent pour une autre classe. Qu’enseigne-t-on à chaque moment ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux fois, la production de l’écrit : une lettre, puis un texte.",
+              "explanation": "Tracer une lettre n’est pas produire un écrit : on n’y élabore pas de texte. Le PER en fait un autre objectif, L1 18."
+            },
+            {
+              "id": "b",
+              "text": "Le matin, le geste d’écriture ; l’après-midi, la production de l’écrit.",
+              "explanation": "Écrire a deux sens : tracer des lettres (L1 18) et rédiger un texte (L1 11-12). Ce sont deux objectifs d’enseignement distincts, mais deux compétences articulées : un geste automatisé laisse réfléchir au contenu du texte."
+            },
+            {
+              "id": "c",
+              "text": "Les deux fois, le geste d’écriture : guidé, puis en autonomie.",
+              "explanation": "L’après-midi, les élèves cherchent des idées et des formulations pour des lecteurs : c’est rédiger un texte. Le geste y sert, sans être l’objet enseigné."
+            },
+            {
+              "id": "d",
+              "text": "Le matin, le code alphabétique ; l’après-midi, le code orthographique.",
+              "explanation": "Ces codes décrivent le système d’écriture du français : des signes qui notent du son ou du sens. Le matin, on n’apprend pas quel son note le « m », mais comment le tracer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N05",
+          "attenteId": "E1"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Chez Vygotski, en quoi consiste la double abstraction du langage écrit ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’écrit note des sons par certaines lettres, et du sens par d’autres.",
+              "explanation": "C’est la différence entre code alphabétique et code orthographique, d’après Catach."
+            },
+            {
+              "id": "b",
+              "text": "L’écrit représente le mot oral, qui représente lui-même la chose.",
+              "explanation": "C’est la double symbolisation : de la chose (le référent) au langage oral, puis du langage oral au langage écrit."
+            },
+            {
+              "id": "c",
+              "text": "L’écrit demande de tracer des lettres, et aussi de composer un texte.",
+              "explanation": "Ce sont les deux sens du mot « écrire », deux objectifs distincts du PER."
+            },
+            {
+              "id": "d",
+              "text": "L’écrit se passe de l’intonation, et aussi d’un interlocuteur présent.",
+              "explanation": "Première abstraction : on passe d’une matière sonore à une matière écrite, sans intonation. Seconde : l’interlocuteur est absent, il faut l’imaginer. Pour Vygotski, le langage écrit est donc plus abstrait que le langage parlé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N05",
+          "attenteId": "E2"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Zélie, 2P, écrit : « maman a un gro vélo vèr. » Pour l’analyser, quelle remarque porte sur les codes extra-alphabétiques ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle note tous les sons de « vert », avec trois lettres.",
+              "explanation": "« Vèr » relève du code alphabétique : chaque graphème y note un son."
+            },
+            {
+              "id": "b",
+              "text": "Elle laisse de côté la lettre muette à la fin de « gros ».",
+              "explanation": "Le « s » de « gros » relève du code orthographique : il ne s’entend pas et note du sens, la famille du mot (« grosse », « grossir »)."
+            },
+            {
+              "id": "c",
+              "text": "Elle sépare les mots et met un point, mais pas de majuscule.",
+              "explanation": "Les codes extra-alphabétiques sont trois : le code typographique (forme des lettres), le code des supports (organisation sur la page) et le code textuel (espaces entre les mots, ponctuation, titres, paragraphes)."
+            },
+            {
+              "id": "d",
+              "text": "Elle sait écrire « maman » comme on le trouve dans un livre.",
+              "explanation": "Cette remarque porte sur l’orthographe d’un mot. Un mot familier peut être mémorisé tel quel : cela ne dit rien de la mise en forme de la phrase."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N05",
+          "attenteId": "E4"
+        }
+      ],
+      "qcmRevision": "1b9af9d4397a34fd"
+    },
+    {
+      "id": "FRE-P06",
+      "familyId": "FRE-P06",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C10",
+      "referenceId": "C10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi, pour chaque moment, qui a l’idée d’utiliser l’aide.",
+        "Pour décider. Médiation externe : les aides proposées par l’enseignant·e pour soutenir l’apprentissage. Médiation intériorisée : des ressources que l’élève s’est peu à peu appropriées. L’élève passe de l’hétérorégulation (guidé par autrui) à l’autorégulation (il se guide lui-même)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.6 Le rôle de la médiation didactique pour enseigner la production de l’écrit"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 4P, l’enseignante a construit avec les élèves un panneau de mots pour écrire. Quel moment montre que cette médiation est intériorisée ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pour un autre texte, un élève va y chercher un mot utile.",
+              "explanation": "L’élève mobilise lui-même la référence, dans une nouvelle situation : l’aide externe est devenue une ressource à lui. Le corrigé du cours le dit : à long terme, il cherche lui-même des références utiles."
+            },
+            {
+              "id": "b",
+              "text": "Pour finir sa phrase, un élève y lit le mot qu’on lui montre.",
+              "explanation": "L’enseignante, ou un camarade, choisit encore l’aide au bon moment : la médiation reste externe, l’élève est guidé par autrui."
+            },
+            {
+              "id": "c",
+              "text": "Pour se préparer, un élève y relit les mots avec la classe.",
+              "explanation": "Lire et expliciter la référence avant d’écrire est nécessaire, mais l’enseignante guide encore : c’est de l’hétérorégulation."
+            },
+            {
+              "id": "d",
+              "text": "Pour s’exercer, un élève en recopie les mots dans son cahier.",
+              "explanation": "L’élève copie ce qui lui est donné. Rien ne montre qu’il saura utiliser le panneau pour écrire un texte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "FRE-N06",
+          "attenteId": "E13"
+        }
+      ],
+      "qcmRevision": "721157c05144898f"
+    },
+    {
+      "id": "FRE-P07",
+      "familyId": "FRE-P07",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "S10",
+      "referenceId": "S10",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 10 · QCM",
+      "context": "En 3P, les élèves doivent relater à leurs correspondants un moment qu’ils ont vécu. Selma écrit (orthographe corrigée) : « J’ai fait une cabane avec mon cousin. On a pris des branches. On a mis une couverture. On a mangé dedans. Il y avait un trou. C’était bien. »",
+      "prompt": "",
+      "hints": [
+        "Pars de la consigne : que devait faire Selma, et pour qui ?",
+        "Pour décider. Relater : rapporter des faits, sous forme de récit, au plus près de la réalité ; au présent ou au passé composé, avec « je », « nous » ou « vous ». Cohérence : organisation logique des évènements du récit. Cohésion : marquage, dans la langue, des relations entre ces évènements."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.4 Les caractéristiques du récit écrit"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.1.9 Analyser et évaluer un récit écrit produit par l’élève"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Le texte de Selma répond-il à la consigne, et pourquoi ?",
+          "requiresContext": true,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Non : elle écrit au passé composé, et non au passé simple.",
+              "explanation": "Un texte qui relate s’écrit au présent ou au passé composé ; l’imparfait s’y rencontre aussi. Le passé simple se rencontre dans les textes qui racontent une fiction."
+            },
+            {
+              "id": "b",
+              "text": "Non : aucun problème ne vient lancer puis nouer l’histoire.",
+              "explanation": "Un problème à résoudre structure un texte qui raconte une fiction. La consigne demande de relater un moment réel, pas d’inventer une intrigue."
+            },
+            {
+              "id": "c",
+              "text": "Oui : elle rapporte, à la première personne, des faits réels.",
+              "explanation": "Relater, c’est rapporter des faits au plus près de la réalité. Selma le fait (« J’ai fait », « On a pris », « On a mangé »), avec « je » et « on », sur le thème demandé. Il peut encore s’améliorer, mais il répond à la consigne."
+            },
+            {
+              "id": "d",
+              "text": "Oui : elle construit des phrases courtes, justes et bien séparées.",
+              "explanation": "La conclusion est la bonne, pas l’argument. Des phrases correctes ne disent pas si le texte relate un moment vécu pour des correspondants."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N07",
+          "attenteId": "E17"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Que manque-t-il surtout au texte de Selma pour que des lecteurs absents ce jour-là se représentent la scène ?",
+          "requiresContext": true,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un problème à résoudre, un héros et une fin heureuse.",
+              "explanation": "Ce sont des éléments d’un texte qui raconte une fiction. Selma relate un fait réel."
+            },
+            {
+              "id": "b",
+              "text": "Le moment, le lieu et d’autres détails concrets.",
+              "explanation": "On ne sait ni quand ni où la scène se passe, et la cabane est à peine décrite. Pour des correspondants, qui n’ont rien vu, ces précisions posent la situation. Le corrigé du cours relève le même genre de manques dans un autre récit."
+            },
+            {
+              "id": "c",
+              "text": "Des mots techniques, une définition et une légende.",
+              "explanation": "Ce sont des éléments d’un texte documentaire, qui transmet des connaissances."
+            },
+            {
+              "id": "d",
+              "text": "Une liste du matériel et des étapes à l’infinitif.",
+              "explanation": "Ce sont des éléments d’un texte qui dit comment faire, comme une recette ou une notice."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N07",
+          "attenteId": "E17"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Quelle aide de l’enseignant·e travaille la cohésion du texte de Selma ?",
+          "requiresContext": true,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lui proposer « d’abord », « ensuite » et « pendant que ».",
+              "explanation": "La cohésion marque dans la langue les relations entre les évènements, par des connecteurs et des pronoms de reprise. Les phrases de Selma se suivent sans lien écrit : ces mots l’aident à les relier."
+            },
+            {
+              "id": "b",
+              "text": "Lui faire vérifier que les actions sont dans l’ordre.",
+              "explanation": "Cette aide porte sur la cohérence, l’organisation logique des évènements. Chez Selma, l’ordre se comprend déjà : construire, puis manger dans la cabane."
+            },
+            {
+              "id": "c",
+              "text": "Lui demander ce qu’elle a ressenti pendant le repas.",
+              "explanation": "Cette aide enrichit le contenu du texte. Elle est utile, mais ne relie pas les phrases entre elles."
+            },
+            {
+              "id": "d",
+              "text": "Lui faire contrôler les majuscules et les points.",
+              "explanation": "Cette aide porte sur la ponctuation et les majuscules, des codes extra-alphabétiques."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N07",
+          "attenteId": "E16"
+        }
+      ],
+      "qcmRevision": "697925e7ee21b5e7"
+    },
+    {
+      "id": "FRE-P08",
+      "familyId": "FRE-P08",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "S11",
+      "referenceId": "S11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde quelle partie du corps travaille, et si le geste laisse une trace qui prépare l’écriture.",
+        "Pour décider. Motricité globale : mouvements de tout le corps. Motricité fine : mouvements précis des petits muscles, surtout des mains et des doigts, en coordination avec la vue. Schèmes d’écriture : tracés verticaux, horizontaux, obliques, circulaires, boucles, spirales. Programme moteur : mémoire de la forme et de la taille d’une lettre."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.2.1 La progression privilégiée dans le PER (L1 18)"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.2.6 Analyser une activité ou un dispositif"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Qu’est-ce que la graphomotricité a de propre, par rapport à la motricité fine ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le geste engage le corps, des épaules jusqu’aux jambes.",
+              "explanation": "C’est la motricité globale, la base corporelle : équilibre, posture, coordination générale."
+            },
+            {
+              "id": "b",
+              "text": "Le geste demande de coordonner l’œil avec la main.",
+              "explanation": "C’est vrai des deux : la motricité fine se fait déjà en coordination avec la vue, par exemple pour enfiler des perles."
+            },
+            {
+              "id": "c",
+              "text": "Le geste se fait avec un outil tenu entre les doigts.",
+              "explanation": "Découper aux ciseaux se fait aussi avec un outil, et relève de la motricité fine."
+            },
+            {
+              "id": "d",
+              "text": "Le geste sert à tracer des formes qui mènent aux lettres.",
+              "explanation": "La graphomotricité, ce sont les gestes qui permettent de tracer des lettres (lignes, boucles, ponts, liaisons) et d’écrire des mots ; le corrigé du cours dit aussi : les habiletés nécessaires pour réaliser des tracés graphiques. Elle mobilise la posture, la tenue de l’outil, le contrôle du geste et la mémorisation du programme moteur. En résumé : la motricité fine affine le geste de la main, la graphomotricité le spécialise pour tracer et écrire."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N08",
+          "attenteId": "G1"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Quatre activités de 2P partent d’une spirale. Laquelle travaille la graphomotricité ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Courir le long d’une spirale dessinée dans la cour.",
+              "explanation": "Les élèves se déplacent avec tout le corps : c’est de la motricité globale, même si la forme est la même."
+            },
+            {
+              "id": "b",
+              "text": "Découper une spirale imprimée sur du papier épais.",
+              "explanation": "Les doigts travaillent avec précision, en coordination avec la vue : c’est de la motricité fine. L’élève ne trace pas la forme."
+            },
+            {
+              "id": "c",
+              "text": "Peindre une spirale au pinceau sur une grande feuille.",
+              "explanation": "L’élève trace lui-même la spirale, un des schèmes d’écriture du PER : c’est un tracé qui mène vers l’écriture, donc de la graphomotricité."
+            },
+            {
+              "id": "d",
+              "text": "Modeler une spirale avec un boudin de pâte à sel.",
+              "explanation": "Modeler fait travailler les petits muscles des mains : c’est de la motricité fine. Il n’y a pas de tracé."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "FRE-N08",
+          "attenteId": "G4"
+        }
+      ],
+      "qcmRevision": "f7418fa7adecc19a"
+    },
+    {
+      "id": "FRE-P09",
+      "familyId": "FRE-P09",
+      "module": "BP1-18FRA",
+      "collection": "fra-qcm-ecriture",
+      "sourceBankId": "QCM_BP1-18FRA_S1_ECRITURE",
+      "course": "C11",
+      "referenceId": "C11",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 11 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Repère d’abord ce qu’on compare : deux outils, deux styles d’écriture ou deux façons d’enseigner.",
+        "Pour décider. Écriture scripte : lettres minuscules détachées les unes des autres. Écriture cursive : lettres liées, avec des levers de crayon dans certaines liaisons. Dans ces débats, chaque outil et chaque style a des avantages et des limites. Le cours vise des scripteurs hybrides, à l’aise à la main et au clavier."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.2.3 Expliquer les débats actuels"
+        },
+        {
+          "file": "REVISION_BP1-18FRA_S1_Ecriture.docx (v10)",
+          "location": "3.2.4 Expliciter les principaux résultats de recherche"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans le débat entre clavier et écriture à la main, quel avantage le cours donne-t-il à l’écriture à la main ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le texte produit est plus facile à relire.",
+              "explanation": "La meilleure lisibilité est un avantage du clavier. Le cours y ajoute l’amélioration de l’organisation."
+            },
+            {
+              "id": "b",
+              "text": "La forme des lettres est mieux mémorisée.",
+              "explanation": "D’après les études citées au cours, écrire à la main aide à mémoriser et à reconnaitre les lettres ; des bénéfices sont aussi cités pour la lecture, l’orthographe et la composition (nombre d’idées, longueur). Le cours ne rejette pas le clavier : les scripteurs hybrides sont les plus efficaces."
+            },
+            {
+              "id": "c",
+              "text": "Le rythme est plus rapide à partir de dix ans.",
+              "explanation": "C’est un avantage du clavier, et seulement avec un entrainement."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N09",
+          "attenteId": "G2"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Quel argument du cours plaide pour enseigner la cursive plutôt que la scripte ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle a des lettres plus simples à former.",
+              "explanation": "C’est l’inverse : ses lettres sont plus difficiles à former. C’est une limite de la cursive."
+            },
+            {
+              "id": "b",
+              "text": "Elle ressemble aux lettres des livres.",
+              "explanation": "C’est un avantage de la scripte, le style le plus courant en lecture."
+            },
+            {
+              "id": "c",
+              "text": "Elle évite des inversions de lettres.",
+              "explanation": "Avec la scripte, les inversions (b, d) sont plus fréquentes. La cursive sépare aussi clairement les mots et permet un mouvement continu. L’étude de Morin et ses collègues va dans le même sens pour la production de texte, mais ce n’est qu’une partie du débat : au début, le cours recommande surtout de n’enseigner qu’un seul style."
+            },
+            {
+              "id": "d",
+              "text": "Elle rend le tracé plus soigné en un an.",
+              "explanation": "Dans l’étude de Morin et ses collègues, la qualité du tracé ne s’améliore pas au cours de l’année, quelle que soit l’écriture enseignée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N09",
+          "attenteId": "G2"
+        },
+        {
+          "id": "Q3",
+          "prompt": "D’après les recherches présentées au cours, comment enseigner le geste d’écriture quand les élèves débutent ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avec un modèle du mouvement, presque chaque jour.",
+              "explanation": "L’enseignement est explicite (modèle animé, flèches qui montrent le mouvement, rétroactions) et régulier : quasi quotidien pendant la phase d’apprentissage, il est plus efficace qu’hebdomadaire. L’écriture manuelle s’automatise avec cette pratique."
+            },
+            {
+              "id": "b",
+              "text": "Avec un modèle du mouvement, une fois par semaine.",
+              "explanation": "La démarche est la bonne, pas la fréquence : pendant l’apprentissage, un enseignement hebdomadaire est moins efficace."
+            },
+            {
+              "id": "c",
+              "text": "Avec des lettres à repasser, presque chaque jour.",
+              "explanation": "La fréquence est la bonne, pas la tâche : le traçage sur un modèle de lettres traitillé ne favorise pas la mémorisation."
+            },
+            {
+              "id": "d",
+              "text": "Avec des textes à composer, une fois par semaine.",
+              "explanation": "Ni la tâche ni la fréquence ne conviennent. L’écriture manuelle s’acquiert par un enseignement du geste et une pratique régulière : composer des textes la mobilise, sans l’enseigner."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "FRE-N09",
+          "attenteId": "G5"
+        }
+      ],
+      "qcmRevision": "33d845a5ff36ddbc"
+    }
+  ],
+  "attentes": [
+    {
+      "id": "EF1",
+      "label": "Statut de l'écrit à l'école (outil pour apprendre ou objet d'enseignement) et construction de la conscience disciplinaire",
+      "operation": "distinguer, expliquer sur une situation",
+      "weight": 2
+    },
+    {
+      "id": "EF2",
+      "label": "Langues de la classe : chaque langue a ses propres codes d'écriture ; deux défis pour l'enseignant·e",
+      "operation": "expliquer sur une situation",
+      "weight": 2
+    },
+    {
+      "id": "E1",
+      "label": "Les deux sens du mot écrire : produire un texte (L1 11-12) et tracer des lettres (L1 18) ; lire pour écrire, écrire pour lire",
+      "operation": "distinguer, expliquer",
+      "weight": 1,
+      "savoir": "Écrire a deux sens : rédiger un texte (production de l’écrit, L1 11-12) et tracer des lettres (geste d’écriture, L1 18). Ce sont deux objectifs distincts, mais deux compétences articulées."
+    },
+    {
+      "id": "E2",
+      "label": "Le caractère abstrait du langage écrit : double symbolisation, double abstraction, l'écrit comme fonction psychique",
+      "operation": "expliquer",
+      "weight": 1,
+      "savoir": "Double symbolisation : de la chose au mot oral, puis du mot oral au mot écrit. Double abstraction : ni intonation, ni interlocuteur présent. L’écrit est plus abstrait que l’oral."
+    },
+    {
+      "id": "E4",
+      "label": "Le système d'écriture du français : code alphabétique, code orthographique, codes extra-alphabétiques (Catach)",
+      "operation": "définir, appliquer à une trace",
+      "weight": 1,
+      "savoir": "Le code alphabétique note du son. Le code orthographique note du sens : famille du mot, genre, nombre. Les codes extra-alphabétiques sont typographique, des supports et textuel."
+    },
+    {
+      "id": "E3",
+      "label": "Les marques du français parlé, qui n'est pas incorrect ; la syntaxe de l'écrit ; les variantes écrivables",
+      "operation": "distinguer, transformer un énoncé",
+      "weight": 1,
+      "savoir": "Le français parlé a ses marques, comme la reprise du sujet ou la négation incomplète : elles ne sont pas des fautes à l’oral. Une variante écrivable fonctionne à l’oral et à l’écrit."
+    },
+    {
+      "id": "E5",
+      "label": "Trois stades successifs, sur un continuum : logographique, alphabétique, orthographique ; des repères pour analyser des écrits émergents",
+      "operation": "définir, classer des traces",
+      "weight": 1,
+      "savoir": "Trois stades chez Frith : logographique (le mot comme une image), alphabétique (les sons notés par des lettres), orthographique (lettres muettes, pluriel, homophones)."
+    },
+    {
+      "id": "E5.1",
+      "label": "L'entretien clinique d'Emilia Ferreiro (paradigme des canards) : ce que l'enfant construit sur la façon dont l'écrit note la langue",
+      "operation": "expliquer une expérience et son apport",
+      "weight": 2
+    },
+    {
+      "id": "E16",
+      "label": "Caractéristiques du récit écrit : vers un texte narratif cohérent (cinq étapes), cohérence et cohésion, texte qui relate",
+      "operation": "caractériser, situer une production",
+      "weight": 1,
+      "savoir": "Cohérence : l’organisation logique des évènements du récit. Cohésion : les mots qui marquent leurs relations, connecteurs et pronoms de reprise."
+    },
+    {
+      "id": "E16.1",
+      "label": "Les quatre dimensions des genres (séminaire 10, d. 26-27) : les reconnaître, sans en faire un outil d'évaluation",
+      "operation": "reconnaître",
+      "weight": 3
+    },
+    {
+      "id": "E15",
+      "label": "Le genre de texte et les quatre dimensions des genres",
+      "operation": "",
+      "weight": null
+    },
+    {
+      "id": "E12",
+      "label": "Les trois dispositifs d'écriture, leur fonction et leurs degrés ; la visée : la production textuelle orthographique (PTO) en fin de cycle 1",
+      "operation": "distinguer, situer",
+      "weight": 1
+    },
+    {
+      "id": "E7",
+      "label": "L'écriture émergente provisoire : définition, consigne, cinq phases, posture VIP, apports",
+      "operation": "définir, décrire une mise en œuvre",
+      "weight": 1,
+      "savoir": "Écriture émergente provisoire : l’élève écrit de manière autonome avec ce qu’il sait déjà de l’écrit, puis commente ou relit son texte avec l’aide de l’adulte."
+    },
+    {
+      "id": "E8",
+      "label": "La dictée à l'adulte : définition, but (l'oral écrivable), cinq phases, trois modalités, niveaux observables",
+      "operation": "définir, décrire une mise en œuvre",
+      "weight": 1,
+      "savoir": "Dictée à l’adulte : l’élève élabore oralement un texte, en passant par un oral écrivable, puis l’enseignant·e le transcrit sous ses yeux en explicitant les conventions de l’écrit."
+    },
+    {
+      "id": "E9",
+      "label": "Apports, points sensibles et micro-gestes de la dictée à l'adulte (Tabourdeau, 2024)",
+      "operation": "expliquer, appliquer à une situation",
+      "weight": 1
+    },
+    {
+      "id": "E11",
+      "label": "La production avec des références : définition, trois sortes de références, mises en œuvre (texte collectif, à la manière de, banque de mots), situation générative et atelier dirigé",
+      "operation": "définir, décrire une mise en œuvre",
+      "weight": 1,
+      "savoir": "Production avec des références : l’élève prend en charge l’écriture normée grâce à des appuis stables (lettres et mots, formulations, textes et documents). S’en servir s’apprend."
+    },
+    {
+      "id": "E14",
+      "label": "Les activités ritualisées en production de l'écrit (phrase du jour…) : rituel et routine, caractéristiques, fonctions",
+      "operation": "définir, distinguer",
+      "weight": 2
+    },
+    {
+      "id": "E13",
+      "label": "Le rôle de la médiation didactique en production de l'écrit : de la médiation externe à la médiation intériorisée ; les référents écrits comme outils médiateurs",
+      "operation": "expliquer, appliquer à une situation",
+      "weight": 1,
+      "savoir": "La médiation est d’abord externe : des aides proposées par l’enseignant·e. Elle est intériorisée quand l’élève s’en sert de lui-même, de l’hétérorégulation à l’autorégulation."
+    },
+    {
+      "id": "E10",
+      "label": "Reconnaître le dispositif dans un échange transcrit, relever les indices, dire ce que cherche l'enseignant·e ; l'enseignant·e médiateur·rice (Canut, 2022)",
+      "operation": "analyser une interaction",
+      "weight": 1,
+      "savoir": "Pour reconnaître un dispositif dans un échange : qui écrit, sur quoi l’élève s’appuie, et ce que l’enseignant·e cherche à lui faire faire."
+    },
+    {
+      "id": "E6",
+      "label": "La méthode d'analyse des écrits émergents en quatre rubriques (stade dominant, argument et exemple, codes extra-alphabétiques, difficulté et piste) ; l'entretien d'explicitation",
+      "operation": "analyser une trace, proposer une piste",
+      "weight": 1,
+      "savoir": "Analyser une trace : le stade dominant, un argument avec un exemple, une remarque sur les codes extra-alphabétiques, une piste liée à une difficulté observée."
+    },
+    {
+      "id": "E17",
+      "label": "Dire si un récit d'élève répond à la consigne, avec des indices ; repérer ce qui manque ; proposer une aide",
+      "operation": "analyser et évaluer une production",
+      "weight": 1,
+      "savoir": "Évaluer un récit d’élève : dire s’il répond à la consigne, avec des indices du texte ; relever ce qui manque ; proposer une aide qui vise ce manque."
+    },
+    {
+      "id": "E17.1",
+      "label": "Comparer la première et la dernière version d'une production d'élève pour mesurer ses progrès",
+      "operation": "",
+      "weight": null
+    },
+    {
+      "id": "E18",
+      "label": "Proposer une médiation didactique pour une activité de production de l'écrit donnée, et dire ce qu'elle aide l'élève à faire",
+      "operation": "proposer, justifier",
+      "weight": 1
+    },
+    {
+      "id": "G1",
+      "label": "La progression de l'enseignement du geste d'écriture de la 1P à la 4P : définitions institutionnalisées, contenus par degré, objectif de fin de cycle, évaluation",
+      "operation": "définir, décrire une progression",
+      "weight": 1,
+      "savoir": "Motricité globale : tout le corps. Motricité fine : gestes précis de la main et des doigts. Graphomotricité : ce geste se spécialise pour tracer et écrire. Vient ensuite le programme moteur des lettres."
+    },
+    {
+      "id": "G6",
+      "label": "Le modèle des quatre quadrants, le programme moteur de la lettre, les fonctions mobilisées par l'écriture manuelle et le fait d'être prêt à écrire",
+      "operation": "expliquer",
+      "weight": 2
+    },
+    {
+      "id": "G2",
+      "label": "Clavier ou main ; scripte ou cursive : arguments, résultats de Morin et al., recommandations et choix des MER",
+      "operation": "expliquer, argumenter",
+      "weight": 1,
+      "savoir": "La main aide à mémoriser et à reconnaitre les lettres ; le clavier apporte lisibilité et organisation. La cursive limite les inversions ; la scripte ressemble aux livres. Au début, un seul style enseigné."
+    },
+    {
+      "id": "G5",
+      "label": "Résultats de recherche sur l'enseignement du geste : enseigner et pratiquer souvent, principes fondés sur les preuves (modèle animé, flèche, feed-back, variation, auto-évaluation)",
+      "operation": "expliciter, appliquer à une pratique",
+      "weight": 1,
+      "savoir": "Au début, un enseignement explicite et quasi quotidien du geste est plus efficace qu’un enseignement hebdomadaire. Repasser des lettres en traitillés ne favorise pas la mémorisation."
+    },
+    {
+      "id": "G3",
+      "label": "Transcrire à la main en écriture cursive romande une phrase écrite en scripte, sans modèle des lettres",
+      "operation": "transcrire",
+      "weight": 1
+    },
+    {
+      "id": "G4",
+      "label": "Analyser une activité du geste d'écriture : tâches et objectifs, habileté visée, place dans la progression, degré",
+      "operation": "analyser une activité",
+      "weight": 1,
+      "savoir": "Analyser une activité du geste : ce que fait l’élève, l’habileté visée (globale, fine, graphomotricité, programme moteur), puis sa place dans la progression."
+    }
+  ],
+  "attentesSource": {
+    "id": "GRILLE_BP1-18FRA_S1_ECRITURE",
+    "version": "v05"
+  },
+  "bankRevision": "867142484d7df078"
+}

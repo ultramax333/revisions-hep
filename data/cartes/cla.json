@@ -1701,6 +1701,165 @@
    ],
    "retenir": "Chercher ne suffit pas : on dit ensuite ce qu’on retient.",
    "source": "bloc Étude de cas, ligne 3.5"
+  },
+  {
+   "id": "n2",
+   "type": "schema",
+   "notion": "La gradation des interventions",
+   "bloc": "séance 5",
+   "question": "Les cinq niveaux d’intervention, du plus discret au plus ferme : lesquels ? Commence en haut. À gauche, l’écart de conduite qui y mène.",
+   "schema": {
+    "nom": "Les cinq niveaux d’intervention",
+    "h": 452,
+    "mots": [
+     "Ne pas intervenir",
+     "Sans troubler l’activité",
+     "Devant la classe",
+     "Après la classe",
+     "Poser des conséquences"
+    ],
+    "boites": [
+     {
+      "x": 120,
+      "y": 8,
+      "w": 232,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Ne pas intervenir",
+       "ignorer exprès, sans regard",
+       "ni remarque"
+      ]
+     },
+     {
+      "x": 120,
+      "y": 90,
+      "w": 232,
+      "h": 64,
+      "c": "#e0eedb",
+      "l": [
+       "#Sans troubler l’activité",
+       "un regard, un signe,",
+       "rester à proximité"
+      ]
+     },
+     {
+      "x": 120,
+      "y": 186,
+      "w": 232,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Devant la classe",
+       "dire l’attente, la conséquence",
+       "et le choix"
+      ]
+     },
+     {
+      "x": 120,
+      "y": 268,
+      "w": 232,
+      "h": 64,
+      "c": "#fff0c9",
+      "l": [
+       "#Après la classe",
+       "un rendez-vous, écouter",
+       "sa version, un suivi"
+      ]
+     },
+     {
+      "x": 120,
+      "y": 364,
+      "w": 232,
+      "h": 64,
+      "c": "#f8dade",
+      "l": [
+       "#Poser des conséquences",
+       "liées à l’acte, avec",
+       "réparation et retour"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M66 81 H92 V40 H117"
+     },
+     {
+      "d": "M66 81 H92 V122 H117"
+     },
+     {
+      "d": "M66 259 H92 V218 H117"
+     },
+     {
+      "d": "M66 259 H92 V300 H117"
+     },
+     {
+      "d": "M82 396 H117"
+     }
+    ],
+    "textes": [
+     {
+      "x": 6,
+      "y": 78,
+      "t": "écart",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 94,
+      "t": "mineur",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 256,
+      "t": "écart",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 272,
+      "t": "majeur",
+      "a": "start",
+      "s": 14,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 393,
+      "t": "dangereux",
+      "a": "start",
+      "s": 13,
+      "b": 1
+     },
+     {
+      "x": 6,
+      "y": 409,
+      "t": "ou illégal",
+      "a": "start",
+      "s": 13,
+      "b": 1
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Ce n’est pas un escalier",
+     "On ne passe pas par tous les niveaux : **le degré de l’écart** décide, pas l’agacement. À la situation suivante, on repart du bas."
+    ],
+    [
+     "Attention à la sécurité",
+     "Un comportement **dangereux** ne s’ignore pas : il va directement au dernier niveau."
+    ]
+   ],
+   "retenir": "Écart mineur : les deux premiers niveaux. Écart majeur : les deux suivants. Danger ou acte illégal : le cinquième, directement.",
+   "source": "question CL68 ; séminaire 05, p. 9 (adapté de Papillon, 2003, tableau 26) et p. 11 à 17 (d’après Papillon ; Gaudreau ; Bissonnette et Gauthier). Schéma redessiné : les niveaux sont ceux du cours ; les liens avec l’écart, à gauche, viennent des p. 16-17."
   }
  ]
 }

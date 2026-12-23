@@ -1,4 +1,4 @@
-// Une seule sauvegarde pour tout : séries, QCM (cinq collections), exercices rédigés et anciens essais.
+// Une seule sauvegarde pour tout : séries, QCM (sept collections), exercices rédigés et anciens essais.
 // Aucun nouveau format sur l'appareil ni sur Drive : chaque collection garde sa clé, son dossier Drive et ses
 // fichiers (ceux que les pages QCM écrivent et relisent déjà avec drive.js). Seules les séries gagnent un dossier.
 // Les avis rapides (pouces) n'en font pas partie : ils partent seuls à Maxim.
@@ -15,6 +15,8 @@
     { scope: 'dev-qcm-uf1', cle: 'hep-revisions-qcm-dev-state-v1', app: 'hep-revisions-qcm-dev-uf1-v1', dossier: 'Révisions HEP — QCM développement UF1' },
     { scope: 'shs-qcm-s1', cle: 'hep-revisions-qcm-shs-state-v1', app: 'hep-revisions-qcm-shs-v1', dossier: 'Révisions HEP — QCM sciences humaines et sociales' },
     { scope: 'fra-lecture-pilote', cle: 'hep-revisions-qcm-lecture-state-v1', app: 'hep-revisions-qcm-lecture-essai-v1', dossier: 'Révisions HEP — QCM Lecture (essai)' },
+    { scope: 'dev-qcm-uf2', cle: 'hep-revisions-qcm-dev-uf2-state-v1', app: 'hep-revisions-qcm-dev-uf2-v1', dossier: 'Révisions HEP — QCM développement UF2' },
+    { scope: 'fra-qcm-ecriture', cle: 'hep-revisions-qcm-ecriture-state-v1', app: 'hep-revisions-qcm-ecriture-v1', dossier: 'Révisions HEP — QCM Écriture' },
     { scope: 'fra-oral', cle: 'hep-revisions-oral-state-v1', app: 'hep-revisions-oral-v1', dossier: 'Révisions HEP — Bloc oral' },
     { scope: 'fra-qcm-pilote', cle: 'hep-revisions-qcm-state-v1', app: 'hep-revisions-qcm-v1', dossier: 'Révisions HEP — Essai QCM' },
     { scope: 'fra01-pilote', cle: 'hep-revisions-exercices-state-v1', app: 'hep-revisions-exercices-v1', dossier: 'Révisions HEP — Exercices' },

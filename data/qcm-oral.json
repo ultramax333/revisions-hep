@@ -19391,28 +19391,28 @@
       "label": "Didactique / pédagogie",
       "operation": "définir, distinguer, reconnaître dans une préoccupation",
       "weight": 1,
-      "savoir": "Différencier didactique / pédagogie (Simard)"
+      "savoir": "La didactique s’intéresse d’abord aux savoirs à acquérir, théoriques et pratiques ; la pédagogie, à la relation entre l’élève et l’enseignant·e, quelle que soit la matière. Pour classer une préoccupation, on se demande si elle porte sur un savoir à faire apprendre ou sur la relation."
     },
     {
       "id": "T2",
       "label": "Concepts généraux de didactique, genres",
       "operation": "définir",
       "weight": 1,
-      "savoir": "Concepts généraux : triangle didactique ▲, transposition"
+      "savoir": "Le triangle didactique relie le savoir, l’enseignant·e et l’élève. La transposition didactique part du savoir savant et de la pratique sociale de référence, qui existe hors de l’école, et en fait des contenus à enseigner, des contenus d’enseignement, puis des contenus appris ; la médiation didactique est l’aide de l’enseignant·e, que l’élève reprend peu à peu à son compte."
     },
     {
       "id": "T3",
       "label": "Langue de scolarisation, hétérogénéité",
       "operation": "définir, nommer le rôle (français transversal), tirer la conséquence pour l'évaluation d'un allophone",
       "weight": 1,
-      "savoir": "Langue de scolarisation ▲ (objet, outil, condition), hétérogénéité ▲, langues de la classe"
+      "savoir": "La langue de scolarisation a trois rôles : discipline enseignée, outil pour apprendre dans toutes les disciplines (français transversal) et condition de la réussite scolaire et sociale. Les langues des élèves sont des ressources ; chez un élève allophone, on regarde d’abord ce qu’il comprend, pas le nombre de mots qu’il connait."
     },
     {
       "id": "T4",
       "label": "Communication en classe, écoute, principes",
       "operation": "nommer, reconnaître le niveau d'écoute dans une intervention, proposer le changement adapté",
       "weight": 1,
-      "savoir": "Communication en classe : cinq choix, trois compétences (Péroz), niveaux d'écoute, quatre principes"
+      "savoir": "Pour faire parler les élèves, on leur laisse du temps, on pose des questions ouvertes et on les invite à reprendre ce qu’a dit un camarade. L’écoute entre élèves a trois niveaux : en écho (on suit les questions de l’enseignant·e), marquée (on tient compte des autres), travail collaboratif (on échange entre élèves)."
     },
     {
       "id": "T5",
@@ -19426,56 +19426,56 @@
       "label": "Langage, langue, parole",
       "operation": "définir chacun, distinguer deux voisines, reconnaître dans un énoncé court",
       "weight": 1,
-      "savoir": "Langage ▲, langue ▲, parole ▲ (Brigaudiot, Saussure)"
+      "savoir": "Le langage est l’activité d’une personne qui produit du sens au moyen d’une langue. La langue est le système de signes partagé par une communauté : elle est sociale ; la parole est l’emploi concret de ces signes dans un contexte précis : elle est individuelle."
     },
     {
       "id": "L2",
       "label": "Cinq approches du développement du langage",
       "operation": "définir, attribuer une idée ou une situation à l'approche, rôle du langage selon l'approche",
       "weight": 1,
-      "savoir": "Cinq approches du développement du langage ▲ (Skinner, Chomsky, Piaget, Vygotsky, Bruner)"
+      "savoir": "Cinq approches expliquent le développement du langage : l’imitation et le renforcement (Skinner), des dispositions innées (Chomsky), le développement cognitif (Piaget), la médiation de l’adulte et un langage qui construit la pensée (Vygotsky), l’étayage dans la relation (Bruner). Aucune ne suffit seule ; à l’école, on s’appuie surtout sur les deux dernières."
     },
     {
       "id": "L3",
       "label": "Rôle de l'adulte : ZPD, étayage, format",
       "operation": "définir, distinguer ZPD et étayage, reconnaître dans une scène",
       "weight": 1,
-      "savoir": "Rôle de l'adulte : ZPD, étayage, format d'interaction"
+      "savoir": "La zone proximale de développement est l’écart entre ce que l’enfant réussit seul et ce qu’il réussit avec l’aide d’un adulte ou d’un enfant plus avancé. Dans cet écart, l’adulte étaye : il prend en charge la part encore difficile, puis se retire peu à peu, par exemple dans un scénario d’échange prévisible (format d’interaction)."
     },
     {
       "id": "L3.1",
       "label": "Ce qui favorise le développement du langage (lecture 02)",
       "operation": "dire ce qui favorise le développement du langage, d'après la lecture",
       "weight": 2,
-      "savoir": "Ce qui favorise le développement du langage des enfants, selon Abdelilah-Bauer (2015, ch. 1)"
+      "savoir": "Le langage se développe dans l’échange, pas par la seule exposition : un adulte qui s’adresse directement à l’enfant, dans des moments qui se répètent (le bain, le repas, un livre d’images), et qui répond à son message plutôt que de relever ses erreurs, en redisant la forme correcte. L’enfant, lui, a besoin d’avoir envie de communiquer."
     },
     {
       "id": "L4",
       "label": "Reprises des énoncés de l'élève",
       "operation": "définir, classer une reprise en comparant les énoncés, distinguer répétition et reformulation",
       "weight": 1,
-      "savoir": "Quatre types de reprises (de Weck)"
+      "savoir": "Pour nommer une reprise, on compare les deux énoncés : la répétition, totale ou partielle, redit les mots de l’enfant sans les changer ; la reformulation en change la forme. Elle est « avec extension » si l’adulte ajoute une information, « sans extension » s’il n’en ajoute pas."
     },
     {
       "id": "L4.1",
       "label": "Reprises : distinction générale répétition / reformulation",
       "operation": "distinguer répétition et reformulation",
       "weight": 2,
-      "savoir": "Répétition et reformulation énoncées en général"
+      "savoir": "La répétition redit les mots de l’enfant sans les modifier, pour attester ce qu’il a dit ; la reformulation en modifie la forme, pour enrichir son langage. Reformuler, c’est corriger implicitement : l’enfant entend la forme juste sans qu’on lui dise qu’il s’est trompé."
     },
     {
       "id": "L5",
       "label": "Articulation",
       "operation": "nommer les trois voyelles et les quatre consonnes d'appui, reconnaître une paire minimale, choisir une aide",
       "weight": 1,
-      "savoir": "Articulation : phonème, triangle vocalique, séries ▲ (voyelles, consonnes d'appui), paire minimale, méthode"
+      "savoir": "L’enfant distingue les sons avant de bien les prononcer. Il construit d’abord les voyelles [a], [i], [u] et les consonnes [p], [t], [m], [f], à l’avant de la bouche ; [l] et [r] viennent en dernier, et une paire minimale, deux mots qu’un seul phonème distingue, l’aide à entendre puis à produire un contraste."
     },
     {
       "id": "L6",
       "label": "Lexique",
       "operation": "définir, classer un emploi de mot, distinguer comprendre et produire",
       "weight": 1,
-      "savoir": "Lexique : explosion lexicale, effet Matthieu, compréhension / production, sous- et sur-extension"
+      "savoir": "Entre 18 et 36 mois, l’enfant apprend des mots de plus en plus vite (explosion lexicale) ; il en comprend plus qu’il n’en dit et leur donne parfois un sens trop large (sur-extension) ou trop étroit (sous-extension). Plus tard, lire enrichit le lexique, qui aide à comprendre et à lire encore : les écarts se creusent (effet Matthieu)."
     },
     {
       "id": "L6b",
@@ -19489,91 +19489,91 @@
       "label": "Syntaxe",
       "operation": "définir, rattacher une observation à un axe, compléter un système à trois temps, repérer une complexité",
       "weight": 1,
-      "savoir": "Syntaxe : explosion syntaxique, quatre axes de Boisseau, trois systèmes temporels (en entier), phrases complexes"
+      "savoir": "À partir de 2 ans et demi, les phrases s’allongent et des phrases complexes apparaissent : c’est l’explosion syntaxique. Avec Boisseau, on aide l’enfant sur quatre axes : diversifier ses pronoms, ses temps et ses prépositions, et construire des phrases complexes, d’abord avec « parce que »."
     },
     {
       "id": "L7.1",
       "label": "Systèmes temporels de Boisseau : idée et lecture d'un énoncé",
       "operation": "dire à quoi servent les systèmes, repérer le repère temporel d'un énoncé",
       "weight": 1,
-      "savoir": "À quoi servent les systèmes à trois temps (situer les évènements) et comment les lire dans un énoncé d'enfant"
+      "savoir": "Les trois systèmes à trois temps de Boisseau apparaissent l’un après l’autre, entre 3 et 6 ans : le premier part du présent, le deuxième d’un moment passé, le troisième d’un moment futur. Dans chacun, un temps dit ce qui est en cours, un autre ce qui est déjà accompli, un autre ce qui reste à venir."
     },
     {
       "id": "L7.2",
       "label": "Relations temporelles fines à l'intérieur d'un système",
       "operation": "situer une forme verbale par rapport au repère d'un système",
       "weight": null,
-      "savoir": "Antériorité, postériorité et simultanéité relatives au temps de référence d'un système"
+      "savoir": "Dans un système à trois temps, on lit un verbe par rapport au repère du système, pas au moment où l’enfant parle. Dans « Moi, j’traversais le mur. […] Après, j’allais toucher le foulard rouge », toucher est à venir par rapport à la traversée, même si tout est déjà passé."
     },
     {
       "id": "L8",
       "label": "Développement du récit",
       "operation": "distinguer les deux récits, définir cohérence et cohésion, situer une production sans attribuer un âge",
       "weight": 1,
-      "savoir": "Développement du récit : récit du quotidien / d'imagination, repères, cohérence / cohésion"
+      "savoir": "L’enfant raconte d’abord le quotidien : une suite d’actions, ou un problème aussitôt réglé ; dans le récit d’imagination, la résolution se fait attendre. La cohérence est la logique des évènements ; la cohésion, les mots qui les relient, connecteurs et pronoms de reprise."
     },
     {
       "id": "L9",
       "label": "Langage en situation / d'évocation",
       "operation": "définir, classer une phrase d'enfant, dire à quoi sert l'album écho",
       "weight": 1,
-      "savoir": "Langage en situation / d'évocation, album écho"
+      "savoir": "Le langage en situation parle de ce que l’on voit, ressent ou fait maintenant ; le langage d’évocation, de ce que l’on n’est pas en train de vivre : le passé, l’imaginaire, l’avenir. On amène peu à peu les élèves vers l’évocation, par exemple avec l’album écho, où l’enfant raconte à partir de photos de lui en activité."
     },
     {
       "id": "L10",
       "label": "Bilinguisme",
       "operation": "définir les trois situations, classer un élève, rattacher une caractéristique, tirer la conséquence scolaire",
       "weight": 1,
-      "savoir": "Trois situations de bilinguisme et leurs caractéristiques ; quatre étapes de l'allophone ; compétences académiques / conversationnelles"
+      "savoir": "Les trois situations de bilinguisme se distinguent par le moment où arrive la seconde langue : très tôt, avec la première (précoce simultané : de 0 à 3 ans selon le cours, dès la naissance selon Abdelilah-Bauer), entre 3 et 6 ans (précoce consécutif) ou après 6 ans (tardif). Dans ce dernier cas, l’élève doit aussi acquérir la langue des apprentissages scolaires, pas seulement celle de la conversation."
     },
     {
       "id": "L10.1",
       "label": "Les quatre étapes de l'enfant allophone",
       "operation": "situer un élève dans les étapes",
       "weight": 2,
-      "savoir": "Phase muette, langage télégraphique, phrases dans la langue de scolarisation, et repérage de l'ensemble des étapes (bilinguisme précoce consécutif) ; l'étape « langue 1 » a son sous-savoir L10.3"
+      "savoir": "Entre 3 et 6 ans, un enfant allophone passe souvent par quatre étapes : il parle sa langue 1, traverse une phase muette où il parle peu, combine quelques mots (langage télégraphique), puis produit des phrases dans la langue de l’école."
     },
     {
       "id": "L10.3",
       "label": "Première étape de l'allophone : la langue 1",
       "operation": "reconnaître l'étape « langue 1 »",
       "weight": 1,
-      "savoir": "Un élève allophone qui arrive parle d'abord sa langue 1"
+      "savoir": "Un élève allophone qui arrive parle souvent d’abord sa langue 1, comme si elle suffisait pour communiquer en classe."
     },
     {
       "id": "O1",
       "label": "Oral outil / objet",
       "operation": "définir, classer une activité, nommer les missions, caractériser un dispositif",
       "weight": 1,
-      "savoir": "Oral outil pour apprendre / objet d'enseignement ▲ ; quatre missions ; dispositif qui enseigne l'oral"
+      "savoir": "L’oral est un outil quand on parle pour apprendre autre chose ; il est un objet d’enseignement quand on apprend à mieux comprendre ou produire de l’oral. C’est l’objectif qui fait la différence, pas l’activité ni le type d’oral ; enseigné avec des objectifs clairs, l’oral aide à réduire les inégalités sociales."
     },
     {
       "id": "O2",
       "label": "Langue parlée",
       "operation": "définir, repérer une dislocation, distinguer langue parlée et registre fautif",
       "weight": 1,
-      "savoir": "Caractéristiques de la langue parlée, oral standard, dislocation"
+      "savoir": "La langue parlée n’est pas un français fautif : elle se construit pendant qu’on parle et varie selon la situation. La reprise du sujet (« La fille, elle… »), « on » pour « nous » ou la négation sans « ne » y sont acceptables, même quand on attend un registre standard."
     },
     {
       "id": "O3",
       "label": "Oral domaine disciplinaire, rapport à l'oral, régulation",
       "operation": "expliquer en quoi l'oral est un domaine disciplinaire, y situer « parler – dire », dire son rôle dans la lecture et l'écriture",
       "weight": 2,
-      "savoir": "Oral comme domaine disciplinaire : missions conjointes, rapport à l'oral, régulation émotionnelle ▲"
+      "savoir": "L’oral est un domaine du français à part entière, au même niveau que l’écrit, avec ses propres objectifs (L1 13-14), et il s’apprend en lien avec la lecture et l’écriture. Chacun y vient avec son rapport à l’oral, que Colognesi décrit en huit dimensions, par exemple affective, relationnelle ou identitaire."
     },
     {
       "id": "O3.1",
       "label": "Régulation émotionnelle",
       "operation": "définir la régulation émotionnelle",
       "weight": 1,
-      "savoir": "Régulation émotionnelle ▲ : Sous-compétence de la communication orale : gérer les émotions que suscite la prise de parole, notamment par le corps, le paraverbal et le non-verbal"
+      "savoir": "Parler devant les autres fait naitre des émotions qui pèsent sur ce qu’on dit. La régulation émotionnelle consiste à agir sur ces émotions, par exemple en se préparant, en ralentissant ou en posant sa voix et son corps."
     },
     {
       "id": "O3.2",
       "label": "Rapport à l'oral",
       "operation": "définir le rapport à l'oral",
       "weight": 1,
-      "savoir": "Rapport à l'oral : croyances qu'une personne se construit à propos de la parole et de l'écoute"
+      "savoir": "Le rapport à l’oral, ce sont les croyances qu’une personne se construit au fil de sa vie sur la prise de parole et l’écoute. En prendre conscience permet de le transformer."
     },
     {
       "id": "O4",
@@ -19587,42 +19587,42 @@
       "label": "Verbal, paraverbal, non-verbal, oralité",
       "operation": "définir, classer un comportement",
       "weight": 1,
-      "savoir": "Verbal, paraverbal, non-verbal, co-verbal, oralité"
+      "savoir": "À l’oral, on communique par les mots (verbal), par la voix (paraverbal : articulation, accentuation, rythme, volume, débit) et par le corps (non-verbal : visage, regard, distance, posture, gestes). La voix et le corps forment l’oralité ; les gestes qui accompagnent la parole sont dits co-verbaux."
     },
     {
       "id": "O5.1",
       "label": "Cas simples de classement d'un comportement (verbal, non-verbal)",
       "operation": "classer un comportement évident",
       "weight": 2,
-      "savoir": "Reconnaître le moyen de communication d'un comportement évident : un mot choisi, un geste, un regard ou une expression"
+      "savoir": "Pour classer un comportement, on regarde par quoi il passe : le mot choisi relève du verbal ; ce qui change dans la voix, du paraverbal ; le regard ou l’expression du visage, du non-verbal."
     },
     {
       "id": "O6",
       "label": "Échanges et capacités langagières",
       "operation": "définir, classer une forme d'échange, reconnaître la capacité visée par une relance",
       "weight": 1,
-      "savoir": "Échanges : écoute, conversation, discussion, dialogue, paire adjacente, reformulation ▲, cinq capacités argumentatives"
+      "savoir": "Un dialogue vise un but, une conversation reste plus libre, une discussion examine ensemble une question, un débat cherche à convaincre. Pour penser à plusieurs, les élèves s’écoutent, reformulent et exercent cinq capacités : problématiser, conceptualiser, interpréter, argumenter, recentrer."
     },
     {
       "id": "O6.1",
       "label": "Reconnaître « argumenter » dans une relance",
       "operation": "rattacher une relance à la capacité argumenter",
       "weight": 2,
-      "savoir": "La capacité argumenter (justifier, donner un exemple) repérée dans une relance de l'enseignant"
+      "savoir": "Argumenter, c’est justifier ce qu’on avance : donner une raison ou un exemple, démontrer, expliquer comment on sait que c’est vrai. Une relance comme « Pourquoi ? » ou « Peux-tu donner un exemple ? » fait travailler cette capacité."
     },
     {
       "id": "A1",
       "label": "Progression CO / PO",
       "operation": "définir CO et PO, nommer les étapes, définir la progression spiralaire",
       "weight": 2,
-      "savoir": "Progression CO / PO : définitions, interdépendance ▲, étapes de Dolz et de Pietro, objectifs de fin de cycle 1, progression spiralaire"
+      "savoir": "Comprendre et produire de l’oral se soutiennent : en écoutant, on anticipe à partir de ce qu’on pourrait dire soi-même. Les élèves progressent en spirale : ils retrouvent les mêmes genres au fil de la scolarité, avec des exigences croissantes, de l’entrée à l’école au secondaire."
     },
     {
       "id": "A1.1",
       "label": "Définir compréhension et production de l'oral",
       "operation": "définir CO et PO",
       "weight": 1,
-      "savoir": "Compréhension de l'oral (CO) et production de l'oral (PO) : leurs définitions"
+      "savoir": "Comprendre de l’oral, c’est construire le sens de ce qu’on entend, à partir des mots et de la situation. Produire de l’oral, c’est formuler et organiser sa parole pour quelqu’un, avec les mots, la voix et le corps."
     },
     {
       "id": "A1b",
@@ -19636,7 +19636,7 @@
       "label": "Textes qui argumentent (DVP)",
       "operation": "définir la DVP, la distinguer du débat, classer un apprentissage dans un plan",
       "weight": 1,
-      "savoir": "Textes qui argumentent : DVP (but, trois plans, support inducteur, posture) ; conseil de classe (nommé)"
+      "savoir": "Dans une discussion à visée philosophique, on cherche ensemble une réponse à une question ouverte sur la condition humaine : on définit, on questionne, on justifie, sans chercher à gagner comme dans un débat. L’enseignant·e guide la recherche sans imposer de réponse, et chercher ses mots aide à penser (oral réflexif)."
     },
     {
       "id": "A3",
@@ -19650,28 +19650,28 @@
       "label": "Parodie : idée et ce qu'elle révèle",
       "operation": "dire ce que la parodie révèle par rapport à la parole habituelle",
       "weight": 1,
-      "savoir": "La parodie (jeu de rôles) : à quoi elle sert et ce qu'elle fait apparaître chez l'élève"
+      "savoir": "La parodie est proche du jeu de rôle : on parle « comme Untel » ou « comme on parle dans telle situation ». L’élève y montre des compétences plus variées et plus proches de la norme que dans sa parole habituelle."
     },
     {
       "id": "A3.2",
       "label": "Rôle langagier : notion et utilité du partage",
       "operation": "définir le rôle langagier, dire à quoi sert le partage, dire le rapport rôles-capacités",
       "weight": 1,
-      "savoir": "Ce qu'est un rôle langagier, à quoi sert la répartition des rôles, lien avec les capacités"
+      "savoir": "Un rôle langagier est une responsabilité dans l’échange (animer, présider, reformuler…) : il indique quoi dire, comment le dire et comment se comporter. Partager les rôles donne à plusieurs élèves l’occasion d’exercer des capacités différentes."
     },
     {
       "id": "A3.3",
       "label": "Parodie : repérer la capacité révélée dans un cas",
       "operation": "rattacher un cas à la capacité révélée",
       "weight": 2,
-      "savoir": "Les trois capacités que la parodie fait apparaître : rôles énonciatifs, norme grammaticale, vocabulaire plus riche"
+      "savoir": "En jouant un personnage, l’élève peut montrer trois capacités peu visibles dans sa parole habituelle : assumer un rôle énonciatif (parler comme le personnage), jouer avec la norme grammaticale, employer un vocabulaire plus riche."
     },
     {
       "id": "A3.4",
       "label": "Les sept rôles langagiers, un par un",
       "operation": "reconnaître le rôle tenu dans un extrait",
       "weight": 3,
-      "savoir": "Animer, présider, reformuler, synthétiser, rendre compte, discuter, observer : fonction de chacun"
+      "savoir": "Dans l’atelier de philosophie, chaque rôle a sa fonction : animer, c’est faire avancer la recherche (questionner, faire préciser, relier les interventions) ; présider, distribuer la parole ; reformuler, redire ce qu’un camarade vient de dire ; discuter, donner son point de vue en l’argumentant."
     },
     {
       "id": "A4",
@@ -19685,7 +19685,7 @@
       "label": "Limite de la transcription : l'oral ne laisse pas de traces",
       "operation": "dire ce qu'une transcription ne permet pas d'analyser de façon fiable",
       "weight": 1,
-      "savoir": "L'oral ne laisse pas de traces : une transcription garde les mots et leur organisation, pas la voix ni les gestes"
+      "savoir": "L’oral ne laisse pas de traces : une transcription garde les mots et leur organisation ; elle note au mieux quelques faits de voix (intonation, pauses), mais ne fait pas entendre la voix ni voir les gestes."
     },
     {
       "id": "A4.2",
@@ -19699,35 +19699,35 @@
       "label": "Caractéristiques des récits oraux",
       "operation": "nommer, classer une observation dans une composante, situer un passage dans le schéma",
       "weight": 1,
-      "savoir": "Caractéristiques des récits oraux : quatre traits, raconter / relater, six composantes, schéma narratif (Larivaille), modèle didactique"
+      "savoir": "Un récit oral a des personnages, des actions liées logiquement, une fin et une mise en mots ; il raconte une fiction ou relate des faits présentés comme réels. Un genre oral se décrit par six composantes, et le schéma narratif, en cinq moments, n’éclaire que l’une d’elles : la structuration."
     },
     {
       "id": "A6",
       "label": "Genres textuels : social, littéraire, didactisé",
       "operation": "définir, classer le genre d'un parcours MER comme social ou littéraire, dire ce que devient un genre didactisé",
       "weight": 1,
-      "savoir": "Genre textuel (contenus, structure, textualisation) ; genre social, genre littéraire, genre didactisé"
+      "savoir": "Un genre est une forme de texte reconnue par une communauté, avec des contenus, une structure et une langue. Le genre social est ancré dans le monde réel (l’anecdote), le genre littéraire est une création artistique (le conte de randonnée) ; le genre didactisé a été transformé pour être enseigné."
     },
     {
       "id": "P1",
       "label": "Analyser des productions d'élèves",
       "operation": "ranger une observation sur l'axe de la grille qui l'examine ; repérer capacités et difficultés pour penser la suite de l'enseignement",
       "weight": 1,
-      "savoir": "Analyser une production orale d'élève avec la grille de la formatrice : trois axes (lexico-sémantique, syntaxe, pragmatique) et ligne d'articulation ; démarche d'analyse en cinq points"
+      "savoir": "On observe la production orale d’un élève sur quatre plans : l’articulation, le lexique, la syntaxe et la construction du récit. On relève, avec des indices, ce qu’il maitrise et ce qu’il est en train d’apprendre, pour choisir la suite de l’enseignement."
     },
     {
       "id": "P2",
       "label": "Analyser l'étayage (plans)",
       "operation": "identifier le plan d'une intervention, définir les quatre compétences",
       "weight": 1,
-      "savoir": "Analyser l'étayage sur le plan phonologique, lexical, syntaxique, pragmatique (quatre compétences ; dimensions de Dumais)"
+      "savoir": "Pour dire ce qu’un étayage travaille, on regarde ce que l’adulte change ou demande : les sons (plan phonologique), les mots (lexico-sémantique), la construction de la phrase (syntaxique) ou l’adaptation à l’échange et la conduite du récit (pragmatique). La suite de l’échange montre ce que l’élève en fait."
     },
     {
       "id": "P3",
       "label": "Analyser des dispositifs",
       "operation": "situer le type d'oral, décrire la situation de communication, dire le but et la régulation d'un dispositif",
       "weight": 1,
-      "savoir": "Analyser des dispositifs : types d'oraux, activités ritualisées, cartes à raconter, conte de randonnée, théâtre et marionnettes, scripts, conseil de classe"
+      "savoir": "Pour analyser un dispositif, on part de ce qu’il fait apprendre, puis on regarde ce que disent les élèves et ce que changent les aides. Le type d’oral dit comment la parole est préparée : spontané (sur le moment), planifié (préparé avec un support) ou récité (texte écrit mémorisé)."
     },
     {
       "id": "P3.1",
@@ -19748,7 +19748,7 @@
       "label": "Analyser des interactions",
       "operation": "relier aide de l'adulte et productions ; voir T4, O6, L9",
       "weight": 1,
-      "savoir": "Analyser des interactions (récit, atelier, collectif, album écho)"
+      "savoir": "Dans une interaction, on relie chaque aide de l’adulte à ce que l’élève en fait. Avec toute la classe, on regarde en plus qui parle, si les élèves s’écoutent, et si l’enseignant·e laisse du temps et pose des questions ouvertes."
     },
     {
       "id": "HC",
@@ -19762,5 +19762,5 @@
     "id": "GRILLE_BP1-18FRA_S1_ORAL",
     "version": "v21"
   },
-  "bankRevision": "7995e2d59722"
+  "bankRevision": "9d8d78d6b5f2"
 }

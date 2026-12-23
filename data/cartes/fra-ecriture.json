@@ -434,6 +434,98 @@
    "source": "cours 09, d. 58 et 61 ; bloc, rubrique 3.1.5"
   },
   {
+   "id": "e35",
+   "type": "schema",
+   "notion": "Les cinq phases de la dictée à l’adulte",
+   "bloc": "rubrique 3.1.5",
+   "question": "Remets les cinq phases de la dictée à l’adulte dans l’ordre, de haut en bas.",
+   "schema": {
+    "nom": "Schéma des cinq phases de la dictée à l’adulte",
+    "h": 412,
+    "mots": [
+     "Oral écrivable",
+     "Relecture",
+     "Discussion des enjeux",
+     "Dictée ralentie",
+     "Projet dit à l’oral"
+    ],
+    "boites": [
+     {
+      "x": 58,
+      "y": 8,
+      "w": 244,
+      "h": 54,
+      "c": "#dbe7f4",
+      "l": [
+       "#Discussion des enjeux",
+       "le but, le destinataire"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 94,
+      "w": 244,
+      "h": 54,
+      "c": "#e0eedb",
+      "l": [
+       "#Projet dit à l’oral",
+       "l’élève dit ce qu’il veut écrire"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 180,
+      "w": 244,
+      "h": 54,
+      "c": "#fff0c9",
+      "l": [
+       "#Oral écrivable",
+       "l’élève trouve la phrase à écrire"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 266,
+      "w": 244,
+      "h": 54,
+      "c": "#fbe2cf",
+      "l": [
+       "#Dictée ralentie",
+       "mot à mot, l’adulte écrit"
+      ]
+     },
+     {
+      "x": 58,
+      "y": 352,
+      "w": 244,
+      "h": 54,
+      "c": "#eeeeee",
+      "l": [
+       "#Relecture",
+       "en cours et à la fin"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M180 62 V91"
+     },
+     {
+      "d": "M180 148 V177"
+     },
+     {
+      "d": "M180 234 V263"
+     },
+     {
+      "d": "M180 320 V349"
+     }
+    ],
+    "textes": []
+   },
+   "retenir": "On négocie la phrase avant de la dicter : l’oral écrivable vient avant la transcription, et l’élève y travaille avec l’enseignant·e.",
+   "source": "cours 09, d. 58 ; bloc, rubrique 3.1.5. Dessin fait pour ces cartes à partir de la liste du cours."
+  },
+  {
    "id": "e33",
    "type": "notion",
    "notion": "Dictée à l’adulte : modalités et niveaux",

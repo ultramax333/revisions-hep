@@ -8,7 +8,7 @@
   'use strict';
   const S = window.HEPStore;
   const CARTES = 'hep-revisions-cartes-state-v1';
-  const QCM = { 'shs-qcm-s1': 'hep-revisions-qcm-shs-state-v1', 'dev-qcm-uf1': 'hep-revisions-qcm-dev-state-v1', 'cla-qcm-s1': 'hep-revisions-qcm-cla-state-v1', 'fra-qcm-oral': 'hep-revisions-qcm-oral-state-v1', 'fra-lecture-pilote': 'hep-revisions-qcm-lecture-state-v1' };
+  const QCM = { 'shs-qcm-s1': 'hep-revisions-qcm-shs-state-v1', 'dev-qcm-uf1': 'hep-revisions-qcm-dev-state-v1', 'cla-qcm-s1': 'hep-revisions-qcm-cla-state-v1', 'fra-qcm-oral': 'hep-revisions-qcm-oral-state-v1', 'fra-lecture-pilote': 'hep-revisions-qcm-lecture-state-v1', 'dev-qcm-uf2': 'hep-revisions-qcm-dev-uf2-state-v1', 'fra-qcm-ecriture': 'hep-revisions-qcm-ecriture-state-v1' };
   const parse = text => { try { return JSON.parse(text); } catch (_) { return null; } };
   const date = value => typeof value === 'string' && Number.isFinite(Date.parse(value)) && Date.parse(value) > 0 ? value : null;
 
