@@ -133,6 +133,8 @@ i.acquis { background: var(--j-acquis); } i.encours { background: var(--encours)
 .etat-complet dd { margin-left: auto; font-weight: 600; }
 .fil { display: flex; align-items: flex-end; gap: 3px; height: 6px; } .fil i { flex: 1 1 0; height: 4px; background: var(--piste); }
 .fil i.ok { background: var(--juste-trait); } .fil i.ko { background: none; border: 1px solid var(--faux-trait); }
+.legende { margin: 6px 0 0; text-align: center; }
+.fil.long { gap: 0; } .fil.long i.ko { border: 0; background: var(--faux-trait); }
 .fil i.ici { height: 6px; } .fil i.ici:not(.ok):not(.ko) { background: var(--encre); }
 
 /* ==== En-tête, barre du bas ==== */

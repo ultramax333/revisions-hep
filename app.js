@@ -111,7 +111,8 @@
   // ---------- Avec ou sans les questions ouvertes ----------
   // « Ouvertes » : tout ce à quoi on répond avec ses mots. « À toucher » : les QCM et les schémas.
   // Un choix fait seulement de questions ouvertes les garde : l'interrupteur ne vide jamais un bloc.
-  let sansOuvertes = (() => { try { return localStorage.getItem(OUVERTES_KEY) === '1'; } catch (_) { return false; } })();
+  // Coupé au départ (décision de Maxim, 23.12.2026) : seul un « 0 » enregistré les ajoute.
+  let sansOuvertes = (() => { try { return localStorage.getItem(OUVERTES_KEY) !== '0'; } catch (_) { return true; } })();
   const aToucher = x => x.t === 'q' || x.type === 'schema';
   const selonReglage = list => sansOuvertes && list.some(aToucher) ? list.filter(aToucher) : list;
   const visiblesDe = (m, p) => selonReglage(duBloc(m, p));
@@ -240,6 +241,14 @@
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
     const revoir = list.filter(x => x.etat === 'revoir').sort(parDate), rappel = base.filter(x => x.etat === 'encours' && x.du).sort(parDate);
     if (genre === 'revoir') return revoir.slice(0, taille);
+    // « Tout faire » et les choix précis d'un examen ou d'un bloc : tout, d'un coup. L'ordre fait la reprise : erreurs et
+    // rappels d'abord, puis ce qui n'a pas encore été vu, puis ce qui est déjà réussi.
+    if (genre === 'tout' || genre === 'complet' || taille === Infinity) {
+      const tout = genre === 'complet' || genre === 'anciens' ? list : list.filter(compte);
+      const nouveaux = shuffled(tout.filter(x => x.etat === 'nouveau')).sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
+      return [...revoir, ...tout.filter(x => x.etat === 'encours' && x.du).sort(parDate), ...varie(nouveaux.filter(x => x.base)), ...varie(nouveaux.filter(x => !x.base)),
+        ...tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate), ...tout.filter(x => x.etat === 'acquis').sort(parDate)];
+    }
     const neuf = [...shuffled(base.filter(x => x.etat === 'nouveau'))].sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
     const neufs = { q: varie(neuf.filter(x => x.t === 'q')), c: varie(neuf.filter(x => x.t === 'c')) };
     const pris = [], prend = (source, n) => { while (n-- > 0 && source.length && pris.length < taille) pris.push(source.shift()); };
@@ -331,11 +340,17 @@
     const s = enCours(), ici = !!s && (propose || s.m === m.id && (!p || blocDe(s) === p));
     // Sur l'accueil, série en cours : « Nouvelle série » et « Reprendre » parlent de la même matière.
     if (propose && s) m = matiere(s.m);
+    // Sur un examen ou un bloc : « Tout faire » (décision de Maxim, 23.12.2026). La série courte reste sur l'accueil.
+    if (!propose) {
+      const mode = p ? 'partie:' + p.id + ':tout' : 'tout', n = composer(m, mode, Infinity).length;
+      const tout = bt(`Tout faire · ${n}`, `data-start="${m.id}|${mode}|0"${n ? '' : ' disabled'}`, ici ? 'court' : 'plein large');
+      return barre(ligneOuvertes(m, p, ici) + (ici ? duo(tout, bt('Reprendre', 'data-a="resume"', 'plein')) : tout) + '<p class="petit doux legende">Tout faire : l’essentiel et les questions à revoir.</p>', 'sans-trait');
+    }
     const mode = p ? 'partie:' + p.id : 'serie', nom = p ? nomBloc(p) : nomCourt(m), n = composer(m, mode, SERIE).length;
     const principal = ici ? bt(`Reprendre · ${esc(nomSerie(s).split(' · ')[0])}`, 'data-a="resume"', 'plein') : bt(`${esc(nom)} · ${n}`, `data-start="${m.id}|${mode}|${SERIE}"${n ? '' : ' disabled'}`, 'plein');
     const court = ici ? bt('Nouvelle série', `data-start="${m.id}|${mode}|${SERIE}"${n ? '' : ' disabled'}`, 'court')
       : bt(`Juste ${COURTE}`, `data-start="${m.id}|${mode}|${COURTE}"${n <= COURTE ? ' disabled' : ''}`, 'court');
-    return barre(ligneOuvertes(m, p, ici) + duo(court, principal), propose ? '' : 'sans-trait');
+    return barre(ligneOuvertes(m, p, ici) + duo(court, principal), '');
   }
 
   // ---------- Sauvegarde : une seule pour tout ----------
@@ -448,7 +463,7 @@
       <div class="corps page"><h1 class="titre" tabindex="-1">${esc(p ? p.titre : m.titre)}</h1><p class="petit ${m.jours !== null && m.jours <= 1 || m.passe ? 'pres' : 'doux'}">${esc(date)}</p>
       ${p ? '' : `<p class="petit doux">${esc(enumere(blocs))}, mélangés.</p>`}
       ${boite(etatComplet(bilan(visiblesDe(m, p))), 'progres')}
-      ${boite(ligne({ t: 'Choisir les questions', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` }), 'choisir')}</div>${barreSerie(m, p)}`;
+      ${boite(ligne({ t: 'Choisir une partie', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` }), 'choisir')}</div>${barreSerie(m, p)}`;
     window.scrollTo(0, 0);
   }
   // « cla » ou « cla-auteurs » : l'examen et, s'il y a lieu, le bloc.
@@ -457,18 +472,19 @@
     const p = m && reste.length ? m.parties.find(x => x.id === reste.join('-')) : undefined;
     return m && (!reste.length || p) ? { m, p } : null;
   }
-  // « Choisir les questions » : tout ce qui n'est pas la série mélangée.
+  // « Choisir une partie » : un bloc, ou une partie des questions.
   function choisir(cible) {
-    const { m, p } = cibleDe(cible), list = visiblesDe(m, p), s = enCours();
+    const { m, p } = cibleDe(cible), list = visiblesDe(m, p);
     const mode = suite => (p ? 'partie:' + p.id + ':' : '') + suite;
     const revoir = list.filter(x => x.etat === 'revoir').length, anciens = list.filter(x => x.ancien).length;
-    const serie = (t, cle, fin) => ligne({ t, fin: `<span class="chiffres${cle === 'revoir' ? ' revoir' : ''}">${fin}</span>`, attrs: `data-start="${m.id}|${mode(cle)}|${SERIE}"`, fleche: false });
-    const types = Object.keys(TYPES).map(t => [t, list.filter(x => x.type === t && x.base).length]).filter(([, n]) => n);
+    const serie = (t, cle, fin) => ligne({ t, fin: `<span class="chiffres${cle === 'revoir' ? ' revoir' : ''}">${fin}</span>`, attrs: `data-start="${m.id}|${mode(cle)}|0"`, fleche: false });
+    const blocs = p ? [] : m.parties.map(q => [q, visiblesDe(m, q).filter(compte).length]).filter(([, n]) => n);
+    const essentiel = list.filter(compte).length;
+    const types = Object.keys(TYPES).map(t => [t, list.filter(x => x.type === t && compte(x)).length]).filter(([, n]) => n);
     const liens = !p ? m.liens : m.liens.filter(([href]) => p.liens ? p.liens.includes(href) : p.banque || p.consignes);
-    const nouvelle = s && s.m === m.id && (!p || blocDe(s) === p) ? ligne({ t: 'Nouvelle série', attrs: `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${SERIE}"`, fleche: false }) : '';
-    const haut = [nouvelle, revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
+    const haut = [list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
       ...liens.map(([href, titre, aide]) => ligne({ t: esc(titre), s: aide ? esc(aide) : '', href }))].filter(Boolean);
-    ouvrirFeuille('Choisir les questions', `${haut.length ? boite(liste(haut)) : ''}
+    ouvrirFeuille('Choisir une partie', `${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
       ${types.length ? boite(`<h3 class="entete">Un type de question</h3>${liste(types.map(([t, n]) => serie(TYPES[t], 'type:' + t, n)))}`) : ''}
       ${boite(pli('consignes-' + cible, 'Consignes et sources', '<p class="petit doux" role="status">Chargement…</p>', { attrs: `data-consignes="${cible}"` }))}`);
     feuille.querySelectorAll('details[data-consignes][open]').forEach(chargerConsignes);
@@ -527,7 +543,7 @@
   const savais = conseille => `<div class="duo" role="group" aria-label="Est-ce que tu savais ?">${bt(ic('faux') + 'À revoir', 'data-a="non"', 'non' + (conseille === false ? ' conseil' : ''))}${bt(ic('juste') + 'Je savais', 'data-a="oui"', 'oui' + (conseille === true ? ' conseil' : ''))}</div>`;
   const uneAction = (action, label) => barre(bt(label, `data-a="${action}"`, 'plein large'));
   // Un trait par question : plein si su, contour si à revoir. Doublé du compteur pour les lecteurs d'écran.
-  const fil = () => `<span class="fil" aria-hidden="true">${session.items.map((_, i) => `<i class="${session.res[i] === true ? 'ok' : session.res[i] === false ? 'ko' : ''}${i === session.pos ? ' ici' : ''}"></i>`).join('')}</span>`;
+  const fil = () => `<span class="fil${session.items.length > 40 ? ' long' : ''}" aria-hidden="true">${session.items.map((_, i) => `<i class="${session.res[i] === true ? 'ok' : session.res[i] === false ? 'ko' : ''}${i === session.pos ? ' ici' : ''}"></i>`).join('')}</span>`;
   const repondu = () => session.res[session.pos] !== undefined && session.res[session.pos] !== null;
   // La réponse est-elle ouverte à l'écran ? Alors « Préc. » laisse la place à la suite.
   const ouverte = c => c.item.t === 'q' ? (c.item.sc ? ui.revealed : c.item.c !== undefined) : c.card.schema ? !!ui.ok || schemaDone(c) : ui.revealed || !!ui.guide && (ui.open || ui.step > 0);
@@ -713,7 +729,7 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
@@ -905,7 +921,7 @@
     if (boxNode) return touchBox(+boxNode.dataset.box);
     const button = event.target.closest('button'); if (!button || button.disabled) return;
     const d = button.dataset;
-    if (d.start) { const [id, mode, taille] = d.start.split('|'); return start(id, mode, +taille); }
+    if (d.start) { const [id, mode, taille] = d.start.split('|'); return start(id, mode, +taille || Infinity); }
     const c = location.hash === '#s' && session && session.pos < session.items.length ? current() : null;
     if (d.pick !== undefined) {
       if (Date.now() - dragged < 400) return;
