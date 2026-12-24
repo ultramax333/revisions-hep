@@ -705,18 +705,6 @@ pre.exercise-text { white-space: pre-wrap; overflow-wrap: anywhere; font: inheri
 .know-op { display: block; margin-top: 2px; color: var(--text-dim); font-size: 0.8125rem; line-height: 1.4; }
 .qcm-courses .know-scope { margin: 8px 0 4px; font-size: 0.8125rem; }
 .course-card-liens { border-style: dashed; }
-.quick-level { margin: 6px 0 6px; padding: 12px 0 4px; border-top: 1px solid var(--border); }
-.quick-level-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
-.quick-level-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 8px 10px; border: 2px solid transparent; border-radius: 14px; background: var(--bg-card-2); color: var(--text); font: inherit; font-size: 0.9375rem; font-weight: 700; line-height: 1.25; text-align: center; cursor: pointer; transition: transform 80ms ease, background-color 120ms ease; }
-.quick-level-button:active { transform: scale(0.97); background: var(--bg-press); }
-.quick-level-button[aria-pressed="true"] { background: var(--selected); color: var(--text-on-selected); border-color: var(--selected-shadow); font-weight: 800; }
-.quick-level-button[aria-pressed="true"]::before { content: "✓"; content: "✓" / ""; font-weight: 900; }
-.quick-level-button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-.quick-level .help-text { margin: 8px 0 0; font-size: 0.875rem; }
-.quick-level-archive { margin-top: 16px; }
-@media (hover: hover) { .quick-level-button:not([aria-pressed="true"]):hover { background: var(--bg-press); } }
-@media (min-width: 700px) { .quick-level-buttons { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 389px) { .quick-level-button { font-size: 0.875rem; padding-inline: 6px; } }
 /* v23 : une carte dont l'encadré est ouvert n'étire pas sa voisine sur grand écran. */
 .qcm-courses { align-items: start; }
 .qcm-courses .course-card { align-content: start; }

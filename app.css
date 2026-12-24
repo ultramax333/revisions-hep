@@ -146,6 +146,17 @@ i.acquis { background: var(--j-acquis); } i.encours { background: var(--encours)
 .barre { position: sticky; bottom: 0; z-index: 3; padding: 8px max(16px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: var(--fond); border-top: 1px solid var(--filet); }
 .barre.sans-trait { border-top: 0; padding-top: 0; }
 .barre > .consigne { margin-bottom: 8px; font-size: .9375rem; line-height: 1.35; font-weight: 500; }
+/* L'avis, après la réponse : une ligne discrète au-dessus des boutons, 44 px à toucher. */
+.barre-avis { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 8px; }
+.barre-avis .bt { flex: 1 1 auto; min-height: 44px; gap: 6px; padding: 4px 6px; border-color: var(--filet); font-size: .875rem; font-weight: 500; white-space: nowrap; }
+.barre-avis.seul { margin-bottom: 6px; } .barre-avis.seul .bt { flex: 0 1 auto; padding-inline: 16px; }
+.barre-avis svg { width: 16px; height: 16px; }
+/* Petit téléphone : le plus long des trois libellés se passe de son icône. */
+@container (max-width: 22rem) { .barre-avis { gap: 6px; } .barre-avis:not(.seul) [data-a="commentaire"] svg { display: none; } }
+.barre-avis .bt[aria-pressed="true"] { font-weight: 700; } .barre-avis .bt[aria-pressed="true"] svg { fill: currentColor; }
+.note-avis { margin: -4px 0 8px; color: var(--doux); font-size: .8125rem; line-height: 1.3; text-align: center; }
+/* Au clavier, un élément atteint ne reste pas caché sous la barre. */
+.carte :is(button, summary, a, input, textarea) { scroll-margin-block: 88px 150px; }
 
 /* ==== Aujourd'hui ==== */
 /* Une ligne par bloc : son nom et sa jauge. */
@@ -282,6 +293,7 @@ dialog.feuille::backdrop { background: rgb(31 35 40 / .45); }
 .feuille-corps > * + * { margin-top: 14px; }
 .feuille-bas { padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--filet); }
 .provenance p + p { margin-top: 4px; }
+.carte > .provenance { margin-top: 16px; }
 .toast { position: fixed; z-index: 25; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 10px 14px; border-radius: 6px; background: var(--encre); color: var(--fond); font-size: .9375rem; line-height: 1.35; }
 
 /* ==== Page d'aide ==== */

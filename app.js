@@ -38,6 +38,9 @@
 
   function toast(message) {
     const node = document.getElementById('toast'); node.textContent = message; node.hidden = false;
+    // La barre qui porte les avis est plus haute : le message passe au-dessus, sans la couvrir.
+    const rang = app.querySelector('.barre-avis')?.closest('.barre');
+    node.style.bottom = rang ? rang.getBoundingClientRect().height + 8 + 'px' : '';
     clearTimeout(toast.timer); toast.timer = setTimeout(() => { node.hidden = true; }, 4000);
   }
   function shuffled(list) {
@@ -556,8 +559,18 @@
   const blocs = l => l.map(x => bloc(x)).join('');
   const relireCoche = card => Array.isArray(card.coche) ? `<section class="partie"><h3>Relis ta réponse</h3>${card.coche.map(x => `<label class="case"><input type="checkbox"><span>${md(x)}</span></label>`).join('')}<p class="petit doux">Un repère pour te relire, pas les critères de l’examen.</p></section>` : '';
   const retenir = card => card.retenir ? partie('À retenir', `<p><strong>${md(card.retenir)}</strong></p>`, { menu: true }) : '';
-  const ligneAvis = () => ligne({ t: 'Avis et source', attrs: 'data-a="avis"' });
-  const finCarte = card => boite(relireCoche(card) + retenir(card) + ligneAvis());
+  const boiteSi = contenu => contenu ? boite(contenu) : '';
+  // D'où vient la question : en petit, sous tout le reste, une fois la réponse ouverte.
+  function source(c) {
+    const lignes = [];
+    if (c.item.t === 'c') {
+      const { card, deck } = c;
+      const origine = [card.origine, card.type === 'guidee' && !/propos/i.test(card.origine || '') ? 'Réponse proposée pour l’entraînement : ce n’est pas un barème.' : ''].filter(Boolean).join(' ');
+      lignes.push([partieDe(c), deck.types[card.type].nom].filter(Boolean).join(' · '), 'Source : ' + (card.source || 'non indiquée') + (card.bloc ? ' · bloc : ' + card.bloc : ''), origine);
+    } else lignes.push([partieDe(c), c.item.sc ? 'Sans les choix' : c.e.step.ancienExamen ? 'Ancien examen' : 'QCM', c.b.groups.get(c.e.q.courseGroupKey)].filter(Boolean).join(' · '));
+    return `<div class="petit doux provenance">${lignes.filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('')}</div>`;
+  }
+  const finCarte = c => boiteSi(relireCoche(c.card) + retenir(c.card)) + source(c);
   const savais = conseille => `<div class="duo" role="group" aria-label="Est-ce que tu savais ?">${bt(ic('faux') + 'À revoir', 'data-a="non"', 'non' + (conseille === false ? ' conseil' : ''))}${bt(ic('juste') + 'Je savais', 'data-a="oui"', 'oui' + (conseille === true ? ' conseil' : ''))}</div>`;
   const uneAction = (action, label) => barre(bt(label, `data-a="${action}"`, 'plein large'));
   // Un trait par question : plein si su, contour si à revoir. Doublé du compteur pour les lecteurs d'écran.
@@ -601,6 +614,7 @@
     if (!ui || ui.pos !== session.pos) ui = newUI(c);
     app.innerHTML = `${entete(c)}<article class="corps carte">${meta(c)}${vue(c)}</article>${bas(c)}`;
     if (c.card?.schema) drawSchema(c);
+    majPouces();
     const node = focus && app.querySelector(focus);
     if (node) { node.focus({ preventScroll: true }); montrer(node); } else { window.scrollTo(0, 0); if (c.card?.schema) decouvrirCase(); }
   }
@@ -618,23 +632,33 @@
     window.scrollBy({ top: r.height > bas - haut ? r.top - haut - 8 : Math.min(r.top - haut - 8, r.bottom - bas), behavior: 'instant' });
   }
   const vue = c => c.item.t === 'q' ? c.item.sc ? qcmSansChoix(c) : qcmView(c) : cardView(c);
+  // Après la réponse, l'avis se donne sans défiler, au-dessus des boutons. Sur une carte, rien ne s'envoie :
+  // « Commentaire » seulement, qui ouvre la feuille où la remarque se copie.
+  const cleAvis = c => c.key + (c.item.sc ? '/sc' : '');
+  function barreAvis(c) {
+    const b = (nom, icone, attrs) => bt(icone + nom, attrs);
+    const commentaire = b('Commentaire', Avis.icones.commentaire, 'data-a="commentaire"');
+    if (c.item.t === 'c') return `<div class="barre-avis seul">${commentaire}</div>`;
+    return `<div class="barre-avis" role="group" aria-label="Ton avis sur cette question" data-avis="${esc(cleAvis(c))}">${b('Utile', Avis.icones.up, 'data-a="vote" data-vote="up" aria-pressed="false"')}${b('Pas claire', Avis.icones.down, 'data-a="vote" data-vote="down" aria-pressed="false"')}${commentaire}</div><p class="note-avis">Ton avis part à Maxim, avec un n° d’appareil.</p>`;
+  }
+  const barreSavais = (c, conseille) => barre(barreAvis(c) + savais(conseille));
   function bas(c) {
     if (c.item.t === 'q') {
-      if (c.item.sc) return ui.revealed ? barre(savais()) : uneAction('reveal', 'Voir la réponse');
+      if (c.item.sc) return ui.revealed ? barreSavais(c) : uneAction('reveal', 'Voir la réponse');
       if (c.item.c === undefined) return '';
       const juste = c.item.c === c.e.step.correctId, dernier = session.pos + 1 >= session.items.length;
       const devine = bt(c.item.g ? ic('juste') + 'À revoir' : 'J’ai deviné', `data-a="devine" aria-pressed="${!!c.item.g}"`, 'court');
       const apres = bt((dernier ? 'Voir le bilan' : 'Suivante') + ic('suite'), 'data-a="next"', 'plein');
-      return barre(duo(...(juste ? [devine, apres] : [apres])));
+      return barre(barreAvis(c) + duo(...(juste ? [devine, apres] : [apres])));
     }
     if (c.card.schema) return schemaBar(c);
     if (ui.guide) {
       const g = guidage(c.card), n = g.steps.length;
-      if (ui.step >= n) return barre(savais(ui.marks.every(Boolean)));
+      if (ui.step >= n) return barreSavais(c, ui.marks.every(Boolean));
       if (!ui.open) return barre(`<p class="consigne" aria-hidden="true">Partie ${ui.step + 1} sur ${n} : ${md(g.steps[ui.step][0])}</p>${bt('Voir cette partie', 'data-a="step-open"', 'plein large')}`);
       return barre(`<div class="duo" role="group" aria-label="Cette partie">${bt(ic('faux') + 'Pas complet', 'data-a="step-ko"', 'non')}${bt(ic('juste') + 'Je l’avais', 'data-a="step-ok"', 'oui')}</div>`);
     }
-    return ui.revealed ? barre(savais()) : uneAction('reveal', 'Voir la réponse');
+    return ui.revealed ? barreSavais(c) : uneAction('reveal', 'Voir la réponse');
   }
   // Répondre de tête par défaut ; écrire reste à un toucher.
   const champReponse = (id, valeur, nom, lignes) => `<label class="champ"><span class="vh">${esc(nom)}</span><textarea id="${id}" rows="${lignes}" maxlength="${id === 'carte-etape' ? 2000 : 4000}" placeholder="Ma réponse">${esc(valeur)}</textarea></label>`;
@@ -656,7 +680,7 @@
     if (card.schema) return haut + schemaView(c);
     if (ui.guide) return haut + guideView(c);
     if (!ui.revealed) return haut + saisie(c);
-    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${blocs([...(card.etapes || []), ...(card.reponse || [])])}</section>${finCarte(card)}`;
+    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${blocs([...(card.etapes || []), ...(card.reponse || [])])}</section>${finCarte(c)}`;
   }
   // Une réponse guidée, une partie à la fois.
   function guideView(c) {
@@ -664,7 +688,7 @@
     const faites = g.steps.slice(0, ui.step).map((s, i) => bloc(s, ui.marks[i])).join('');
     if (ui.step >= n) {
       const bien = ui.marks.filter(Boolean).length;
-      return `<p class="phrase-etat carte-reponse" tabindex="-1" role="status">${pl(bien, 'partie')} sur ${n}.</p>${dejaFait()}${boite(faites)}${g.extras.length ? boite(blocs(g.extras)) : ''}${finCarte(c.card)}`;
+      return `<p class="phrase-etat carte-reponse" tabindex="-1" role="status">${pl(bien, 'partie')} sur ${n}.</p>${dejaFait()}${boite(faites)}${g.extras.length ? boite(blocs(g.extras)) : ''}${finCarte(c)}`;
     }
     const [titre, corps] = g.steps[ui.step], ecrit = c.item.steps?.[ui.step] || '';
     const contenu = ui.open ? `${ecrit.trim() ? `<div class="cite"><b class="petit">Ta réponse</b>${texte(ecrit)}</div>` : ''}<div class="revele">${texte(corps)}</div>` : ui.ecrire || ecrit ? champReponse('carte-etape', ecrit, titre, 3) : lienEcrire();
@@ -705,32 +729,63 @@
       const li = x => { const k = l.indexOf(x), et = etat(x); return `<li><div class="choix ${et}" data-etat="${et}"><span class="lettre">${marque(x, k)}</span><span>${et === 'passee' ? '' : `<b class="quoi">${dit(x)}</b>`}<span class="texte">${md(x.text)}</span></span></div><div class="note-choix">${texte(x.explanation)}</div></li>`; };
       corps = `${verdict}<ul>${l.filter(x => etat(x) !== 'passee').map(li).join('')}</ul>${replie(`<ul>${reste.map(li).join('')}</ul>`)}`;
     }
-    return `${haut}${boite(corps, 'correction')}${boite(apprendre(c) + ligneAvis())}`;
+    return `${haut}${boite(corps, 'correction')}${boiteSi(apprendre(c))}${source(c)}`;
   }
   // Réussi une fois avec les choix : la question revient sans eux, comme à un examen rédigé.
   function qcmSansChoix(c) {
     const { q, step } = c.e, correct = step.choices.find(x => x.id === step.correctId);
     const haut = contexte(q, step) + enonce(step.prompt);
     if (!ui.revealed) return haut + saisie(c);
-    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}`, { menu: true })}</section>${boite(apprendre(c) + ligneAvis())}`;
+    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}`, { menu: true })}</section>${boiteSi(apprendre(c))}${source(c)}`;
   }
 
-  // ---------- Avis et source : d'où vient la question, deux pouces, un signalement ----------
-  function avis() {
+  // ---------- Avis : deux pouces et un commentaire ; sur une carte, le commentaire seul ----------
+  const donneesQcm = c => {
+    const { item } = c, { q, step } = c.e;
+    return { banque: item.b, q, step, sc: !!item.sc, revele: !!ui?.revealed || item.c !== undefined, reponse: item.txt || '', choisi: item.c,
+      ordre: S.fixedOrder?.(step) || (item.o || step.choices.map(x => x.id)).filter(id => step.choices.some(x => x.id === id)) };
+  };
+  // Les pouces de la barre disent l'avis gardé sur l'appareil ; la barre n'est pas redessinée (le focus y reste).
+  async function majPouces() {
+    const rang = app.querySelector('.barre-avis[data-avis]'), c = rang && current();
+    if (!c || c.item.t !== 'q') return;
+    let valeur;
+    try { valeur = await Avis.lireVote(() => donneesQcm(c)); } catch (_) { return; }
+    if (rang.isConnected) rang.querySelectorAll('[data-vote]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vote === valeur)));
+  }
+  Avis.ecouter(majPouces);
+  // « Utile » : un toucher. « Pas claire » : enregistré, puis la feuille pour dire pourquoi.
+  async function voter(c, valeur) {
+    const cle = cleAvis(c), pos = session.pos;
+    try { await Avis.voter(() => donneesQcm(c), valeur); } catch (error) { return toast(error.message); }
+    await majPouces();
+    // Passé à autre chose entre-temps : ni feuille ni message.
+    if (feuille || location.hash !== '#s' || session?.pos !== pos || app.querySelector('.barre-avis')?.dataset.avis !== cle) return;
+    if (valeur === 'down') avis(); else toast('Noté « Utile ». Merci !');
+  }
+  // Dans la feuille, amène le commentaire à la vue, sans déplacer le focus (le clavier ne s'ouvre pas tout seul).
+  function voirDansFeuille(d, selecteur) {
+    const zone = d.querySelector('.feuille-corps'), node = d.querySelector(selecteur);
+    if (!d.isConnected || !zone || !node) return;
+    const z = zone.getBoundingClientRect(), r = node.getBoundingClientRect();
+    zone.scrollTop += Math.max(0, Math.min(r.top - z.top - 8, r.bottom - z.bottom + 8));
+  }
+  function avis(commenter) {
     const c = current(); if (!c) return;
     if (c.item.t === 'c') {
-      const { card, deck } = c;
-      const origineCarte = [card.origine, card.type === 'guidee' && !/propos/i.test(card.origine || '') ? 'Réponse proposée pour l’entraînement : ce n’est pas un barème.' : ''].filter(Boolean).join(' ');
-      const provenance = `<div class="petit doux provenance"><p>${esc([partieDe(c), deck.types[card.type].nom].filter(Boolean).join(' · '))}</p><p>Source : ${esc(card.source || 'non indiquée')}${card.bloc ? ' · bloc : ' + esc(card.bloc) : ''}</p>${origineCarte ? `<p>${esc(origineCarte)}</p>` : ''}</div>`;
-      const zone = Avis.zoneCarte();
-      const d = ouvrirFeuille('Avis et source', provenance + zone.corps, zone.bas);
-      return Avis.brancherCarte(d, () => ({ repo, paquet: c.item.d, carte: card.id, revision: c.rev, source: card.source || '', question: card.question, reponse: reponseCarte(card) }));
+      const { card } = c, zone = Avis.zoneCarte();
+      const d = ouvrirFeuille('Commentaire', zone.corps, zone.bas);
+      Avis.brancherCarte(d, () => ({ repo, paquet: c.item.d, carte: card.id, revision: c.rev, source: card.source || '', question: card.question, reponse: reponseCarte(card) }));
+      if (commenter) voirDansFeuille(d, '.champ');
+      return;
     }
-    const item = c.item, q = c.e.q, step = c.e.step;
-    const provenance = `<p class="petit doux provenance">${esc([partieDe(c), item.sc ? 'Sans les choix' : step.ancienExamen ? 'Ancien examen' : 'QCM', c.b.groups.get(q.courseGroupKey)].filter(Boolean).join(' · '))}</p>`;
-    const d = ouvrirFeuille('Avis et source', provenance + Avis.zoneQcm().corps);
-    Avis.brancherQcm(d, () => ({ banque: item.b, q, step, sc: !!item.sc, revele: !!ui?.revealed || item.c !== undefined, reponse: item.txt || '', choisi: item.c,
-      ordre: S.fixedOrder?.(step) || (item.o || step.choices.map(x => x.id)).filter(id => step.choices.some(x => x.id === id)) }));
+    const d = ouvrirFeuille('Avis', Avis.zoneQcm().corps);
+    const pret = Avis.brancherQcm(d, () => donneesQcm(c));
+    if (!commenter) return;
+    d.querySelector('details').open = true;
+    voirDansFeuille(d, 'details');
+    // Les motifs d'un « Pas claire » arrivent après : ils repoussent le champ.
+    pret.then(() => voirDansFeuille(d, 'details'));
   }
 
   // ---------- Écran 4 : le bilan ----------
@@ -853,7 +908,7 @@
   function schemaView(c) {
     const fini = schemaDone(c);
     return `<div class="boite schema"><div class="etat-schema"><p role="status" id="schema-status" tabindex="-1">${schemaStatus(c)}</p>${ui.zoom ? bt('Vue entière', 'data-a="zoom"', 'nu') : bt('Options', 'data-a="options"', 'nu')}</div><div class="papier${ui.zoom ? ' zoom' : ''}" id="schema-paper"></div></div>
-      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${liensRates(c)}${boite(blocs(c.card.reponse || []) + retenir(c.card) + ligneAvis())}</section>` : ''}`;
+      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${liensRates(c)}${boiteSi(blocs(c.card.reponse || []) + retenir(c.card))}</section>${source(c)}` : ''}`;
   }
   // Flèches fausses : la place manque sur le trait pour « Toi : », la réponse et ce qu'on avait mis sont dits dessous.
   function liensRates(c) {
@@ -869,7 +924,7 @@
   }
   // Les mots restent sous le pouce : la case choisie est en bleu, on touche seulement le mot.
   function schemaBar(c) {
-    if (schemaDone(c)) return barre(savais(ui.ok ? Object.values(ui.ok).every(Boolean) : undefined));
+    if (schemaDone(c)) return barreSavais(c, ui.ok ? Object.values(ui.ok).every(Boolean) : undefined);
     if (ui.mode !== 'place') return barre(duo(bt('Voir la réponse', 'data-a="show-all"', 'court'), bt(`${nomCase(c.card.schema.boites[0])} suivante`, 'data-a="show-next"', 'plein')));
     const left = [...ui.pool];
     for (const label of Object.values(ui.placed)) { const at = left.indexOf(label); if (at >= 0) left.splice(at, 1); }
@@ -1006,7 +1061,8 @@
       }
       case 'oui': return answer(true);
       case 'non': return answer(false);
-      case 'avis': return avis();
+      case 'commentaire': return avis(true);
+      case 'vote': return void (c?.item.t === 'q' && voter(c, d.vote));
       case 'ecrire': ui.ecrire = true; serie(); return (document.getElementById('carte-reponse') || document.getElementById('carte-etape'))?.focus();
       case 'reveal': ui.revealed = true; return serie({ focus: '.reponse' });
       case 'parties': Object.assign(ui, { guide: true, step: 0, open: false, marks: [] }); return serie({ focus: '.guide-step' });

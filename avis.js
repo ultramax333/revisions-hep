@@ -12,7 +12,7 @@
 
   // quick-feedback-store.js sert une collection à la fois (window.QCM_COLLECTION) : un exemplaire par collection,
   // chargés un par un pour que chaque envoyeur garde le bon magasin.
-  const modules = new Map();
+  const modules = new Map(), ecoutes = new Set();
   let file = Promise.resolve();
   function avisDe(scope) {
     if (!modules.has(scope)) {
@@ -20,6 +20,7 @@
         window.QCM_COLLECTION = { id: scope };
         try {
           await script('quick-feedback-store.js'); const store = window.HEPQuickStore;
+          store.subscribe(() => ecoutes.forEach(fn => fn()));
           await script('quick-feedback-send.js'); return { store, send: window.HEPQuickSend };
         } finally { delete window.QCM_COLLECTION; }
       });
@@ -45,10 +46,26 @@
       hint: '', module: q.module || '', course: q.course || '' };
   }
 
-  // La feuille « Avis et source » : app.js l'ouvre et écrit au-dessus d'où vient la question.
+  // Un avis (pouce) se lit et s'écrit de la même façon depuis la barre du bas et depuis la feuille.
+  const questionDe = (q, step) => ({ questionId: q.id + '::qcm::' + step.id, contentRevision: q.qcmRevision });
+  const mode = s => s.question.startsWith('Sans les choix\n\n') ? 'sans-choix' : 'qcm';
+  // L'avis donné avec les choix ne vaut pas pour la même question sans les choix, et inversement.
+  const filActif = (store, state, vote, snap) => { const t = state.threads[store.keyOf(vote)]; return t && mode(t.current.snapshot) === mode(snap) ? t : null; };
+  async function lireVote(donnees) {
+    const x = donnees(), snap = capture(x), { store } = await avisDe(x.banque);
+    return filActif(store, await store.read(), questionDe(x.q, x.step), snap)?.current.value || '';
+  }
+  // L'instantané est pris au toucher, avant toute attente.
+  async function voter(donnees, valeur) {
+    const x = donnees(), instant = capture(x), { store } = await avisDe(x.banque);
+    await store.setVote(questionDe(x.q, x.step), valeur, instant);
+  }
+
+  // La feuille « Avis » (ou « Commentaire » sur une carte), ouverte par app.js depuis la barre du bas.
   // Icônes dessinées pour le site (pouces, au trait).
   const trait = d => `<svg class="trait" viewBox="0 0 16 16" aria-hidden="true"><path d="${d}"/></svg>`;
   const POUCE = { up: trait('M4.75 7v6.25h-2V7h2Zm0 .2L7.4 2.1c.9-.1 1.6.6 1.6 1.6V6h3.3c.9 0 1.5.8 1.3 1.6l-1.1 4.6c-.2.6-.7 1.05-1.3 1.05H4.75'), down: trait('M4.75 9V2.75h-2V9h2Zm0-.2 2.65 5.1c.9.1 1.6-.6 1.6-1.6V10h3.3c.9 0 1.5-.8 1.3-1.6l-1.1-4.6c-.2-.6-.7-1.05-1.3-1.05H4.75') };
+  const BULLE = trait('M2.75 3.25h10.5v7.5H8l-3 2.5v-2.5H2.75Z');
   const pouce = (v, nom) => `<button type="button" class="bt pouce" data-pouce="${v}" aria-pressed="false">${POUCE[v]}${nom}</button>`;
   const champ = (nom, cache) => `<label class="champ"><span${cache ? ' class="vh"' : ''}>${nom}</span><textarea id="avis-texte" rows="3" maxlength="7900" placeholder="Ce qui ne va pas"></textarea></label>`;
   const etatEnvoi = '<p class="petit doux" data-envoi-etat role="status">Brouillon sur cet appareil.</p>';
@@ -57,7 +74,7 @@
     return { corps: `<div class="duo" role="group" aria-label="Cette question">${pouce('up', 'Utile et claire')}${pouce('down', 'Pas claire')}</div>
       <div class="pourquoi" data-motifs role="group" aria-label="Pourquoi ? Un seul choix, facultatif" hidden></div>
       <p class="petit doux" data-pouce-etat role="status" hidden></p>
-      <div class="boite"><details class="pli"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z"/></svg><span>Signaler un problème</span></summary><div class="pli-corps">${champ('Ce qui ne va pas', true)}${etatEnvoi}<button type="button" class="bt large" data-envoyer disabled>Envoyer à Maxim</button></div></details></div>
+      <div class="boite"><details class="pli"><summary><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z"/></svg><span>Écrire un commentaire</span></summary><div class="pli-corps">${champ('Ce qui ne va pas', true)}${etatEnvoi}<button type="button" class="bt large" data-envoyer disabled>Envoyer à Maxim</button></div></details></div>
       <p class="petit doux">L’avis part tout seul à Maxim, avec un numéro d’appareil tiré au hasard, sans nom. En cas d’échec, il reste sur cet appareil.</p>` };
   }
   const zoneCarte = () => ({ corps: `${champ('Un problème dans cette carte ?')}<p class="petit doux">Rien ne part tout seul : copie ta remarque, puis envoie-la à Maxim.</p>${etatEnvoi}`, bas: '<button type="button" class="bt large" data-copier disabled>Copier pour Maxim</button>' });
@@ -82,7 +99,7 @@
 
   async function brancherQcm(d, donnees) {
     const { banque, q, step } = donnees();
-    const c = collection(banque), question = { id: q.id + '::qcm::' + step.id, contentRevision: q.qcmRevision };
+    const vote = questionDe(q, step), c = collection(banque), question = { id: vote.questionId, contentRevision: vote.contentRevision };
     const snap = () => capture(donnees());
     window.HEPFeedback.bind();
     // Signalement écrit.
@@ -105,12 +122,10 @@
     let store;
     const dire = texte => { pouceEtat.textContent = texte; pouceEtat.hidden = !texte; };
     try { ({ store } = await avisDe(banque)); } catch (error) { dire(error.message); return; }
-    const mode = s => s.question.startsWith('Sans les choix\n\n') ? 'sans-choix' : 'qcm';
-    const vote = { questionId: question.id, contentRevision: question.contentRevision }, motifs = d.querySelector('[data-motifs]');
+    const motifs = d.querySelector('[data-motifs]');
     motifs.innerHTML = '<p class="petit doux">Pourquoi ? (facultatif)</p><div class="choix-puces">' + store.MOTIFS.map(m => `<button type="button" class="puce" data-motif="${esc(m)}" aria-pressed="false">${esc(m)}</button>`).join('') + '</div>';
     const montrer = async () => {
-      const state = await store.read(), thread = state.threads[store.keyOf(vote)];
-      const actif = thread && mode(thread.current.snapshot) === mode(snap()) ? thread : null;
+      const state = await store.read(), actif = filActif(store, state, vote, snap());
       d.querySelectorAll('[data-pouce]').forEach(b => b.setAttribute('aria-pressed', String(actif?.current.value === b.dataset.pouce)));
       const motif = actif ? store.splitComment(actif.current.comment).motif : '';
       motifs.hidden = actif?.current.value !== 'down';
@@ -131,7 +146,7 @@
         await store.setComment(vote, actif.version, store.composeComment(parts.motif === b.dataset.motif ? '' : b.dataset.motif, parts.free)); await montrer();
       } catch (error) { dire(error.message); }
     });
-    montrer().catch(error => { dire(error.message); });
+    await montrer().catch(error => { dire(error.message); });
   }
 
   // donnees() : { repo, paquet, carte, revision, source, question, reponse }
@@ -150,5 +165,5 @@
       catch (_) { etat.innerHTML = '<span>Copie impossible ici. Sélectionne le texte :</span><textarea rows="6" readonly aria-label="Remarque à copier"></textarea>'; etat.querySelector('textarea').value = texte; }
     });
   }
-  window.HEPAvis = { zoneQcm, zoneCarte, brancherQcm, brancherCarte, capture, relancer, avisDe };
+  window.HEPAvis = { zoneQcm, zoneCarte, brancherQcm, brancherCarte, capture, relancer, avisDe, lireVote, voter, ecouter: fn => ecoutes.add(fn), icones: { ...POUCE, commentaire: BULLE } };
 }());
