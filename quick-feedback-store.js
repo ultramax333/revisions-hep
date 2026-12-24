@@ -1,7 +1,9 @@
 (function () {
   'use strict';
   const COLLECTION = window.QCM_COLLECTION?.id;
-  const scopes = { 'fra-qcm-oral': { subject: 'Français', prefix: 'HEP-QCM' }, 'cla-qcm-s1': { subject: 'Organisation de la classe', prefix: 'CLA-QCM' }, 'dev-qcm-uf1': { subject: 'Développement', prefix: 'DEV-QCM' }, 'shs-qcm-s1': { subject: 'Sciences humaines et sociales', prefix: 'SHS-QCM' }, 'fra-lecture-pilote': { subject: 'Français', prefix: 'LECTURE-QCM' }, 'dev-qcm-uf2': { subject: 'Développement', prefix: 'DEV2-QCM' }, 'fra-qcm-ecriture': { subject: 'Français', prefix: 'ECRITURE-QCM' } };
+  const scopes = { 'fra-qcm-oral': { subject: 'Français', prefix: 'HEP-QCM' }, 'cla-qcm-s1': { subject: 'Organisation de la classe', prefix: 'CLA-QCM' }, 'dev-qcm-uf1': { subject: 'Développement', prefix: 'DEV-QCM' }, 'shs-qcm-s1': { subject: 'Sciences humaines et sociales', prefix: 'SHS-QCM' }, 'fra-lecture-pilote': { subject: 'Français', prefix: 'LECTURE-QCM' }, 'dev-qcm-uf2': { subject: 'Développement', prefix: 'DEV2-QCM' }, 'fra-qcm-ecriture': { subject: 'Français', prefix: 'ECRITURE-QCM' }, 'hep-cartes': { subject: 'Cartes et schémas', prefix: 'CARTES' } };
+  // Cartes et schémas : « paquet/carte », comme le service les attend (lib/feedback.ts, CARD_ID).
+  const CARD_ID = /^(?:cla|dev|fra|shs)(?:-[a-z0-9]{1,16}){0,2}\/(?:rep-)?[a-z]{1,2}(?:0[1-9]|[1-9][0-9]{0,2})$/;
   if (!Object.hasOwn(scopes, COLLECTION)) throw Error('Collection d’avis QCM incompatible.');
   const DB = 'hep-revisions-quick-feedback-v1' + (COLLECTION === 'fra-qcm-oral' ? '' : '-' + COLLECTION);
   const SCHEMA = 'hep-qcm-votes-local/1', UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
@@ -25,7 +27,7 @@
   const keys = (value, expected) => object(value) && Object.keys(value).sort().join('|') === [...expected].sort().join('|');
   const string = (value, max, nonempty = false) => typeof value === 'string' && value.length <= max && (!nonempty || !!value.trim());
   const iso = value => typeof value === 'string' && Number.isFinite(Date.parse(value)) && new Date(value).toISOString() === value;
-  const questionOK = q => object(q) && string(q.questionId, 180, true) && typeof q.contentRevision === 'string' && /^[0-9a-f]{12,64}$/.test(q.contentRevision);
+  const questionOK = q => object(q) && string(q.questionId, 180, true) && (COLLECTION !== 'hep-cartes' || CARD_ID.test(q.questionId)) && typeof q.contentRevision === 'string' && /^[0-9a-f]{12,64}$/.test(q.contentRevision);
   const snapshotOK = (s, transport = false) => keys(s, ['question', 'answer', 'hint', 'module', 'course']) && Object.entries(s).every(([k, v]) => string(v, transport ? ['module', 'course'].includes(k) ? 80 : 20000 : 2000000));
   const versionOK = value => Number.isInteger(value) && value >= 1 && value <= 2147483647;
   function validAck(ack, id) { return keys(ack, ['ok', 'submissionId', 'receiptId', 'receivedAt']) && ack.ok === true && ack.submissionId === id && UUID.test(ack.receiptId) && iso(ack.receivedAt); }

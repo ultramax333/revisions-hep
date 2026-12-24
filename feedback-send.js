@@ -3,14 +3,17 @@
   const KEY = 'hep-revisions-feedback-send-v1';
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   const inFlight = new Map();
+  // Cartes et schémas : « paquet/carte », comme le service les attend (lib/feedback.ts, CARD_ID).
+  const CARD_ID = /^(?:cla|dev|fra|shs)(?:-[a-z0-9]{1,16}){0,2}\/(?:rep-)?[a-z]{1,2}(?:0[1-9]|[1-9][0-9]{0,2})$/;
   class SendError extends Error { constructor(message, code, retryAt = 0) { super(message); this.code = code; this.retryAt = retryAt; } }
   const issue = (message, code) => new SendError(message, code);
   function useful(input) {
     const data = JSON.parse(JSON.stringify({ firstName: input.firstName, feedback: input.feedback, collection: input.collection || input.client?.collection || window.QCM_COLLECTION?.id || 'fra-qcm-oral' }));
     if (typeof data.firstName !== 'string' || data.firstName.length > 80 || !data.feedback || typeof data.feedback !== 'object') throw issue('Vérifie le prénom et le commentaire avant l’envoi.', 'invalid');
-    if (!['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1', 'fra-lecture-pilote', 'dev-qcm-uf2', 'fra-qcm-ecriture'].includes(data.collection)) throw issue('Collection de retour incompatible.', 'invalid');
+    if (!['fra-qcm-oral', 'cla-qcm-s1', 'dev-qcm-uf1', 'shs-qcm-s1', 'fra-lecture-pilote', 'dev-qcm-uf2', 'fra-qcm-ecriture', 'hep-cartes'].includes(data.collection)) throw issue('Collection de retour incompatible.', 'invalid');
     const f = data.feedback;
     if (typeof f.questionId !== 'string' || !f.questionId || typeof f.contentRevision !== 'string' || !/^[0-9a-f]{12,64}$/i.test(f.contentRevision) || typeof f.category !== 'string' || !f.category || typeof f.comment !== 'string' || !f.comment.trim()) throw issue('Le retour est incomplet. Ton brouillon reste sur cet appareil.', 'invalid');
+    if (data.collection === 'hep-cartes' && !CARD_ID.test(f.questionId)) throw issue('Identifiant de carte incompatible. Ton brouillon reste ici.', 'invalid');
     if (!f.snapshot || typeof f.snapshot !== 'object') throw issue('Le contenu de la question manque. Rouvre le signalement.', 'invalid');
     for (const field of ['question', 'answer', 'hint', 'module', 'course']) {
       const max = ['module', 'course'].includes(field) ? 80 : 20000;

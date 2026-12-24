@@ -120,6 +120,11 @@ textarea { resize: vertical; }
 .puce { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 12px; border: 1px solid var(--bord); border-radius: 6px; line-height: 1.25; }
 .puce[aria-pressed="true"] { border-color: var(--encre); box-shadow: inset 0 0 0 1px var(--encre); font-weight: 600; }
 .pouce { font-weight: 500; } .pouce svg { width: 18px; height: 18px; }
+/* L'avis, ouvert sous la réponse : deux pouces, puis le message. */
+.avis .partie > * + * { margin-top: 8px; }
+.avis .pouce[aria-pressed="true"] { font-weight: 700; } .avis .pouce[aria-pressed="true"] svg { fill: currentColor; }
+.avis .champ textarea { min-height: 64px; margin-top: 0; }
+.avis .choix-puces { margin-top: 4px; }
 
 /* ==== Progression ==== */
 /* Une seule hauteur, 2 px de vide entre les états, 4 px au moins pour chacun. */
@@ -146,15 +151,6 @@ i.acquis { background: var(--j-acquis); } i.encours { background: var(--encours)
 .barre { position: sticky; bottom: 0; z-index: 3; padding: 8px max(16px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: var(--fond); border-top: 1px solid var(--filet); }
 .barre.sans-trait { border-top: 0; padding-top: 0; }
 .barre > .consigne { margin-bottom: 8px; font-size: .9375rem; line-height: 1.35; font-weight: 500; }
-/* L'avis, après la réponse : une ligne discrète au-dessus des boutons, 44 px à toucher. */
-.barre-avis { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 8px; }
-.barre-avis .bt { flex: 1 1 auto; min-height: 44px; gap: 6px; padding: 4px 6px; border-color: var(--filet); font-size: .875rem; font-weight: 500; white-space: nowrap; }
-.barre-avis.seul { margin-bottom: 6px; } .barre-avis.seul .bt { flex: 0 1 auto; padding-inline: 16px; }
-.barre-avis svg { width: 16px; height: 16px; }
-/* Petit téléphone : le plus long des trois libellés se passe de son icône. */
-@container (max-width: 22rem) { .barre-avis { gap: 6px; } .barre-avis:not(.seul) [data-a="commentaire"] svg { display: none; } }
-.barre-avis .bt[aria-pressed="true"] { font-weight: 700; } .barre-avis .bt[aria-pressed="true"] svg { fill: currentColor; }
-.note-avis { margin: -4px 0 8px; color: var(--doux); font-size: .8125rem; line-height: 1.3; text-align: center; }
 /* Au clavier, un élément atteint ne reste pas caché sous la barre. */
 .carte :is(button, summary, a, input, textarea) { scroll-margin-block: 88px 150px; }
 
