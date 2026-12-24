@@ -475,11 +475,12 @@
   function pageMatiere(m, p) {
     const date = [p ? nomCourt(m) : '', dateDe(m)].filter(Boolean).join(' · ');
     const blocs = p ? '' : m.parties.filter(q => duBloc(m, q).length).map(nomBloc);
+    const schemas = duBloc(m, p).filter(x => x.type === 'schema').length;
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
       <div class="corps page"><h1 class="titre" tabindex="-1">${esc(p ? p.titre : m.titre)}</h1><p class="petit ${m.jours !== null && m.jours <= 1 || m.passe ? 'pres' : 'doux'}">${esc(date)}</p>
       ${p ? '' : `<p class="petit doux">${esc(enumere(blocs))}, mélangés.</p>`}
       ${boite(etatComplet(bilan(visiblesDe(m, p))), 'progres')}
-      ${boite(ligne({ t: 'Choisir une partie', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` }), 'choisir')}</div>${barreSerie(m, p)}`;
+      ${boite(liste([schemas ? ligne({ t: 'Schémas seulement', fin: `<span class="chiffres">${schemas}</span>`, attrs: `data-start="${m.id}|${p ? 'partie:' + p.id + ':' : ''}type:schema|0"` }) : '', ligne({ t: 'Choisir une partie', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` })]), 'choisir')}</div>${barreSerie(m, p)}`;
     window.scrollTo(0, 0);
   }
   // « cla » ou « cla-auteurs » : l'examen et, s'il y a lieu, le bloc.
@@ -746,7 +747,7 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet|sens:[a-z-]+)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet|type:schema|sens:[a-z-]+)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
@@ -771,12 +772,12 @@
     return (titles.length ? titles : box.l).join(' ').replace(/\s+/g, ' ').trim();
   }
   const givenBoxes = boites => new Set(boites.map((b, i) => b.donne ? i : -1).filter(i => i >= 0));
-  const boxFull = box => box.l.map(l => l.replace(/^#/, '')).join(' ').replace(/\s+/g, ' ').trim();
-  function wrap(text, max, size) {
+  const boxFull = box => (box.lien ? box.lien + ' : ' : '') + box.l.map(l => l.replace(/^#/, '')).join(' ').replace(/\s+/g, ' ').trim();
+  function wrap(text, max, size, bold = true) {
     const lines = []; let line = '';
     for (const word of text.split(/\s+/)) {
       const next = line ? line + ' ' + word : word;
-      if (line && width(next, size, true) > max) { lines.push(line); line = word; } else line = next;
+      if (line && width(next, size, bold) > max) { lines.push(line); line = word; } else line = next;
     }
     if (line) lines.push(line);
     return lines.map(t => ({ t, bold: true }));
@@ -791,33 +792,44 @@
     let y = box.y + box.h / 2 - total * k / 2;
     return lines.map(l => { y += size(l) * 1.18 * k; return `<text${l.toi ? ' class="toi"' : ''} x="${cx}" y="${(y - size(l) * 0.28 * k).toFixed(1)}" font-size="${(size(l) * k).toFixed(1)}" font-weight="${l.bold ? 700 : 400}" text-anchor="middle">${esc(l.t)}</text>`; }).join('');
   }
+  // Le mot d'une flèche (`lien` : « Expert → Médiation ») se place comme une case ; il est posé sur le trait, en italique.
+  function lienText(box, label) {
+    let size = 12, lines;
+    do { size -= 0.5; lines = wrap(label, box.w - 6, size, false); } while (size > 9 && (lines.length * size * 1.16 > box.h - 4 || lines.some(l => width(l.t, size) > box.w - 5)));
+    const y = box.y + box.h / 2 - lines.length * size * 1.16 / 2;
+    return lines.map((l, i) => `<text x="${box.x + box.w / 2}" y="${(y + (i + 0.8) * size * 1.16).toFixed(1)}" font-size="${size}" font-style="italic" text-anchor="middle">${esc(l.t)}</text>`).join('');
+  }
   function svg(schema) {
     let out = `<svg viewBox="0 0 360 ${+schema.h}" role="group" aria-label="${esc(schema.nom)}" style="font-family:${FONT.replace(/"/g, '&quot;')}"><defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#59636e"/></marker></defs>`;
     for (const f of schema.fleches || []) {
-      out += `<path d="${esc(f.d)}" fill="none" stroke="#59636e" stroke-width="1.6"${f.sans ? '' : ' marker-end="url(#fl)"'}/>`;
+      out += `<path d="${esc(f.d)}" fill="none" stroke="#59636e" stroke-width="1.6"${f.p ? ' stroke-dasharray="5 4"' : ''}${f.c ? ` style="stroke:${esc(f.c)}"` : ''}${f.sans ? '' : ' marker-end="url(#fl)"'}/>`;
       (f.t || []).forEach((t, i) => { out += `<text x="${+f.x}" y="${+f.y + i * 14}" font-size="13" font-style="italic" text-anchor="${esc(f.a || 'middle')}">${esc(t)}</text>`; });
     }
     for (const t of schema.textes || []) out += `<text x="${+t.x}" y="${+t.y}" font-size="${+(t.s || 13)}" font-weight="${t.b ? 700 : 400}" text-anchor="${esc(t.a || 'middle')}">${esc(t.t)}</text>`;
     schema.boites.forEach((box, i) => {
       const shown = ui.shown.has(i), placed = ui.placed[i], ok = ui.ok?.[i], active = ui.mode === 'place' && ui.active === i && !shown;
       const stroke = ok === true ? '#1a7f37' : ok === false ? '#cf222e' : active || placed !== undefined && !shown ? '#0969da' : '#59636e';
-      const fill = shown ? box.c : active ? '#ddf4ff' : '#ffffff';
+      const fill = shown ? box.c || 'none' : active ? '#ddf4ff' : '#ffffff';
       let inner;
       // Case fausse : la réponse attendue, et dessous ce qu'on avait mis (demande de Maxim, 23.12.2026).
       const rate = ok === false && placed !== undefined;
-      if (shown) inner = boxText(box, [...box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }),
+      if (box.lien && (shown || placed !== undefined)) inner = lienText(box, shown ? boxLabel(box) : placed);
+      else if (shown) inner = boxText(box, [...box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }),
         ...(rate ? wrap('Toi : ' + placed, box.w - 12, 13.5).map(l => ({ t: l.t, bold: false, toi: true })) : [])]);
       else if (placed !== undefined) inner = boxText(box, wrap(placed, box.w - 12, 14.5));
-      else inner = `<text x="${box.x + box.w / 2}" y="${box.y + box.h / 2 + 8}" font-size="22" font-weight="700" text-anchor="middle">${i + 1}</text>`;
-      const label = 'Case ' + (i + 1) + (shown ? ' : ' + boxFull(box) + (rate ? ', tu avais mis ' + placed : '') : placed !== undefined ? ' : tu as placé ' + placed : ', vide') + (active ? ', choisie' : '') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
+      else inner = `<text x="${box.x + box.w / 2}" y="${box.y + box.h / 2 + (box.lien ? 6 : 8)}" font-size="${box.lien ? 17 : 22}" font-weight="700" text-anchor="middle">${i + 1}</text>`;
+      const label = nomCase(box) + ' ' + (i + 1) + (box.lien && !shown ? ', ' + box.lien : '') + (shown ? ' : ' + boxFull(box) + (rate ? ', tu avais mis ' + placed : '') : placed !== undefined ? ' : tu as placé ' + placed : ', vide') + (active ? ', choisie' : '') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
       // Le rectangle transparent élargit un peu la zone qui se touche.
-      out += box.donne ? `<g class="boite-s fixe" aria-label="${esc('Case donnée : ' + boxFull(box))}">` : `<g class="boite-s${shown ? '' : active ? ' creuse choisie' : ' creuse'}" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}"><rect x="${box.x - 3}" y="${box.y - 3}" width="${box.w + 6}" height="${box.h + 6}" fill="#fff" fill-opacity="0"/>`;
-      out += `<rect class="cadre-case" x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="${+(box.r || 6)}" fill="${esc(fill)}" stroke="${stroke}" stroke-width="${active || ok !== undefined ? 3 : 1.4}"${shown || active || placed !== undefined ? '' : ' stroke-dasharray="5 4"'}/>${inner}`;
-      if (ok !== undefined) out += `<circle cx="${box.x + box.w - 5}" cy="${box.y + 5}" r="10" fill="${stroke}"/><path transform="translate(${box.x + box.w - 11.5} ${box.y - 1.5}) scale(.8125)" style="fill:#fff" d="${ICONES[ok ? 'juste' : 'faux']}"/>`;
+      out += box.donne ? `<g class="boite-s fixe${box.lien ? ' lien' : ''}" aria-label="${esc(nomCase(box) + ' donnée : ' + boxFull(box))}">` : `<g class="boite-s${box.lien ? ' lien' : ''}${shown ? '' : active ? ' creuse choisie' : ' creuse'}" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}"><rect x="${box.x - 3}" y="${box.y - 3}" width="${box.w + 6}" height="${box.h + 6}" fill="#fff" fill-opacity="0"/>`;
+      if (box.lien && shown) out += `<rect class="fond" x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="6"/>`;
+      out += `<rect class="cadre-case" x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="${+(box.r || 6)}" fill="${esc(fill)}" stroke="${box.lien && shown && ok === undefined ? 'none' : stroke}" stroke-width="${active || ok !== undefined ? 3 : 1.4}"${shown || active || placed !== undefined ? '' : ' stroke-dasharray="5 4"'}/>${inner}`;
+      if (ok !== undefined && box.lien) out += `<circle cx="${Math.min(352, box.x + box.w - 2)}" cy="${box.y + 1}" r="7" fill="${stroke}"/><path transform="translate(${Math.min(352, box.x + box.w - 2) - 4.5} ${box.y - 3.5}) scale(.5625)" style="fill:#fff" d="${ICONES[ok ? 'juste' : 'faux']}"/>`;
+      else if (ok !== undefined) out += `<circle cx="${box.x + box.w - 5}" cy="${box.y + 5}" r="10" fill="${stroke}"/><path transform="translate(${box.x + box.w - 11.5} ${box.y - 1.5}) scale(.8125)" style="fill:#fff" d="${ICONES[ok ? 'juste' : 'faux']}"/>`;
       out += '</g>';
     });
     return out + '</svg>';
   }
+  const nomCase = box => box.lien ? 'Flèche' : 'Case';
   const schemaDone = c => ui.shown.size >= c.card.schema.boites.length;
   const aPlacer = c => c.card.schema.boites.length - givenBoxes(c.card.schema.boites).size;
   // Case vide suivante, en partant de celle qu'on vient de remplir.
@@ -831,17 +843,22 @@
     if (ui.ok) {
       const good = Object.values(ui.ok).filter(Boolean).length;
       const faux = Object.keys(ui.placed).some(i => !ui.ok[i]);
-      return `${good} sur ${n} bien placé${good > 1 ? 's' : ''}.${faux ? ' « Toi » : ce que tu avais mis.' : ''}`;
+      return `${good} sur ${n} bien placé${good > 1 ? 's' : ''}.${faux ? c.card.schema.boites[0].lien ? ' Tes erreurs sont sous le schéma.' : ' « Toi » : ce que tu avais mis.' : ''}`;
     }
     if (schemaDone(c)) return 'Schéma complet.';
-    if (ui.mode === 'place') return ui.active === null ? 'Tout est placé. Touche une case pour la changer.' : `Case ${ui.active + 1} : touche le bon mot.`;
-    return `Dis-le de tête, puis touche la case. ${ui.shown.size - given} sur ${n}`;
+    if (ui.mode === 'place') return ui.active === null ? `Tout est placé. Touche une ${c.card.schema.boites[0].lien ? 'flèche' : 'case'} pour la changer.` : `${nomCase(c.card.schema.boites[ui.active])} ${ui.active + 1} : touche le bon mot.`;
+    return `Dis-le de tête, puis touche la ${nomCase(c.card.schema.boites[0]).toLowerCase()}. ${ui.shown.size - given} sur ${n}`;
   }
   // Un seul bouton à côté de la consigne : agrandir, sans les mots, recommencer et le texte sont dans « Options ».
   function schemaView(c) {
     const fini = schemaDone(c);
     return `<div class="boite schema"><div class="etat-schema"><p role="status" id="schema-status" tabindex="-1">${schemaStatus(c)}</p>${ui.zoom ? bt('Vue entière', 'data-a="zoom"', 'nu') : bt('Options', 'data-a="options"', 'nu')}</div><div class="papier${ui.zoom ? ' zoom' : ''}" id="schema-paper"></div></div>
-      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${boite(blocs(c.card.reponse || []) + retenir(c.card) + ligneAvis())}</section>` : ''}`;
+      ${fini ? `${dejaFait()}<section class="carte-reponse" tabindex="-1" aria-label="Correction">${liensRates(c)}${boite(blocs(c.card.reponse || []) + retenir(c.card) + ligneAvis())}</section>` : ''}`;
+  }
+  // Flèches fausses : la place manque sur le trait pour « Toi : », la réponse et ce qu'on avait mis sont dits dessous.
+  function liensRates(c) {
+    const l = c.card.schema.boites.map((b, i) => b.lien && ui.ok?.[i] === false && ui.placed[i] !== undefined ? `${esc(b.lien)} : <strong>${esc(boxLabel(b))}</strong><small>Toi : ${esc(ui.placed[i])}</small>` : '').filter(Boolean);
+    return l.length ? boite(`<h3 class="entete">À corriger</h3>${liste(l.map(x => `<div class="info-ligne"><span>${x}</span></div>`))}`) : '';
   }
   const touchesSchema = c => Object.keys(ui.placed).length > 0 || ui.shown.size > givenBoxes(c.card.schema.boites).size;
   function options() {
@@ -853,11 +870,12 @@
   // Les mots restent sous le pouce : la case choisie est en bleu, on touche seulement le mot.
   function schemaBar(c) {
     if (schemaDone(c)) return barre(savais(ui.ok ? Object.values(ui.ok).every(Boolean) : undefined));
-    if (ui.mode !== 'place') return barre(duo(bt('Voir la réponse', 'data-a="show-all"', 'court'), bt('Case suivante', 'data-a="show-next"', 'plein')));
+    if (ui.mode !== 'place') return barre(duo(bt('Voir la réponse', 'data-a="show-all"', 'court'), bt(`${nomCase(c.card.schema.boites[0])} suivante`, 'data-a="show-next"', 'plein')));
     const left = [...ui.pool];
     for (const label of Object.values(ui.placed)) { const at = left.indexOf(label); if (at >= 0) left.splice(at, 1); }
-    const long = left.some(l => l.length > 24);
-    return barre(left.length ? `<div class="banque${long ? ' longs' : ''}" role="group" aria-label="Mots à placer">${left.map(label => bt(esc(label), `data-pick="${esc(label)}"`, 'mot')).join('')}</div>${bt('Voir la réponse', 'data-a="check"', 'nu large')}` : bt('Vérifier', 'data-a="check"', 'plein large'), 'mots');
+    const long = left.some(l => l.length > 24), but = left.length && ui.active !== null && c.card.schema.boites[ui.active];
+    // Une flèche se suit mal du doigt sur un grand schéma : au-dessus des mots, d'où elle part et où elle arrive.
+    return barre((but && but.lien ? `<p class="consigne" aria-hidden="true">Flèche ${ui.active + 1} : <strong>${esc(but.lien)}</strong></p>` : '') + (left.length ? `<div class="banque${long ? ' longs' : ''}" role="group" aria-label="Mots à placer">${left.map(label => bt(esc(label), `data-pick="${esc(label)}"`, 'mot')).join('')}</div>${bt('Voir la réponse', 'data-a="check"', 'nu large')}` : bt('Vérifier', 'data-a="check"', 'plein large')), 'mots');
   }
   function placeWord(box, label) {
     const c = current(); if (!c?.card?.schema || box === null || c.card.schema.boites[box].donne) return;

@@ -238,9 +238,13 @@ button.choix:active { background: var(--presse); }
 .papier svg text { fill: #1f2328; }
 .papier.zoom { overflow: auto; max-height: 62vh; overscroll-behavior: contain; } .papier.zoom svg { width: 190%; max-width: none; }
 .papier svg text.toi { fill: #8a0c20; }
+.papier .fond { fill: #fff; }
+.carte-reponse > .boite + .boite { margin-top: 16px; }
 :where(:root:not([data-theme="clair"])) .papier { background: var(--creux); }
 :where(:root:not([data-theme="clair"])) .papier svg > text { fill: var(--encre); }
 :where(:root:not([data-theme="clair"])) .papier svg > path { stroke: #9198a1; }
+:where(:root:not([data-theme="clair"])) .papier .fond { fill: var(--creux); }
+:where(:root:not([data-theme="clair"])) .papier .lien text { fill: var(--encre); }
 :where(:root:not([data-theme="clair"])) .papier svg marker path { fill: #9198a1; }
 :where(:root:not([data-theme="clair"])) .papier .creuse .cadre-case { fill: #161b22; }
 :where(:root:not([data-theme="clair"])) .papier .creuse.choisie .cadre-case { fill: #0c2d6b; }

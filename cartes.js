@@ -343,12 +343,12 @@
     return (titles.length ? titles : box.l).join(' ').replace(/\s+/g, ' ').trim();
   }
   const givenBoxes = boites => new Set(boites.map((b, i) => b.donne ? i : -1).filter(i => i >= 0));
-  const boxFull = box => box.l.map(l => l.replace(/^#/, '')).join(' ').replace(/\s+/g, ' ').trim();
-  function wrap(text, max, size) {
+  const boxFull = box => (box.lien ? box.lien + ' : ' : '') + box.l.map(l => l.replace(/^#/, '')).join(' ').replace(/\s+/g, ' ').trim();
+  function wrap(text, max, size, bold = true) {
     const lines = []; let line = '';
     for (const word of text.split(/\s+/)) {
       const next = line ? line + ' ' + word : word;
-      if (line && width(next, size, true) > max) { lines.push(line); line = word; } else line = next;
+      if (line && width(next, size, bold) > max) { lines.push(line); line = word; } else line = next;
     }
     if (line) lines.push(line);
     return lines.map(t => ({ t, bold: true }));
@@ -363,24 +363,32 @@
     let y = box.y + box.h / 2 - total * k / 2;
     return lines.map(l => { y += size(l) * 1.18 * k; return `<text x="${cx}" y="${(y - size(l) * 0.28 * k).toFixed(1)}" font-size="${(size(l) * k).toFixed(1)}" font-weight="${l.bold ? 700 : 400}" text-anchor="middle">${esc(l.t)}</text>`; }).join('');
   }
+  // Le mot d'une flèche (`lien` : « Expert → Médiation ») se place comme une case ; il est posé sur le trait, en italique.
+  function lienText(box, label) {
+    let size = 12, lines;
+    do { size -= 0.5; lines = wrap(label, box.w - 6, size, false); } while (size > 9 && (lines.length * size * 1.16 > box.h - 4 || lines.some(l => width(l.t, size) > box.w - 5)));
+    const y = box.y + box.h / 2 - lines.length * size * 1.16 / 2;
+    return lines.map((l, i) => `<text x="${box.x + box.w / 2}" y="${(y + (i + 0.8) * size * 1.16).toFixed(1)}" font-size="${size}" font-style="italic" text-anchor="middle">${esc(l.t)}</text>`).join('');
+  }
   function svg(schema) {
     let out = `<svg viewBox="0 0 360 ${+schema.h}" role="group" aria-label="${esc(schema.nom)}" style="font-family:${FONT.replace(/"/g, '&quot;')}"><defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#3a4454"/></marker></defs>`;
     for (const f of schema.fleches || []) {
-      out += `<path d="${esc(f.d)}" fill="none" stroke="#3a4454" stroke-width="1.6"${f.sans ? '' : ' marker-end="url(#fl)"'}/>`;
+      out += `<path d="${esc(f.d)}" fill="none" stroke="${esc(f.c || '#3a4454')}" stroke-width="1.6"${f.p ? ' stroke-dasharray="5 4"' : ''}${f.sans ? '' : ' marker-end="url(#fl)"'}/>`;
       (f.t || []).forEach((t, i) => { out += `<text x="${+f.x}" y="${+f.y + i * 14}" font-size="13" font-style="italic" text-anchor="${esc(f.a || 'middle')}">${esc(t)}</text>`; });
     }
     for (const t of schema.textes || []) out += `<text x="${+t.x}" y="${+t.y}" font-size="${+(t.s || 13)}" font-weight="${t.b ? 700 : 400}" text-anchor="${esc(t.a || 'middle')}">${esc(t.t)}</text>`;
     schema.boites.forEach((box, i) => {
       const shown = ui.shown.has(i), placed = ui.placed[i], ok = ui.ok?.[i];
       const stroke = ok === true ? '#15803d' : ok === false ? '#c62828' : placed !== undefined && !shown ? '#1f55d6' : '#3a4454';
-      const fill = shown ? box.c : '#ffffff';
+      const fill = shown ? box.c || '#ffffff' : '#ffffff';
       let inner;
-      if (shown) inner = boxText(box, box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }));
+      if (box.lien && (shown || placed !== undefined)) inner = lienText(box, shown ? boxLabel(box) : placed);
+      else if (shown) inner = boxText(box, box.l.map(l => l[0] === '#' ? { t: l.slice(1), bold: true } : { t: l, bold: false }));
       else if (placed !== undefined) inner = boxText(box, wrap(placed, box.w - 12, 14.5));
       else inner = `<text x="${box.x + box.w / 2}" y="${box.y + box.h / 2 + 8}" font-size="22" font-weight="700" text-anchor="middle">${i + 1}</text>`;
-      const label = 'Case ' + (i + 1) + (shown ? ' : ' + boxFull(box) : placed !== undefined ? ' : tu as placé ' + placed : ', cachée') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
-      out += box.donne ? `<g class="boite fixe" aria-label="${esc('Case donnée : ' + boxFull(box))}">` : `<g class="boite" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}">`;
-      out += `<rect x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="${+(box.r || 9)}" fill="${esc(fill)}" stroke="${stroke}" stroke-width="${ok === undefined ? 1.4 : 3}"${shown || placed !== undefined ? '' : ' stroke-dasharray="5 4"'}/>${inner}`;
+      const label = (box.lien ? 'Flèche ' : 'Case ') + (i + 1) + (box.lien && !shown ? ', ' + box.lien : '') + (shown ? ' : ' + boxFull(box) : placed !== undefined ? ' : tu as placé ' + placed : ', cachée') + (ok === true ? ', juste' : ok === false ? ', fausse' : '');
+      out += box.donne ? `<g class="boite fixe" aria-label="${esc((box.lien ? 'Flèche donnée : ' : 'Case donnée : ') + boxFull(box))}">` : `<g class="boite" data-box="${i}" tabindex="0" role="button" aria-label="${esc(label)}">`;
+      out += `<rect x="${+box.x}" y="${+box.y}" width="${+box.w}" height="${+box.h}" rx="${+(box.r || 9)}" fill="${esc(fill)}" stroke="${box.lien && shown && ok === undefined ? 'none' : stroke}" stroke-width="${ok === undefined ? 1.4 : 3}"${shown || placed !== undefined ? '' : ' stroke-dasharray="5 4"'}/>${inner}`;
       if (ok !== undefined) out += `<circle cx="${box.x + box.w - 4}" cy="${box.y + 4}" r="9" fill="${stroke}"/><text x="${box.x + box.w - 4}" y="${box.y + 8.5}" font-size="13" font-weight="700" text-anchor="middle" style="fill:#fff">${ok ? '✓' : '✗'}</text>`;
       out += '</g>';
     });

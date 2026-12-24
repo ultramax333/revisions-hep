@@ -2122,6 +2122,2406 @@
    "source": "cours UF2 06, p. 37 (carte du cours, remise de haut en bas et simplifiée pour le téléphone : l’original place aussi une flèche « différentes approches » vers le centre)"
   },
   {
+   "id": "d17",
+   "type": "schema",
+   "notion": "Schéma de synthèse : les cases du haut",
+   "bloc": "rubrique 0.4",
+   "question": "Schéma de synthèse, partie du haut : quelle notion va dans chaque case ? Suis les flèches et leurs verbes.",
+   "schema": {
+    "nom": "Schéma de synthèse : les liens entre les notions",
+    "h": 1162,
+    "boites": [
+     {
+      "x": 30,
+      "y": 86,
+      "w": 90,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils",
+       "#sémiotiques",
+       "(psychologiques)",
+       "outils de",
+       "la pensée"
+      ]
+     },
+     {
+      "x": 134,
+      "y": 86,
+      "w": 98,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par autrui, puis",
+       "par l’outil",
+       "intériorisé"
+      ]
+     },
+     {
+      "x": 252,
+      "y": 86,
+      "w": 94,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "plus expert",
+       "que l’enfant,",
+       "il le guide"
+      ]
+     },
+     {
+      "x": 146,
+      "y": 228,
+      "w": 150,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil fondamental :",
+       "construire des",
+       "connaissances, agir",
+       "sur soi et sur autrui"
+      ]
+     },
+     {
+      "x": 24,
+      "y": 428,
+      "w": 154,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "(zone de potentiel",
+       "développement)",
+       "entre ce que l’enfant",
+       "résout seul et ce qu’il",
+       "résout guidé (faire avec)"
+      ]
+     },
+     {
+      "x": 260,
+      "y": 428,
+      "w": 87,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "appropriation",
+       "des outils",
+       "culturels"
+      ]
+     },
+     {
+      "x": 24,
+      "y": 602,
+      "w": 156,
+      "h": 94,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques élémentaires",
+       "(ou inférieures)",
+       "innées, liées",
+       "à la maturation"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 92,
+      "y": 762,
+      "w": 92,
+      "h": 118,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "conscientes,",
+       "volontaires"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 662,
+      "w": 87,
+      "h": 178,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "transformation",
+       "et apparition",
+       "de nouvelles",
+       "fonctions",
+       "psychiques"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 952,
+      "w": 200,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Quatre phases",
+       "#d’intériorisation",
+       "de l’outil de la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#interpsychique",
+       "entre les personnes :",
+       "faire avec",
+       "(phases 1 et 2)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 226,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#intrapsychique",
+       "dans la pensée",
+       "de l’enfant : faire",
+       "seul, puis faire sien",
+       "(phases 3 et 4)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 82,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "donne accès aux"
+      ],
+      "lien": "Médiation → Outils",
+      "donne": 1
+     },
+     {
+      "x": 214,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "assure"
+      ],
+      "lien": "Expert → Médiation",
+      "donne": 1
+     },
+     {
+      "x": 68,
+      "y": 186,
+      "w": 72,
+      "h": 34,
+      "l": [
+       "inclut"
+      ],
+      "lien": "Outils → Langage",
+      "donne": 1
+     },
+     {
+      "x": 162,
+      "y": 181,
+      "w": 76,
+      "h": 32,
+      "l": [
+       "utilise"
+      ],
+      "lien": "Médiation → Langage",
+      "donne": 1
+     },
+     {
+      "x": 64,
+      "y": 277,
+      "w": 74,
+      "h": 42,
+      "l": [
+       "aide à en créer d’autres"
+      ],
+      "lien": "Langage → Outils",
+      "donne": 1
+     },
+     {
+      "x": 22,
+      "y": 346,
+      "w": 90,
+      "h": 48,
+      "l": [
+       "étayent (médiation par l’outil)"
+      ],
+      "lien": "Outils → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 118,
+      "y": 346,
+      "w": 72,
+      "h": 48,
+      "l": [
+       "guide l’enfant dans"
+      ],
+      "lien": "Langage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 206,
+      "y": 378,
+      "w": 118,
+      "h": 46,
+      "l": [
+       "provoque et étaye (médiation par autrui)"
+      ],
+      "lien": "Expert → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 188,
+      "y": 440,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "rend possible"
+      ],
+      "lien": "ZPD → Apprentissage",
+      "donne": 1
+     },
+     {
+      "x": 194,
+      "y": 510,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Apprentissage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 259,
+      "y": 592,
+      "w": 88,
+      "h": 48,
+      "l": [
+       "précède et provoque le"
+      ],
+      "lien": "Apprentissage → Développement",
+      "donne": 1
+     },
+     {
+      "x": 62,
+      "y": 706,
+      "w": 112,
+      "h": 36,
+      "l": [
+       "se transforment en"
+      ],
+      "lien": "Fonctions élémentaires → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 198,
+      "y": 776,
+      "w": 54,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Développement → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 18,
+      "y": 796,
+      "w": 70,
+      "h": 68,
+      "l": [
+       "permettent de créer et de comprendre d’autres outils"
+      ],
+      "lien": "Fonctions supérieures → Outils",
+      "donne": 1
+     },
+     {
+      "x": 166,
+      "y": 893,
+      "w": 96,
+      "h": 44,
+      "l": [
+       "développe les"
+      ],
+      "lien": "Intrapsychique → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 2,
+      "y": 893,
+      "w": 92,
+      "h": 44,
+      "l": [
+       "s’intériorisent en"
+      ],
+      "lien": "Outils → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 292,
+      "y": 893,
+      "w": 67,
+      "h": 44,
+      "l": [
+       "passe par"
+      ],
+      "lien": "Apprentissage → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 147,
+      "y": 1056,
+      "w": 67,
+      "h": 68,
+      "l": [
+       "devient (l’aide diminue : désétayage)"
+      ],
+      "lien": "Interpsychique → Intrapsychique",
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 10 H34",
+      "sans": 1
+     },
+     {
+      "d": "M8 26 H34",
+      "sans": 1,
+      "p": 1
+     },
+     {
+      "d": "M26 944 H334 A6 6 0 0 1 340 950 V1148 A6 6 0 0 1 334 1154 H26 A6 6 0 0 1 20 1148 V950 A6 6 0 0 1 26 944 Z",
+      "sans": 1,
+      "c": "#c55a11"
+     },
+     {
+      "d": "M168 86 V56 H75 V83"
+     },
+     {
+      "d": "M300 86 V56 H205 V83"
+     },
+     {
+      "d": "M104 174 V244 H143"
+     },
+     {
+      "d": "M200 174 V225"
+     },
+     {
+      "d": "M146 298 H56 V177"
+     },
+     {
+      "d": "M40 174 V425"
+     },
+     {
+      "d": "M154 320 V425",
+      "p": 1
+     },
+     {
+      "d": "M334 174 V404 H172 V425"
+     },
+     {
+      "d": "M178 468 H257"
+     },
+     {
+      "d": "M260 538 H181"
+     },
+     {
+      "d": "M303 578 V659"
+     },
+     {
+      "d": "M118 696 V759"
+     },
+     {
+      "d": "M260 804 H187"
+     },
+     {
+      "d": "M92 830 H13 V140 H27",
+      "p": 1
+     },
+     {
+      "d": "M282 1034 V914 H144 V883"
+     },
+     {
+      "d": "M30 112 H5 V972 H17"
+     },
+     {
+      "d": "M347 552 H355 V972 H343"
+     },
+     {
+      "d": "M138 1090 H223"
+     }
+    ],
+    "textes": [
+     {
+      "x": 40,
+      "y": 14,
+      "t": "lien dit par le cours ou par ses lectures",
+      "a": "start",
+      "s": 11.5
+     },
+     {
+      "x": 40,
+      "y": 30,
+      "t": "lien ajouté (rapprochement, non dit tel quel)",
+      "a": "start",
+      "s": 11.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les pointillés",
+     "En pointillé, deux rapprochements que ni le cours ni ses lectures ne disent tels quels : du langage vers la ZPD, des fonctions supérieures vers les outils."
+    ]
+   ],
+   "retenir": "L’expert assure la médiation, qui donne accès aux outils et utilise le langage. L’expert et les outils étayent l’enfant dans la ZPD, qui rend possible l’apprentissage.",
+   "source": "bloc UF2, rubrique 0.4, figure 4",
+   "origine": "Schéma de synthèse du bloc, remis en hauteur et abrégé pour le téléphone. Ce n’est pas un schéma du cours : ses liens en trait plein ont été vérifiés dans le cours et ses lectures."
+  },
+  {
+   "id": "d18",
+   "type": "schema",
+   "notion": "Schéma de synthèse : les cases du bas",
+   "bloc": "rubrique 0.4",
+   "question": "Schéma de synthèse, partie du bas : quelle notion va dans chaque case ? Suis les flèches et leurs verbes.",
+   "schema": {
+    "nom": "Schéma de synthèse : les liens entre les notions",
+    "h": 1162,
+    "boites": [
+     {
+      "x": 24,
+      "y": 602,
+      "w": 156,
+      "h": 94,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques élémentaires",
+       "(ou inférieures)",
+       "innées, liées",
+       "à la maturation"
+      ]
+     },
+     {
+      "x": 260,
+      "y": 662,
+      "w": 87,
+      "h": 178,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "transformation",
+       "et apparition",
+       "de nouvelles",
+       "fonctions",
+       "psychiques"
+      ]
+     },
+     {
+      "x": 92,
+      "y": 762,
+      "w": 92,
+      "h": 118,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "conscientes,",
+       "volontaires"
+      ]
+     },
+     {
+      "x": 28,
+      "y": 952,
+      "w": 200,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Quatre phases",
+       "#d’intériorisation",
+       "de l’outil de la pensée"
+      ]
+     },
+     {
+      "x": 28,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#interpsychique",
+       "entre les personnes :",
+       "faire avec",
+       "(phases 1 et 2)"
+      ]
+     },
+     {
+      "x": 226,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#intrapsychique",
+       "dans la pensée",
+       "de l’enfant : faire",
+       "seul, puis faire sien",
+       "(phases 3 et 4)"
+      ]
+     },
+     {
+      "x": 30,
+      "y": 86,
+      "w": 90,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils",
+       "#sémiotiques",
+       "(psychologiques)",
+       "outils de",
+       "la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 134,
+      "y": 86,
+      "w": 98,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par autrui, puis",
+       "par l’outil",
+       "intériorisé"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 252,
+      "y": 86,
+      "w": 94,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "plus expert",
+       "que l’enfant,",
+       "il le guide"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 146,
+      "y": 228,
+      "w": 150,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil fondamental :",
+       "construire des",
+       "connaissances, agir",
+       "sur soi et sur autrui"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 428,
+      "w": 154,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "(zone de potentiel",
+       "développement)",
+       "entre ce que l’enfant",
+       "résout seul et ce qu’il",
+       "résout guidé (faire avec)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 428,
+      "w": 87,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "appropriation",
+       "des outils",
+       "culturels"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 82,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "donne accès aux"
+      ],
+      "lien": "Médiation → Outils",
+      "donne": 1
+     },
+     {
+      "x": 214,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "assure"
+      ],
+      "lien": "Expert → Médiation",
+      "donne": 1
+     },
+     {
+      "x": 68,
+      "y": 186,
+      "w": 72,
+      "h": 34,
+      "l": [
+       "inclut"
+      ],
+      "lien": "Outils → Langage",
+      "donne": 1
+     },
+     {
+      "x": 162,
+      "y": 181,
+      "w": 76,
+      "h": 32,
+      "l": [
+       "utilise"
+      ],
+      "lien": "Médiation → Langage",
+      "donne": 1
+     },
+     {
+      "x": 64,
+      "y": 277,
+      "w": 74,
+      "h": 42,
+      "l": [
+       "aide à en créer d’autres"
+      ],
+      "lien": "Langage → Outils",
+      "donne": 1
+     },
+     {
+      "x": 22,
+      "y": 346,
+      "w": 90,
+      "h": 48,
+      "l": [
+       "étayent (médiation par l’outil)"
+      ],
+      "lien": "Outils → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 118,
+      "y": 346,
+      "w": 72,
+      "h": 48,
+      "l": [
+       "guide l’enfant dans"
+      ],
+      "lien": "Langage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 206,
+      "y": 378,
+      "w": 118,
+      "h": 46,
+      "l": [
+       "provoque et étaye (médiation par autrui)"
+      ],
+      "lien": "Expert → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 188,
+      "y": 440,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "rend possible"
+      ],
+      "lien": "ZPD → Apprentissage",
+      "donne": 1
+     },
+     {
+      "x": 194,
+      "y": 510,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Apprentissage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 259,
+      "y": 592,
+      "w": 88,
+      "h": 48,
+      "l": [
+       "précède et provoque le"
+      ],
+      "lien": "Apprentissage → Développement",
+      "donne": 1
+     },
+     {
+      "x": 62,
+      "y": 706,
+      "w": 112,
+      "h": 36,
+      "l": [
+       "se transforment en"
+      ],
+      "lien": "Fonctions élémentaires → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 198,
+      "y": 776,
+      "w": 54,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Développement → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 18,
+      "y": 796,
+      "w": 70,
+      "h": 68,
+      "l": [
+       "permettent de créer et de comprendre d’autres outils"
+      ],
+      "lien": "Fonctions supérieures → Outils",
+      "donne": 1
+     },
+     {
+      "x": 166,
+      "y": 893,
+      "w": 96,
+      "h": 44,
+      "l": [
+       "développe les"
+      ],
+      "lien": "Intrapsychique → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 2,
+      "y": 893,
+      "w": 92,
+      "h": 44,
+      "l": [
+       "s’intériorisent en"
+      ],
+      "lien": "Outils → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 292,
+      "y": 893,
+      "w": 67,
+      "h": 44,
+      "l": [
+       "passe par"
+      ],
+      "lien": "Apprentissage → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 147,
+      "y": 1056,
+      "w": 67,
+      "h": 68,
+      "l": [
+       "devient (l’aide diminue : désétayage)"
+      ],
+      "lien": "Interpsychique → Intrapsychique",
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 10 H34",
+      "sans": 1
+     },
+     {
+      "d": "M8 26 H34",
+      "sans": 1,
+      "p": 1
+     },
+     {
+      "d": "M26 944 H334 A6 6 0 0 1 340 950 V1148 A6 6 0 0 1 334 1154 H26 A6 6 0 0 1 20 1148 V950 A6 6 0 0 1 26 944 Z",
+      "sans": 1,
+      "c": "#c55a11"
+     },
+     {
+      "d": "M168 86 V56 H75 V83"
+     },
+     {
+      "d": "M300 86 V56 H205 V83"
+     },
+     {
+      "d": "M104 174 V244 H143"
+     },
+     {
+      "d": "M200 174 V225"
+     },
+     {
+      "d": "M146 298 H56 V177"
+     },
+     {
+      "d": "M40 174 V425"
+     },
+     {
+      "d": "M154 320 V425",
+      "p": 1
+     },
+     {
+      "d": "M334 174 V404 H172 V425"
+     },
+     {
+      "d": "M178 468 H257"
+     },
+     {
+      "d": "M260 538 H181"
+     },
+     {
+      "d": "M303 578 V659"
+     },
+     {
+      "d": "M118 696 V759"
+     },
+     {
+      "d": "M260 804 H187"
+     },
+     {
+      "d": "M92 830 H13 V140 H27",
+      "p": 1
+     },
+     {
+      "d": "M282 1034 V914 H144 V883"
+     },
+     {
+      "d": "M30 112 H5 V972 H17"
+     },
+     {
+      "d": "M347 552 H355 V972 H343"
+     },
+     {
+      "d": "M138 1090 H223"
+     }
+    ],
+    "textes": [
+     {
+      "x": 40,
+      "y": 14,
+      "t": "lien dit par le cours ou par ses lectures",
+      "a": "start",
+      "s": 11.5
+     },
+     {
+      "x": 40,
+      "y": 30,
+      "t": "lien ajouté (rapprochement, non dit tel quel)",
+      "a": "start",
+      "s": 11.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les pointillés",
+     "En pointillé, deux rapprochements que ni le cours ni ses lectures ne disent tels quels : du langage vers la ZPD, des fonctions supérieures vers les outils."
+    ]
+   ],
+   "retenir": "Les fonctions élémentaires se transforment en fonctions supérieures. L’apprentissage passe par les quatre phases : l’interpsychique devient l’intrapsychique, quand l’aide diminue.",
+   "source": "bloc UF2, rubrique 0.4, figure 4",
+   "origine": "Schéma de synthèse du bloc, remis en hauteur et abrégé pour le téléphone. Ce n’est pas un schéma du cours : ses liens en trait plein ont été vérifiés dans le cours et ses lectures."
+  },
+  {
+   "id": "d19",
+   "type": "schema",
+   "notion": "Schéma de synthèse : les flèches du haut",
+   "bloc": "rubrique 0.4",
+   "question": "Schéma de synthèse, partie du haut : quels mots vont sur les flèches ? Regarde d’où part chaque flèche et où elle arrive.",
+   "schema": {
+    "nom": "Schéma de synthèse : les liens entre les notions",
+    "h": 1162,
+    "boites": [
+     {
+      "x": 82,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "donne accès aux"
+      ],
+      "lien": "Médiation → Outils"
+     },
+     {
+      "x": 214,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "assure"
+      ],
+      "lien": "Expert → Médiation"
+     },
+     {
+      "x": 68,
+      "y": 186,
+      "w": 72,
+      "h": 34,
+      "l": [
+       "inclut"
+      ],
+      "lien": "Outils → Langage"
+     },
+     {
+      "x": 162,
+      "y": 181,
+      "w": 76,
+      "h": 32,
+      "l": [
+       "utilise"
+      ],
+      "lien": "Médiation → Langage"
+     },
+     {
+      "x": 64,
+      "y": 277,
+      "w": 74,
+      "h": 42,
+      "l": [
+       "aide à en créer d’autres"
+      ],
+      "lien": "Langage → Outils"
+     },
+     {
+      "x": 30,
+      "y": 86,
+      "w": 90,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils",
+       "#sémiotiques",
+       "(psychologiques)",
+       "outils de",
+       "la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 134,
+      "y": 86,
+      "w": 98,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par autrui, puis",
+       "par l’outil",
+       "intériorisé"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 252,
+      "y": 86,
+      "w": 94,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "plus expert",
+       "que l’enfant,",
+       "il le guide"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 146,
+      "y": 228,
+      "w": 150,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil fondamental :",
+       "construire des",
+       "connaissances, agir",
+       "sur soi et sur autrui"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 428,
+      "w": 154,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "(zone de potentiel",
+       "développement)",
+       "entre ce que l’enfant",
+       "résout seul et ce qu’il",
+       "résout guidé (faire avec)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 428,
+      "w": 87,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "appropriation",
+       "des outils",
+       "culturels"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 602,
+      "w": 156,
+      "h": 94,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques élémentaires",
+       "(ou inférieures)",
+       "innées, liées",
+       "à la maturation"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 92,
+      "y": 762,
+      "w": 92,
+      "h": 118,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "conscientes,",
+       "volontaires"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 662,
+      "w": 87,
+      "h": 178,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "transformation",
+       "et apparition",
+       "de nouvelles",
+       "fonctions",
+       "psychiques"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 952,
+      "w": 200,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Quatre phases",
+       "#d’intériorisation",
+       "de l’outil de la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#interpsychique",
+       "entre les personnes :",
+       "faire avec",
+       "(phases 1 et 2)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 226,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#intrapsychique",
+       "dans la pensée",
+       "de l’enfant : faire",
+       "seul, puis faire sien",
+       "(phases 3 et 4)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 22,
+      "y": 346,
+      "w": 90,
+      "h": 48,
+      "l": [
+       "étayent (médiation par l’outil)"
+      ],
+      "lien": "Outils → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 118,
+      "y": 346,
+      "w": 72,
+      "h": 48,
+      "l": [
+       "guide l’enfant dans"
+      ],
+      "lien": "Langage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 206,
+      "y": 378,
+      "w": 118,
+      "h": 46,
+      "l": [
+       "provoque et étaye (médiation par autrui)"
+      ],
+      "lien": "Expert → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 188,
+      "y": 440,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "rend possible"
+      ],
+      "lien": "ZPD → Apprentissage",
+      "donne": 1
+     },
+     {
+      "x": 194,
+      "y": 510,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Apprentissage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 259,
+      "y": 592,
+      "w": 88,
+      "h": 48,
+      "l": [
+       "précède et provoque le"
+      ],
+      "lien": "Apprentissage → Développement",
+      "donne": 1
+     },
+     {
+      "x": 62,
+      "y": 706,
+      "w": 112,
+      "h": 36,
+      "l": [
+       "se transforment en"
+      ],
+      "lien": "Fonctions élémentaires → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 198,
+      "y": 776,
+      "w": 54,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Développement → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 18,
+      "y": 796,
+      "w": 70,
+      "h": 68,
+      "l": [
+       "permettent de créer et de comprendre d’autres outils"
+      ],
+      "lien": "Fonctions supérieures → Outils",
+      "donne": 1
+     },
+     {
+      "x": 166,
+      "y": 893,
+      "w": 96,
+      "h": 44,
+      "l": [
+       "développe les"
+      ],
+      "lien": "Intrapsychique → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 2,
+      "y": 893,
+      "w": 92,
+      "h": 44,
+      "l": [
+       "s’intériorisent en"
+      ],
+      "lien": "Outils → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 292,
+      "y": 893,
+      "w": 67,
+      "h": 44,
+      "l": [
+       "passe par"
+      ],
+      "lien": "Apprentissage → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 147,
+      "y": 1056,
+      "w": 67,
+      "h": 68,
+      "l": [
+       "devient (l’aide diminue : désétayage)"
+      ],
+      "lien": "Interpsychique → Intrapsychique",
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 10 H34",
+      "sans": 1
+     },
+     {
+      "d": "M8 26 H34",
+      "sans": 1,
+      "p": 1
+     },
+     {
+      "d": "M26 944 H334 A6 6 0 0 1 340 950 V1148 A6 6 0 0 1 334 1154 H26 A6 6 0 0 1 20 1148 V950 A6 6 0 0 1 26 944 Z",
+      "sans": 1,
+      "c": "#c55a11"
+     },
+     {
+      "d": "M168 86 V56 H75 V83"
+     },
+     {
+      "d": "M300 86 V56 H205 V83"
+     },
+     {
+      "d": "M104 174 V244 H143"
+     },
+     {
+      "d": "M200 174 V225"
+     },
+     {
+      "d": "M146 298 H56 V177"
+     },
+     {
+      "d": "M40 174 V425"
+     },
+     {
+      "d": "M154 320 V425",
+      "p": 1
+     },
+     {
+      "d": "M334 174 V404 H172 V425"
+     },
+     {
+      "d": "M178 468 H257"
+     },
+     {
+      "d": "M260 538 H181"
+     },
+     {
+      "d": "M303 578 V659"
+     },
+     {
+      "d": "M118 696 V759"
+     },
+     {
+      "d": "M260 804 H187"
+     },
+     {
+      "d": "M92 830 H13 V140 H27",
+      "p": 1
+     },
+     {
+      "d": "M282 1034 V914 H144 V883"
+     },
+     {
+      "d": "M30 112 H5 V972 H17"
+     },
+     {
+      "d": "M347 552 H355 V972 H343"
+     },
+     {
+      "d": "M138 1090 H223"
+     }
+    ],
+    "textes": [
+     {
+      "x": 40,
+      "y": 14,
+      "t": "lien dit par le cours ou par ses lectures",
+      "a": "start",
+      "s": 11.5
+     },
+     {
+      "x": 40,
+      "y": 30,
+      "t": "lien ajouté (rapprochement, non dit tel quel)",
+      "a": "start",
+      "s": 11.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les pointillés",
+     "En pointillé, deux rapprochements que ni le cours ni ses lectures ne disent tels quels : du langage vers la ZPD, des fonctions supérieures vers les outils."
+    ]
+   ],
+   "retenir": "L’expert assure la médiation. La médiation donne accès aux outils et utilise le langage. Le langage est un outil, et il aide à en créer d’autres.",
+   "source": "bloc UF2, rubrique 0.4, figure 4",
+   "origine": "Schéma de synthèse du bloc, remis en hauteur et abrégé pour le téléphone. Ce n’est pas un schéma du cours : ses liens en trait plein ont été vérifiés dans le cours et ses lectures."
+  },
+  {
+   "id": "d20",
+   "type": "schema",
+   "notion": "Schéma de synthèse : les flèches autour de la ZPD",
+   "bloc": "rubrique 0.4",
+   "question": "Schéma de synthèse, autour de la ZPD : quels mots vont sur les flèches ? Le même mot sert deux fois.",
+   "schema": {
+    "nom": "Schéma de synthèse : les liens entre les notions",
+    "h": 1162,
+    "boites": [
+     {
+      "x": 22,
+      "y": 346,
+      "w": 90,
+      "h": 48,
+      "l": [
+       "étayent (médiation par l’outil)"
+      ],
+      "lien": "Outils → ZPD"
+     },
+     {
+      "x": 118,
+      "y": 346,
+      "w": 72,
+      "h": 48,
+      "l": [
+       "guide l’enfant dans"
+      ],
+      "lien": "Langage → ZPD"
+     },
+     {
+      "x": 206,
+      "y": 378,
+      "w": 118,
+      "h": 46,
+      "l": [
+       "provoque et étaye (médiation par autrui)"
+      ],
+      "lien": "Expert → ZPD"
+     },
+     {
+      "x": 188,
+      "y": 440,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "rend possible"
+      ],
+      "lien": "ZPD → Apprentissage"
+     },
+     {
+      "x": 194,
+      "y": 510,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Apprentissage → ZPD"
+     },
+     {
+      "x": 259,
+      "y": 592,
+      "w": 88,
+      "h": 48,
+      "l": [
+       "précède et provoque le"
+      ],
+      "lien": "Apprentissage → Développement"
+     },
+     {
+      "x": 198,
+      "y": 776,
+      "w": 54,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Développement → Fonctions supérieures"
+     },
+     {
+      "x": 30,
+      "y": 86,
+      "w": 90,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils",
+       "#sémiotiques",
+       "(psychologiques)",
+       "outils de",
+       "la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 134,
+      "y": 86,
+      "w": 98,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par autrui, puis",
+       "par l’outil",
+       "intériorisé"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 252,
+      "y": 86,
+      "w": 94,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "plus expert",
+       "que l’enfant,",
+       "il le guide"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 146,
+      "y": 228,
+      "w": 150,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil fondamental :",
+       "construire des",
+       "connaissances, agir",
+       "sur soi et sur autrui"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 428,
+      "w": 154,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "(zone de potentiel",
+       "développement)",
+       "entre ce que l’enfant",
+       "résout seul et ce qu’il",
+       "résout guidé (faire avec)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 428,
+      "w": 87,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "appropriation",
+       "des outils",
+       "culturels"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 602,
+      "w": 156,
+      "h": 94,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques élémentaires",
+       "(ou inférieures)",
+       "innées, liées",
+       "à la maturation"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 92,
+      "y": 762,
+      "w": 92,
+      "h": 118,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "conscientes,",
+       "volontaires"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 662,
+      "w": 87,
+      "h": 178,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "transformation",
+       "et apparition",
+       "de nouvelles",
+       "fonctions",
+       "psychiques"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 952,
+      "w": 200,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Quatre phases",
+       "#d’intériorisation",
+       "de l’outil de la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#interpsychique",
+       "entre les personnes :",
+       "faire avec",
+       "(phases 1 et 2)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 226,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#intrapsychique",
+       "dans la pensée",
+       "de l’enfant : faire",
+       "seul, puis faire sien",
+       "(phases 3 et 4)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 82,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "donne accès aux"
+      ],
+      "lien": "Médiation → Outils",
+      "donne": 1
+     },
+     {
+      "x": 214,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "assure"
+      ],
+      "lien": "Expert → Médiation",
+      "donne": 1
+     },
+     {
+      "x": 68,
+      "y": 186,
+      "w": 72,
+      "h": 34,
+      "l": [
+       "inclut"
+      ],
+      "lien": "Outils → Langage",
+      "donne": 1
+     },
+     {
+      "x": 162,
+      "y": 181,
+      "w": 76,
+      "h": 32,
+      "l": [
+       "utilise"
+      ],
+      "lien": "Médiation → Langage",
+      "donne": 1
+     },
+     {
+      "x": 64,
+      "y": 277,
+      "w": 74,
+      "h": 42,
+      "l": [
+       "aide à en créer d’autres"
+      ],
+      "lien": "Langage → Outils",
+      "donne": 1
+     },
+     {
+      "x": 62,
+      "y": 706,
+      "w": 112,
+      "h": 36,
+      "l": [
+       "se transforment en"
+      ],
+      "lien": "Fonctions élémentaires → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 18,
+      "y": 796,
+      "w": 70,
+      "h": 68,
+      "l": [
+       "permettent de créer et de comprendre d’autres outils"
+      ],
+      "lien": "Fonctions supérieures → Outils",
+      "donne": 1
+     },
+     {
+      "x": 166,
+      "y": 893,
+      "w": 96,
+      "h": 44,
+      "l": [
+       "développe les"
+      ],
+      "lien": "Intrapsychique → Fonctions supérieures",
+      "donne": 1
+     },
+     {
+      "x": 2,
+      "y": 893,
+      "w": 92,
+      "h": 44,
+      "l": [
+       "s’intériorisent en"
+      ],
+      "lien": "Outils → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 292,
+      "y": 893,
+      "w": 67,
+      "h": 44,
+      "l": [
+       "passe par"
+      ],
+      "lien": "Apprentissage → Quatre phases",
+      "donne": 1
+     },
+     {
+      "x": 147,
+      "y": 1056,
+      "w": 67,
+      "h": 68,
+      "l": [
+       "devient (l’aide diminue : désétayage)"
+      ],
+      "lien": "Interpsychique → Intrapsychique",
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 10 H34",
+      "sans": 1
+     },
+     {
+      "d": "M8 26 H34",
+      "sans": 1,
+      "p": 1
+     },
+     {
+      "d": "M26 944 H334 A6 6 0 0 1 340 950 V1148 A6 6 0 0 1 334 1154 H26 A6 6 0 0 1 20 1148 V950 A6 6 0 0 1 26 944 Z",
+      "sans": 1,
+      "c": "#c55a11"
+     },
+     {
+      "d": "M168 86 V56 H75 V83"
+     },
+     {
+      "d": "M300 86 V56 H205 V83"
+     },
+     {
+      "d": "M104 174 V244 H143"
+     },
+     {
+      "d": "M200 174 V225"
+     },
+     {
+      "d": "M146 298 H56 V177"
+     },
+     {
+      "d": "M40 174 V425"
+     },
+     {
+      "d": "M154 320 V425",
+      "p": 1
+     },
+     {
+      "d": "M334 174 V404 H172 V425"
+     },
+     {
+      "d": "M178 468 H257"
+     },
+     {
+      "d": "M260 538 H181"
+     },
+     {
+      "d": "M303 578 V659"
+     },
+     {
+      "d": "M118 696 V759"
+     },
+     {
+      "d": "M260 804 H187"
+     },
+     {
+      "d": "M92 830 H13 V140 H27",
+      "p": 1
+     },
+     {
+      "d": "M282 1034 V914 H144 V883"
+     },
+     {
+      "d": "M30 112 H5 V972 H17"
+     },
+     {
+      "d": "M347 552 H355 V972 H343"
+     },
+     {
+      "d": "M138 1090 H223"
+     }
+    ],
+    "textes": [
+     {
+      "x": 40,
+      "y": 14,
+      "t": "lien dit par le cours ou par ses lectures",
+      "a": "start",
+      "s": 11.5
+     },
+     {
+      "x": 40,
+      "y": 30,
+      "t": "lien ajouté (rapprochement, non dit tel quel)",
+      "a": "start",
+      "s": 11.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les pointillés",
+     "En pointillé, deux rapprochements que ni le cours ni ses lectures ne disent tels quels : du langage vers la ZPD, des fonctions supérieures vers les outils."
+    ]
+   ],
+   "retenir": "L’apprentissage engendre la ZPD, et la ZPD le rend possible. Il précède et provoque le développement, qui engendre les fonctions psychiques supérieures.",
+   "source": "bloc UF2, rubrique 0.4, figure 4",
+   "origine": "Schéma de synthèse du bloc, remis en hauteur et abrégé pour le téléphone. Ce n’est pas un schéma du cours : ses liens en trait plein ont été vérifiés dans le cours et ses lectures."
+  },
+  {
+   "id": "d21",
+   "type": "schema",
+   "notion": "Schéma de synthèse : les flèches du bas",
+   "bloc": "rubrique 0.4",
+   "question": "Schéma de synthèse, partie du bas : quels mots vont sur les flèches ? Regarde d’où part chaque flèche et où elle arrive.",
+   "schema": {
+    "nom": "Schéma de synthèse : les liens entre les notions",
+    "h": 1162,
+    "boites": [
+     {
+      "x": 62,
+      "y": 706,
+      "w": 112,
+      "h": 36,
+      "l": [
+       "se transforment en"
+      ],
+      "lien": "Fonctions élémentaires → Fonctions supérieures"
+     },
+     {
+      "x": 18,
+      "y": 796,
+      "w": 70,
+      "h": 68,
+      "l": [
+       "permettent de créer et de comprendre d’autres outils"
+      ],
+      "lien": "Fonctions supérieures → Outils"
+     },
+     {
+      "x": 2,
+      "y": 893,
+      "w": 92,
+      "h": 44,
+      "l": [
+       "s’intériorisent en"
+      ],
+      "lien": "Outils → Quatre phases"
+     },
+     {
+      "x": 166,
+      "y": 893,
+      "w": 96,
+      "h": 44,
+      "l": [
+       "développe les"
+      ],
+      "lien": "Intrapsychique → Fonctions supérieures"
+     },
+     {
+      "x": 292,
+      "y": 893,
+      "w": 67,
+      "h": 44,
+      "l": [
+       "passe par"
+      ],
+      "lien": "Apprentissage → Quatre phases"
+     },
+     {
+      "x": 147,
+      "y": 1056,
+      "w": 67,
+      "h": 68,
+      "l": [
+       "devient (l’aide diminue : désétayage)"
+      ],
+      "lien": "Interpsychique → Intrapsychique"
+     },
+     {
+      "x": 30,
+      "y": 86,
+      "w": 90,
+      "h": 88,
+      "c": "#dbe7f4",
+      "l": [
+       "#Outils",
+       "#sémiotiques",
+       "(psychologiques)",
+       "outils de",
+       "la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 134,
+      "y": 86,
+      "w": 98,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Médiation",
+       "par autrui, puis",
+       "par l’outil",
+       "intériorisé"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 252,
+      "y": 86,
+      "w": 94,
+      "h": 88,
+      "c": "#e0eedb",
+      "l": [
+       "#Expert",
+       "plus expert",
+       "que l’enfant,",
+       "il le guide"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 146,
+      "y": 228,
+      "w": 150,
+      "h": 92,
+      "c": "#dbe7f4",
+      "l": [
+       "#Langage",
+       "outil fondamental :",
+       "construire des",
+       "connaissances, agir",
+       "sur soi et sur autrui"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 428,
+      "w": 154,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#ZPD",
+       "(zone de potentiel",
+       "développement)",
+       "entre ce que l’enfant",
+       "résout seul et ce qu’il",
+       "résout guidé (faire avec)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 428,
+      "w": 87,
+      "h": 150,
+      "c": "#fff0c9",
+      "l": [
+       "#Apprentissage",
+       "appropriation",
+       "des outils",
+       "culturels"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 24,
+      "y": 602,
+      "w": 156,
+      "h": 94,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques élémentaires",
+       "(ou inférieures)",
+       "innées, liées",
+       "à la maturation"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 92,
+      "y": 762,
+      "w": 92,
+      "h": 118,
+      "c": "#f8dade",
+      "l": [
+       "#Fonctions",
+       "#psychiques",
+       "#supérieures",
+       "conscientes,",
+       "volontaires"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 260,
+      "y": 662,
+      "w": 87,
+      "h": 178,
+      "c": "#fff0c9",
+      "l": [
+       "#Développement",
+       "transformation",
+       "et apparition",
+       "de nouvelles",
+       "fonctions",
+       "psychiques"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 952,
+      "w": 200,
+      "h": 72,
+      "c": "#fbe2cf",
+      "l": [
+       "#Quatre phases",
+       "#d’intériorisation",
+       "de l’outil de la pensée"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 28,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#interpsychique",
+       "entre les personnes :",
+       "faire avec",
+       "(phases 1 et 2)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 226,
+      "y": 1034,
+      "w": 110,
+      "h": 112,
+      "c": "#fbe2cf",
+      "l": [
+       "#Processus",
+       "#intrapsychique",
+       "dans la pensée",
+       "de l’enfant : faire",
+       "seul, puis faire sien",
+       "(phases 3 et 4)"
+      ],
+      "donne": 1
+     },
+     {
+      "x": 82,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "donne accès aux"
+      ],
+      "lien": "Médiation → Outils",
+      "donne": 1
+     },
+     {
+      "x": 214,
+      "y": 38,
+      "w": 78,
+      "h": 36,
+      "l": [
+       "assure"
+      ],
+      "lien": "Expert → Médiation",
+      "donne": 1
+     },
+     {
+      "x": 68,
+      "y": 186,
+      "w": 72,
+      "h": 34,
+      "l": [
+       "inclut"
+      ],
+      "lien": "Outils → Langage",
+      "donne": 1
+     },
+     {
+      "x": 162,
+      "y": 181,
+      "w": 76,
+      "h": 32,
+      "l": [
+       "utilise"
+      ],
+      "lien": "Médiation → Langage",
+      "donne": 1
+     },
+     {
+      "x": 64,
+      "y": 277,
+      "w": 74,
+      "h": 42,
+      "l": [
+       "aide à en créer d’autres"
+      ],
+      "lien": "Langage → Outils",
+      "donne": 1
+     },
+     {
+      "x": 22,
+      "y": 346,
+      "w": 90,
+      "h": 48,
+      "l": [
+       "étayent (médiation par l’outil)"
+      ],
+      "lien": "Outils → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 118,
+      "y": 346,
+      "w": 72,
+      "h": 48,
+      "l": [
+       "guide l’enfant dans"
+      ],
+      "lien": "Langage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 206,
+      "y": 378,
+      "w": 118,
+      "h": 46,
+      "l": [
+       "provoque et étaye (médiation par autrui)"
+      ],
+      "lien": "Expert → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 188,
+      "y": 440,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "rend possible"
+      ],
+      "lien": "ZPD → Apprentissage",
+      "donne": 1
+     },
+     {
+      "x": 194,
+      "y": 510,
+      "w": 56,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Apprentissage → ZPD",
+      "donne": 1
+     },
+     {
+      "x": 259,
+      "y": 592,
+      "w": 88,
+      "h": 48,
+      "l": [
+       "précède et provoque le"
+      ],
+      "lien": "Apprentissage → Développement",
+      "donne": 1
+     },
+     {
+      "x": 198,
+      "y": 776,
+      "w": 54,
+      "h": 56,
+      "l": [
+       "engendre"
+      ],
+      "lien": "Développement → Fonctions supérieures",
+      "donne": 1
+     }
+    ],
+    "fleches": [
+     {
+      "d": "M8 10 H34",
+      "sans": 1
+     },
+     {
+      "d": "M8 26 H34",
+      "sans": 1,
+      "p": 1
+     },
+     {
+      "d": "M26 944 H334 A6 6 0 0 1 340 950 V1148 A6 6 0 0 1 334 1154 H26 A6 6 0 0 1 20 1148 V950 A6 6 0 0 1 26 944 Z",
+      "sans": 1,
+      "c": "#c55a11"
+     },
+     {
+      "d": "M168 86 V56 H75 V83"
+     },
+     {
+      "d": "M300 86 V56 H205 V83"
+     },
+     {
+      "d": "M104 174 V244 H143"
+     },
+     {
+      "d": "M200 174 V225"
+     },
+     {
+      "d": "M146 298 H56 V177"
+     },
+     {
+      "d": "M40 174 V425"
+     },
+     {
+      "d": "M154 320 V425",
+      "p": 1
+     },
+     {
+      "d": "M334 174 V404 H172 V425"
+     },
+     {
+      "d": "M178 468 H257"
+     },
+     {
+      "d": "M260 538 H181"
+     },
+     {
+      "d": "M303 578 V659"
+     },
+     {
+      "d": "M118 696 V759"
+     },
+     {
+      "d": "M260 804 H187"
+     },
+     {
+      "d": "M92 830 H13 V140 H27",
+      "p": 1
+     },
+     {
+      "d": "M282 1034 V914 H144 V883"
+     },
+     {
+      "d": "M30 112 H5 V972 H17"
+     },
+     {
+      "d": "M347 552 H355 V972 H343"
+     },
+     {
+      "d": "M138 1090 H223"
+     }
+    ],
+    "textes": [
+     {
+      "x": 40,
+      "y": 14,
+      "t": "lien dit par le cours ou par ses lectures",
+      "a": "start",
+      "s": 11.5
+     },
+     {
+      "x": 40,
+      "y": 30,
+      "t": "lien ajouté (rapprochement, non dit tel quel)",
+      "a": "start",
+      "s": 11.5
+     }
+    ]
+   },
+   "reponse": [
+    [
+     "Les pointillés",
+     "En pointillé, deux rapprochements que ni le cours ni ses lectures ne disent tels quels : du langage vers la ZPD, des fonctions supérieures vers les outils."
+    ]
+   ],
+   "retenir": "Les outils s’intériorisent en quatre phases, par où passe l’apprentissage. L’interpsychique devient l’intrapsychique, qui développe les fonctions psychiques supérieures.",
+   "source": "bloc UF2, rubrique 0.4, figure 4",
+   "origine": "Schéma de synthèse du bloc, remis en hauteur et abrégé pour le téléphone. Ce n’est pas un schéma du cours : ses liens en trait plein ont été vérifiés dans le cours et ses lectures."
+  },
+  {
    "id": "n8",
    "type": "notion",
    "notion": "Langage",
