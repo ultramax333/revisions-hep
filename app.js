@@ -246,9 +246,16 @@
     while (files.some(f => f.length)) for (const f of files) if (f.length) out.push(f.shift());
     return out;
   }
+  // « De l'auteur à l'idée » sans choix : une seule carte par auteur, portée par celle de ses deux questions qui presse le plus.
+  function unParAuteur(list) {
+    const rang = x => x.etat === 'revoir' ? 0 : x.etat === 'encours' && x.du ? 1 : x.etat === 'nouveau' ? 2 : x.etat === 'encours' ? 3 : 4, pris = new Map();
+    for (const x of [...list].sort((a, b) => rang(a) - rang(b))) if (!pris.has(x.e)) pris.set(x.e, x);
+    return [...pris.values()];
+  }
   function composer(m, mode, taille) {
-    const epreuve = EPREUVES[m.id], bloc = blocDuMode(mode), [genre = 'serie', valeur] = mode.split(':').slice(bloc ? 2 : 0);
+    const epreuve = EPREUVES[m.id], bloc = blocDuMode(mode), [genre = 'serie', valeur, libre] = mode.split(':').slice(bloc ? 2 : 0);
     let list = genre === 'sens' ? questions(m).filter(x => x.sens === valeur) : visiblesDe(m, bloc && { id: bloc });
+    if (libre && valeur === 'auteur-idee') list = unParAuteur(list);
     if (genre === 'type') list = list.filter(x => x.type === valeur);
     if (genre === 'anciens') list = list.filter(x => x.ancien);
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
@@ -293,7 +300,7 @@
     if (!list.length) { toast(mode.endsWith('revoir') ? 'Rien à revoir pour l’instant.' : 'Aucune question pour ce choix.'); return; }
     const ecrit = x => m.parties.find(p => p.id === x.partie)?.ecrit ?? EPREUVES[m.id].ecrit;
     const sansChoix = x => !sansOuvertes && ecrit(x) && x.sansChoix && (x.etat === 'encours' || x.etat === 'acquis' || x.confirmer);
-    const items = list.map(x => x.t === 'c' ? { t: 'c', d: x.d, i: x.i, n: motif(x) } : { t: 'q', b: x.b, e: x.e, s: x.s, n: motif(x), ...(sansChoix(x) ? { sc: 1 } : {}) });
+    const items = list.map(x => x.t === 'c' ? { t: 'c', d: x.d, i: x.i, n: motif(x) } : { t: 'q', b: x.b, e: x.e, s: x.s, n: motif(x), ...(mode.endsWith(':libre') ? { sc: 1, lib: 1 } : sansChoix(x) ? { sc: 1 } : {}) });
     const suite = { v: 1, m: id, mode, items, pos: 0, res: [] };
     try { await chargerSerie(suite); } catch (_) { toast('Contenu indisponible : reconnecte-toi, puis réessaie.'); return; }
     for (const x of suite.items) if (x.t === 'q') x.o = fixeOuMele(banques.get(x.b).byId.get(x.e + '|' + x.s).step);
@@ -462,7 +469,8 @@
     }).join('');
     app.innerHTML = `<div class="corps accueil"><header class="tete"><h1 tabindex="-1">Aujourd’hui</h1><div data-etat-jour>${etatDuJour(c)}</div></header>
       ${boite(examens, 'examens')}
-      ${boite(ligne({ t: 'Aide et sauvegarde', attrs: 'data-a="plus"' }), 'seule')}</div>${barreSerie(c.m, undefined, true)}`;
+      ${boite(ligne({ t: 'Aide et sauvegarde', attrs: 'data-a="plus"' }), 'seule')}
+      <p class="petit doux">Le site compte anonymement les visites et le nombre de réponses, avec un numéro tiré au hasard, sans nom ni contenu.</p></div>${barreSerie(c.m, undefined, true)}`;
     window.scrollTo(0, 0);
   }
 
@@ -502,7 +510,8 @@
     const haut = [list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
       ...liens.map(([href, titre, aide]) => ligne({ t: esc(titre), s: aide ? esc(aide) : '', href }))].filter(Boolean);
     const sens = m.id === 'cla' && p?.id === 'auteurs' ? Object.entries(SENS).map(([k, [t]]) => [k, t, questions(m).filter(x => x.sens === k).length]).filter(([, , n]) => n) : [];
-    ouvrirFeuille('Choisir une partie', `${sens.length ? boite(`<h3 class="entete">Relier l’idée et l’auteur</h3>${liste(sens.map(([k, t, n]) => serie(t, 'sens:' + k, n)))}`) : ''}${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
+    ouvrirFeuille('Choisir une partie', `${sens.length ? boite(`<h3 class="entete">Idée et auteur, avec des choix</h3>${liste(sens.map(([k, t, n]) => serie(t, 'sens:' + k, n)))}`)
+      + boite(`<h3 class="entete">Idée et auteur, je trouve la réponse</h3>${liste(sens.map(([k, t]) => serie(t, 'sens:' + k + ':libre', composer(m, 'partie:auteurs:sens:' + k + ':libre', 0).length)))}`) : ''}${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
       ${types.length ? boite(`<h3 class="entete">Un type de question</h3>${liste(types.map(([t, n]) => serie(TYPES[t], 'type:' + t, n)))}`) : ''}
       ${boite(pli('consignes-' + cible, 'Consignes et sources', '<p class="petit doux" role="status">Chargement…</p>', { attrs: `data-consignes="${cible}"` }))}`);
     feuille.querySelectorAll('details[data-consignes][open]').forEach(chargerConsignes);
@@ -719,18 +728,35 @@
     }
     return `${haut}${boite(corps, 'correction')}${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
   }
+  // « De l'auteur à l'idée » sans choix. L'énoncé d'un QCM ne tient pas sans ses propositions : on demande l'idée, et la réponse
+  // reprend l'idée principale puis les deux questions de cet auteur. Deux cartes Gaudreau : leur ligne de la feuille les distingue.
+  function carteAuteur(item, q) {
+    if (!item.lib || !SENS['auteur-idee'][1].test(q.id)) return null;
+    const appui = q.steps[0].appui || '', auteur = /\*\*(.+?)\*\*/.exec(appui)?.[1];
+    if (!auteur) return null;
+    const ligneFeuille = /^Gaudreau/.test(auteur) ? /ligne (\d+\.\d+)/i.exec(appui)?.[1] : '';
+    const idee = (q.hints || []).map(h => /^Idée principale à relier à ce nom : (.+)$/.exec(h)?.[1]).find(Boolean) || '';
+    return { question: auteur + (ligneFeuille ? ', ligne ' + ligneFeuille : '') + ' : quelle est ' + (/ et |et al\./.test(auteur) ? 'leur' : 'son') + ' idée ?',
+      idee: idee && idee[0].toUpperCase() + idee.slice(1),
+      details: q.steps.map(s => [sansPropositions(s.prompt), s.choices.find(x => x.id === s.correctId).text]) };
+  }
+  const sansPropositions = t => t.replace(/\b(lequel|laquelle) de ces (\p{L}+?)s\b/giu, (_, mot, nom) => (/laquelle/i.test(mot) ? 'quelle ' : 'quel ') + nom);
+  const reponseAuteur = a => (a.idee ? `<p><strong>${md(a.idee)}</strong></p>` : '') + a.details.map(([q, r]) => `<p class="petit doux">${md(q)}</p><p>${md(r)}</p>`).join('');
   // Réussi une fois avec les choix : la question revient sans eux, comme à un examen rédigé.
   function qcmSansChoix(c) {
     const { q, step } = c.e, correct = step.choices.find(x => x.id === step.correctId);
-    const haut = contexte(q, step) + enonce(step.prompt);
+    const a = carteAuteur(c.item, q);
+    const haut = contexte(q, step) + enonce(a ? a.question : step.prompt);
     if (!ui.revealed) return haut + saisie(c);
-    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}`, { menu: true })}</section>${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
+    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', a ? reponseAuteur(a) : `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}${c.item.lib ? '<p class="petit doux">Un autre auteur peut convenir si tu sais le justifier.</p>' : ''}`, { menu: true })}</section>${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
   }
 
   // ---------- Avis : le bloc ouvert sous la réponse (deux pouces et un message) ----------
   const donneesQcm = c => {
     const { item } = c, { q, step } = c.e;
-    return { banque: item.b, q, step, sc: !!item.sc, revele: !!ui?.revealed || item.c !== undefined, reponse: item.txt || '', choisi: item.c,
+    // L'avis recopie ce qui est à l'écran, pas l'énoncé du QCM.
+    const a = carteAuteur(item, q), vu = !a ? step : { ...step, prompt: a.question, choices: step.choices.map(x => x.id === step.correctId ? { ...x, text: a.idee, explanation: a.details.map(d => d.join('\n')).join('\n\n') } : x) };
+    return { banque: item.b, q, step: vu, sc: !!item.sc, revele: !!ui?.revealed || item.c !== undefined, reponse: item.txt || '', choisi: item.c,
       ordre: S.fixedOrder?.(step) || (item.o || step.choices.map(x => x.id)).filter(id => step.choices.some(x => x.id === id)) };
   };
   const donneesCarte = c => ({ repo, paquet: c.item.d, carte: c.card.id, revision: c.rev, source: c.card.source || '', situation: c.card.situation || '', question: c.card.question, copie: c.card.copie || '', reponse: reponseCarte(c.card) });
@@ -755,7 +781,7 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet|type:schema|sens:[a-z-]+)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet|type:schema|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
@@ -767,7 +793,10 @@
   }
   function answer(ok) {
     const c = current(); if (!c) return;
-    record(c.key, c.rev, ok, c.item.sc ? { m: 'sc' } : undefined);
+    // Une carte « de l'auteur à l'idée » porte les deux questions de l'auteur : la réponse compte pour les deux.
+    const cles = c.item.lib && carteAuteur(c.item, c.e.q) ? c.e.q.steps.map(s => 'qcm/' + c.item.b + '/' + c.item.e + '/' + s.id) : [c.key];
+    for (const cle of cles) record(cle, c.rev, ok, c.item.sc ? { m: 'sc' } : undefined);
+    if (!repondu()) window.HEPUsage?.reponse();
     session.res[session.pos] = ok; session.pos++; ui = null; saveSession();
     serie();
   }
@@ -978,7 +1007,7 @@
       if (c.item.c !== undefined) return;
       c.item.c = d.choice;
       const ok = d.choice === c.e.step.correctId;
-      record(c.key, c.rev, ok); session.res[session.pos] = ok; saveSession();
+      record(c.key, c.rev, ok); session.res[session.pos] = ok; saveSession(); window.HEPUsage?.reponse();
       serie({ focus: '.verdict' });
       return montrer(app.querySelector('.correction'));
     }

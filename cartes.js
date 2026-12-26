@@ -330,6 +330,7 @@
   function answer(ok) {
     const c = current(); if (!c) return;
     record(c.key, c.rev, ok);
+    if (session.res[session.pos] == null) window.HEPUsage?.reponse();
     session.res[session.pos] = ok; session.pos++; ui = null; saveSession();
     renderSession();
   }
@@ -515,7 +516,7 @@
       if (c.item.c !== undefined) return;
       c.item.c = d.choice;
       const ok = d.choice === c.e.step.correctId;
-      record(c.key, c.rev, ok); session.res[session.pos] = ok; saveSession();
+      record(c.key, c.rev, ok); session.res[session.pos] = ok; saveSession(); window.HEPUsage?.reponse();
       return renderSession({ focus: '.qcm-verdict' });
     }
     switch (d.a) {

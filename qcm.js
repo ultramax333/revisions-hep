@@ -1074,6 +1074,7 @@
         // Une entrée par autoévaluation ; la première autoévaluation de la question n'est pas touchée.
         try { await addPractice('sc', active, step, { selfEvaluation }, String(next.response || '')); }
         catch (error) { setPresented(next); toast(error.message); return; }
+        window.HEPUsage?.reponse();
         next.selfEvaluation = selfEvaluation;
       }
       setPresented(next); render();
@@ -1157,7 +1158,7 @@
           return { ok: true };
         });
         if (result.departed || !button.isConnected) return;
-        if (result.ok && patch?.selfEvaluation) await freezeFirsts();
+        if (result.ok && patch?.selfEvaluation) { window.HEPUsage?.reponse(); await freezeFirsts(); }
         if (!result.ok) {
           if (activeMix) openMix(); else if (activeCourse) openCourse(activeCourse);
           render(); toast('Le parcours ou la réponse a changé ailleurs. Il a été actualisé sans accepter cette action périmée.'); return;
@@ -1192,6 +1193,7 @@
         const before = qcmStatus(q, step);
         try { await addPractice('qcm', q, step, { runId: expected.id, choice, correct: choice === step.correctId }); }
         catch (error) { toast(error.message); return; }
+        window.HEPUsage?.reponse();
         if (!button.isConnected) return;
         // Reprise espacée : dire à la personne si la question vient de quitter « Mes erreurs et difficiles » (sauf si elle est marquée « Difficile »).
         const after = qcmStatus(q, step), exit = before.wrong && !after.wrong && !isDifficult(q, step) ? (after.restToday ? 'today' : 'done') : null;
@@ -1205,6 +1207,7 @@
       }, run => {
         attemptIndex = null;
         repo.grade({ id: q.id + '::' + step.id, contentRevision: q.qcmRevision }, choice === step.correctId ? 2 : 0, run.id, run.hintUsed);
+        window.HEPUsage?.reponse();
         changed(); setPresented({ key: presentedKey(q, step), mode: 'first' });
         if (view === 'exercise' && active?.id === q.id) { render(); const verdict = document.querySelector('.qcm-verdict'); verdict.focus({ preventScroll: true }); verdict.scrollIntoView({ block: 'nearest' }); }
       });
