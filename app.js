@@ -79,7 +79,7 @@
       { id: 'ecr', titre: 'Éthique et cultures religieuses', court: 'ECR', paquet: 'shs-ecr', banque: 'shs-qcm-s1', bloc: 'ecr' }],
       liens: [['qcm-shs.html', 'Tous les QCM, par cours']] },
     { id: 'dev', titre: 'Développement', parties: [
-      // UF1 est examinée en QCM : ses séries en gardent trois quarts, les schémas viennent un pour trois QCM (`dose`).
+      // UF1 est examinée en QCM : ses séries en gardent trois quarts, son contenu compte pour un seul groupe dans l’alternance (`dose`).
       { id: 'uf1', titre: 'UF1 · QCM et schémas', court: 'UF1', liens: ['qcm-dev.html'], paquet: 'dev-uf1', banque: 'dev-qcm-uf1', qcm: 3 / 4, dose: 3 },
       { id: 'uf2', titre: 'UF2 · concepts', court: 'UF2', liens: ['qcm-dev-uf2.html'], paquet: 'dev-uf2', banque: 'dev-qcm-uf2', qcm: 1 / 4, ecrit: true }],
       liens: [['qcm-dev.html', 'Tous les QCM de l’UF1, par cours'], ['qcm-dev-uf2.html', 'Tous les QCM de l’UF2, par cours']] },
@@ -233,7 +233,7 @@
   // ---------- Composition d'une série ----------
   const parDate = (a, b) => a.dernier.localeCompare(b.dernier);
   // Alterne les parties et les types, pour ne pas enchaîner cinq schémas ou une seule discipline.
-  // Un bloc `dose` (examen en QCM) compte pour un seul groupe : n QCM, puis un schéma.
+  // Un bloc `dose` (examen en QCM) compte pour un seul groupe : n QCM, puis un schéma ; `etale` répartit ensuite sur la liste.
   function doser(list, n) {
     const q = list.filter(x => x.t === 'q'), autres = list.filter(x => x.t !== 'q'), out = [];
     while (q.length || autres.length) { out.push(...q.splice(0, n)); if (autres.length) out.push(autres.shift()); }
@@ -244,7 +244,13 @@
     for (const x of list) { const k = dose(x.partie) ? x.partie : x.partie + '|' + (x.t === 'q' ? 'qcm' : x.type); if (!groupes.has(k)) groupes.set(k, []); groupes.get(k).push(x); }
     const out = [], files = shuffled([...groupes].map(([k, l]) => dose(k) ? doser(l, dose(k)) : l));
     while (files.some(f => f.length)) for (const f of files) if (f.length) out.push(f.shift());
-    return out;
+    return etale(out);
+  }
+  // Un QCM d'abord, puis schémas et cartes répartis régulièrement sur toute la liste (demande de Maxim, 27.12.2026).
+  // L'ordre des QCM entre eux, et des autres entre eux, ne change pas.
+  function etale(list) {
+    const q = list.filter(x => x.t === 'q'), autres = list.filter(x => x.t !== 'q');
+    return [...q.map((x, i) => [i / q.length, x]), ...autres.map((x, i) => [(i + .5) / autres.length, x])].sort((a, b) => a[0] - b[0]).map(p => p[1]);
   }
   // « De l'auteur à l'idée » sans choix : une seule carte par auteur, portée par celle de ses deux questions qui presse le plus.
   function unParAuteur(list) {
@@ -260,14 +266,14 @@
     if (genre === 'anciens') list = list.filter(x => x.ancien);
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
     const revoir = list.filter(x => x.etat === 'revoir').sort(parDate), rappel = base.filter(x => x.etat === 'encours' && x.du).sort(parDate);
-    if (genre === 'revoir') return revoir.slice(0, taille);
+    if (genre === 'revoir') return etale(revoir.slice(0, taille));
     // « Tout faire » et les choix précis d'un examen ou d'un bloc : tout, d'un coup. L'ordre fait la reprise : erreurs et
     // rappels d'abord, puis ce qui n'a pas encore été vu, puis ce qui est déjà réussi.
     if (genre === 'tout' || genre === 'complet' || genre === 'sens' || taille === Infinity) {
       const tout = genre === 'complet' || genre === 'anciens' || genre === 'sens' ? list : list.filter(compte);
       const nouveaux = shuffled(tout.filter(x => x.etat === 'nouveau')).sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
-      return [...revoir, ...tout.filter(x => x.etat === 'encours' && x.du).sort(parDate), ...varie(nouveaux.filter(x => x.base), m.parties), ...varie(nouveaux.filter(x => !x.base), m.parties),
-        ...tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate), ...tout.filter(x => x.etat === 'acquis').sort(parDate)];
+      return [...etale(revoir), ...etale(tout.filter(x => x.etat === 'encours' && x.du).sort(parDate)), ...varie(nouveaux.filter(x => x.base), m.parties), ...varie(nouveaux.filter(x => !x.base), m.parties),
+        ...etale(tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate)), ...etale(tout.filter(x => x.etat === 'acquis').sort(parDate))];
     }
     const neuf = [...shuffled(base.filter(x => x.etat === 'nouveau'))].sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
     const neufs = { q: varie(neuf.filter(x => x.t === 'q')), c: varie(neuf.filter(x => x.t === 'c')) };
