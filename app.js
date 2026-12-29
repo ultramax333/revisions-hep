@@ -754,7 +754,7 @@
     const a = carteAuteur(c.item, q);
     const haut = contexte(q, step) + enonce(a ? a.question : step.prompt);
     if (!ui.revealed) return haut + saisie(c);
-    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', a ? reponseAuteur(a) : `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}${c.item.lib ? '<p class="petit doux">Un autre auteur peut convenir si tu sais le justifier.</p>' : ''}`, { menu: true })}</section>${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
+    return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', a ? reponseAuteur(a) : `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}${c.item.lib && c.item.sens !== 'auteur-idee' ? '<p class="petit doux">Un autre auteur peut convenir si tu sais le justifier.</p>' : ''}`, { menu: true })}</section>${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
   }
 
   // ---------- Avis : le bloc ouvert sous la réponse (deux pouces et un message) ----------
