@@ -62,6 +62,12 @@
   // dans aucune autre série ni dans ses comptes ; leurs erreurs reviennent en premier dans leur partie.
   const SENS = { 'idee-auteur': ['De l’idée à l’auteur', /^CLA-C-F3\d\d$/], 'auteur-idee': ['De l’auteur à l’idée', /^CLA-C-F4\d\d$/] };
   const sensDe = x => x.t === 'q' ? Object.keys(SENS).find(k => SENS[k][1].test(x.e)) : undefined;
+  // Les mises en scène ajoutées (F343 à F399, F443 à F499). Un choix de série est un sens, « tous » pour les deux, avec « -scenes » en plus pour elles seules.
+  const SCENE = /^CLA-C-F(?:34[3-9]|3[5-9]\d|44[3-9]|4[5-9]\d)$/;
+  function deSens(liste, choix) {
+    const scenes = choix.endsWith('-scenes'), sens = scenes ? choix.slice(0, -7) : choix;
+    return liste.filter(x => x.sens && (sens === 'tous' || x.sens === sens) && (!scenes || SCENE.test(x.e)));
+  }
   function blocsCla(x) {
     if (sensDe(x)) return ['auteurs'];
     if (x.t === 'q' ? CLA_HORS_FEUILLE.attentes.includes(x.attente) : CLA_HORS_FEUILLE.cartes.includes(x.i)) return ['auteurs'];
@@ -260,8 +266,8 @@
   }
   function composer(m, mode, taille) {
     const epreuve = EPREUVES[m.id], bloc = blocDuMode(mode), [genre = 'serie', valeur, libre] = mode.split(':').slice(bloc ? 2 : 0);
-    let list = genre === 'sens' ? questions(m).filter(x => x.sens === valeur) : visiblesDe(m, bloc && { id: bloc });
-    if (libre && valeur === 'auteur-idee') list = unParAuteur(list);
+    let list = genre === 'sens' ? deSens(questions(m), valeur) : visiblesDe(m, bloc && { id: bloc });
+    if (libre && genre === 'sens') list = [...list.filter(x => x.sens !== 'auteur-idee'), ...unParAuteur(list.filter(x => x.sens === 'auteur-idee'))];
     if (genre === 'type') list = list.filter(x => x.type === valeur);
     if (genre === 'anciens') list = list.filter(x => x.ancien);
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
@@ -515,7 +521,9 @@
     const liens = !p ? m.liens : m.liens.filter(([href]) => p.liens ? p.liens.includes(href) : p.banque || p.consignes);
     const haut = [list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
       ...liens.map(([href, titre, aide]) => ligne({ t: esc(titre), s: aide ? esc(aide) : '', href }))].filter(Boolean);
-    const sens = m.id === 'cla' && p?.id === 'auteurs' ? Object.entries(SENS).map(([k, [t]]) => [k, t, questions(m).filter(x => x.sens === k).length]).filter(([, , n]) => n) : [];
+    // Chaque sens, entier ou ses seules mises en scène, puis les deux sens mélangés.
+    const sens = m.id === 'cla' && p?.id === 'auteurs' ? [...Object.entries(SENS).flatMap(([k, [t]]) => [[k, t], [k + '-scenes', t + ' · mises en scène']]), ['tous', 'Les deux sens, mélangés'], ['tous-scenes', 'Les deux sens · mises en scène']]
+      .map(([k, t]) => [k, t, deSens(questions(m), k).length]).filter(([, , n]) => n) : [];
     ouvrirFeuille('Choisir une partie', `${sens.length ? boite(`<h3 class="entete">Idée et auteur, avec des choix</h3>${liste(sens.map(([k, t, n]) => serie(t, 'sens:' + k, n)))}`)
       + boite(`<h3 class="entete">Idée et auteur, je trouve la réponse</h3>${liste(sens.map(([k, t]) => serie(t, 'sens:' + k + ':libre', composer(m, 'partie:auteurs:sens:' + k + ':libre', 0).length)))}`) : ''}${blocs.length ? boite(`<h3 class="entete">Un bloc</h3>${liste(blocs.map(([q, n]) => ligne({ t: esc(nomBloc(q)), fin: `<span class="chiffres">${n}</span>`, attrs: `data-start="${m.id}|partie:${q.id}:tout|0"`, fleche: false })))}`) : ''}${haut.length ? boite(liste(haut)) : ''}
       ${types.length ? boite(`<h3 class="entete">Un type de question</h3>${liste(types.map(([t, n]) => serie(TYPES[t], 'type:' + t, n)))}`) : ''}
