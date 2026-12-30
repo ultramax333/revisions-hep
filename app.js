@@ -58,7 +58,7 @@
     cartes: ['n2', 'ca3', 'ca4', 'ca5', 'ca6', 'ca7', 'cb3', 'cb6'],
   };
   // QCM « auteur ↔ idée » (F301 et suivantes, F401 et suivantes ; règle CLA 10) : ils ne se lancent que par leur partie
-  // au choix du bloc Auteurs, un sens à la fois, pour que le corrigé de l'un ne livre pas la clé de l'autre. Ils n'entrent
+  // au choix du bloc Auteurs, un sens par série (le mélange des deux est un choix explicite), pour que le corrigé de l'un ne livre pas la clé de l'autre. Ils n'entrent
   // dans aucune autre série ni dans ses comptes ; leurs erreurs reviennent en premier dans leur partie.
   const SENS = { 'idee-auteur': ['De l’idée à l’auteur', /^CLA-C-F3\d\d$/], 'auteur-idee': ['De l’auteur à l’idée', /^CLA-C-F4\d\d$/] };
   const sensDe = x => x.t === 'q' ? Object.keys(SENS).find(k => SENS[k][1].test(x.e)) : undefined;
@@ -68,6 +68,10 @@
     const scenes = choix.endsWith('-scenes'), sens = scenes ? choix.slice(0, -7) : choix;
     return liste.filter(x => x.sens && (sens === 'tous' || x.sens === sens) && (!scenes || SCENE.test(x.e)));
   }
+  // SHS : les mises en situation (familles F101 et suivantes). Le choix « Mises en situation seulement » d'un bloc les
+  // prend toutes, quel que soit leur niveau ; les autres séries les traitent comme les autres QCM.
+  const CAS = /^SHS-(?:HIS|GEO|ECR)-F1\d\d$/;
+  const estCas = x => x.t === 'q' && CAS.test(x.e);
   function blocsCla(x) {
     if (sensDe(x)) return ['auteurs'];
     if (x.t === 'q' ? CLA_HORS_FEUILLE.attentes.includes(x.attente) : CLA_HORS_FEUILLE.cartes.includes(x.i)) return ['auteurs'];
@@ -270,13 +274,14 @@
     if (libre && genre === 'sens') list = [...list.filter(x => x.sens !== 'auteur-idee'), ...unParAuteur(list.filter(x => x.sens === 'auteur-idee'))];
     if (genre === 'type') list = list.filter(x => x.type === valeur);
     if (genre === 'anciens') list = list.filter(x => x.ancien);
+    if (genre === 'cas') list = list.filter(estCas);
     const base = genre === 'anciens' ? list : list.filter(x => x.base);
     const revoir = list.filter(x => x.etat === 'revoir').sort(parDate), rappel = base.filter(x => x.etat === 'encours' && x.du).sort(parDate);
     if (genre === 'revoir') return etale(revoir.slice(0, taille));
     // « Tout faire » et les choix précis d'un examen ou d'un bloc : tout, d'un coup. L'ordre fait la reprise : erreurs et
     // rappels d'abord, puis ce qui n'a pas encore été vu, puis ce qui est déjà réussi.
-    if (genre === 'tout' || genre === 'complet' || genre === 'sens' || taille === Infinity) {
-      const tout = genre === 'complet' || genre === 'anciens' || genre === 'sens' ? list : list.filter(compte);
+    if (genre === 'tout' || genre === 'complet' || genre === 'sens' || genre === 'cas' || taille === Infinity) {
+      const tout = genre === 'complet' || genre === 'anciens' || genre === 'sens' || genre === 'cas' ? list : list.filter(compte);
       const nouveaux = shuffled(tout.filter(x => x.etat === 'nouveau')).sort((a, b) => (a.t === 'q' ? a.poids : 1) - (b.t === 'q' ? b.poids : 1));
       return [...etale(revoir), ...etale(tout.filter(x => x.etat === 'encours' && x.du).sort(parDate)), ...varie(nouveaux.filter(x => x.base), m.parties), ...varie(nouveaux.filter(x => !x.base), m.parties),
         ...etale(tout.filter(x => x.etat === 'encours' && !x.du).sort(parDate)), ...etale(tout.filter(x => x.etat === 'acquis').sort(parDate))];
@@ -519,7 +524,8 @@
     const essentiel = list.filter(compte).length;
     const types = Object.keys(TYPES).map(t => [t, list.filter(x => x.type === t && compte(x)).length]).filter(([, n]) => n);
     const liens = !p ? m.liens : m.liens.filter(([href]) => p.liens ? p.liens.includes(href) : p.banque || p.consignes);
-    const haut = [list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
+    const cas = p && m.id === 'shs' ? list.filter(estCas).length : 0;
+    const haut = [cas ? serie('Mises en situation seulement', 'cas', cas) : '', list.length > essentiel ? serie('Tout, avec l’approfondissement', 'complet', list.length) : '', revoir ? serie('Mes erreurs', 'revoir', revoir) : '', anciens ? serie('Anciens examens', 'anciens', anciens) : '',
       ...liens.map(([href, titre, aide]) => ligne({ t: esc(titre), s: aide ? esc(aide) : '', href }))].filter(Boolean);
     // Chaque sens, entier ou ses seules mises en scène, puis les deux sens mélangés.
     const sens = m.id === 'cla' && p?.id === 'auteurs' ? [...Object.entries(SENS).flatMap(([k, [t]]) => [[k, t], [k + '-scenes', t + ' · mises en scène']]), ['tous', 'Les deux sens, mélangés'], ['tous-scenes', 'Les deux sens · mises en scène']]
@@ -795,7 +801,7 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet|type:schema|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet|cas|type:schema|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>

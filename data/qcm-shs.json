@@ -261,6 +261,46 @@
       "course": "C03"
     },
     {
+      "id": "SHS-HIS-F101",
+      "title": "Cas : est-ce de l’histoire, au sens de Prost ?",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-HIS-F102",
+      "title": "Cas : y a-t-il une problématique, au sens de Mével et Tutiaux-Guillon ?",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-HIS-F103",
+      "title": "Cas : quelle heuristique de Wineburg les élèves utilisent-ils ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F104",
+      "title": "Cas : appliquer une heuristique de Wineburg à un document",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F105",
+      "title": "Cas : histoire ou mémoire, selon Frank ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-HIS-F106",
+      "title": "Cas : le temps des psychologues de l’enfance (Piaget, Tartas)",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F107",
+      "title": "Cas : temps de l’histoire, temps de la mémoire, périodisation (Prost)",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-HIS-F108",
+      "title": "Cas : quel concept relatif au temps, selon Martineau ?",
+      "course": "C03"
+    },
+    {
       "id": "SHS-GEO-F01",
       "title": "Épistémologie : définition et démarche",
       "course": "C01"
@@ -433,6 +473,51 @@
     {
       "id": "SHS-GEO-F29",
       "title": "Quatre dispositifs de réinvestissement des savoirs",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-GEO-F101",
+      "title": "Cas : quel paradigme de la géographie, selon Mérenne-Schoumaker ?",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-GEO-F102",
+      "title": "Cas : quelle manière de faire de la géographie à l’école ?",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-GEO-F103",
+      "title": "Cas : quel concept intégrateur un constat d’élève mobilise-t-il ?",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-GEO-F104",
+      "title": "Cas : registres de savoirs et regard sur les documents",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-GEO-F105",
+      "title": "Cas : expérience spatiale, géographie raisonnée, 4I, carte sensible",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-GEO-F106",
+      "title": "Cas : quelle relation de la pensée complexe ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-GEO-F107",
+      "title": "Cas : modèles d’enquête et étapes",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-GEO-F108",
+      "title": "Cas : problématiser, déclencher, donner une consigne",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-GEO-F109",
+      "title": "Cas : synthétiser, institutionnaliser, garder une trace, réinvestir",
       "course": "C03"
     },
     {
@@ -618,6 +703,51 @@
     {
       "id": "SHS-ECR-F26",
       "title": "Faillibilisme, déroulement et animation",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-ECR-F101",
+      "title": "Cas : neutralité confessionnelle, histoire biblique et ECR",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F102",
+      "title": "Cas : quelle finalité des SHS une page de manuel travaille-t-elle ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F103",
+      "title": "Cas : quelle forme de diversité religieuse ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F104",
+      "title": "Cas : altérité, composantes de SHS 15, contexte socio-religieux",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F105",
+      "title": "Cas : quelle dimension du fait religieux ?",
+      "course": "C02"
+    },
+    {
+      "id": "SHS-ECR-F106",
+      "title": "Cas : quel type de tâche d’enquête ?",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-ECR-F107",
+      "title": "Cas : approche par le sens et problématisation en HSR",
+      "course": "C01"
+    },
+    {
+      "id": "SHS-ECR-F108",
+      "title": "Cas : responsabilité éthique et communauté de recherche philosophique",
+      "course": "C03"
+    },
+    {
+      "id": "SHS-ECR-F109",
+      "title": "Cas : sens de « responsable » et objets du care",
       "course": "C03"
     }
   ],
@@ -5143,6 +5273,1351 @@
         }
       ],
       "qcmRevision": "555aae4ab5cf9ca7",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F101",
+      "familyId": "SHS-HIS-F101",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C01",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche dans la situation, un par un, les éléments de la définition de Prost. Pour chacun, trouve le fait qui le montre, ou constate qu’aucun fait ne le montre.",
+        "Histoire (Prost) : reconstitution toujours en élaboration du passé, à partir des traces qui ont été conservées et des questions spécifiques que l’historien leur adresse en écho à son propre présent. Trace : ce qui reste du passé (objet, bâtiment, lettre, photographie). Compilation : des faits réunis et classés, sans question ni interprétation. Critique des sources : examen rigoureux des traces, l’une des procédures de la méthode historique."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "1.1 Qu’est-ce que l’histoire des historien·nes ? (Prost)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_1_CORRECTION.pdf",
+          "location": "Justifier à partir de la définition de l’histoire proposée par Prost"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 1, 1.1 : attente sur la définition de Prost"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "La commune veut déplacer la fontaine du village. Une classe de 6P étudie des plans et des lettres de 1890 pour savoir pourquoi on l’avait mise là, puis écrit : « Voilà, l’histoire de la fontaine est terminée, plus rien ne changera. » Quel élément de la définition de Prost cette phrase contredit-elle ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les traces qui ont été conservées.",
+              "explanation": "Les plans et les lettres de 1890 sont des traces : cet élément est présent, et la phrase ne le nie pas."
+            },
+            {
+              "id": "b",
+              "text": "Les questions posées en écho au présent.",
+              "explanation": "Le projet de la commune fait naître la question : cet élément est présent."
+            },
+            {
+              "id": "c",
+              "text": "La reconstitution toujours en élaboration.",
+              "explanation": "La classe dit son récit terminé pour toujours. Or, pour Prost, la reconstitution du passé n’est jamais figée : une autre trace ou une autre question peut la faire évoluer."
+            },
+            {
+              "id": "d",
+              "text": "La critique rigoureuse des sources.",
+              "explanation": "C’est une procédure de la méthode historique, pas l’un des éléments de la définition de Prost."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N01",
+          "attenteId": "H02"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une société locale numérise les cartes postales du village de 1900 à 1950, les date et les met en ligne dans l’ordre, sans commentaire. Selon Prost, que manque-t-il d’abord pour en faire de l’histoire ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une question d’aujourd’hui posée à ces cartes.",
+              "explanation": "Les cartes sont des traces, mais personne ne leur demande rien. Sans question spécifique posée depuis le présent, on a une collection classée, pas encore de l’histoire."
+            },
+            {
+              "id": "b",
+              "text": "Des traces conservées du passé du village.",
+              "explanation": "Les cartes postales en sont : cet élément est présent."
+            },
+            {
+              "id": "c",
+              "text": "Un récit de tout ce qui s’est passé au village.",
+              "explanation": "Prost ne demande pas cela : l’historien ne peut pas restituer tout le passé."
+            },
+            {
+              "id": "d",
+              "text": "Une mise en ordre chronologique des cartes.",
+              "explanation": "Elle est déjà faite, et classer ne suffit pas : c’est une compilation."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N01",
+          "attenteId": "H02"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une nouvelle place de jeux ouvre à l’école. Une classe de 5P se demande à quoi on y jouait vers 1930. Un élève dit : « Sûrement aux billes, c’est un vieux jeu. » La classe en fait un texte, à compléter plus tard. Que conclure avec Prost ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pas encore de l’histoire : la question ne part pas du présent.",
+              "explanation": "Elle en part : c’est la nouvelle place de jeux qui fait naître la question."
+            },
+            {
+              "id": "b",
+              "text": "Pas encore de l’histoire : le texte pourra être modifié.",
+              "explanation": "C’est plutôt un point favorable : la reconstitution est toujours en élaboration."
+            },
+            {
+              "id": "c",
+              "text": "C’est de l’histoire : une question et un récit suffisent.",
+              "explanation": "Il faut aussi des traces conservées. Sans elles, l’imagination remplace les sources."
+            },
+            {
+              "id": "d",
+              "text": "Pas encore de l’histoire : on n’a interrogé aucune trace.",
+              "explanation": "La question part du présent (la nouvelle place) et le texte reste ouvert. Mais la réponse vient d’une supposition : aucune photo, aucun règlement, aucun témoignage n’est étudié."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N01",
+          "attenteId": "H02"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Pendant une canicule, une classe de 7H se demande comment on supportait la chaleur en 1947. Elle étudie des journaux de l’époque, rédige une explication, puis la corrige quand une photo la contredit. Quel fait montre que la question est posée « en écho au présent », comme le veut Prost ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les journaux de l’époque que la classe étudie.",
+              "explanation": "Ils montrent un autre élément : les traces conservées."
+            },
+            {
+              "id": "b",
+              "text": "La canicule que la classe est en train de vivre.",
+              "explanation": "La question sur 1947 naît de ce que la classe vit maintenant : c’est cela, l’écho au présent."
+            },
+            {
+              "id": "c",
+              "text": "L’explication que la classe rédige sur 1947.",
+              "explanation": "Elle montre la reconstitution du passé."
+            },
+            {
+              "id": "d",
+              "text": "La correction faite après avoir vu la photo.",
+              "explanation": "Elle montre que la reconstitution est toujours en élaboration."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N01",
+          "attenteId": "H02"
+        }
+      ],
+      "qcmRevision": "0e3258d1067709f3",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F102",
+      "familyId": "SHS-HIS-F102",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C01",
+      "courseGroupKey": "2",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Vérifie dans la situation chaque composante de la définition : ce qui est là, ce qui manque, et ce que la situation ne dit pas.",
+        "Problématique (Mével et Tutiaux-Guillon) : question ouverte (éventuellement une hypothèse) ; elle ouvre sur un processus de recherche et de tri d’informations, puis sur leur interprétation. Question ouverte : plusieurs réponses sont possibles. Question descriptive : on y répond en décrivant. Question généralisante : elle porte sur tous les cas, pas sur le sujet étudié."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "1.2 Problématiser (Mével et Tutiaux-Guillon)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_1_CORRECTION.pdf",
+          "location": "Critères d’une problématique selon Mével et Tutiaux-Guillon"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 1, 1.2 : attente sur la problématique"
+        },
+        {
+          "file": "2026-12-23_BP1-18SHS_FORUM_Histoire_problematique_Mevel_Tutiaux-Guillon.md",
+          "location": "Réponse de Lyonel Kaufmann, 24.12.2026"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une classe de 8H prépare une enquête sur la correction de la rivière de sa vallée, vers 1880. Quelle question peut servir de problématique, au sens de Mével et Tutiaux-Guillon ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "En quelle année ces travaux ont-ils pris fin dans la vallée ?",
+              "explanation": "Une date suffit à répondre : la question est fermée, elle n’ouvre pas de recherche à interpréter."
+            },
+            {
+              "id": "b",
+              "text": "Comment se passait une journée de travail sur le chantier ?",
+              "explanation": "On y répond en décrivant. Il manque un problème qui oblige à interpréter."
+            },
+            {
+              "id": "c",
+              "text": "Dans quelle mesure ces travaux ont-ils profité aux paysans ?",
+              "explanation": "Plusieurs réponses sont possibles, sur un sujet précis. Pour répondre, il faut chercher et trier des informations, puis les interpréter."
+            },
+            {
+              "id": "d",
+              "text": "Dans quelle mesure les rivières changent-elles la vie des peuples ?",
+              "explanation": "La question vaut pour toutes les rivières : elle est généralisante, pas spécifique au sujet étudié."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N03",
+          "attenteId": "H06"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Au tableau : « Pourquoi des familles ont-elles quitté la vallée vers 1880 ? » Les élèves de 7H proposent plusieurs réponses. L’enseignante distribue alors un texte qui donne l’explication, et la classe le recopie. Selon Mével et Tutiaux-Guillon, qu’est-ce qui fait défaut ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La recherche et le tri d’informations, puis leur interprétation.",
+              "explanation": "La question est ouverte, mais la réponse arrive toute faite dans un texte à recopier. Les élèves ne cherchent, ne trient et n’interprètent rien."
+            },
+            {
+              "id": "b",
+              "text": "La question ouverte, qui permet plusieurs réponses possibles.",
+              "explanation": "Elle est là : les élèves proposent plusieurs réponses."
+            },
+            {
+              "id": "c",
+              "text": "Le caractère précis du sujet, limité à un lieu et à une époque.",
+              "explanation": "Il est là : la question porte sur la vallée, vers 1880."
+            },
+            {
+              "id": "d",
+              "text": "L’hypothèse de départ, que l’enseignante doit formuler.",
+              "explanation": "Une hypothèse est possible, mais une question ouverte suffit pour commencer, et elle est là."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N03",
+          "attenteId": "H06"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Dans un cahier de 8H, il ne reste que le titre d’une séquence : « En quoi le nouveau pont a-t-il changé le rôle du bourg vers 1900 ? » Au sens de Mével et Tutiaux-Guillon, que peux-tu dire de la problématisation menée dans cette classe ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle est complète, car la question est ouverte et précise.",
+              "explanation": "La définition demande aussi une recherche, un tri et une interprétation, que le titre ne montre pas."
+            },
+            {
+              "id": "b",
+              "text": "Elle est incomplète, car la classe n’a rien interprété.",
+              "explanation": "Le titre n’en parle pas, mais cela ne prouve pas qu’elle ait manqué. Il faudrait voir la suite du cahier."
+            },
+            {
+              "id": "c",
+              "text": "Elle n’a pas commencé, car la question fait décrire.",
+              "explanation": "« En quoi… a-t-il changé » demande d’évaluer un rôle, pas de décrire un pont."
+            },
+            {
+              "id": "d",
+              "text": "Elle a bien commencé, mais la suite n’est pas connue.",
+              "explanation": "La question est ouverte : c’est un bon départ. Mais le titre ne dit rien de la recherche ni de l’interprétation : on ne peut pas les déclarer présentes ou absentes."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N03",
+          "attenteId": "H06"
+        }
+      ],
+      "qcmRevision": "b0428fb8acecd57a",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F103",
+      "familyId": "SHS-HIS-F103",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde où les élèves cherchent : autour du document (qui, pour qui, dans quel but), dans l’époque, dans d’autres documents, ou dans les mots eux-mêmes.",
+        "Sourcing (ou critique des sources) : examiner la provenance, l’auteur, la date et les intentions d’un document avant de l’interpréter. Contextualisation : situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens. Corroboration : comparer plusieurs sources pour vérifier la cohérence des informations. Lecture attentive : repérer dans le texte les indices, les nuances et les sous-entendus."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.1 Les quatre heuristiques de Wineburg (tableau de la pensée historique)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "Heuristiques de Wineburg : situations d’enseignement et réponses"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 2, 2.1 : attente sur les heuristiques"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une classe de 7H reçoit une affiche de 1925 qui vante une colonie de vacances. Avant de la commenter, les élèves cherchent qui l’a payée et à qui elle s’adressait. Quelle heuristique de Wineburg utilisent-ils ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La contextualisation.",
+              "explanation": "Il faudrait replacer l’affiche dans son époque, par exemple ce qu’étaient alors les vacances des enfants."
+            },
+            {
+              "id": "b",
+              "text": "Le sourcing.",
+              "explanation": "Ils cherchent qui a produit l’affiche et dans quel but, avant de l’interpréter : c’est le sourcing."
+            },
+            {
+              "id": "c",
+              "text": "La corroboration.",
+              "explanation": "Il faudrait la comparer à d’autres documents sur la colonie."
+            },
+            {
+              "id": "d",
+              "text": "La lecture attentive.",
+              "explanation": "Il faudrait examiner les mots ou les images que l’affiche emploie pour convaincre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N12",
+          "attenteId": "H12",
+          "compatibleRevisions": [
+            "4fe7a310d36b5666"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans une lettre de 1910, un instituteur se réjouit de n’avoir « que 45 élèves ». Des élèves de 8H s’étonnent. Ils cherchent combien d’enfants comptait alors une classe et comprennent sa joie. Quelle heuristique de Wineburg utilisent-ils ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La démarche de sourcing.",
+              "explanation": "Il faudrait se demander qui était cet instituteur, à qui il écrivait et pourquoi."
+            },
+            {
+              "id": "b",
+              "text": "La corroboration.",
+              "explanation": "Ils ne vérifient pas si un autre document confirme la lettre : ils cherchent à la comprendre dans son époque."
+            },
+            {
+              "id": "c",
+              "text": "La contextualisation.",
+              "explanation": "Ils cherchent ce qui était ordinaire à l’époque pour comprendre le sens de la lettre : c’est la contextualisation."
+            },
+            {
+              "id": "d",
+              "text": "La lecture attentive.",
+              "explanation": "Il faudrait s’arrêter sur les mots, par exemple sur ce que laisse entendre « que »."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N14",
+          "attenteId": "H12"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Un recensement de 1850 compte douze tisserands dans le village ; le registre des impôts de la même année n’en nomme que sept. Des élèves de 8H cherchent pourquoi les deux chiffres diffèrent. Quelle heuristique de Wineburg utilisent-ils ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La corroboration.",
+              "explanation": "Ils confrontent deux sources sur le même fait et cherchent à expliquer leur désaccord : c’est la corroboration."
+            },
+            {
+              "id": "b",
+              "text": "Le sourcing.",
+              "explanation": "Il faudrait examiner un seul des documents : qui l’a établi, et dans quelle intention."
+            },
+            {
+              "id": "c",
+              "text": "La contextualisation.",
+              "explanation": "Il faudrait replacer un document dans son époque, par exemple ce qu’était le métier de tisserand vers 1850."
+            },
+            {
+              "id": "d",
+              "text": "La lecture attentive.",
+              "explanation": "Il faudrait relire de près le texte d’un document, ses mots et ses sous-entendus."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N13",
+          "attenteId": "H12",
+          "compatibleRevisions": [
+            "4fe7a310d36b5666"
+          ]
+        },
+        {
+          "id": "Q4",
+          "prompt": "Dans un article de 1890 sur une grève, une élève de 8H souligne « ces malheureux » et « heureusement ». Elle dit : « Rien qu’à ces mots, on voit de quel côté il est. » Quelle heuristique de Wineburg utilise-t-elle ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La démarche du sourcing.",
+              "explanation": "Le sourcing s’intéresse aussi au point de vue de l’auteur, mais en cherchant qui il est et pourquoi il écrit. Ici, elle part des mots."
+            },
+            {
+              "id": "b",
+              "text": "La contextualisation.",
+              "explanation": "Il faudrait expliquer l’article par son époque, par exemple ce qu’était alors une grève."
+            },
+            {
+              "id": "c",
+              "text": "La corroboration.",
+              "explanation": "Il faudrait lire ce qu’un autre journal ou un gréviste dit de la même grève."
+            },
+            {
+              "id": "d",
+              "text": "La lecture attentive.",
+              "explanation": "Elle s’appuie sur le choix des mots pour trouver le point de vue de l’auteur : c’est la lecture attentive."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "H12"
+        },
+        {
+          "id": "Q5",
+          "prompt": "Des élèves de 7H commentent une photo de 1912 : des enfants en habits du dimanche, devant une usine. Quelle remarque relève de la contextualisation, au sens de Wineburg ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« C’est le patron qui l’a commandée pour son album. »",
+              "explanation": "On cherche qui a fait faire la photo et pourquoi : c’est du sourcing."
+            },
+            {
+              "id": "b",
+              "text": "« Une photo était rare : on s’habillait bien pour poser. »",
+              "explanation": "La remarque explique les habits par ce qui était habituel à l’époque."
+            },
+            {
+              "id": "c",
+              "text": "« Le registre de l’usine nomme beaucoup moins d’enfants. »",
+              "explanation": "On compare la photo à un autre document : c’est de la corroboration."
+            },
+            {
+              "id": "d",
+              "text": "« Ils regardent tous le même homme, à gauche de l’image. »",
+              "explanation": "On relève un indice dans l’image même : c’est de la lecture attentive."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N14",
+          "attenteId": "H12",
+          "compatibleRevisions": [
+            "4fe7a310d36b5666"
+          ]
+        }
+      ],
+      "qcmRevision": "80e1626ce84ffb4f",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F104",
+      "familyId": "SHS-HIS-F104",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce qu’il faudrait consulter pour répondre à chaque question : la fiche du document, son époque, un autre document, ou le texte lui-même.",
+        "Sourcing (ou critique des sources) : examiner la provenance, l’auteur, la date et les intentions d’un document avant de l’interpréter. Contextualisation : situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens. Corroboration : comparer plusieurs sources pour vérifier la cohérence des informations. Lecture attentive : repérer dans le texte les indices, les nuances et les sous-entendus. Selon Wineburg, historiens et étudiants n’abordent pas une source nouvelle de la même façon."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.1 Les quatre heuristiques de Wineburg (tableau de la pensée historique)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "Heuristiques de Wineburg : situations d’enseignement et réponses"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 2, 2.1 : attente sur les heuristiques"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_2_CORRECTION.pdf",
+          "location": "Présenter un document à partir des quatre heuristiques de Wineburg"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un prospectus de 1903, imprimé par la société des hôteliers, vante « l’air pur et les paysans heureux » d’une vallée. Quelle question applique la corroboration, au sens de Wineburg, à ce document ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quel intérêt les hôteliers avaient-ils à écrire cela ?",
+              "explanation": "On interroge l’intention de l’auteur : c’est du sourcing."
+            },
+            {
+              "id": "b",
+              "text": "Que venaient chercher les touristes en montagne vers 1900 ?",
+              "explanation": "On replace le prospectus dans son époque : c’est de la contextualisation."
+            },
+            {
+              "id": "c",
+              "text": "Un rapport de médecin décrit-il aussi des paysans heureux ?",
+              "explanation": "On cherche si une autre source concorde avec le prospectus : c’est la corroboration."
+            },
+            {
+              "id": "d",
+              "text": "Que laisse entendre le mot « heureux » dans ce prospectus ?",
+              "explanation": "On examine le choix d’un mot : c’est de la lecture attentive."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N13",
+          "attenteId": "H13"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une classe de 8H lit le récit d’un accident de chantier en 1905, écrit par l’ingénieur qui dirigeait les travaux. Quelle question applique le sourcing, au sens de Wineburg, à ce récit ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Avait-il une raison de cacher ses propres erreurs ?",
+              "explanation": "On interroge l’intention de l’auteur et la fiabilité de son récit : c’est le sourcing."
+            },
+            {
+              "id": "b",
+              "text": "Le journal local raconte-t-il l’accident de la même façon ?",
+              "explanation": "On compare deux sources : c’est de la corroboration."
+            },
+            {
+              "id": "c",
+              "text": "Quels chantiers étaient jugés dangereux à cette époque ?",
+              "explanation": "On cherche ce qui était habituel à l’époque : c’est de la contextualisation."
+            },
+            {
+              "id": "d",
+              "text": "Pourquoi écrit-il « un incident » et non « un accident » ?",
+              "explanation": "On part du choix d’un mot : c’est de la lecture attentive."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N12",
+          "attenteId": "H13"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Un étudiant se demande qui un tract de 1918 veut convaincre. Il le lit une fois et conclut : « De la propagande, comme toujours. » D’après les travaux de Wineburg, qu’aurait plutôt fait un historien ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il aurait porté le même jugement, avec plus de preuves.",
+              "explanation": "Ce serait encore finir sur un jugement. Ce qui change, c’est la façon de questionner le document."
+            },
+            {
+              "id": "b",
+              "text": "Il aurait écarté le tract, car son auteur prend parti.",
+              "explanation": "Un texte engagé reste une source : le sourcing sert justement à en tenir compte."
+            },
+            {
+              "id": "c",
+              "text": "Il aurait gardé sa première question jusqu’au bout.",
+              "explanation": "Au contraire, l’historien fait évoluer ses questions et ses hypothèses au fil de la lecture."
+            },
+            {
+              "id": "d",
+              "text": "Il aurait affiné sa question et serait revenu au texte.",
+              "explanation": "Wineburg observe que les historiens font des allers-retours avec la source et finissent avec l’envie d’en savoir plus. L’étudiant, lui, s’arrête à un jugement tiré de ce qu’il sait déjà."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N27",
+          "attenteId": "H14"
+        }
+      ],
+      "qcmRevision": "ef197485b012ec47",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F105",
+      "familyId": "SHS-HIS-F105",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C02",
+      "courseGroupKey": "11",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi à quoi sert le passé dans la situation : à dire qui l’on est et à honorer, ou à être analysé et compris ? Regarde aussi qui parle : l’État, un groupe, un historien.",
+        "Histoire (Frank) : elle est critique, analyse le passé et le rend intelligible au présent. Mémoire : reconstruction sélective du passé à partir du présent ; elle construit une identité et peut sacraliser le passé. Mémoire officielle : celle des instances de l’État, qui glorifie, mythifie ou occulte. Mémoires de groupes : celles des associations, des partis, des militants d’une cause. Mémoire savante : celle des historiens, qui défait les mythes. Mémoire diffuse : part floue et changeante de la mémoire collective. Mémoire-source : la mémoire du témoin, traitée comme une source. Histoire de la mémoire d’un événement : étude de la façon dont on s’en est souvenu."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "2.2 Histoire et mémoire (Frank)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_2_CORRECTION.pdf",
+          "location": "2.2. Travail de mémoire ou travail d’histoire ?"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 2, 2.2 : attente sur histoire et mémoire"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Chaque année en juin, une fanfare rejoue la fondation du village en costumes d’époque. Le programme annonce : « Souvenons-nous de ceux qui ont fait de nous ce que nous sommes. » De quoi cela relève-t-il, selon Frank ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "De l’histoire : ce passé est montré tel qu’il a été.",
+              "explanation": "Un spectacle en costumes ne montre pas le passé tel quel. Il faudrait analyser des traces."
+            },
+            {
+              "id": "b",
+              "text": "De la mémoire : ce passé sert à dire qui l’on est.",
+              "explanation": "« Ce que nous sommes » : le passé est célébré pour construire une identité. C’est la fonction de la mémoire, chez Frank."
+            },
+            {
+              "id": "c",
+              "text": "De l’histoire : cet événement est daté et situé.",
+              "explanation": "Une date ne suffit pas. Il faudrait un regard critique qui rende ce passé intelligible."
+            },
+            {
+              "id": "d",
+              "text": "De la mémoire : ce sont des amateurs qui la jouent.",
+              "explanation": "Le métier n’y change rien : c’est l’usage du passé qui compte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H18"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une historienne compare les discours prononcés devant le même monument aux morts en 1920, en 1970 et en 2018, pour comprendre comment on a parlé de la guerre au fil du temps. Que fait-elle, selon Frank ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle fait l’histoire de l’événement lui-même.",
+              "explanation": "Il faudrait étudier le déroulement de la guerre ; elle étudie les discours tenus après."
+            },
+            {
+              "id": "b",
+              "text": "Elle se sert d’un témoin comme mémoire-source.",
+              "explanation": "Il faudrait solliciter les souvenirs d’un témoin ; elle analyse des discours."
+            },
+            {
+              "id": "c",
+              "text": "Elle fait l’histoire de la mémoire d’un événement.",
+              "explanation": "Son objet n’est pas la guerre elle-même, mais la façon dont on s’en est souvenu jusqu’à nos jours."
+            },
+            {
+              "id": "d",
+              "text": "Elle construit la mémoire officielle de la guerre.",
+              "explanation": "Les discours peuvent en relever, mais elle les analyse avec distance au lieu de célébrer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N19",
+          "attenteId": "H18"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Dans les années 1950, un gouvernement fait projeter dans les écoles un film qui célèbre les fondateurs du pays et passe sous silence une révolte. De quelle composante de la mémoire collective s’agit-il, selon Frank ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "De la mémoire officielle.",
+              "explanation": "Le film vient de l’État ; il glorifie les fondateurs et occulte la révolte, pour forger une identité nationale."
+            },
+            {
+              "id": "b",
+              "text": "D’une mémoire de groupe.",
+              "explanation": "Il faudrait que le film vienne d’une association, d’un parti ou des militants d’une cause."
+            },
+            {
+              "id": "c",
+              "text": "De la mémoire savante.",
+              "explanation": "Elle est démystificatrice : elle ferait plutôt ressortir la révolte passée sous silence."
+            },
+            {
+              "id": "d",
+              "text": "De la mémoire diffuse.",
+              "explanation": "Le film cherche à l’influencer, mais elle désigne la part floue et changeante de la mémoire collective."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N20",
+          "attenteId": "H17"
+        },
+        {
+          "id": "Q4",
+          "prompt": "D’anciennes ouvrières fondent une association « pour que personne n’oublie notre grève de 1974 ». Elles racontent leur solidarité, peu leurs désaccords. De quelle composante de la mémoire collective s’agit-il, selon Frank ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "De la mémoire officielle.",
+              "explanation": "Il faudrait que ce récit vienne des instances de l’État."
+            },
+            {
+              "id": "b",
+              "text": "De la mémoire savante.",
+              "explanation": "Il faudrait un travail d’historien, qui interrogerait aussi les désaccords."
+            },
+            {
+              "id": "c",
+              "text": "De la mémoire diffuse.",
+              "explanation": "Il faudrait un souvenir flou, que personne n’organise ; ici, une association le porte."
+            },
+            {
+              "id": "d",
+              "text": "D’une mémoire de groupe.",
+              "explanation": "L’association porte une cause, choisit ce qu’elle raconte et entretient l’identité de ses membres."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N20",
+          "attenteId": "H17"
+        }
+      ],
+      "qcmRevision": "52a003b2453084f4",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F106",
+      "familyId": "SHS-HIS-F106",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Observe ce que l’enfant fait avec le temps : il le vit, il le saisit avec un support, il le range, il en parle. Demande-toi aussi si l’on étudie l’enfant ou une société du passé.",
+        "Piaget. Temps vécu : temps de l’expérience immédiate et de l’action. Temps perçu : temps saisi à l’aide de médiateurs (montre, histoire racontée). Temps conçu : temps que l’enfant se représente ; il peut ordonner, trier, classer. Tartas. Artefact temporel : instrument pour se repérer dans le temps. Script : l’enfant se représente des événements familiers dans leur ordre et les raconte. Temps conventionnel : repères fixés par la société (calendrier, horloge). Soi étendu temporellement : se situer soi-même dans le passé, le présent et le futur. À distinguer de ces temps des psychologues, le temps des historiens : changements et permanences d’une société."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.1 Le temps chez les psychologues de l’enfance (Piaget, Tartas)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "Temps des psychologues et temps des historiens : cas corrigé"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 3, 3.1 : attente sur Piaget et Tartas"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 2P, au moment de ranger, un élève retourne un sablier : tant que le sable coule, la classe sait qu’il reste du temps. Pour Tartas, qu’est-ce que ce sablier ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un script.",
+              "explanation": "Il faudrait que l’enfant raconte lui-même le rangement dans l’ordre : le script passe par le langage."
+            },
+            {
+              "id": "b",
+              "text": "Un temps conventionnel.",
+              "explanation": "Ce sont les repères fixés par la société, comme les heures et les mois ; le sablier n’en nomme aucun."
+            },
+            {
+              "id": "c",
+              "text": "Un artefact temporel.",
+              "explanation": "Le sablier est un instrument qui rend la durée visible et permet de s’y repérer."
+            },
+            {
+              "id": "d",
+              "text": "Un soi étendu temporellement.",
+              "explanation": "Il faudrait que l’enfant se situe lui-même dans le passé ou le futur."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N22",
+          "attenteId": "H24"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Nina, 7 ans, récite les douze mois sans erreur. En mars, on lui demande si Noël est bientôt ou encore loin : elle ne sait pas répondre. Que montre cette situation, d’après Tartas ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle connaît des repères sans savoir s’en servir.",
+              "explanation": "Réciter les mois est une connaissance formelle. Pour situer Noël, il faudrait l’utiliser pour résoudre un problème de temps."
+            },
+            {
+              "id": "b",
+              "text": "Elle n’a encore rencontré aucun repère conventionnel.",
+              "explanation": "Elle les connaît : les mois en font partie, et elle les récite."
+            },
+            {
+              "id": "c",
+              "text": "Elle raconte des événements familiers dans l’ordre.",
+              "explanation": "Ce serait un script, par exemple le récit de sa matinée ; réciter des mois n’en est pas un."
+            },
+            {
+              "id": "d",
+              "text": "Elle confond l’ordre des mois avec leur durée.",
+              "explanation": "Rien ne le montre : elle ne parvient pas à utiliser l’ordre qu’elle connaît."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N22",
+          "attenteId": "H24"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Sami, 10 ans, reçoit dans le désordre dix moments de la vie de son arrière-grand-mère. Sans aide ni frise, il les range, puis explique où placer un onzième. À quel temps cela correspond-il, chez Piaget ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Au temps vécu.",
+              "explanation": "Il faudrait qu’il soit dans l’action du moment, sans se la représenter."
+            },
+            {
+              "id": "b",
+              "text": "Au temps perçu.",
+              "explanation": "Il faudrait qu’il s’appuie sur un médiateur, comme une montre ou une histoire écoutée."
+            },
+            {
+              "id": "c",
+              "text": "Au temps objectivé.",
+              "explanation": "Cette notion vient de Prost : c’est le temps que l’historien met à distance."
+            },
+            {
+              "id": "d",
+              "text": "Au temps conçu.",
+              "explanation": "Il ordonne et classe des événements qu’il n’a pas vécus : il se représente le temps de façon structurée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "H24"
+        },
+        {
+          "id": "Q4",
+          "prompt": "En 6P, des élèves se demandent comment on soignait les malades dans leur village en 1920, ce qui a changé et ce qui est resté. Cette activité se rattache-t-elle au temps des psychologues de l’enfance ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oui : elle fait passer du temps vécu au temps perçu.",
+              "explanation": "Il faudrait un enfant qui saisit le temps avec un médiateur ; ici, on interroge la vie d’autrefois."
+            },
+            {
+              "id": "b",
+              "text": "Non : elle porte sur les changements d’une société.",
+              "explanation": "On cherche des changements et des permanences dans la vie du village : c’est plutôt le temps des historiens."
+            },
+            {
+              "id": "c",
+              "text": "Oui : elle fait raconter des événements familiers.",
+              "explanation": "Les soins de 1920 ne sont pas une routine de l’enfant : ce n’est pas un script."
+            },
+            {
+              "id": "d",
+              "text": "Non : la situation ne mentionne ni frise ni calendrier.",
+              "explanation": "L’absence de support ne prouve rien : le temps vécu ou le script s’en passent aussi. C’est l’objet étudié, une société, qui tranche."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "H24"
+        }
+      ],
+      "qcmRevision": "c44dbac6a6488ef4",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F107",
+      "familyId": "SHS-HIS-F107",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que la personne fait du passé : le revit-elle ou le met-elle à distance ? Et pour un découpage, demande-toi ce qui justifie la coupure.",
+        "Temps objectivé (Prost) : temps écoulé, mis à distance de travail et structuré ; on le parcourt dans les deux sens pour comparer le passé et le présent. Temps de la mémoire : il revit avec des émotions, ne peut jamais être entièrement mis à distance et change selon ce que l’on a vécu ensuite. Périodiser : identifier des ruptures, prendre parti sur ce qui change et le dater. Braudel : temps long (structures géographiques et matérielles), temps intermédiaire (cycles économiques, conjoncture), temps court (politique, événement)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.2 Les temps de l’historien·ne (Prost)"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_3_CORRECTION.pdf",
+          "location": "Périodisation et chronologie"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 3, 3.2 : attente sur le temps objectivé"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une ancienne batelière revient au port : « J’entends encore les cris, j’en ai la gorge serrée. Depuis qu’il a fermé, je le trouve même plus beau. » Dans quel temps est-elle, selon Prost, et à quoi le voit-on ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Temps de la mémoire : le port est fermé, il a disparu.",
+              "explanation": "Le bon temps, mais pas la bonne raison : ce qui compte est la façon de se souvenir, pas ce qui reste du lieu."
+            },
+            {
+              "id": "b",
+              "text": "Temps objectivé : elle parle d’un passé déjà terminé.",
+              "explanation": "Tout souvenir porte sur un passé terminé. Il faudrait qu’elle le mette à distance pour l’analyser."
+            },
+            {
+              "id": "c",
+              "text": "Temps de la mémoire : l’émotion revient et le souvenir a changé.",
+              "explanation": "Elle revit le port (« la gorge serrée ») et son souvenir s’est transformé depuis la fermeture : ce sont deux traits du temps de la mémoire."
+            },
+            {
+              "id": "d",
+              "text": "Temps objectivé : elle compare le port d’avant et d’après.",
+              "explanation": "Elle dit une préférence, pleine d’émotion. Comparer supposerait de mettre ce passé à distance."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "H25"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Une historienne a vécu, enfant, la fermeture de l’usine de sa ville ; elle en garde un souvenir amer. Elle doit en écrire l’histoire. Selon Prost, que doit-elle faire de ce souvenir ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le mettre à distance et le confronter à des traces datées.",
+              "explanation": "Le temps de l’histoire est objectivé : mis à distance de travail, parcouru dans les deux sens entre passé et présent, à partir de traces."
+            },
+            {
+              "id": "b",
+              "text": "Le raconter avec son émotion, pour faire revivre ce temps.",
+              "explanation": "Revivre un passé avec émotion, c’est le temps de la mémoire."
+            },
+            {
+              "id": "c",
+              "text": "Attendre de ne plus rien ressentir avant d’écrire.",
+              "explanation": "Pour Prost, le temps du souvenir ne peut jamais être entièrement mis à distance : attendre n’y suffit pas."
+            },
+            {
+              "id": "d",
+              "text": "Expliquer la fermeture par ce qui est arrivé ensuite.",
+              "explanation": "Prost écarte l’explication qui cherche dans l’après la raison de l’avant."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "H26"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une classe découpe l’histoire de sa commune en trois tranches égales : 1800-1850, 1850-1900, 1900-1950. Que reprocherait Prost à ce découpage ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un historien doit se passer de découper le temps.",
+              "explanation": "Pour Prost, aucun historien ne peut se passer de périodiser ; il faut savoir pourquoi on coupe."
+            },
+            {
+              "id": "b",
+              "text": "Les quatre périodes classiques manquent à l’appel.",
+              "explanation": "Elles sont européo-centrées et ne conviennent pas partout ; rien n’oblige à les reprendre pour une commune."
+            },
+            {
+              "id": "c",
+              "text": "Une période doit durer bien plus de cinquante ans.",
+              "explanation": "Prost ne fixe pas de durée : c’est l’unité de la période qui compte."
+            },
+            {
+              "id": "d",
+              "text": "Aucune rupture n’explique où passent les coupures.",
+              "explanation": "Périodiser, c’est identifier des ruptures et prendre parti sur ce qui change. Ici, on coupe tous les cinquante ans, sans raison historique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N24",
+          "attenteId": "H27"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Une étude porte sur un village de montagne. Lequel de ces faits relève du temps intermédiaire, au sens de Braudel ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La pente et le froid limitent les cultures depuis des siècles.",
+              "explanation": "Le milieu change très lentement : c’est le temps long."
+            },
+            {
+              "id": "b",
+              "text": "Le prix du fromage monte, puis s’effondre en vingt ans.",
+              "explanation": "C’est une hausse, puis une baisse de l’économie : le temps intermédiaire est celui des cycles économiques, de la conjoncture."
+            },
+            {
+              "id": "c",
+              "text": "Le syndic démissionne au printemps 1931, après un vote.",
+              "explanation": "C’est un événement politique, qui se déroule vite : c’est le temps court."
+            },
+            {
+              "id": "d",
+              "text": "Le chemin du col suit la même crête depuis le Moyen Âge.",
+              "explanation": "Un cadre géographique et matériel presque immobile relève du temps long."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N28",
+          "attenteId": "H28"
+        }
+      ],
+      "qcmRevision": "665a49e68c51220d",
+      "blockKey": "histoire"
+    },
+    {
+      "id": "SHS-HIS-F108",
+      "familyId": "SHS-HIS-F108",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_HISTOIRE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_HISTOIRE::C03",
+      "courseGroupKey": "12",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Repère ce que l’on cherche à propos de l’événement ou de la société : ce qui s’est passé, ce qui l’a provoqué, ce qui en découle, ce qui demeure, ce que les gens pensaient. Repère aussi si l’on reste dans une seule époque.",
+        "Occurrence : circonstances d’un événement (quoi, qui, quand, où, comment) ou caractéristiques d’une société. Causalité : causes d’un événement et influence des contextes. Incidence : conséquences d’un événement. Changement : modifications d’une société dans la durée. Continuité : ce qui demeure entre des époques différentes. Empathie historique : valeurs, croyances et points de vue des acteurs du passé, à comprendre sans les juger. Chronologie : dater et mettre en ordre. Périodisation : découper le temps selon des ruptures. Synchronie : comparer des sociétés ou des situations d’une même époque. Diachronie : examiner les liens entre des époques différentes."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Histoire.docx",
+          "location": "3.3 La perspective du temps : les concepts de Martineau"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_DEVOIR_3_CORRECTION.pdf",
+          "location": "Une activité pour un concept relatif au temps de Martineau"
+        },
+        {
+          "file": "BP1-18SHS_HISTOIRE_QUESTIONS_REVISION_CORRIGE.pdf",
+          "location": "Quel est le concept relatif au temps (selon Martineau) que je travaille si … ?"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours 3, 3.2 : attente sur les concepts de Martineau"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un incendie a détruit le village en 1893. Des élèves de 7H relèvent ce qui en a découlé : des toits en tuiles, le départ de douze familles, un corps de pompiers. Quel concept relatif au temps de Martineau travaillent-ils ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’occurrence.",
+              "explanation": "Il faudrait établir les circonstances de l’incendie : quand, où, comment il s’est déroulé."
+            },
+            {
+              "id": "b",
+              "text": "La causalité.",
+              "explanation": "Il faudrait chercher ce qui a provoqué l’incendie."
+            },
+            {
+              "id": "c",
+              "text": "L’incidence.",
+              "explanation": "Ils partent de l’incendie et cherchent ses conséquences : c’est l’incidence."
+            },
+            {
+              "id": "d",
+              "text": "La synchronie.",
+              "explanation": "Il faudrait comparer ce village à d’autres, à la même époque."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30",
+          "compatibleRevisions": [
+            "dd6319522c0558c7"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Des élèves de 8H comparent les jeux d’un fils d’ouvrier de Renens, d’une fille de vigneron de Lavaux et d’un fils de banquier de Lausanne, tous vers 1900. Quel concept relatif au temps de Martineau travaillent-ils ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La synchronie.",
+              "explanation": "Ils comparent trois situations d’une même époque, « tous vers 1900 » : c’est la synchronie."
+            },
+            {
+              "id": "b",
+              "text": "La diachronie.",
+              "explanation": "Il faudrait suivre les jeux à travers plusieurs époques, par exemple 1900, 1950 et aujourd’hui."
+            },
+            {
+              "id": "c",
+              "text": "La périodisation.",
+              "explanation": "Il faudrait découper une durée en périodes, à partir de ruptures."
+            },
+            {
+              "id": "d",
+              "text": "La continuité.",
+              "explanation": "Il faudrait chercher ce qui demeure d’une époque à l’autre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30",
+          "compatibleRevisions": [
+            "dd6319522c0558c7"
+          ]
+        },
+        {
+          "id": "Q3",
+          "prompt": "Trois règlements d’école, de 1880, 1950 et 2020. Des élèves de 8H n’y surlignent que les règles présentes dans les trois : arriver à l’heure, prendre soin du matériel. Quel concept relatif au temps de Martineau travaillent-ils ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le changement.",
+              "explanation": "Il faudrait surligner les règles qui apparaissent, disparaissent ou se modifient."
+            },
+            {
+              "id": "b",
+              "text": "La chronologie.",
+              "explanation": "Les textes sont déjà datés ; il faudrait que le travail consiste à les mettre en ordre."
+            },
+            {
+              "id": "c",
+              "text": "L’incidence.",
+              "explanation": "Il faudrait étudier les conséquences d’un événement, par exemple d’une nouvelle loi."
+            },
+            {
+              "id": "d",
+              "text": "La continuité.",
+              "explanation": "Ils retiennent ce qui demeure entre trois époques différentes : c’est la continuité."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30",
+          "compatibleRevisions": [
+            "dd6319522c0558c7"
+          ]
+        },
+        {
+          "id": "Q4",
+          "prompt": "Vers 1870, des parents gardaient leurs enfants à la ferme tout l’été. Des élèves de 8H reconstituent ce que ces parents jugeaient alors bon pour leurs enfants, sans leur donner tort ni raison. Quel concept relatif au temps de Martineau travaillent-ils ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’occurrence historique.",
+              "explanation": "Il faudrait décrire les faits : combien d’enfants, dans quelles fermes, pendant quels mois."
+            },
+            {
+              "id": "b",
+              "text": "L’empathie historique.",
+              "explanation": "Ils cherchent les valeurs et le point de vue de gens du passé, sans les juger : c’est l’empathie historique."
+            },
+            {
+              "id": "c",
+              "text": "L’incidence historique.",
+              "explanation": "Il faudrait étudier les conséquences de ces absences, par exemple sur les études."
+            },
+            {
+              "id": "d",
+              "text": "Le changement historique.",
+              "explanation": "Il faudrait suivre comment cette habitude s’est modifiée dans la durée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "H30"
+        },
+        {
+          "id": "Q5",
+          "prompt": "Une classe de 8H étudie l’ouverture d’une route de col en 1820. Quelle question relève de l’occurrence, au sens de Martineau ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quels besoins ont conduit à construire la route ?",
+              "explanation": "On cherche les causes : c’est la causalité."
+            },
+            {
+              "id": "b",
+              "text": "Que sont devenus les muletiers après l’ouverture ?",
+              "explanation": "On cherche les conséquences : c’est l’incidence."
+            },
+            {
+              "id": "c",
+              "text": "Qui a construit la route, où et avec quels outils ?",
+              "explanation": "On établit les circonstances de l’événement : qui, où, comment."
+            },
+            {
+              "id": "d",
+              "text": "Que craignait un muletier en voyant le chantier ?",
+              "explanation": "On cherche le point de vue d’un acteur du passé : c’est l’empathie historique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N26",
+          "attenteId": "H30",
+          "compatibleRevisions": [
+            "dd6319522c0558c7"
+          ]
+        }
+      ],
+      "qcmRevision": "c24041597faa8c76",
       "blockKey": "histoire"
     },
     {
@@ -11241,6 +12716,1350 @@
       "blockKey": "geographie"
     },
     {
+      "id": "SHS-GEO-F101",
+      "familyId": "SHS-GEO-F101",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C01",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche de quoi part le travail des élèves, pas le thème : un même lieu peut être étudié dans plusieurs paradigmes.",
+        "Vidalien : part de la description d’un paysage, d’un territoire ; cherche la « personnalité » du lieu. Structuraliste : part des points forts et de la structure d’un espace ; cherche des règles, en mesurant. Sociopolitique : part des conflits spatiaux ; s’intéresse aux facteurs socioéconomiques et aux enjeux spatiaux. Culturel : part des représentations de groupes sociaux sur l’espace. Environnementaliste : part des relations entre composantes sociales et naturelles d’un espace, avec leurs effets en retour."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.1 Les paradigmes de la géographie (Mérenne-Schoumaker)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 1 : « Les paradigmes de la géographie »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Des élèves de 8H mesurent la distance entre vingt communes et la gare la plus proche. Ils cherchent ensuite si une règle relie cette distance au nombre d’habitants. À quel paradigme, selon Mérenne-Schoumaker, ce travail se rattache-t-il ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le paradigme vidalien.",
+              "explanation": "Il faudrait partir de la description d’un territoire et de ce qui le rend particulier."
+            },
+            {
+              "id": "b",
+              "text": "Le paradigme sociopolitique.",
+              "explanation": "Il faudrait partir d’un conflit ou de facteurs socioéconomiques, par exemple les revenus."
+            },
+            {
+              "id": "c",
+              "text": "Le paradigme structuraliste.",
+              "explanation": "Ils mesurent et cherchent une règle de fonctionnement de l’espace : c’est la démarche structuraliste, dite nomothétique."
+            },
+            {
+              "id": "d",
+              "text": "Le paradigme environnementaliste.",
+              "explanation": "Il faudrait étudier comment la nature et la société agissent l’une sur l’autre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N04",
+          "attenteId": "G59"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Des élèves de 7H dressent le portrait d’un vallon : son relief, son climat, ses fermes, et tout ce qui fait qu’on ne le confond avec aucun autre. À quel paradigme, selon Mérenne-Schoumaker, ce travail se rattache-t-il ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le paradigme vidalien.",
+              "explanation": "Ils décrivent un territoire et cherchent ce qui lui est propre, sa « personnalité » : c’est le paradigme vidalien."
+            },
+            {
+              "id": "b",
+              "text": "Le paradigme environnementaliste.",
+              "explanation": "Relief et fermes sont décrits, mais pas la façon dont ils agissent l’un sur l’autre."
+            },
+            {
+              "id": "c",
+              "text": "Le paradigme culturel.",
+              "explanation": "Il faudrait partir de ce que des habitants pensent ou ressentent de ce vallon."
+            },
+            {
+              "id": "d",
+              "text": "Le paradigme structuraliste.",
+              "explanation": "Il faudrait chercher une règle valable aussi pour d’autres vallons."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N03",
+          "attenteId": "G59"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Sur une carte des loyers, des élèves de 8H montrent que les familles aisées habitent près du lac, et les plus modestes près de l’autoroute. Ils cherchent alors qui peut encore se loger au bord de l’eau, et pourquoi. À quel paradigme, selon Mérenne-Schoumaker, ce travail se rattache-t-il ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le paradigme vidalien.",
+              "explanation": "La carte montre une répartition, mais elle ne décrit pas un territoire pour lui-même : elle le relie aux revenus."
+            },
+            {
+              "id": "b",
+              "text": "Le paradigme culturel.",
+              "explanation": "Il faudrait partir de ce que ces familles pensent de leur quartier."
+            },
+            {
+              "id": "c",
+              "text": "Le paradigme environnementaliste.",
+              "explanation": "Le lac n’est ici qu’un repère : il faudrait étudier les effets réciproques entre la nature et la société."
+            },
+            {
+              "id": "d",
+              "text": "Le paradigme sociopolitique.",
+              "explanation": "Ils relient des facteurs socioéconomiques (loyers, revenus) à l’espace : c’est le paradigme sociopolitique, même sans conflit visible."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N05",
+          "attenteId": "G59"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Une classe de 7H étudie la forêt communale. Quelle question se rattache au paradigme culturel, selon Mérenne-Schoumaker ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "À quoi ressemble-t-elle : relief, arbres, clairières ?",
+              "explanation": "On part de la description d’un territoire : c’est le paradigme vidalien."
+            },
+            {
+              "id": "b",
+              "text": "Quelle image en ont les promeneurs et les bûcherons ?",
+              "explanation": "On part des représentations que deux groupes ont du même lieu."
+            },
+            {
+              "id": "c",
+              "text": "Qui s’oppose à la nouvelle route forestière, et pourquoi ?",
+              "explanation": "On part d’un conflit autour de l’espace : c’est le paradigme sociopolitique."
+            },
+            {
+              "id": "d",
+              "text": "Comment les coupes de bois et le sol agissent-ils l’un sur l’autre ?",
+              "explanation": "On part des interactions entre l’activité humaine et la nature : c’est le paradigme environnementaliste."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N06",
+          "attenteId": "G59"
+        }
+      ],
+      "qcmRevision": "be3d9d870e125724",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F102",
+      "familyId": "SHS-GEO-F102",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C01",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde ce que la tâche fait faire : décrire un lieu, comparer des espaces, ou comprendre ce que des personnes font d’un lieu.",
+        "Trois manières (Retaillé ; Varcher). Descriptive ou idiographique : décrire un territoire particulier. Analytique ou nomothétique : comparer pour dégager des régularités et des différences. Actorielle ou herméneutique : s’intéresser aux acteurs sociaux et à leurs pratiques de l’espace, par l’enquête et l’interprétation. À ne pas confondre avec les paradigmes, qui classent les tendances de la recherche."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.2 Trois manières de faire de la géographie à l’école (Retaillé ; Varcher)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 1 : « Trois manières de faire de la géographie à l’école »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante de 6P fait relever où se trouvent les commerces dans quatre villages. Elle demande ensuite : « Qu’est-ce qui se répète d’un village à l’autre ? » Quelle manière de faire de la géographie à l’école est-ce ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La manière descriptive.",
+              "explanation": "Il faudrait s’en tenir au portrait d’un seul village."
+            },
+            {
+              "id": "b",
+              "text": "La manière actorielle.",
+              "explanation": "Il faudrait enquêter auprès des commerçants ou des clients sur ce qu’ils font de ces lieux."
+            },
+            {
+              "id": "c",
+              "text": "La manière analytique.",
+              "explanation": "Les élèves comparent quatre villages pour trouver une régularité : c’est la manière analytique, ou nomothétique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N09",
+          "attenteId": "G10"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un manuel de 5P consacre une double page à une vallée du Jura : ses limites, ses villages, ses cultures, son climat. Les élèves la résument. Quelle manière de faire de la géographie à l’école est-ce ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La manière descriptive.",
+              "explanation": "On présente un territoire particulier, trait par trait : c’est la manière descriptive, ou idiographique."
+            },
+            {
+              "id": "b",
+              "text": "La manière analytique.",
+              "explanation": "Il faudrait comparer cette vallée à d’autres pour dégager des régularités."
+            },
+            {
+              "id": "c",
+              "text": "La manière actorielle.",
+              "explanation": "Il faudrait étudier ce que des habitants ou des visiteurs font de cette vallée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N08",
+          "attenteId": "G10"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une classe de 6P a décrit la place du marché : le sol, les bancs, les arbres, les stands. Quelle consigne la fait passer à la manière actorielle ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Comparez cette place à celles de trois autres villes.",
+              "explanation": "Comparer pour dégager des régularités relève de la manière analytique."
+            },
+            {
+              "id": "b",
+              "text": "Ajoutez au plan la surface et la forme de la place.",
+              "explanation": "On complète la description du lieu : c’est toujours la manière descriptive."
+            },
+            {
+              "id": "c",
+              "text": "Cherchez une règle : où sont les places dans les villes ?",
+              "explanation": "Chercher une règle générale relève de la manière analytique, ou nomothétique."
+            },
+            {
+              "id": "d",
+              "text": "Demandez à un marchand et à un voisin ce qu’ils y font.",
+              "explanation": "On enquête sur les pratiques de plusieurs acteurs, à interpréter ensuite : c’est la manière actorielle."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N10",
+          "attenteId": "G10"
+        }
+      ],
+      "qcmRevision": "ab5de9c2df5b9321",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F103",
+      "familyId": "SHS-GEO-F103",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C01",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Trouve la question à laquelle le constat répond : qui ? où et pourquoi là ? comment l’espace est-il arrangé, dans quel but ? quels espaces regarde-t-on ?",
+        "Concepts intégrateurs (Hertig). Acteurs : individus ou groupes qui ont des rôles, des représentations et des intentions différents. Localisation : où se trouve un élément, et les raisons de cet emplacement. Organisation de l’espace : manière dont les sociétés arrangent l’espace en fonction des buts recherchés. Échelle : ordre de grandeur utilisé pour comprendre ; la compréhension peut changer selon l’espace considéré."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "1.2 Les concepts centraux / intégrateurs"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.7 Synthétiser, conceptualiser, institutionnaliser (Hertig)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Cours d’introduction : « Les concepts centraux/intégrateurs »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Après une enquête, une élève de 6P écrit : « La déchetterie est là parce que le terrain y est plat, pas cher et loin des maisons. » Quel concept intégrateur de la géographie mobilise-t-elle surtout ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les acteurs.",
+              "explanation": "Il faudrait dire qui a décidé ou qui utilise la déchetterie, et dans quel but."
+            },
+            {
+              "id": "b",
+              "text": "La localisation.",
+              "explanation": "Elle répond à « Pourquoi là ? » : elle donne les raisons d’un emplacement."
+            },
+            {
+              "id": "c",
+              "text": "L’organisation de l’espace.",
+              "explanation": "Il faudrait dire comment l’espace est arrangé, par exemple le trajet des camions et les zones de tri."
+            },
+            {
+              "id": "d",
+              "text": "L’échelle.",
+              "explanation": "Il faudrait regarder la question à plusieurs tailles d’espace, par exemple la commune et la région."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N49",
+          "attenteId": "G02"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un élève de 8H écrit : « Pour le quartier, ce parking est pratique. Mais si on regarde toute l’agglomération, il attire encore plus de voitures. » Quel concept intégrateur de la géographie mobilise-t-il surtout ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La localisation.",
+              "explanation": "Il faudrait expliquer pourquoi le parking se trouve à cet endroit."
+            },
+            {
+              "id": "b",
+              "text": "Les acteurs.",
+              "explanation": "Il faudrait dire qui veut ce parking et avec quelles intentions."
+            },
+            {
+              "id": "c",
+              "text": "L’échelle.",
+              "explanation": "Il passe du quartier à l’agglomération, et sa compréhension du problème change : c’est l’échelle."
+            },
+            {
+              "id": "d",
+              "text": "L’organisation de l’espace.",
+              "explanation": "Il faudrait montrer comment les rues et les places sont arrangées, et dans quel but."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N49",
+          "attenteId": "G02"
+        }
+      ],
+      "qcmRevision": "8798776e08544963",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F104",
+      "familyId": "SHS-GEO-F104",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C01",
+      "courseGroupKey": "3",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour un savoir, demande-toi où il est produit et à quoi il sert. Pour un document ou un mot, demande-toi qui l’a produit ou choisi, et ce qu’il laisse de côté.",
+        "Registres de savoirs (Charpentier et al.). Académique : produit par la recherche scientifique. Des experts : des connaissances mobilisées pour analyser une situation concrète et agir. D’expérience : issu du vécu des personnes. À enseigner et enseigné : sélectionné et organisé pour l’enseignement. Constats sur les documents : un document n’est pas le réel ; il contient un point de vue ; les réseaux sociaux enferment dans des bulles de filtre ; l’IA générative est remplie de stéréotypes ; l’enseignant n’a pas à diffuser d’idées reçues. Catégories situées (Audigier) : les mots eux-mêmes portent un point de vue."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.4 Les registres de savoirs (Charpentier et al.)"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "2.5 Le document, une construction sociale"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.5 Des catégories situées (Audigier)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séances 1 et 2 : registres de savoirs ; le document, une construction sociale ; des catégories situées"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une hydrologue employée par le canton s’appuie sur des études universitaires pour dire à une commune où ne plus construire. De quel registre de savoirs s’agit-il, selon Charpentier et al. ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un savoir des experts.",
+              "explanation": "Elle mobilise des connaissances pour analyser une situation concrète et guider une action : où ne plus construire."
+            },
+            {
+              "id": "b",
+              "text": "Un savoir académique.",
+              "explanation": "Les études dont elle part en relèvent, mais son avis ne vient pas de la recherche : il sert à agir."
+            },
+            {
+              "id": "c",
+              "text": "Un savoir d’expérience.",
+              "explanation": "Il faudrait un savoir tiré du vécu, comme celui d’un riverain qui a connu des crues."
+            },
+            {
+              "id": "d",
+              "text": "Un savoir à enseigner.",
+              "explanation": "Il faudrait un savoir choisi et organisé pour des élèves."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "G17"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Sur son téléphone, une élève de 8H ne reçoit que des vidéos de savane et de lions. Elle en conclut que « l’Afrique, c’est la savane ». Quel constat du cours sur les documents l’enseignant doit-il travailler avec elle ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il faut se méfier des stéréotypes que l’IA fabrique.",
+              "explanation": "Rien ne dit que ces vidéos viennent d’une IA ; le problème est qu’elles montrent toutes la même chose."
+            },
+            {
+              "id": "b",
+              "text": "Il faut écarter les vidéos, moins fiables que les cartes.",
+              "explanation": "Une carte est aussi une construction : aucun document n’est le réel."
+            },
+            {
+              "id": "c",
+              "text": "Il faut choisir ses mots, car ils portent un point de vue.",
+              "explanation": "C’est vrai du vocabulaire ; ici, le problème vient des vidéos, qui se ressemblent toutes."
+            },
+            {
+              "id": "d",
+              "text": "Il faut croiser ses sources : un réseau crée une bulle.",
+              "explanation": "Ses vidéos se ressemblent toutes : elle est dans une bulle de filtre. Le remède du cours est de chercher des sources multiples et de les croiser."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "G18"
+        },
+        {
+          "id": "Q3",
+          "prompt": "À propos des mêmes rues, un article parle d’un « quartier sensible », un autre d’un « quartier populaire ». En suivant Audigier, que faire travailler à des élèves de 8H ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’expression neutre qu’il faudrait employer à la place.",
+              "explanation": "Même un mot tenu pour neutre reste une catégorie située. On garde un regard critique sur tous."
+            },
+            {
+              "id": "b",
+              "text": "Le point de vue que chaque expression porte sur ces rues.",
+              "explanation": "Pour Audigier, tout discours sur le monde social est situé : les mots qu’on choisit portent un point de vue, que l’on examine avec les élèves."
+            },
+            {
+              "id": "c",
+              "text": "Les limites exactes de ces rues sur un plan de la ville.",
+              "explanation": "On localiserait le quartier, sans interroger les mots qui le désignent."
+            },
+            {
+              "id": "d",
+              "text": "La définition de « quartier », à savoir pour la suite.",
+              "explanation": "Une définition apprise n’interroge pas pourquoi deux articles nomment autrement les mêmes rues."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N32",
+          "attenteId": "G29"
+        }
+      ],
+      "qcmRevision": "62f12eb422c016e6",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F105",
+      "familyId": "SHS-GEO-F105",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C02",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi de qui vient l’expérience et ce que la classe en fait : la vivre, la questionner avec des outils, en tirer un savoir, le réutiliser.",
+        "Géographie spontanée : celle de la pratique quotidienne, utile à chacun, selon son intérêt. Géographie raisonnée : elle s’appuie sur des concepts, change d’échelle et fait primer l’intérêt collectif. Expérience spatiale : directe, en prise avec le vécu des élèves (représentations endogènes) ; indirecte, elle porte sur les pratiques d’autres acteurs (représentations exogènes). Démarche des 4I : immersion (se confronter aux pratiques spatiales), interaction (comparer et questionner avec des outils géographiques), institutionnalisation (définir les concepts et connaissances en jeu), implémentation (réutiliser, valider par l’expérience). Carte sensible : elle représente ressentis, ambiances, zones d’attachement ou d’évitement."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.1 De la géographie spontanée à la géographie raisonnée (Leininger-Frézal et al.)"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.2 La démarche des 4I"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.10 L’expérience spatiale, directe ou indirecte"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.11 La carte sensible"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 2 : géographie spontanée et raisonnée ; démarche des 4I"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un élève de 6P raconte : « Moi, je coupe par le parc, c’est plus court pour aller au foot. » Quelle suite conduit la classe vers une géographie raisonnée, au sens de Leininger-Frézal et al. ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chronométrer chaque trajet pour trouver le plus rapide.",
+              "explanation": "On reste dans l’utile pour chacun : c’est la géographie spontanée."
+            },
+            {
+              "id": "b",
+              "text": "Demander à chacun quel chemin il préfère, et pourquoi.",
+              "explanation": "On récolte des préférences individuelles, un bon départ, mais sans notion ni concept pour les analyser."
+            },
+            {
+              "id": "c",
+              "text": "Étudier qui a aménagé ce parc, et ce qu’y gagne le quartier.",
+              "explanation": "On analyse le parc comme un espace aménagé par des acteurs, et l’on passe de l’intérêt d’un élève à l’intérêt collectif."
+            },
+            {
+              "id": "d",
+              "text": "Faire apprendre le nom des rues qui bordent le parc.",
+              "explanation": "On ajoute des noms, sans raisonner sur l’espace ni sur ses acteurs."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N24",
+          "attenteId": "G21"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Des élèves de 8H lisent le journal d’une bergère et suivent sur une carte ses déplacements entre la plaine et l’alpage. De quelle expérience spatiale s’agit-il ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Indirecte : ils passent par les pratiques d’une autre personne.",
+              "explanation": "Ce sont les déplacements de la bergère, pas les leurs : l’expérience est indirecte et ses représentations sont exogènes."
+            },
+            {
+              "id": "b",
+              "text": "Indirecte : ils travaillent en classe, et non sur le terrain.",
+              "explanation": "Le lieu du travail ne décide pas : raconter en classe son propre trajet serait une expérience directe."
+            },
+            {
+              "id": "c",
+              "text": "Directe : la bergère raconte des trajets qu’elle a faits.",
+              "explanation": "Il s’agit du vécu de la bergère. Pour être directe, l’expérience doit être celle des élèves."
+            },
+            {
+              "id": "d",
+              "text": "Directe : ils manipulent eux-mêmes la carte des trajets.",
+              "explanation": "Utiliser un outil n’est pas vivre la pratique spatiale étudiée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N26",
+          "attenteId": "G21"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une enseignante de 5P emmène ses élèves observer les quais. De retour en classe, elle leur donne aussitôt la définition d’« aménagement » à apprendre. Quelle phase des 4I a-t-elle sautée entre les deux ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’immersion.",
+              "explanation": "Elle a eu lieu : c’est la sortie sur les quais."
+            },
+            {
+              "id": "b",
+              "text": "L’institutionnalisation.",
+              "explanation": "Elle est là, après la sortie : c’est la définition donnée. Ce n’est donc pas elle qui manque entre les deux. Une définition donnée à apprendre sans revenir sur ce que les élèves ont observé resterait d’ailleurs une institutionnalisation incomplète."
+            },
+            {
+              "id": "c",
+              "text": "L’implémentation.",
+              "explanation": "Elle vient après : les élèves réutiliseraient ce savoir ailleurs ou plus tard."
+            },
+            {
+              "id": "d",
+              "text": "L’interaction.",
+              "explanation": "Entre l’expérience et le savoir à retenir, les élèves n’ont ni comparé ni questionné leurs observations avec des outils géographiques."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N27",
+          "attenteId": "G23"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Des élèves de 4P reçoivent le contour de la cour. Ils colorient en vert les coins où ils aiment rester, en rouge ceux qu’ils évitent. Que produisent-ils ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une carte thématique.",
+              "explanation": "Le cours la cite parmi les outils géographiques, sans dire qu’elle montre des ressentis. Ici, les couleurs disent ce qu’on aime ou qu’on évite : c’est le propre de la carte sensible."
+            },
+            {
+              "id": "b",
+              "text": "Une carte sensible.",
+              "explanation": "Ils représentent des zones d’attachement et d’évitement, ce qu’une carte traditionnelle ne montre pas."
+            },
+            {
+              "id": "c",
+              "text": "Une carte conceptuelle.",
+              "explanation": "Il faudrait relier des mots-clés entre eux."
+            },
+            {
+              "id": "d",
+              "text": "Un scénario prospectif.",
+              "explanation": "Il faudrait imaginer plusieurs cours possibles dans le futur, et leurs conséquences."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N28",
+          "attenteId": "G24"
+        }
+      ],
+      "qcmRevision": "001fce4941213f42",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F106",
+      "familyId": "SHS-GEO-F106",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C02",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Dessine les flèches : l’effet repart-il vers la cause ? passe-t-on d’un petit cas à un ensemble bien plus grand ?",
+        "Chaîne causale : l’effet de chaque maillon devient la cause du suivant. Effets multiples : une cause, plusieurs effets. Rétroaction positive : l’effet revient sur la cause et l’amplifie. Rétroaction négative : l’effet revient sur la cause et la freine ou l’annule. Tension dialogique : deux logiques opposées coexistent. Principe hologrammique : la partie est dans le tout, et le tout est dans la partie. Syllogisme : de deux affirmations reliées, on tire une conclusion."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.4 Éducation à la pensée complexe (Hertig)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 2 : « Education à la pensée complexe »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une ville baisse le prix du bus pour réduire les bouchons. Les gens prennent le bus, la route se dégage… et des conducteurs reprennent leur voiture : les bouchons reviennent. Quelle relation de la pensée complexe est-ce ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une rétroaction positive.",
+              "explanation": "Il faudrait que l’effet amplifie l’action de départ, donc de moins en moins de bouchons."
+            },
+            {
+              "id": "b",
+              "text": "Une chaîne causale.",
+              "explanation": "Les effets s’enchaînent bien, mais ici le dernier revient sur le point de départ."
+            },
+            {
+              "id": "c",
+              "text": "Une rétroaction négative.",
+              "explanation": "La route dégagée ramène des voitures : l’effet revient sur l’action de départ et la freine."
+            },
+            {
+              "id": "d",
+              "text": "Une tension dialogique.",
+              "explanation": "Il faudrait deux logiques opposées que l’on accepte de garder ensemble."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N31",
+          "attenteId": "G26",
+          "compatibleRevisions": [
+            "abbd6faeaf2cbdc3"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "En étudiant leur rue, des élèves de 8H y retrouvent ce qui se joue dans les grandes villes du monde : loyers qui montent, habitants qui partent, commerces remplacés. Quelle relation de la pensée complexe cette comparaison met-elle en évidence ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le principe hologrammique.",
+              "explanation": "La rue fait partie du monde urbain, et les enjeux de ce tout se lisent dans la rue : la partie est dans le tout, et le tout dans la partie."
+            },
+            {
+              "id": "b",
+              "text": "Des effets multiples.",
+              "explanation": "Il faudrait partir d’une seule cause, par exemple un nouveau tram, et en suivre les différents effets."
+            },
+            {
+              "id": "c",
+              "text": "Une rétroaction positive.",
+              "explanation": "Il faudrait qu’un effet revienne amplifier sa propre cause."
+            },
+            {
+              "id": "d",
+              "text": "Un raisonnement par syllogisme.",
+              "explanation": "Il faudrait tirer une conclusion de deux affirmations reliées."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N31",
+          "attenteId": "G26"
+        }
+      ],
+      "qcmRevision": "5b2a95d5baa92ec9",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F107",
+      "familyId": "SHS-GEO-F107",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C02",
+      "courseGroupKey": "4",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Compare le début et la fin de la démarche décrite avec ceux de chaque modèle, puis repère ce que font les élèves au moment décrit.",
+        "CIIP 1–4H : amorce, organisation du questionnement, démarche de vérification, mise en commun, bilan ou synthèse, relance. Hertig : élément déclencheur, problématique géographique, unités d’apprentissage, synthèse générale, action ou prise de position. CIIP 5–8H : problématisation (amorce et questionnement), recherche d’informations, synthèse. Fabre : l’écart entre un modèle explicatif et des faits observés crée une énigme ; viennent ensuite questions, hypothèses et indices, jusqu’à un savoir de niveau supérieur. Chaque modèle a ses limites et ses avantages."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.6 à 3.9 Démarches d’enquête : CIIP 1–4, Hertig, CIIP 5–8, Fabre"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "3.13 Choisir un modèle d’enquête"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 2 : « Démarches d’enquête »"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une enseignante de 8H projette deux phrases sur la commune : « On n’a jamais eu autant de pistes cyclables » et « On n’a jamais vu aussi peu d’élèves venir à vélo ». Un élève s’écrie : « Mais c’est impossible ! » L’enquête part de là. À quel modèle d’enquête ce départ correspond-il le mieux ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le modèle CIIP 1–4H.",
+              "explanation": "Il part d’une amorce qui fait réagir et s’exprimer librement ; l’écart entre une explication et un fait n’y est pas central."
+            },
+            {
+              "id": "b",
+              "text": "Le modèle CIIP 5–8H.",
+              "explanation": "L’amorce y fait aussi réagir, mais ce modèle ne se définit pas par une énigme."
+            },
+            {
+              "id": "c",
+              "text": "Le modèle de Hertig.",
+              "explanation": "Son élément déclencheur éveille l’intérêt et fait dire ce qu’on pense ; sa marque propre est plutôt l’action finale."
+            },
+            {
+              "id": "d",
+              "text": "Le modèle de Fabre.",
+              "explanation": "« Plus de pistes, donc plus de vélos » : un fait contredit cette explication. Cet écart crée une énigme, point de départ du modèle de Fabre."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N40",
+          "attenteId": "G34"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un enseignant de 7H veut que l’enquête sur le bruit de la route se termine par une position que les élèves défendront devant la commune. Quel modèle d’enquête prévoit cette dernière étape ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le modèle CIIP 1–4H.",
+              "explanation": "Il se termine par un bilan, puis une relance sur une nouvelle question."
+            },
+            {
+              "id": "b",
+              "text": "Le modèle de Hertig.",
+              "explanation": "Il se termine par une action ou une prise de position, qui réinvestit les savoirs : c’est ce que veut l’enseignant."
+            },
+            {
+              "id": "c",
+              "text": "Le modèle CIIP 5–8H.",
+              "explanation": "Il se termine par une synthèse, qui répond au questionnement et assure l’institutionnalisation."
+            },
+            {
+              "id": "d",
+              "text": "Le modèle de Fabre.",
+              "explanation": "Il aboutit à un savoir de niveau supérieur, qui permet de résoudre l’énigme."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N38",
+          "attenteId": "G57"
+        },
+        {
+          "id": "Q3",
+          "prompt": "En 6P, une photo du village inondé fait réagir la classe. L’enseignant note tout, puis aide les élèves à en tirer trois problèmes à résoudre. Dans le modèle CIIP 5–8H, comment s’appelle ce passage des réactions aux problèmes ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’amorce.",
+              "explanation": "C’est le premier moment : la photo qui fait réagir."
+            },
+            {
+              "id": "b",
+              "text": "La recherche d’informations.",
+              "explanation": "Elle viendra après : les élèves chercheront des réponses dans des documents ou sur le terrain."
+            },
+            {
+              "id": "c",
+              "text": "Le questionnement.",
+              "explanation": "Il transforme les réactions des élèves en questions, pour en faire un problème à résoudre."
+            },
+            {
+              "id": "d",
+              "text": "La synthèse.",
+              "explanation": "Elle vient à la fin et répond à ce que la classe a décidé de chercher."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N39",
+          "attenteId": "G33"
+        },
+        {
+          "id": "Q4",
+          "prompt": "Une classe de 3P a fini son enquête sur la boulangerie. Un élève demande : « Et la farine, elle vient d’où ? » L’enseignante propose d’en faire la prochaine enquête. À quelle étape du modèle CIIP 1–4H est-on ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La relance.",
+              "explanation": "L’enquête est finie et une nouvelle question en ouvre une autre : c’est la dernière étape du modèle."
+            },
+            {
+              "id": "b",
+              "text": "L’amorce.",
+              "explanation": "Elle ouvrirait la nouvelle enquête, avec une situation qui fait réagir ; ici, on choisit la question suivante."
+            },
+            {
+              "id": "c",
+              "text": "La mise en commun.",
+              "explanation": "Il faudrait que les élèves partagent ce qu’ils ont découvert sur la boulangerie."
+            },
+            {
+              "id": "d",
+              "text": "Le bilan.",
+              "explanation": "Il faudrait répondre à la question de l’enquête sur la boulangerie."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N37",
+          "attenteId": "G31"
+        },
+        {
+          "id": "Q5",
+          "prompt": "Une enseignante de 7H montre une photo qui étonne, fait formuler la question « Pourquoi nos rives sont-elles si bâties ? » et confie un dossier à chaque groupe. Chaque groupe affiche son résultat, puis la classe rédige une demande à la commune. Dans le modèle de Hertig, qu’est-ce qui manque ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élément déclencheur.",
+              "explanation": "Il est là : c’est la photo qui étonne."
+            },
+            {
+              "id": "b",
+              "text": "La problématique géographique.",
+              "explanation": "Elle est là : la question sur les rives est ouverte."
+            },
+            {
+              "id": "c",
+              "text": "Les unités d’apprentissage.",
+              "explanation": "Elles sont là : un dossier par groupe, chacun sur un aspect du thème."
+            },
+            {
+              "id": "d",
+              "text": "La synthèse générale.",
+              "explanation": "Les résultats des groupes sont affichés côte à côte. Personne ne les relie pour répondre à la question avant de passer à l’action."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N38",
+          "attenteId": "G60"
+        }
+      ],
+      "qcmRevision": "9d6dfa084185f652",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F108",
+      "familyId": "SHS-GEO-F108",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C03",
+      "courseGroupKey": "8",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Mets-toi à la place des élèves : ont-ils quelque chose à chercher ? ont-ils construit la question ? savent-ils tout ce qu’il faut pour se mettre au travail ?",
+        "Trois étapes de la problématisation : 1. une tâche de départ, l’élément déclencheur ; 2. la mise en commun des productions des élèves ; 3. l’élaboration de questions qui font sens pour eux. Bon élément déclencheur : il s’appuie sur un support, fait le lien avec le vécu, étonne ou pose un problème, favorise le débat. Canevas de la consigne (Hertig) : qui ? (forme du travail) ; quoi ? (opérations mentales) ; quand ? (durée) ; où ? (lieu) ; pour quand ? (échéance) ; comment ? (moyens) ; pourquoi ? (sens de la tâche)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.2 Trois étapes de la problématisation"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.3 Les caractéristiques d’un bon élément déclencheur"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.5 Questions à se poser afin de formuler une bonne consigne (Hertig)"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 3 : étapes de la problématisation ; élément déclencheur ; consigne"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Pour ouvrir une enquête sur l’eau, une enseignante de 5P annonce : « Nous verrons d’abord d’où elle vient, puis son trajet, puis son prix. » Pourquoi n’est-ce pas un bon élément déclencheur ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle choisit un thème trop proche de la vie des élèves.",
+              "explanation": "Le lien avec le vécu est au contraire une qualité d’un bon élément déclencheur."
+            },
+            {
+              "id": "b",
+              "text": "Elle présente le plan : rien n’étonne ni ne fait chercher.",
+              "explanation": "Présenter l’enquête qui va suivre est un contre-exemple du cours : aucun support, aucune surprise, aucun problème à résoudre."
+            },
+            {
+              "id": "c",
+              "text": "Elle oublie de donner d’abord les définitions utiles.",
+              "explanation": "Une liste de définitions est un autre contre-exemple du cours."
+            },
+            {
+              "id": "d",
+              "text": "Elle laisse les élèves débattre avant de savoir.",
+              "explanation": "Elle ne les fait pas débattre ; favoriser le débat serait d’ailleurs une qualité."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N43",
+          "attenteId": "G36",
+          "compatibleRevisions": [
+            "e2d1512cd32c90cb",
+            "005d46781cdff275"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 7H, chaque groupe place sur une carte l’origine supposée de dix fruits. L’enseignant ramasse les cartes et écrit au tableau : « Notre question : d’où viennent nos fruits ? » Que manque-t-il à cette problématisation ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Donner une tâche de départ appuyée sur un support.",
+              "explanation": "Elle est là : placer dix fruits sur une carte."
+            },
+            {
+              "id": "b",
+              "text": "Corriger les cartes et noter les erreurs de chacun.",
+              "explanation": "Corriger relève de l’évaluation : ce n’est pas une étape de la problématisation."
+            },
+            {
+              "id": "c",
+              "text": "Comparer les cartes et construire la question ensemble.",
+              "explanation": "La tâche de départ a eu lieu. Il manque la mise en commun des productions et l’élaboration de la question avec les élèves."
+            },
+            {
+              "id": "d",
+              "text": "Définir le mot « origine » avant de poser la question.",
+              "explanation": "Fixer un savoir relève de l’institutionnalisation, plus tard dans la démarche."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N42",
+          "attenteId": "G35",
+          "compatibleRevisions": [
+            "e2d1512cd32c90cb",
+            "005d46781cdff275"
+          ]
+        },
+        {
+          "id": "Q3",
+          "prompt": "« Par deux, à l’ordinateur du fond, vous avez 25 minutes pour comparer ces deux plans, afin de comprendre comment le quartier a grandi. » Quelle question du canevas de Hertig cette consigne laisse-t-elle sans réponse ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La question « Pour quand ? » du canevas",
+              "explanation": "Rien ne dit pour quel moment le travail doit être terminé, ni s’il faut le finir à la maison : il manque l’échéance."
+            },
+            {
+              "id": "b",
+              "text": "La question « Quand ? » du canevas",
+              "explanation": "La durée est donnée : 25 minutes."
+            },
+            {
+              "id": "c",
+              "text": "La question « Quoi ? » du canevas",
+              "explanation": "L’opération mentale est donnée : comparer."
+            },
+            {
+              "id": "d",
+              "text": "La question « Pourquoi ? » du canevas",
+              "explanation": "Le sens de la tâche est donné : comprendre comment le quartier a grandi."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N45",
+          "attenteId": "G38"
+        }
+      ],
+      "qcmRevision": "5b75d77a9e286f4a",
+      "blockKey": "geographie"
+    },
+    {
+      "id": "SHS-GEO-F109",
+      "familyId": "SHS-GEO-F109",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_GEOGRAPHIE",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_GEOGRAPHIE::C03",
+      "courseGroupKey": "8",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi qui agit (les élèves ou l’enseignant) et ce qu’on fait des connaissances : les rassembler, les ranger, les reconnaître comme un savoir, les réutiliser.",
+        "Synthétiser : rassembler les connaissances sur un sujet en un ensemble cohérent. Conceptualiser : organiser des connaissances au moyen de concepts, en géographie les concepts intégrateurs. Institutionnaliser : l’enseignant montre que ce que les élèves ont construit existe déjà dans la culture d’une discipline, et les rend responsables de le savoir. Trace écrite : construite avec les élèves, elle fixe les savoirs et garde le raisonnement. Détour / retour : détour par l’analyse des disciplines, puis retour à la prise de position. Dispositifs de réinvestissement : débat, jeu de rôle, scénarios prospectifs, représentation des territoires."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.7 Synthétiser, conceptualiser, institutionnaliser (Hertig)"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.8 L’importance de la trace écrite (Meunier et Sala)"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.9 Le modèle du détour / retour"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_Geographie.docx (v25)",
+          "location": "4.11 Quatre dispositifs permettant le réinvestissement des savoirs"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Séance 3 : synthétiser, conceptualiser, institutionnaliser ; trace écrite ; détour/retour"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Après une enquête sur le marché, un groupe de 7H trie ses constats : ceux qui disent « qui », ceux qui disent « pourquoi là », ceux qui disent « à quelle échelle ». Quelle opération mène-t-il, au sens de Hertig ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il synthétise.",
+              "explanation": "Il faudrait rassembler l’essentiel en un tout, par exemple une affiche ; ici, ce sont les concepts qui rangent."
+            },
+            {
+              "id": "b",
+              "text": "Il institutionnalise.",
+              "explanation": "Ce geste est celui de l’enseignant, qui relie les trouvailles de la classe au savoir de la discipline."
+            },
+            {
+              "id": "c",
+              "text": "Il problématise.",
+              "explanation": "Il faudrait construire la question de l’enquête, au début de la démarche."
+            },
+            {
+              "id": "d",
+              "text": "Il conceptualise.",
+              "explanation": "Il organise ses constats au moyen des questions des concepts intégrateurs."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N50",
+          "attenteId": "G42",
+          "compatibleRevisions": [
+            "06b2d47981413024",
+            "2f31e2a9ca730ad2"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "En fin de séquence, un enseignant de 8H dit : « Vous avez montré que des clients viennent de loin pour ce marché. Les géographes appellent cela une aire d’attraction. Retenez-le, on s’en servira. » Quelle opération mène-t-il, au sens de Hertig ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il synthétise les résultats.",
+              "explanation": "Il faudrait rassembler tous les résultats de l’enquête en un ensemble cohérent ; il en retient un et le nomme."
+            },
+            {
+              "id": "b",
+              "text": "Il institutionnalise.",
+              "explanation": "Il montre que la trouvaille des élèves existe déjà chez les géographes et leur demande de la retenir."
+            },
+            {
+              "id": "c",
+              "text": "Il conceptualise.",
+              "explanation": "Il faudrait organiser plusieurs constats sous des concepts et les relier."
+            },
+            {
+              "id": "d",
+              "text": "Il dévolue une tâche.",
+              "explanation": "Il faudrait confier aux élèves une tâche dont ils se sentent responsables ; ici, elle est terminée."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N50",
+          "attenteId": "G42"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Pour clore une enquête sur la gare, un enseignant de 6P projette le résumé du manuel, et la classe le copie en silence. Que manque-t-il d’abord à cette trace écrite, d’après le cours ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Être écrite au début de la séquence, et non à la fin.",
+              "explanation": "Elle peut venir au début, pendant ou à la fin : le moment n’est pas en cause."
+            },
+            {
+              "id": "b",
+              "text": "Être un schéma, plus facile à relire qu’un résumé.",
+              "explanation": "Le résumé est une forme possible, comme le schéma."
+            },
+            {
+              "id": "c",
+              "text": "Être construite avec les élèves, à partir de l’enquête.",
+              "explanation": "Une trace écrite n’est pas un texte recopié : elle se construit avec la classe et garde le raisonnement suivi."
+            },
+            {
+              "id": "d",
+              "text": "Être corrigée et notée, pour vérifier ce qui est su.",
+              "explanation": "Noter relève de l’évaluation, pas du rôle de la trace écrite."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N51",
+          "attenteId": "G43",
+          "compatibleRevisions": [
+            "06b2d47981413024",
+            "2f31e2a9ca730ad2"
+          ]
+        },
+        {
+          "id": "Q4",
+          "prompt": "La commune veut fermer aux voitures la rue du collège. Une enseignante de 8H fait voter la classe, note le résultat et passe au sujet suivant. Dans le modèle du détour / retour, qu’est-ce que la classe a sauté avant de voter ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Le détour : analyser le problème avec les disciplines.",
+              "explanation": "Les élèves donnent leur avis tout de suite. Il manque l’étude du problème, par exemple les trajets, les acteurs, les rues voisines."
+            },
+            {
+              "id": "b",
+              "text": "Le problème de départ, sur lequel prendre position.",
+              "explanation": "Il est là : fermer ou non la rue aux voitures."
+            },
+            {
+              "id": "c",
+              "text": "Le retour : prendre position en citoyen sur le problème.",
+              "explanation": "Le retour vient après le détour : avant le vote, c’est le détour qui a été sauté."
+            },
+            {
+              "id": "d",
+              "text": "La bonne réponse, donnée par l’enseignante.",
+              "explanation": "Dans ce modèle, le passage par les disciplines compte plus que la réponse finale."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N52",
+          "attenteId": "G44",
+          "compatibleRevisions": [
+            "06b2d47981413024",
+            "2f31e2a9ca730ad2"
+          ]
+        },
+        {
+          "id": "Q5",
+          "prompt": "Après leur enquête, des élèves de 5P dessinent un plan légendé de leur quartier : les logements, les espaces verts, les commerces. De quel dispositif de réinvestissement s’agit-il ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’élaboration d’un scénario prospectif.",
+              "explanation": "Il faudrait imaginer plusieurs évolutions futures du quartier et leurs conséquences."
+            },
+            {
+              "id": "b",
+              "text": "La mise en place d’un jeu de rôle.",
+              "explanation": "Il faudrait que chacun défende les intérêts d’un acteur du quartier."
+            },
+            {
+              "id": "c",
+              "text": "L’organisation d’un débat.",
+              "explanation": "Il faudrait que chacun défende sa propre position avec des arguments."
+            },
+            {
+              "id": "d",
+              "text": "La représentation des territoires.",
+              "explanation": "Ils représentent un territoire par un plan, avec les savoirs construits pendant l’enquête."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N53",
+          "attenteId": "G45",
+          "compatibleRevisions": [
+            "2f31e2a9ca730ad2"
+          ]
+        }
+      ],
+      "qcmRevision": "b080c98de0019e60",
+      "blockKey": "geographie"
+    },
+    {
       "id": "SHS-ECR-F01",
       "familyId": "SHS-ECR-F01",
       "module": "BP1-18SHS",
@@ -15545,6 +18364,1263 @@
       ],
       "qcmRevision": "4abb1b34eccbf7e7",
       "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F101",
+      "familyId": "SHS-ECR-F101",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si toutes les convictions sont prises en compte sans parti pris, qui porte le signe religieux, et ce que l’enseignant attend des élèves.",
+        "Neutralité confessionnelle : elle n’exclut pas le religieux ; elle tend à ce que toutes les conceptions d’une société pluraliste soient prises en compte, sans esprit partisan. Laïcité : elle sépare davantage et exclut le religieux. Traductions à l’école : enseignement neutre ; prosélytisme interdit ; posture de neutralité de l’enseignant ; port de signes religieux permis aux élèves ; cours obligatoire. Histoire biblique : étude de récits bibliques, à visée éducative et morale. Catéchisme : enseignement des principes de la religion chrétienne. Prosélytisme : recherche de nouveaux adeptes. ECR : enseignement culturel des religions, donné à tous."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.2 et I.3 : catéchisme, histoire biblique, prosélytisme ; neutralité confessionnelle"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 1"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Neutralité confessionnelle : définition et traductions dans la pratique"
+        },
+        {
+          "file": "2026-11-28_BP1-18SHS-ECR_QUIZ_FORMATIF_COURS_02_CORRIGE.pdf",
+          "location": "Neutralité confessionnelle et laïcité"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "On te demande si un manuel de 3P respecte le principe de neutralité confessionnelle. Quel constat est un bon argument pour dire oui ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Il laisse les rites de côté pour ne gêner aucune famille.",
+              "explanation": "Exclure le religieux relève plutôt de la laïcité ; la neutralité confessionnelle le prend en compte."
+            },
+            {
+              "id": "b",
+              "text": "Il commence par la religion la plus répandue du canton.",
+              "explanation": "Donner la première place à la majorité, c’est déjà prendre parti."
+            },
+            {
+              "id": "c",
+              "text": "Il écrit « ils croient » et parle aussi des non-croyants.",
+              "explanation": "Parler des croyants à la troisième personne évite le parti pris, et les non-croyants font aussi partie des conceptions d’une société pluraliste."
+            },
+            {
+              "id": "d",
+              "text": "Il aide chaque élève à choisir la religion qui lui va.",
+              "explanation": "Ce choix ne revient pas à l’école : l’enseignement fait connaître, il ne pousse pas à adhérer."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N49",
+          "attenteId": "EC07"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un manuel présente le judaïsme, puis le christianisme, puis l’islam. Une mère demande pourquoi cet ordre. Quelle raison est conforme à la neutralité confessionnelle ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "C’est l’ordre dans lequel elles sont apparues.",
+              "explanation": "La chronologie historique est un critère sans jugement : aucune religion n’est mise en avant."
+            },
+            {
+              "id": "b",
+              "text": "C’est l’ordre de leur importance pour notre société.",
+              "explanation": "On classerait les religions selon leur valeur : ce serait un parti pris."
+            },
+            {
+              "id": "c",
+              "text": "C’est l’ordre dans lequel les élèves les connaissent.",
+              "explanation": "On partirait de la religion de certains élèves ; les autres seraient à part."
+            },
+            {
+              "id": "d",
+              "text": "C’est l’ordre du nombre de croyants dans la classe.",
+              "explanation": "On suivrait la majorité de la classe, au lieu d’un critère qui vaut pour tous."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N49",
+          "attenteId": "EC07"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une enseignante vaudoise porte une grande croix en classe. Elle dit : « Une élève vient bien avec son voile, j’ai le même droit. » Que lui répondre, d’après le principe de neutralité confessionnelle ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Les deux peuvent porter un signe, au nom de la liberté de croyance.",
+              "explanation": "Cette liberté protège l’élève. L’enseignante, elle, est tenue à la neutralité dans sa fonction."
+            },
+            {
+              "id": "b",
+              "text": "Les deux doivent retirer leur signe, car l’école est neutre.",
+              "explanation": "La neutralité vise l’enseignement et l’enseignante ; le port de signes est permis aux élèves."
+            },
+            {
+              "id": "c",
+              "text": "L’enseignante le peut aussi, si elle ne cherche pas à convaincre.",
+              "explanation": "Ne pas convaincre est nécessaire, mais ne suffit pas : elle ne peut pas afficher de signe religieux dans sa fonction."
+            },
+            {
+              "id": "d",
+              "text": "L’élève peut porter un signe ; l’enseignante, dans sa fonction, non.",
+              "explanation": "La posture de neutralité s’impose à l’enseignante dans sa fonction. L’élève, elle, est libre de porter un signe religieux."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N21",
+          "attenteId": "EC06"
+        },
+        {
+          "id": "Q4",
+          "prompt": "En 5P, un enseignant raconte la parabole du bon Samaritain, puis conclut : « Cette semaine, essayez d’être aussi bons que lui. » De quel enseignement cette leçon se rapproche-t-elle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "De l’éthique et cultures religieuses.",
+              "explanation": "Il faudrait étudier le récit comme un fait culturel, par exemple ce qu’il signifie pour les chrétiens."
+            },
+            {
+              "id": "b",
+              "text": "De l’histoire biblique.",
+              "explanation": "Un récit de la Bible sert à donner une leçon de morale : c’est ce que faisait l’histoire biblique, remplacée par l’ECR."
+            },
+            {
+              "id": "c",
+              "text": "Du catéchisme.",
+              "explanation": "Il faudrait enseigner les principes de la foi chrétienne, par exemple une prière à savoir."
+            },
+            {
+              "id": "d",
+              "text": "Du prosélytisme.",
+              "explanation": "Il faudrait chercher à faire adhérer les élèves à la religion ; ici, on leur demande d’être bons."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N18",
+          "attenteId": "EC03"
+        }
+      ],
+      "qcmRevision": "d5194daabf002ca2",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F102",
+      "familyId": "SHS-ECR-F102",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Regarde ce que l’activité demande vraiment aux élèves, pas seulement ce que montrent les images.",
+        "Civique ou patrimoniale : connaître les sociétés et construire des repères communs. Intellectuelle ou critique : questionner et analyser les phénomènes sociaux pour les mettre à distance. Pratique : acquérir des savoirs utiles au quotidien, comme s’orienter, rechercher une information, formuler un argument."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.6 Finalités et visées"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 2"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les trois finalités des SHS"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une page de manuel de 4P montre une synagogue, une église et une mosquée. Les élèves collent sous chaque photo le nom de l’édifice et celui de la religion, puis les apprennent. Quelle finalité des SHS est surtout travaillée ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Intellectuelle ou critique : ils classent des édifices.",
+              "explanation": "Classer ne suffit pas : il faudrait questionner le phénomène religieux pour le mettre à distance."
+            },
+            {
+              "id": "b",
+              "text": "Intellectuelle ou critique : ils comparent des lieux.",
+              "explanation": "Ils ne disent pas en quoi ces lieux diffèrent : ils collent des noms et les apprennent."
+            },
+            {
+              "id": "c",
+              "text": "Civique ou patrimoniale : ils connaissent des édifices.",
+              "explanation": "Reconnaître et nommer des édifices, c’est connaître un patrimoine et construire des repères communs."
+            },
+            {
+              "id": "d",
+              "text": "Pratique : ils cherchent une information par eux-mêmes.",
+              "explanation": "Les noms sont donnés. Il faudrait par exemple chercher les horaires d’une visite, ou défendre un avis."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N50",
+          "attenteId": "EC14"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un manuel de 4P fait ranger des objets sous trois religions. Quelle question faut-il ajouter pour travailler davantage la finalité intellectuelle ou critique des SHS ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Pourquoi avoir choisi ces objets, et qui les a choisis ?",
+              "explanation": "Les élèves questionnent le manuel lui-même et prennent de la distance avec ce qu’il montre."
+            },
+            {
+              "id": "b",
+              "text": "Sous quelle religion faut-il ranger la lampe à huile ?",
+              "explanation": "C’est encore classer : le phénomène n’est pas questionné."
+            },
+            {
+              "id": "c",
+              "text": "Où peut-on voir ces mêmes objets dans notre région ?",
+              "explanation": "On construit des repères sur le patrimoine : c’est la finalité civique ou patrimoniale."
+            },
+            {
+              "id": "d",
+              "text": "Comment demander à un camarade d’expliquer un objet ?",
+              "explanation": "On apprend à dialoguer au quotidien : c’est la finalité pratique."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N50",
+          "attenteId": "EC14"
+        }
+      ],
+      "qcmRevision": "52232211fe62be13",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F103",
+      "familyId": "SHS-ECR-F103",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi de qui ou de quoi parle la phrase : d’une croyance ou d’un rite, d’un groupe dans la société, ou d’une personne.",
+        "Diversité des formes culturelles : croyances, rites, lieux de culte, courants à l’intérieur d’une religion. Diversité des formes sociales : caractéristiques d’un groupe dans la société, comme sa répartition, son poids, ses liens avec l’État. Diversité des formes individuelles : l’identité religieuse d’une personne et ses variations (intensité, syncrétisme, c’est-à-dire combinaison de croyances de plusieurs traditions)."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.4 Diversité"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 3"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les formes de diversité religieuse"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une page de manuel de 4P présente le bouddhisme. Quelle phrase y montre la diversité des formes individuelles ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Le Bouddha est représenté différemment selon les pays. »",
+              "explanation": "On parle des représentations d’une religion : c’est la forme culturelle."
+            },
+            {
+              "id": "b",
+              "text": "« Dans mon pays, les bouddhistes sont la majorité. »",
+              "explanation": "On parle du poids d’un groupe dans la société : c’est la forme sociale."
+            },
+            {
+              "id": "c",
+              "text": "« Il existe plusieurs grandes écoles du bouddhisme. »",
+              "explanation": "On parle de courants à l’intérieur d’une religion : c’est la forme culturelle, dite interne."
+            },
+            {
+              "id": "d",
+              "text": "« Je médite chaque soir, mais je vais peu au temple. »",
+              "explanation": "Une personne décrit sa propre manière de pratiquer, avec son intensité : c’est la forme individuelle."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N23",
+          "attenteId": "EC10"
+        },
+        {
+          "id": "Q2",
+          "prompt": "On lit dans un manuel de 4P : « Certains chrétiens prient devant des icônes ; d’autres, dans un temple sans aucune image. » Quelle forme de diversité religieuse cette phrase montre-t-elle ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sociale : des groupes sont comptés et situés dans la société.",
+              "explanation": "Il faudrait parler de leur nombre, de leur répartition ou de leurs liens avec l’État."
+            },
+            {
+              "id": "b",
+              "text": "Culturelle : des pratiques diffèrent au sein d’une religion.",
+              "explanation": "La phrase compare des façons de prier et des lieux de culte à l’intérieur du christianisme : c’est une diversité culturelle interne."
+            },
+            {
+              "id": "c",
+              "text": "Individuelle : une personne dit comment elle vit sa religion.",
+              "explanation": "Il faudrait le témoignage d’une personne ; ici, on parle de courants."
+            },
+            {
+              "id": "d",
+              "text": "Individuelle : des croyances de religions diverses se mêlent.",
+              "explanation": "Ce serait un syncrétisme, chez une personne ; ici, tous sont chrétiens."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N23",
+          "attenteId": "EC10"
+        }
+      ],
+      "qcmRevision": "a975211b88525859",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F104",
+      "familyId": "SHS-ECR-F104",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Cherche qui est « nous » et qui est « l’autre » ; repère ce que font les élèves ; puis regarde la taille de l’espace étudié.",
+        "Altérité : ce qui renvoie à l’autre et à l’ailleurs, à ce qui n’est pas nous, par opposition à l’identité ; l’autre peut être autrui, le monde ou le vivant non humain. SHS 15 (cycle 1) a trois composantes : développer le respect de soi et des autres ; observer la diversité de la culture et de la pratique religieuse dans le quotidien ; étudier les trois grandes religions monothéistes. Contexte socio-religieux : micro (école, quartier), méso (échelle moyenne, groupe), macro (grande échelle, pays) ; un niveau peut être étudié pour lui-même ou seulement servir d’illustration."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.8 Objectifs par cycle et composantes"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, questions 4 à 6"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "SHS 15 : objectif, composantes, altérité, contexte socio-religieux"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Dans un manuel de 3P, on lit partout « leurs fêtes », « chez eux », « ils prient ». En quoi le concept d’altérité peut-il servir de clé de lecture pour ces pages ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chaque page y aide le lecteur à dire quel est son groupe.",
+              "explanation": "Dire à quel groupe on appartient relève de l’identité, que l’altérité a pour opposé."
+            },
+            {
+              "id": "b",
+              "text": "Chaque page y montre que les croyants se ressemblent tous.",
+              "explanation": "L’altérité sert à penser la différence ; ces mots n’affirment aucune ressemblance."
+            },
+            {
+              "id": "c",
+              "text": "Chaque page y montre les croyants comme autres que le lecteur.",
+              "explanation": "« Leurs », « eux », « ils » désignent toujours quelqu’un d’autre que celui qui lit : c’est l’altérité."
+            },
+            {
+              "id": "d",
+              "text": "Chaque page y porte un jugement sur les croyants qu’elle décrit.",
+              "explanation": "Écrire « ils » met à distance, sans juger : c’est même un signe de neutralité."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N52",
+          "attenteId": "EC22",
+          "compatibleRevisions": [
+            "20304fa09f98bf25"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Dans le jardin de l’école, des élèves de 1P observent un escargot : « Lui, il porte sa maison sur son dos. Nous, on aime le soleil, mais lui, il se cache. » Qu’est-ce qui fait l’altérité dans cette situation ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Un autre vivant, comparé à « nous ».",
+              "explanation": "Les élèves pensent une différence entre « lui » et « nous ». L’autre peut être le vivant non humain."
+            },
+            {
+              "id": "b",
+              "text": "Le « nous », ce que les élèves ont en commun.",
+              "explanation": "C’est le côté de l’identité ; l’altérité est ce qui n’est pas « nous »."
+            },
+            {
+              "id": "c",
+              "text": "Le soleil, dont l’escargot se cache.",
+              "explanation": "Le soleil sert à dire la différence, mais ce n’est pas lui qui est comparé à « nous » : les élèves parlent de « lui », l’escargot."
+            },
+            {
+              "id": "d",
+              "text": "Le jardin de l’école, où ils l’observent.",
+              "explanation": "Un ailleurs peut faire l’altérité ; mais ce jardin est celui de leur école, et ils ne le comparent à aucun autre lieu."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N52",
+          "attenteId": "EC21",
+          "compatibleRevisions": [
+            "20304fa09f98bf25"
+          ]
+        },
+        {
+          "id": "Q3",
+          "prompt": "Un manuel de 3P propose : « En décembre, regarde les vitrines et les fenêtres de ta rue. Quelles fêtes reconnais-tu ? » Quelle composante de SHS 15 cette activité travaille-t-elle directement ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Étudier les trois grandes religions monothéistes.",
+              "explanation": "Il faudrait étudier ces religions et leurs caractéristiques ; ici, on observe ce qui se voit dans la rue."
+            },
+            {
+              "id": "b",
+              "text": "Développer le respect de soi et des autres.",
+              "explanation": "L’activité peut y contribuer indirectement, mais ce que font les élèves, c’est observer."
+            },
+            {
+              "id": "c",
+              "text": "Découvrir les rites des principales religions.",
+              "explanation": "Cette composante appartient à SHS 25, donc au cycle 2."
+            },
+            {
+              "id": "d",
+              "text": "Observer la diversité religieuse au quotidien.",
+              "explanation": "Les élèves observent leur rue, donc leur quotidien, et y repèrent des fêtes différentes."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N54",
+          "attenteId": "EC19",
+          "compatibleRevisions": [
+            "20304fa09f98bf25"
+          ]
+        },
+        {
+          "id": "Q4",
+          "prompt": "Les photos d’un manuel de 3P sont légendées « Temple hindou, Inde » ou « Synagogue, Suisse ». Les activités demandent seulement le nom des édifices. Quel niveau de contexte socio-religieux ce manuel présente-t-il ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Macro, comme véritable objet d’étude.",
+              "explanation": "Il faudrait par exemple comparer la place d’une religion dans deux pays."
+            },
+            {
+              "id": "b",
+              "text": "Macro, mais seulement pour illustrer.",
+              "explanation": "Les légendes renvoient à des pays : c’est l’échelle macro. Mais les élèves n’étudient pas ces pays : ils servent d’illustration."
+            },
+            {
+              "id": "c",
+              "text": "Micro, puisque chaque photo montre un seul lieu.",
+              "explanation": "Photographier un seul lieu ne suffit pas : il faudrait étudier l’école ou le quartier des élèves."
+            },
+            {
+              "id": "d",
+              "text": "Méso, puisque chaque édifice réunit un groupe.",
+              "explanation": "Il faudrait étudier un groupe, par exemple une communauté de la région ; ici, on nomme des bâtiments."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N53",
+          "attenteId": "EC24",
+          "compatibleRevisions": [
+            "20304fa09f98bf25"
+          ]
+        },
+        {
+          "id": "Q5",
+          "prompt": "Un manuel de 4P donne le nombre de croyants de chaque religion dans le monde. Quelle activité ramène la classe à l’échelle micro du contexte socio-religieux ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Compter les lieux de culte dans les communes du canton.",
+              "explanation": "On étudie une collectivité plus large que la classe, mais encore locale : c’est l’échelle méso."
+            },
+            {
+              "id": "b",
+              "text": "Comparer le nombre de croyants en Suisse et en Italie.",
+              "explanation": "On compare des pays : c’est l’échelle macro."
+            },
+            {
+              "id": "c",
+              "text": "Relever les signes religieux dans les rues près de l’école.",
+              "explanation": "On étudie le quartier, l’entourage proche des élèves : c’est l’échelle micro."
+            },
+            {
+              "id": "d",
+              "text": "Colorier les pays selon leur religion la plus répandue.",
+              "explanation": "On reste à l’échelle des pays : macro."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N53",
+          "attenteId": "EC23"
+        }
+      ],
+      "qcmRevision": "0e78050dfdb0ab35",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F105",
+      "familyId": "SHS-ECR-F105",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C02",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C02",
+      "courseGroupKey": "9",
+      "hasWrittenExercise": false,
+      "title": "Cours 2 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi ce que l’image ou la phrase met en avant : des gens réunis, un objet, une signification, ou ce qu’une personne ressent. Puis vérifie ce que l’activité fait vraiment étudier.",
+        "Collective : les acteurs, des individus qui partagent du commun dans le religieux. Matérielle : les œuvres et les traces qui se donnent à voir. Symbolique : les représentations et le sens. Expérientielle et sensible : les pratiques telles qu’elles sont vécues par les individus."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.9 Concepts constitutifs des objectifs, « Les dimensions du fait religieux »"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 7"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les dimensions du fait religieux"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Légende d’une photo dans un manuel de 4P : « Le jour de l’Aïd, des familles du quartier prient côte à côte, puis partagent le repas. » Quelle dimension du fait religieux est mise en avant ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "La dimension collective.",
+              "explanation": "« Des familles », « côte à côte », « partagent » : la légende insiste sur des personnes réunies."
+            },
+            {
+              "id": "b",
+              "text": "La dimension matérielle.",
+              "explanation": "Il faudrait mettre en avant un objet ou un lieu, par exemple les tapis."
+            },
+            {
+              "id": "c",
+              "text": "La dimension symbolique.",
+              "explanation": "Il faudrait dire ce que cette fête signifie pour les musulmans."
+            },
+            {
+              "id": "d",
+              "text": "La dimension expérientielle et sensible.",
+              "explanation": "Il faudrait dire ce qu’une personne ressent pendant la prière."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N35",
+          "attenteId": "EC28"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Un manuel de 6P montre un mala, le chapelet des bouddhistes. Quelle légende met en avant la dimension matérielle du fait religieux ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Ses perles rappellent les défauts à surmonter. »",
+              "explanation": "On donne le sens de l’objet : c’est la dimension symbolique."
+            },
+            {
+              "id": "b",
+              "text": "« Au temple, les moines récitent tous ensemble. »",
+              "explanation": "On montre des personnes réunies : c’est la dimension collective."
+            },
+            {
+              "id": "c",
+              "text": "« Quand je fais glisser les perles, je me calme. »",
+              "explanation": "Une personne dit ce qu’elle ressent : c’est la dimension expérientielle et sensible."
+            },
+            {
+              "id": "d",
+              "text": "« Un collier de perles en bois, polies par l’usage. »",
+              "explanation": "La légende décrit l’objet lui-même, ce qui se donne à voir."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N35",
+          "attenteId": "EC28"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Dans un manuel de 3P, une photo montre une femme qui prie, les yeux fermés. La seule activité : relier chaque photo au nom d’une religion. Que dire de la dimension expérientielle et sensible dans cette page ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle est étudiée, puisque la photo montre un recueillement.",
+              "explanation": "Montrer ne suffit pas : il faudrait une question sur ce que vit cette femme."
+            },
+            {
+              "id": "b",
+              "text": "Elle est visible, mais l’activité ne la fait pas étudier.",
+              "explanation": "La photo montre un vécu ; l’activité, elle, demande un nom de religion. La dimension est présente sans faire l’objet d’un apprentissage."
+            },
+            {
+              "id": "c",
+              "text": "Elle est absente, car une photo ne montre que du matériel.",
+              "explanation": "Une photo peut aussi montrer un vécu : ici, le recueillement."
+            },
+            {
+              "id": "d",
+              "text": "Elle est absente, car cette femme prie seule sur la photo.",
+              "explanation": "Des personnes réunies montreraient la dimension collective, pas celle-ci."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N35",
+          "attenteId": "EC28"
+        }
+      ],
+      "qcmRevision": "c14df3784a07846c",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F106",
+      "familyId": "SHS-ECR-F106",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C03",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Repère ce que font les élèves : aller voir sur place, chercher une signification, ou confronter deux éléments de même nature.",
+        "Tâche ethnographique : enquête de terrain, par des observations ou des entretiens avec des acteurs du religieux. Tâche de type « traduction » : enquête sur la signification d’une pratique, d’un objet ou d’un geste religieux. Tâche comparatiste : va-et-vient entre deux éléments religieux de même nature, pour trouver ce qui est propre à chacun."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "II.5 Enquêter en cultures religieuses"
+        },
+        {
+          "file": "2026-12-17_BP1-18SHS_COMMUN_SUPPORT_COURS_BILAN.pdf",
+          "location": "Retour sur la tâche d’analyse, question 8"
+        },
+        {
+          "file": "2026-12-03_BP1-18SHS_ECR_SUPPORT_COURS_03_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Trois types de tâches pour tester ses hypothèses"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Un manuel de 4P fait ranger dix objets sous le nom de trois religions. Un étudiant y voit une tâche comparatiste. Que lui répondre ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Non : une tâche comparatiste se mène sur un lieu de culte.",
+              "explanation": "C’est la tâche ethnographique qui se mène sur le terrain."
+            },
+            {
+              "id": "b",
+              "text": "Oui : ranger des objets revient à les comparer entre eux.",
+              "explanation": "Ranger, c’est catégoriser : on ne dit pas en quoi deux objets se ressemblent et diffèrent."
+            },
+            {
+              "id": "c",
+              "text": "Non : aucun objet n’y est confronté à un autre.",
+              "explanation": "Les élèves rangent chaque objet dans une case. Comparer demande un va-et-vient entre deux éléments de même nature, comme deux livres sacrés."
+            },
+            {
+              "id": "d",
+              "text": "Oui : l’exercice porte sur trois religions à la fois.",
+              "explanation": "Le nombre de religions ne suffit pas : c’est ce que font les élèves qui compte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N40",
+          "attenteId": "EC44"
+        },
+        {
+          "id": "Q2",
+          "prompt": "Le manuel de ta classe montre une église et une mosquée. Quelle consigne en tire une tâche comparatiste ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Dites ce qui rapproche et ce qui distingue ces deux lieux.",
+              "explanation": "On confronte deux éléments de même nature pour trouver leurs similitudes et ce qui est propre à chacun."
+            },
+            {
+              "id": "b",
+              "text": "Écrivez sous chaque photo le nom du lieu et sa religion.",
+              "explanation": "On nomme et on classe : aucun va-et-vient entre les deux lieux."
+            },
+            {
+              "id": "c",
+              "text": "Cherchez ce que signifie la niche creusée dans le mur.",
+              "explanation": "On cherche une signification : c’est une tâche de type « traduction »."
+            },
+            {
+              "id": "d",
+              "text": "Allez observer celui de ces lieux qui est près de l’école.",
+              "explanation": "On va sur le terrain : c’est une tâche ethnographique."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": false,
+          "notionId": "N40",
+          "attenteId": "EC44"
+        },
+        {
+          "id": "Q3",
+          "prompt": "Tu prépares une enquête de 7P sur les tombes d’un cimetière. Quelle activité est une tâche de type « traduction » ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Se rendre sur place et interroger un responsable religieux.",
+              "explanation": "C’est une enquête de terrain, avec observation et entretien : une tâche ethnographique."
+            },
+            {
+              "id": "b",
+              "text": "Confronter une tombe juive et une tombe chrétienne.",
+              "explanation": "On confronte deux éléments de même nature : c’est une tâche comparatiste."
+            },
+            {
+              "id": "c",
+              "text": "Relever les dates gravées pour trouver la plus ancienne.",
+              "explanation": "On travaille la chronologie, sans rien chercher du sens religieux."
+            },
+            {
+              "id": "d",
+              "text": "Chercher ce que veulent dire les signes sculptés.",
+              "explanation": "On cherche la signification de symboles religieux : c’est une tâche de type « traduction »."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N57",
+          "attenteId": "EC43"
+        }
+      ],
+      "qcmRevision": "7dc103e9915ec465",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F107",
+      "familyId": "SHS-ECR-F107",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C01",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C01",
+      "courseGroupKey": "5",
+      "hasWrittenExercise": false,
+      "title": "Cours 1 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Demande-toi si la question cherche à savoir ce qui s’est vraiment passé, à compter ou décrire, ou à comprendre ce que cela signifie pour quelqu’un.",
+        "Approche positiviste : n’est vrai que ce qui est scientifiquement prouvé ; elle demande si cela s’est vraiment passé. Approche par le sens : elle demande ce que le phénomène signifie, comment il s’inscrit dans un système religieux et avec quoi il est en relation. Problématiser en histoire et sciences des religions (HSR) : questionner le sens d’un phénomène religieux, ses relations de sens internes et externes, et leurs évolutions."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "II.1 La pensée compréhensive"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "II.4 Problématiser en histoire et sciences des religions"
+        },
+        {
+          "file": "Retour sur la tâche danalyse .pdf",
+          "location": "Partie A : problématiser en histoire et science des religions"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "En 8P, la classe lit le récit de l’arche de Noé. Un élève demande : « On a retrouvé le bateau ? » Quelle relance de l’enseignante fait passer à l’approche par le sens ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Que savent les géologues d’une telle inondation ? »",
+              "explanation": "On cherche si le récit est scientifiquement vrai : c’est l’approche positiviste."
+            },
+            {
+              "id": "b",
+              "text": "« Que dit ce déluge à ceux pour qui ce texte est sacré ? »",
+              "explanation": "La question porte sur la signification du récit pour des croyants, et non sur la preuve qu’il a eu lieu."
+            },
+            {
+              "id": "c",
+              "text": "« En quelle année cela aurait-il bien pu se passer ? »",
+              "explanation": "On cherche encore à établir un fait : c’est l’approche positiviste."
+            },
+            {
+              "id": "d",
+              "text": "« Quelle taille devait avoir le bateau pour tout porter ? »",
+              "explanation": "On vérifie si l’histoire est possible : c’est l’approche positiviste."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N03",
+          "attenteId": "EC32"
+        },
+        {
+          "id": "Q2",
+          "prompt": "À partir d’une interview sur Compostelle, une étudiante propose cette problématisation : « Combien de pèlerins y vont chaque année, et par quels chemins ? » Que manque-t-il d’abord pour problématiser en histoire et sciences des religions ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une preuve que saint Jacques est bien enterré là-bas.",
+              "explanation": "La question du sens passe avant celle de la vérité historique."
+            },
+            {
+              "id": "b",
+              "text": "Une statistique sur l’âge et la religion des pèlerins.",
+              "explanation": "On décrirait mieux les pèlerins, sans demander ce que leur démarche signifie."
+            },
+            {
+              "id": "c",
+              "text": "Une question sur le sens donné à ce pèlerinage.",
+              "explanation": "Compter et situer décrit le phénomène. Problématiser en HSR, c’est questionner son sens, par exemple pour les pèlerins ou pour les chercheurs."
+            },
+            {
+              "id": "d",
+              "text": "Une prise de position sur la foi de ces pèlerins.",
+              "explanation": "Juger leur foi n’aide pas à comprendre : il faut au contraire mettre l’objet à distance."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N11",
+          "attenteId": "EC39"
+        }
+      ],
+      "qcmRevision": "3450bca7b748258a",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F108",
+      "familyId": "SHS-ECR-F108",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C03",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour une responsabilité, demande-toi si l’on parle d’un rôle, d’une capacité, d’une sanction ou d’un être fragile. Pour une discussion, demande-toi ce que la phrase fait faire à la pensée du groupe.",
+        "Responsabilité éthique (Pommier) : prendre soin d’une réalité fragile ; elle ne se réduit pas aux devoirs d’un rôle ni au fait de répondre d’un dommage. Inférence : partir d’une idée tenue pour vraie pour en dégager une autre. Habiletés cognitives : raisonner (déduire, différencier), rechercher (douter, formuler des hypothèses, contre-exemplifier), définir (dégager des caractéristiques), traduire (interpréter, dire avec ses propres mots). Rôles de l’animateur : veiller aux habiletés qui interviennent ; en solliciter ; nourrir la discussion par de nouvelles questions sur le thème."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.7 Responsabilité"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "III.3 La communauté de recherche philosophique"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "III.6 Déroulement et animation"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "La responsabilité éthique"
+        },
+        {
+          "file": "2026-12-03_BP1-18SHS_ECR_SUPPORT_COURS_03_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Inférence ; habiletés cognitives ; animer le dialogue philosophique"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une élève de 8P accompagne un nouveau, perdu dans les couloirs. Laquelle de ses phrases montre la dimension éthique de sa responsabilité ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Il ne connaît personne, il pourrait rester seul. »",
+              "explanation": "Elle prend soin de quelqu’un de vulnérable, parce qu’elle voit sa fragilité et qu’elle peut l’aider."
+            },
+            {
+              "id": "b",
+              "text": "« Cette semaine, c’est à moi d’accueillir les nouveaux. »",
+              "explanation": "Elle parle d’un devoir lié à un rôle ; la responsabilité éthique ne s’y réduit pas."
+            },
+            {
+              "id": "c",
+              "text": "« Je connais bien l’école, je saurai le guider. »",
+              "explanation": "Elle parle d’une capacité, celle de tenir ce rôle."
+            },
+            {
+              "id": "d",
+              "text": "« S’il se perd encore, c’est moi qu’on punira. »",
+              "explanation": "Elle pense à répondre d’un dommage : c’est le sens juridique."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N28",
+          "attenteId": "EC16",
+          "compatibleRevisions": [
+            "d09a5379e8bd9cfd"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "En 6P, un élève affirme : « Mon chien remue la queue quand je rentre, donc mon chien est mon ami. » Quelle question de l’enseignante interroge son inférence ?",
+          "requiresContext": false,
+          "correctId": "d",
+          "choices": [
+            {
+              "id": "a",
+              "text": "« Qu’est-ce qu’un ami, pour toi ? Peux-tu le préciser ? »",
+              "explanation": "On clarifie une notion : l’habileté sollicitée est « définir »."
+            },
+            {
+              "id": "b",
+              "text": "« Connais-tu un autre animal qui fait la même chose ? »",
+              "explanation": "On ajoute un exemple, sans interroger le passage à la conclusion."
+            },
+            {
+              "id": "c",
+              "text": "« Qui peut redire cette idée avec ses propres mots ? »",
+              "explanation": "On fait reformuler : l’habileté sollicitée est « traduire »."
+            },
+            {
+              "id": "d",
+              "text": "« Est-ce que cela suffit pour parler d’amitié ? »",
+              "explanation": "L’élève passe d’une observation à une conclusion. La question demande si ce passage est valable."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": false,
+          "notionId": "N43",
+          "attenteId": "EC52",
+          "compatibleRevisions": [
+            "d09a5379e8bd9cfd"
+          ]
+        },
+        {
+          "id": "Q3",
+          "prompt": "Une classe de 7P discute : « Faut-il toujours partager ? » Tous disent oui. Maya répond : « Et si je partage un secret qu’on m’a confié ? » Quelle habileté cognitive exerce-t-elle surtout ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "L’habileté à définir.",
+              "explanation": "Il faudrait dégager les caractéristiques de « partager », par exemple le distinguer de « donner »."
+            },
+            {
+              "id": "b",
+              "text": "L’habileté à rechercher.",
+              "explanation": "Elle apporte un cas qui contredit l’idée du groupe : un contre-exemple, qui fait partie de l’habileté « rechercher »."
+            },
+            {
+              "id": "c",
+              "text": "L’habileté à traduire.",
+              "explanation": "Il faudrait qu’elle redise l’idée d’un camarade avec ses propres mots."
+            },
+            {
+              "id": "d",
+              "text": "L’habileté à raisonner.",
+              "explanation": "Il faudrait qu’elle vérifie si la conclusion découle des arguments ; elle met l’idée à l’épreuve d’un cas."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N47",
+          "attenteId": "EC56"
+        },
+        {
+          "id": "Q4",
+          "prompt": "En communauté de recherche philosophique, une classe de 7P parle du courage, puis plus personne ne dit rien. L’enseignante demande : « Et demander de l’aide, est-ce parfois du courage ? » Quel rôle d’animatrice joue-t-elle surtout ?",
+          "requiresContext": false,
+          "correctId": "c",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elle veille aux habiletés cognitives.",
+              "explanation": "Il faudrait qu’elle relève une habileté dans ce que disent les élèves, par exemple une généralisation."
+            },
+            {
+              "id": "b",
+              "text": "Elle sollicite une habileté cognitive.",
+              "explanation": "Il faudrait qu’elle demande une opération précise : « Qui a un contre-exemple ? », « Que veut dire courageux ? »."
+            },
+            {
+              "id": "c",
+              "text": "Elle nourrit la discussion.",
+              "explanation": "La discussion s’arrête ; elle la relance par une nouvelle question sur le même thème."
+            },
+            {
+              "id": "d",
+              "text": "Elle oriente vers la bonne solution.",
+              "explanation": "L’animateur n’impose pas de réponse ; sa question reste ouverte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N48",
+          "attenteId": "EC57",
+          "compatibleRevisions": [
+            "d09a5379e8bd9cfd"
+          ]
+        }
+      ],
+      "qcmRevision": "f9f186069e70f8b7",
+      "blockKey": "ecr"
+    },
+    {
+      "id": "SHS-ECR-F109",
+      "familyId": "SHS-ECR-F109",
+      "module": "BP1-18SHS",
+      "collection": "shs-qcm-s1",
+      "sourceBankId": "QCM_BP1-18SHS_S1_ECR",
+      "course": "C03",
+      "referenceId": "QCM_BP1-18SHS_S1_ECR::C03",
+      "courseGroupKey": "10",
+      "hasWrittenExercise": false,
+      "title": "Cours 3 · QCM",
+      "context": "",
+      "prompt": "",
+      "hints": [
+        "Pour « responsable », cherche si la phrase parle d’une tâche confiée, d’un état, d’un caractère ou d’une faute. Pour le care, cherche à quoi l’élève accorde de la valeur.",
+        "Sens de « responsable » (texte de Hart) : devoirs liés à un rôle ; capacité de répondre de ses actes ; qualité morale d’une personne ; obligation de répondre d’un dommage. Objets du care dans une communauté de recherche : les procédures de la recherche (la manière de chercher) ; les objets de la recherche (idées, valeurs) ; soi-même et autrui."
+      ],
+      "sources": [
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "I.7 Responsabilité"
+        },
+        {
+          "file": "REVISION_BP1-18SHS_S1_ECR.docx",
+          "location": "III.4 Pensée attentive et care"
+        },
+        {
+          "file": "2026-11-26_BP1-18SHS_ECR_SUPPORT_COURS_02_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "La responsabilité, un concept polysémique"
+        },
+        {
+          "file": "2026-12-03_BP1-18SHS_ECR_SUPPORT_COURS_03_Epistemologie_enquete__ETIQUETEE.pdf",
+          "location": "Les objets du care"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Q1",
+          "prompt": "Une directrice dit d’une monitrice de camp : « Depuis dix ans, elle prévoit tout et tient parole. C’est quelqu’un de responsable. » Dans quel sens emploie-t-elle « responsable » ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Une qualité morale de la personne.",
+              "explanation": "La directrice décrit une manière d’être, confirmée au fil des années : être responsable est ici une vertu."
+            },
+            {
+              "id": "b",
+              "text": "Les devoirs liés à son rôle.",
+              "explanation": "Il faudrait nommer une tâche confiée, par exemple « elle est responsable des baignades »."
+            },
+            {
+              "id": "c",
+              "text": "La capacité de répondre de ses actes.",
+              "explanation": "Il faudrait dire qu’elle est en état de savoir ce qu’elle fait, par exemple après un accident."
+            },
+            {
+              "id": "d",
+              "text": "L’obligation de répondre d’un dommage.",
+              "explanation": "Il faudrait un dommage, par exemple un blessé dont on lui demande compte."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N27",
+          "attenteId": "EC15",
+          "compatibleRevisions": [
+            "37653f499805791e"
+          ]
+        },
+        {
+          "id": "Q2",
+          "prompt": "Pendant une discussion philosophique en 7P, Noé intervient : « Attendez, on a oublié de chercher un contre-exemple avant de conclure. » À quel objet du care accorde-t-il surtout de la valeur ?",
+          "requiresContext": false,
+          "correctId": "a",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Aux procédures de la recherche.",
+              "explanation": "Il tient à la manière de chercher : ne pas conclure sans avoir mis l’idée à l’épreuve."
+            },
+            {
+              "id": "b",
+              "text": "Aux objets de la recherche.",
+              "explanation": "Il faudrait qu’il tienne à une idée ou à une valeur discutée, par exemple la justice."
+            },
+            {
+              "id": "c",
+              "text": "À soi-même ainsi qu’à autrui.",
+              "explanation": "Il faudrait qu’il prenne soin d’une personne, par exemple d’un camarade resté à l’écart."
+            }
+          ],
+          "level": "essentiel",
+          "sansChoix": true,
+          "notionId": "N44",
+          "attenteId": "EC53"
+        },
+        {
+          "id": "Q3",
+          "prompt": "En 8P, la classe discute de la liberté. À la sonnerie, Inès demande : « La liberté, ça compte pour moi. On peut continuer à l’examiner demain ? » À quel objet du care accorde-t-elle surtout de la valeur ?",
+          "requiresContext": false,
+          "correctId": "b",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Aux procédures de la recherche.",
+              "explanation": "Il faudrait qu’elle tienne à la façon de discuter, par exemple à vérifier les raisons données."
+            },
+            {
+              "id": "b",
+              "text": "Aux objets de la recherche.",
+              "explanation": "Elle tient à l’idée sur laquelle la classe enquête, la liberté : c’est un objet de la recherche."
+            },
+            {
+              "id": "c",
+              "text": "À soi-même et à autrui.",
+              "explanation": "Il faudrait qu’elle prenne soin d’une personne de la classe ; elle parle d’une idée."
+            }
+          ],
+          "level": "essentiel-approfondi",
+          "sansChoix": true,
+          "notionId": "N44",
+          "attenteId": "EC53",
+          "compatibleRevisions": [
+            "37653f499805791e"
+          ]
+        }
+      ],
+      "qcmRevision": "14ab236e4b89cded",
+      "blockKey": "ecr"
     }
   ],
   "navigationOrder": [
@@ -15733,6 +19809,110 @@
       "stepId": "Q3"
     },
     {
+      "exerciseId": "SHS-HIS-F101",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F101",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F102",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F102",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F103",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F103",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F103",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F103",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F104",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F104",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F104",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F105",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F105",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F105",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F105",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F106",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F106",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F107",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F107",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F107",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F107",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F108",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F108",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-HIS-F108",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F108",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F108",
+      "stepId": "Q5"
+    },
+    {
       "exerciseId": "SHS-COM-F01",
       "stepId": "Q4"
     },
@@ -15907,6 +20087,106 @@
     {
       "exerciseId": "SHS-GEO-F29",
       "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F101",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F101",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F101",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F101",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-GEO-F102",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F102",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F103",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F103",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F104",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F104",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F104",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F105",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F105",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F105",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F105",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-GEO-F106",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F107",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F107",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F107",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F107",
+      "stepId": "Q5"
+    },
+    {
+      "exerciseId": "SHS-GEO-F108",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F109",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F109",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F109",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-GEO-F109",
+      "stepId": "Q5"
     },
     {
       "exerciseId": "SHS-ECR-F01",
@@ -16173,6 +20453,90 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "SHS-ECR-F101",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F101",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F101",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-ECR-F102",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F103",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F104",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F104",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F104",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F104",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-ECR-F104",
+      "stepId": "Q5"
+    },
+    {
+      "exerciseId": "SHS-ECR-F105",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F106",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F106",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F107",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F107",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F108",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F108",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F108",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-ECR-F108",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-ECR-F109",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F109",
+      "stepId": "Q2"
+    },
+    {
       "exerciseId": "SHS-COM-F04",
       "stepId": "Q8"
     },
@@ -16263,6 +20627,30 @@
     {
       "exerciseId": "SHS-HIS-F09",
       "stepId": "Q8"
+    },
+    {
+      "exerciseId": "SHS-HIS-F101",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F101",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-HIS-F102",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-HIS-F103",
+      "stepId": "Q5"
+    },
+    {
+      "exerciseId": "SHS-HIS-F106",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-HIS-F106",
+      "stepId": "Q2"
     },
     {
       "exerciseId": "SHS-COM-F02",
@@ -16445,6 +20833,30 @@
       "stepId": "Q4"
     },
     {
+      "exerciseId": "SHS-GEO-F102",
+      "stepId": "Q3"
+    },
+    {
+      "exerciseId": "SHS-GEO-F106",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F107",
+      "stepId": "Q4"
+    },
+    {
+      "exerciseId": "SHS-GEO-F108",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-GEO-F108",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-GEO-F109",
+      "stepId": "Q1"
+    },
+    {
       "exerciseId": "SHS-ECR-F02",
       "stepId": "Q1"
     },
@@ -16511,6 +20923,34 @@
     {
       "exerciseId": "SHS-ECR-F25",
       "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F101",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F102",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F103",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F105",
+      "stepId": "Q1"
+    },
+    {
+      "exerciseId": "SHS-ECR-F105",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F106",
+      "stepId": "Q2"
+    },
+    {
+      "exerciseId": "SHS-ECR-F109",
+      "stepId": "Q3"
     },
     {
       "exerciseId": "SHS-COM-F04",
@@ -17947,16 +22387,16 @@
   "attentesSource": [
     {
       "id": "GRILLE_BP1-18SHS_S1_GEOGRAPHIE",
-      "version": "v10"
+      "version": "v11"
     },
     {
       "id": "GRILLE_BP1-18SHS_S1_HISTOIRE",
-      "version": "v08"
+      "version": "v09"
     },
     {
       "id": "GRILLE_BP1-18SHS_S1_ECR",
-      "version": "v05"
+      "version": "v06"
     }
   ],
-  "bankRevision": "2e22c59847f60588"
+  "bankRevision": "2519279a8ba43111"
 }
