@@ -70,7 +70,7 @@
         const d = await loadJSON('data/cartes/' + key + '.json');
         if (d.format !== 'hep-cartes/1' || !Array.isArray(d.cartes)) throw new Error('Paquet de cartes incompatible : ' + key);
         const cards = new Map(d.cartes.map(c => [c.id, c]));
-        const revs = new Map(d.cartes.map(c => [c.id, S.fingerprint({ q: c.question, s: c.situation || '', r: c.reponse || null, h: c.schema || null, e: c.etapes || null, t: c.retenir || '', k: c.copie || null, o: c.coche || null })]));
+        const revs = new Map(d.cartes.map(c => [c.id, S.fingerprint({ q: c.question, s: c.situation || '', r: c.reponse || null, h: c.schema || null, e: c.etapes || null, t: c.retenir || '', k: c.copie || null, o: c.coche || null, ...(c.liste ? { l: c.liste } : {}) })]));
         return { ...d, key, cards, revs };
       }));
       // Cette ancienne page mélange une seule banque par matière : la première quand l'index en donne plusieurs.
@@ -158,14 +158,14 @@
   const saveSession = () => writeJSON(SESSION_KEY, session);
 
   // ---------- Accueil des cartes ----------
-  const TYPE_SHORT = { situation: 'Situations', auteur: 'Idée → nom', notion: 'Notions', definition: 'Définitions', paire: 'Notions voisines', guidee: 'Réponses complètes', copie: 'Copies à corriger', schema: 'Schémas', exercice: 'Exercices', geste: 'À la main' };
+  const TYPE_SHORT = { situation: 'Situations', auteur: 'Idée → nom', notion: 'Notions', definition: 'Définitions', paire: 'Notions voisines', guidee: 'Réponses complètes', liste: 'À écrire', copie: 'Copies à corriger', schema: 'Schémas', exercice: 'Exercices', geste: 'À la main' };
   function typesOf(m) {
     const out = new Map();
     for (const deck of m.decks) for (const c of deck.cartes) {
       if (!out.has(c.type)) out.set(c.type, { label: TYPE_SHORT[c.type] || deck.types[c.type].menu, n: 0 });
       out.get(c.type).n++;
     }
-    const order = ['situation', 'auteur', 'notion', 'definition', 'paire', 'exercice', 'copie', 'guidee', 'geste', 'schema'];
+    const order = ['situation', 'auteur', 'notion', 'liste', 'definition', 'paire', 'exercice', 'copie', 'guidee', 'geste', 'schema'];
     return [...out].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]));
   }
   function resumeBlock() {
@@ -273,7 +273,7 @@
     if (ui.guide) return head + guideView(c);
     const answered = session.res[session.pos];
     return head + (ui.revealed
-      ? `${c.item.txt ? `<p class="help-text">Ta réponse : ${esc(c.item.txt)}</p>` : ''}<section class="carte-reponse" tabindex="-1" aria-label="Réponse">${[...(card.etapes || []), ...(card.reponse || [])].map(x => block(x)).join('')}${checklist(card)}${retain(card)}${source(card)}${answered === undefined ? '' : `<p class="help-text">Déjà répondu : ${answered ? '« Je savais »' : '« À revoir »'}. Un nouveau choix le remplace.</p>`}</section>`
+      ? `${c.item.txt ? `<p class="help-text">Ta réponse : ${esc(c.item.txt)}</p>` : ''}<section class="carte-reponse" tabindex="-1" aria-label="Réponse">${[...(card.etapes || []), ...(card.reponse || []), ...(card.liste ? [['Réponse', card.liste.elements.map(e => '**' + e.t + '** : ' + e.d)]] : [])].map(x => block(x)).join('')}${checklist(card)}${retain(card)}${source(card)}${answered === undefined ? '' : `<p class="help-text">Déjà répondu : ${answered ? '« Je savais »' : '« À revoir »'}. Un nouveau choix le remplace.</p>`}</section>`
       : `<label class="help-text" for="carte-reponse">Réponds à voix haute, sur papier ou ici :</label><textarea class="feedback-textarea" id="carte-reponse" rows="3" maxlength="4000">${esc(c.item.txt || '')}</textarea>`);
   }
   function guideView(c) {

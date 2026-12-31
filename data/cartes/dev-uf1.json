@@ -9,6 +9,10 @@
   "schema": {
    "nom": "Un schéma à reconstruire",
    "menu": "Reconstruire un schéma"
+  },
+  "liste": {
+   "nom": "À écrire",
+   "menu": "À écrire"
   }
  },
  "pied": [
@@ -1419,6 +1423,560 @@
    },
    "retenir": "Le contrôle exécutif réunit l’attention et les fonctions exécutives ; une même tâche en mobilise souvent plusieurs.",
    "source": "questions D43, D47 et D48 ; cours UF1 10, d. 6, 27 et 28 ; cours UF1 11, d. 6, 8, 10 à 16 et 30 (deux schémas du cours réunis). Exemples du cours, reformulés."
+  },
+  {
+   "id": "l1",
+   "type": "liste",
+   "notion": "Bronfenbrenner",
+   "bloc": "rubrique A9",
+   "question": "Les 5 systèmes de Bronfenbrenner, du plus proche au plus large ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "microsystème",
+      "d": "famille, école, pairs, garderie…"
+     },
+     {
+      "t": "mésosystème",
+      "d": "les relations entre les microsystèmes (famille et école)"
+     },
+     {
+      "t": "exosystème",
+      "d": "famille élargie, voisins, médias, services…",
+      "pas": [
+       "écosystème"
+      ]
+     },
+     {
+      "t": "macrosystème",
+      "d": "attitudes et idéologies de la culture"
+     },
+     {
+      "t": "chronosystème",
+      "d": "le temps"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique A9 ; cours UF1 01-02, d. 32"
+  },
+  {
+   "id": "l2",
+   "type": "liste",
+   "notion": "Stress",
+   "bloc": "rubrique A6",
+   "question": "Stress : les 3 notions du cours sur la régulation de l’organisme, du maintien de sa stabilité à ce que l’adaptation lui coûte ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "homéostasie",
+      "d": "garder l’équilibre"
+     },
+     {
+      "t": "allostasie",
+      "d": "retrouver la stabilité par le changement, parfois par anticipation"
+     },
+     {
+      "t": "charge allostatique",
+      "d": "l’usure"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique A6 ; cours UF1 01-02, d. 23"
+  },
+  {
+   "id": "l3",
+   "type": "liste",
+   "notion": "Égalité et équité",
+   "bloc": "rubrique B4",
+   "question": "Les 3 formes illustrées par les dessins d’enfants devant une palissade (cours 3-4, diapositive 49) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "égalité simple",
+      "d": "la même chose pour tous",
+      "v": [
+       "égalité"
+      ]
+     },
+     {
+      "t": "équité par compensation",
+      "d": "plus à ceux qui en ont le plus besoin",
+      "v": [
+       "compensation"
+      ]
+     },
+     {
+      "t": "équité par accessibilité",
+      "d": "les barrières sont supprimées dès le départ, pour tous",
+      "v": [
+       "accessibilité",
+       "accès universel"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique B4 ; cours UF1 03-04, p. 43-47"
+  },
+  {
+   "id": "l4",
+   "type": "liste",
+   "notion": "Types d’attachement",
+   "bloc": "rubrique C3",
+   "question": "Les 4 types d’attachement (ceux d’Ainsworth et celui de Main et Solomon) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "sécurisé",
+      "d": "cherche le réconfort, puis reprend l’exploration",
+      "v": [
+       "attachement sécurisé",
+       "sécure"
+      ]
+     },
+     {
+      "t": "évitant",
+      "d": "évite le contact ; peu de détresse visible",
+      "v": [
+       "attachement évitant"
+      ],
+      "pas": [
+       "évident"
+      ]
+     },
+     {
+      "t": "ambivalent",
+      "d": "cherche le contact et y résiste ; forte détresse",
+      "v": [
+       "attachement ambivalent"
+      ]
+     },
+     {
+      "t": "désorganisé",
+      "d": "comportements contradictoires (Main et Solomon)",
+      "v": [
+       "attachement désorganisé"
+      ],
+      "pas": [
+       "organisé"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique C3 ; cours UF1 05, d. 15-16"
+  },
+  {
+   "id": "l5",
+   "type": "liste",
+   "notion": "Émotions primaires",
+   "bloc": "rubrique C5",
+   "question": "Les 6 émotions primaires ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "joie",
+      "d": "primaire : première manifestation émotionnelle, universelle"
+     },
+     {
+      "t": "surprise",
+      "d": "fait détecter l’inattendu"
+     },
+     {
+      "t": "peur",
+      "d": "protège du danger"
+     },
+     {
+      "t": "colère",
+      "d": "aide à faire face à un obstacle"
+     },
+     {
+      "t": "dégoût",
+      "d": "primaire : première manifestation émotionnelle, universelle"
+     },
+     {
+      "t": "tristesse",
+      "d": "primaire : première manifestation émotionnelle, universelle"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique C5 ; cours UF1 05, d. 19-20"
+  },
+  {
+   "id": "l6",
+   "type": "liste",
+   "notion": "Émotions auto-évaluatives",
+   "bloc": "rubrique C6",
+   "question": "Les 4 émotions auto-évaluatives du tableau de Lewis ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "honte",
+      "d": "attribution globale (« je suis »), échec"
+     },
+     {
+      "t": "orgueil",
+      "d": "attribution globale (« je suis »), réussite"
+     },
+     {
+      "t": "culpabilité",
+      "d": "attribution spécifique (« j’ai fait »), échec"
+     },
+     {
+      "t": "fierté",
+      "d": "attribution spécifique (« j’ai fait »), réussite"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique C6 ; cours UF1 05, d. 22-23"
+  },
+  {
+   "id": "l7",
+   "type": "liste",
+   "notion": "Décentration et réversibilité",
+   "bloc": "rubriques D2 et D3",
+   "question": "Opérations concrètes : d’après les essentiels du cours, les 4 acquisitions que la décentration et la réversibilité rendent possibles ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "conservation",
+      "d": "une propriété reste la même malgré l’apparence",
+      "v": []
+     },
+     {
+      "t": "sériation",
+      "d": "ordonner des éléments selon une dimension",
+      "v": []
+     },
+     {
+      "t": "classification et inclusion de classe",
+      "d": "coordonner les relations entre classes et sous-classes",
+      "v": [
+       "classification",
+       "inclusion de classe",
+       "inclusion",
+       "inclusion des classes",
+       "classification et inclusion"
+      ]
+     },
+     {
+      "t": "transitivité",
+      "d": "si A < B et B < C, alors A < C",
+      "v": []
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubriques D2 et D3 ; cours UF1 07, d. 12-16"
+  },
+  {
+   "id": "l8",
+   "type": "liste",
+   "notion": "Origines d’une erreur",
+   "bloc": "rubrique D4",
+   "question": "D’où peut venir une erreur ? Les 4 origines du cours.",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "consigne",
+      "d": "l’élève a-t-il compris la consigne ?",
+      "v": [
+       "compréhension de la consigne",
+       "formulation de la consigne",
+       "compréhension de la tâche",
+       "formulation de la tâche",
+       "formulation ou compréhension de la tâche",
+       "formulation"
+      ]
+     },
+     {
+      "t": "connaissances",
+      "d": "a-t-il les connaissances nécessaires ?",
+      "v": [
+       "connaissances antérieures",
+       "connaissances nécessaires",
+       "connaissances et expériences antérieures"
+      ]
+     },
+     {
+      "t": "stratégie",
+      "d": "quelle stratégie a-t-il mobilisée ?",
+      "v": [
+       "stratégies",
+       "stratégie mobilisée",
+       "stratégies mobilisées"
+      ]
+     },
+     {
+      "t": "automatisme",
+      "d": "une stratégie rapide et automatique entre-t-elle en concurrence avec le raisonnement ?",
+      "v": [
+       "résistance aux automatismes",
+       "résister aux automatismes",
+       "capacité à résister aux automatismes",
+       "stratégie concurrente"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubriques D4 à D6 ; cours UF1 07"
+  },
+  {
+   "id": "l9",
+   "type": "liste",
+   "notion": "Trois systèmes de mémoire",
+   "bloc": "rubriques E1 et E2",
+   "question": "Les 3 grands systèmes de mémoire du modèle modulaire intégratif (pas du modèle « classique ») ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "sensorielle",
+      "d": "ce que captent les sens, un très bref instant",
+      "v": [
+       "mémoire sensorielle",
+       "MS",
+       "mémoire sensorielle (MS)"
+      ]
+     },
+     {
+      "t": "de travail",
+      "d": "maintenir et manipuler, en quantité limitée",
+      "v": [
+       "mémoire de travail",
+       "travail",
+       "MT",
+       "mémoire de travail (MT)"
+      ]
+     },
+     {
+      "t": "à long terme",
+      "d": "conserve durablement",
+      "v": [
+       "mémoire à long terme",
+       "long terme",
+       "MLT",
+       "mémoire à long terme (MLT)"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubriques E1 et E2 ; cours UF1 08, d. 11-20"
+  },
+  {
+   "id": "l10",
+   "type": "liste",
+   "notion": "Mémoire de travail",
+   "bloc": "rubrique E1",
+   "question": "Les 3 composantes de la mémoire de travail ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "boucle phonologique",
+      "d": "mots et sons"
+     },
+     {
+      "t": "calepin visuo-spatial",
+      "d": "images et lieux"
+     },
+     {
+      "t": "administrateur central",
+      "d": "coordination"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique E1 ; cours UF1 08, d. 11-16"
+  },
+  {
+   "id": "l11",
+   "type": "liste",
+   "notion": "Mémoire à long terme",
+   "bloc": "rubrique E2",
+   "question": "Les 3 mémoires à long terme du modèle de Tulving ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "épisodique",
+      "d": "les souvenirs (déclarative)",
+      "v": [
+       "mémoire épisodique",
+       "épisodique (déclarative)"
+      ]
+     },
+     {
+      "t": "sémantique",
+      "d": "les connaissances (déclarative)",
+      "v": [
+       "mémoire sémantique",
+       "sémantique (déclarative)"
+      ],
+      "pas": [
+       "sémiotique",
+       "mémoire sémiotique"
+      ]
+     },
+     {
+      "t": "procédurale",
+      "d": "les savoir-faire (non-déclarative)",
+      "v": [
+       "mémoire procédurale",
+       "procédurale (non-déclarative)"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique E2 ; cours UF1 08, d. 17-20"
+  },
+  {
+   "id": "l12",
+   "type": "liste",
+   "notion": "Trois récupérations",
+   "bloc": "rubrique E3",
+   "question": "Les 3 formes de récupération ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "reconnaissance",
+      "d": "retrouver parmi des possibilités"
+     },
+     {
+      "t": "rappel indicé",
+      "d": "avec un indice",
+      "v": [
+       "rappel avec indice"
+      ]
+     },
+     {
+      "t": "rappel libre",
+      "d": "sans indice",
+      "v": [
+       "rappel sans indice"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique E3 ; cours UF1 08, d. 21-24"
+  },
+  {
+   "id": "l13",
+   "type": "liste",
+   "notion": "Réseaux attentionnels",
+   "bloc": "rubrique F2",
+   "question": "Les 3 réseaux attentionnels ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "alerte",
+      "d": "quand ?",
+      "v": [
+       "réseau d’alerte"
+      ]
+     },
+     {
+      "t": "orientation",
+      "d": "à quoi ?",
+      "v": [
+       "réseau d’orientation"
+      ]
+     },
+     {
+      "t": "gestion exécutive",
+      "d": "les conflits",
+      "v": [
+       "exécutif",
+       "réseau de gestion exécutive",
+       "réseau exécutif"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique F2 ; cours UF1 10, d. 9-16"
+  },
+  {
+   "id": "l14",
+   "type": "liste",
+   "notion": "Formes d’attention",
+   "bloc": "rubrique F2",
+   "question": "Les 3 formes d’attention ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "soutenue",
+      "d": "durer",
+      "v": [
+       "attention soutenue"
+      ]
+     },
+     {
+      "t": "sélective",
+      "d": "trier",
+      "v": [
+       "attention sélective"
+      ]
+     },
+     {
+      "t": "divisée",
+      "d": "répartir",
+      "v": [
+       "attention divisée",
+       "partagée",
+       "attention partagée"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubrique F2 ; cours UF1 10, d. 9-16"
+  },
+  {
+   "id": "l15",
+   "type": "liste",
+   "notion": "Fonctions exécutives",
+   "bloc": "rubriques F5 et F7",
+   "question": "Les 4 fonctions exécutives ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "inhibition",
+      "d": "résister à une réponse automatique (tâche : Stroop)"
+     },
+     {
+      "t": "flexibilité cognitive",
+      "d": "changer de règle ou de stratégie (DCCS)",
+      "v": [
+       "flexibilité"
+      ]
+     },
+     {
+      "t": "mise à jour de la mémoire de travail",
+      "d": "actualiser les informations utiles (n-back)",
+      "v": [
+       "mise à jour",
+       "mise à jour en mémoire de travail",
+       "actualisation de la mémoire de travail",
+       "mise à jour de la MT",
+       "mise à jour de la mémoire",
+       "mise à jour en MT",
+       "actualisation"
+      ]
+     },
+     {
+      "t": "planification",
+      "d": "organiser des étapes vers un but (Tour de Hanoï)"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF1, rubriques F5 et F7 ; cours UF1 11, d. 6-16"
   }
  ]
 }

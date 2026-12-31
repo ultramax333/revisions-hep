@@ -235,6 +235,13 @@ button.choix:active { background: var(--presse); }
 .cite { padding: 8px 12px; background: var(--creux); border-radius: 6px; }
 .partie .champ textarea { min-height: 88px; }
 
+/* ==== Cases à écrire ==== */
+.consigne-cases { margin-bottom: 8px; }
+.cases label { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); align-items: center; gap: 10px; padding: 6px 10px; }
+.cases .lettre { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border: 1px solid var(--bord); border-radius: 50%; font-size: .875rem; font-weight: 600; line-height: 1; }
+.cases .text-input { margin-top: 0; }
+.choix small.orthographe { display: block; font-size: .875rem; }
+
 /* ==== Schéma : suit le thème ; les cases remplies gardent leur couleur et leur texte foncé. Bord à bord. ==== */
 .schema { margin-inline: calc(-1 * var(--marge)); border-inline: 0; border-radius: 0; }
 .corps > .boite.schema { margin-top: 8px; }

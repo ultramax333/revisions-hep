@@ -126,11 +126,12 @@
   const duBloc = (m, p) => questions(m).filter(x => !x.sens && (!p || x.blocs.includes(p.id)));
 
   // ---------- Avec ou sans les questions ouvertes ----------
-  // « Ouvertes » : tout ce à quoi on répond avec ses mots. « À toucher » : les QCM et les schémas.
+  // « Ouvertes » : tout ce à quoi on répond avec ses mots. Les autres : les QCM, les schémas et les cases à écrire
+  // (cartes « liste »), que la page corrige elle-même.
   // Un choix fait seulement de questions ouvertes les garde : l'interrupteur ne vide jamais un bloc.
   // Coupé au départ (décision de Maxim, 23.12.2026) : seul un « 0 » enregistré les ajoute.
   let sansOuvertes = (() => { try { return localStorage.getItem(OUVERTES_KEY) !== '0'; } catch (_) { return true; } })();
-  const aToucher = x => x.t === 'q' || x.type === 'schema';
+  const aToucher = x => x.t === 'q' || x.type === 'schema' || x.type === 'liste';
   const selonReglage = list => sansOuvertes && list.some(aToucher) ? list.filter(aToucher) : list;
   const visiblesDe = (m, p) => selonReglage(duBloc(m, p));
   function basculerOuvertes() {
@@ -492,7 +493,7 @@
   }
 
   // ---------- Écran 2 : un examen, un bloc ----------
-  const TYPES = { situation: 'Situations', auteur: 'Retrouver le nom', notion: 'Notions', definition: 'Définitions', paire: 'Notions voisines', exercice: 'Exercices', copie: 'Copies à corriger', guidee: 'Réponses complètes', geste: 'À la main', schema: 'Schémas', qcm: 'QCM' };
+  const TYPES = { situation: 'Situations', auteur: 'Retrouver le nom', notion: 'Notions', liste: 'À écrire', definition: 'Définitions', paire: 'Notions voisines', exercice: 'Exercices', copie: 'Copies à corriger', guidee: 'Réponses complètes', geste: 'À la main', schema: 'Schémas', qcm: 'QCM' };
   const enumere = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l.at(-1);
   function etatComplet(n) {
     return `<div class="etat-complet">${jauge(n)}<dl>${Object.entries(NOMS).map(([k, nom]) => `<div><i class="${k}"></i><dt>${k === 'nouveau' && n[k] > 1 ? 'nouveaux' : nom}${k === 'acquis' ? '<small>réussi deux jours différents</small>' : ''}</dt><dd class="chiffres">${n[k]}</dd></div>`).join('')}</dl></div>`;
@@ -603,7 +604,7 @@
   const fil = () => `<span class="fil${session.items.length > 40 ? ' long' : ''}" aria-hidden="true">${session.items.map((_, i) => `<i class="${session.res[i] === true ? 'ok' : session.res[i] === false ? 'ko' : ''}${i === session.pos ? ' ici' : ''}"></i>`).join('')}</span>`;
   const repondu = () => session.res[session.pos] !== undefined && session.res[session.pos] !== null;
   // La réponse est-elle ouverte à l'écran ? Alors « Préc. » laisse la place à la suite.
-  const ouverte = c => c.item.t === 'q' ? (c.item.sc ? ui.revealed : c.item.c !== undefined) : c.card.schema ? !!ui.ok || schemaDone(c) : ui.revealed || !!ui.guide && (ui.open || ui.step > 0);
+  const ouverte = c => c.item.t === 'q' ? (c.item.sc ? ui.revealed : c.item.c !== undefined) : c.card.liste ? !!ui.verifie : c.card.schema ? !!ui.ok || schemaDone(c) : ui.revealed || !!ui.guide && (ui.open || ui.step > 0);
   const entete = c => `<header class="haut">${bt(ic('faux') + 'Arrêter', 'data-a="quit"', 'nu')}<span class="ou chiffres">${session.pos + 1} sur ${session.items.length}</span>${session.pos > 0 && (ui.deja || !ouverte(c)) ? bt(ic('gauche') + 'Préc.', 'data-a="prev"', 'nu discret') : '<span></span>'}${fil()}</header>`;
   // Le bloc de la question : celui de la série, sinon celui où elle est rangée.
   const partieDe = c => {
@@ -623,6 +624,7 @@
     const fait = repondu();
     const u = { pos: session.pos, deja: fait || c.item.t === 'q' && c.item.c !== undefined, revealed: fait && c.item.t === 'c' || fait && !!c.item.sc, ecrire: !!c.item.txt };
     if (c.item.t !== 'c') return u;
+    if (c.card.liste) u.verifie = fait;
     u.guide = !fait && !!steps(c.card);
     if (u.guide) Object.assign(u, { step: 0, open: false, marks: [] });
     if (c.card.schema) {
@@ -649,7 +651,7 @@
     const box = app.querySelector(`#schema-paper [data-box="${ui.active}"]`), mots = app.querySelector('.barre.mots');
     if (box && mots && box.getBoundingClientRect().top > mots.getBoundingClientRect().top - 24) montrerCase();
   }
-  const reponseCarte = card => [...(card.etapes || []), ...(card.reponse || [])].map(([t, b]) => t + ' : ' + (Array.isArray(b) ? b.join(' ; ') : b)).concat(card.schema ? card.schema.boites.map(boxFull) : []).join('\n').replace(/\*/g, '').slice(0, 8000);
+  const reponseCarte = card => [...(card.etapes || []), ...(card.reponse || []), ...(card.liste?.elements.map(e => [e.t, e.d]) || [])].map(([t, b]) => t + ' : ' + (Array.isArray(b) ? b.join(' ; ') : b)).concat(card.schema ? card.schema.boites.map(boxFull) : []).join('\n').replace(/\*/g, '').slice(0, 8000);
   // Amène un élément sous l'en-tête, sans dépasser : la question reste visible si tout tient à l'écran.
   function montrer(node) {
     const haut = app.querySelector('.haut')?.getBoundingClientRect().height || 0, barreH = app.querySelector('.barre')?.getBoundingClientRect().height || 0;
@@ -669,6 +671,7 @@
       return barre(duo(...(juste ? [devine, apres] : [apres])));
     }
     if (c.card.schema) return schemaBar(c);
+    if (c.card.liste) return listeBar(c);
     if (ui.guide) {
       const g = guidage(c.card), n = g.steps.length;
       if (ui.step >= n) return barreSavais(ui.marks.every(Boolean));
@@ -695,10 +698,37 @@
     const { card } = c;
     const haut = `${situation(card.situation)}${enonce(card.question, !!card.schema)}${card.copie ? `<p class="petit doux"><strong>La copie</strong> (inventée, avec une erreur ou un manque) :</p><blockquote class="copie">${texte(card.copie)}</blockquote>` : ''}`;
     if (card.schema) return haut + schemaView(c);
+    if (card.liste) return haut + listeView(c);
     if (ui.guide) return haut + guideView(c);
     if (!ui.revealed) return haut + saisie(c);
     return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${blocs([...(card.etapes || []), ...(card.reponse || [])])}</section>${Avis.zone()}${finCarte(c)}`;
   }
+  // ---------- Cases à écrire (cartes « liste ») : une case par élément, corrigées par la page (listes.js) ----------
+  const corrige = c => window.HEPListes.corriger(c.card.liste, c.card.liste.elements.map((_, i) => c.item.cases?.[i] || ''));
+  const ETATS_CASE = { juste: 'Juste', faux: 'Faux', vide: 'Vide', double: 'Déjà écrit plus haut', place: 'Pas à cette place' };
+  const element = (e, n) => `<div class="info-ligne"><span><strong>${n ? n + '. ' : ''}${md(e.t)}</strong><small>${md(e.d)}</small></span></div>`;
+  function listeView(c) {
+    const { ordre, elements } = c.card.liste, n = elements.length;
+    // autocorrect, autocapitalize et spellcheck coupés : c’est son orthographe qui est comparée.
+    if (!ui.verifie) return `<p class="petit doux consigne-cases">${ordre ? 'Une case par élément, dans l’ordre.' : 'Une case par élément. L’ordre ne compte pas.'}</p><ol class="boite cases">${elements.map((_, i) => `<li><label><span class="lettre" aria-hidden="true">${i + 1}</span><input class="text-input" type="text" data-case="${i}" aria-label="Élément ${i + 1} sur ${n}" value="${esc(c.item.cases?.[i] || '')}" maxlength="120" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="${i + 1 < n ? 'next' : 'done'}"></label></li>`).join('')}</ol>`;
+    const r = corrige(c), bon = r.juste || !!c.item.av;
+    const verdict = `<p class="verdict ${bon ? 'bon' : 'pas'}" role="status" tabindex="-1">${ic(bon ? 'bon' : 'pas')}${r.juste ? 'Réussi' : c.item.av ? 'Compté comme su' : 'À revoir'} · ${r.justes} sur ${n}</p>`;
+    const lignes = r.cases.map((x, i) => `<li><div class="choix ${x.etat === 'juste' ? 'bonne' : 'ratee'}"><span class="lettre">${ic(x.etat === 'juste' ? 'juste' : 'faux')}</span><span><b class="quoi">${i + 1}. ${ETATS_CASE[x.etat]}</b>${x.saisie ? `<span class="texte">${esc(x.saisie)}</span>` : ''}${x.ecart ? `<small class="orthographe">Dans le cours : <strong>${md(x.terme)}</strong></small>` : ''}</span></div></li>`).join('');
+    const reste = r.juste ? '' : ordre ? boite(`<h3 class="entete">La liste, dans l’ordre</h3>${liste(elements.map((e, i) => element(e, i + 1)))}`)
+      : boite(`<h3 class="entete">Il manquait</h3>${liste(r.manquants.map(i => element(elements[i])))}`);
+    return `${boite(verdict + `<ol>${lignes}</ol>`, 'correction')}${reste}${Avis.zone()}${boiteSi(retenir(c.card))}${source(c)}`;
+  }
+  function listeBar(c) {
+    if (!ui.verifie) return uneAction('verifier', 'Vérifier');
+    const apres = bt((session.pos + 1 >= session.items.length ? 'Voir le bilan' : 'Suivante') + ic('suite'), 'data-a="next"', 'plein');
+    // « Je l’avais » : la réponse était juste, dite autrement. Un second toucher l’annule.
+    return barre(corrige(c).juste ? duo(apres) : duo(bt(c.item.av ? ic('juste') + 'Je l’avais' : 'Je l’avais', `data-a="avais" aria-pressed="${!!c.item.av}"`, 'court'), apres));
+  }
+  // La case active reste visible entre l’en-tête et le bouton, clavier du téléphone ouvert.
+  const caseActive = () => { const a = document.activeElement; if (a?.dataset?.case !== undefined) montrer(a); };
+  app.addEventListener('focusin', event => { if (event.target.dataset?.case !== undefined) setTimeout(caseActive, 250); });
+  window.visualViewport?.addEventListener('resize', caseActive);
+
   // Une réponse guidée, une partie à la fois.
   function guideView(c) {
     const g = guidage(c.card), n = g.steps.length;
@@ -801,7 +831,7 @@
     });
     const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet|cas|type:schema|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = suite.fini || /(^|:)(tout|complet|cas|type:(schema|liste)|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
@@ -1062,6 +1092,21 @@
         if (!avance) { window.scrollTo(0, y); app.querySelector('[data-a="devine"]')?.focus({ preventScroll: true }); }
         return toast(devine ? 'Notée à revoir : elle reviendra.' : 'De nouveau comptée comme sue.');
       }
+      case 'verifier': {
+        if (ui.verifie) return;
+        const r = corrige(c);
+        if (!repondu()) window.HEPUsage?.reponse();
+        ui.verifie = true; c.item.av = false; record(c.key, c.rev, r.juste); session.res[session.pos] = r.juste; saveSession();
+        serie();
+        return app.querySelector('.verdict')?.focus({ preventScroll: true });
+      }
+      case 'avais': {
+        // La dernière réponse est remplacée (memoire.js), pas ajoutée : le même jour, elle ne reste pas « à confirmer ».
+        const av = !c.item.av; c.item.av = av;
+        record(c.key, c.rev, av, { av: 1 }); session.res[session.pos] = av; saveSession();
+        const y = window.scrollY; serie(); window.scrollTo(0, y); app.querySelector('[data-a="avais"]')?.focus({ preventScroll: true });
+        return toast(av ? 'Comptée comme sue.' : 'De nouveau notée à revoir.');
+      }
       case 'oui': return answer(true);
       case 'non': return answer(false);
       case 'ecrire': ui.ecrire = true; serie(); return (document.getElementById('carte-reponse') || document.getElementById('carte-etape'))?.focus();
@@ -1109,6 +1154,12 @@
   }
   app.addEventListener('click', clic);
   app.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && event.target.dataset?.case !== undefined) {
+      // Entrée : case suivante ; à la dernière, le clavier se ferme et « Vérifier » est là.
+      event.preventDefault();
+      const suite = app.querySelector(`[data-case="${+event.target.dataset.case + 1}"]`);
+      return suite ? suite.focus() : event.target.blur();
+    }
     const box = event.target.closest?.('[data-box]');
     if (box && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); touchBox(+box.dataset.box); }
   });
@@ -1117,6 +1168,7 @@
     const item = session.items[session.pos]; if (!item) return;
     if (event.target.id === 'carte-reponse') { item.txt = event.target.value; saveSession(); }
     if (event.target.id === 'carte-etape') { item.steps = { ...item.steps, [ui.step]: event.target.value }; saveSession(); }
+    if (event.target.dataset?.case !== undefined) { item.cases = { ...item.cases, [event.target.dataset.case]: event.target.value }; saveSession(); }
   });
 
   // ---------- Navigation ----------

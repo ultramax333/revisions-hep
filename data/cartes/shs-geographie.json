@@ -21,6 +21,10 @@
   "guidee": {
    "nom": "Une réponse entière, étape par étape",
    "menu": "Réponses complètes"
+  },
+  "liste": {
+   "nom": "À écrire",
+   "menu": "À écrire"
   }
  },
  "pied": [
@@ -2930,6 +2934,473 @@
    ],
    "retenir": "Les élèves synthétisent et conceptualisent ; l’enseignant·e institutionnalise ; la trace se construit à plusieurs ; puis on réutilise.",
    "source": "Bloc géographie 1.2, 4.7, 4.8 et 4.11. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "l1",
+   "type": "liste",
+   "notion": "Concepts intégrateurs",
+   "bloc": "rubrique 1.2",
+   "question": "Les 4 concepts intégrateurs de la géographie ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "acteurs",
+      "d": "qui ? pour quoi ?"
+     },
+     {
+      "t": "localisation",
+      "d": "où ? pourquoi là ? pourquoi pas ailleurs ?"
+     },
+     {
+      "t": "organisation de l’espace",
+      "d": "pour quoi ? comment les sociétés organisent-elles l’espace en fonction des buts recherchés ?",
+      "v": [
+       "organisation spatiale"
+      ]
+     },
+     {
+      "t": "échelle",
+      "d": "quels espaces ? avec quelles limites ?"
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 1.2 ; cours d’introduction, d. 17 ; cours 03, d. 10"
+  },
+  {
+   "id": "l2",
+   "type": "liste",
+   "notion": "Cinq paradigmes",
+   "bloc": "rubrique 2.1",
+   "question": "Les 5 paradigmes de la géographie (Mérenne-Schoumaker) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "vidalien",
+      "d": "analyse régionale : description d’un paysage, d’un territoire",
+      "v": [
+       "analyse régionale",
+       "vidalien (analyse régionale)",
+       "vidalienne",
+       "paradigme vidalien"
+      ]
+     },
+     {
+      "t": "structuraliste",
+      "d": "analyse spatiale : structure d’un espace",
+      "v": [
+       "analyse spatiale",
+       "structuraliste (analyse spatiale)",
+       "paradigme structuraliste"
+      ]
+     },
+     {
+      "t": "sociopolitique",
+      "d": "conflits spatiaux",
+      "v": [
+       "paradigme sociopolitique"
+      ]
+     },
+     {
+      "t": "culturel",
+      "d": "représentations de groupes sociaux",
+      "v": [
+       "culturelle",
+       "paradigme culturel"
+      ]
+     },
+     {
+      "t": "environnementaliste",
+      "d": "relations entre composantes sociales et naturelles",
+      "v": [
+       "environnemental",
+       "environnementale",
+       "paradigme environnementaliste",
+       "paradigme environnemental"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 2.1 ; cours 01, d. 7-9 (Mérenne-Schoumaker, 2012)"
+  },
+  {
+   "id": "l3",
+   "type": "liste",
+   "notion": "Trois manières de faire",
+   "bloc": "rubrique 2.2",
+   "question": "Les 3 manières de faire de la géographie (Retaillé ; Varcher) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "descriptive",
+      "d": "un territoire particulier",
+      "v": [
+       "descriptif",
+       "manière descriptive",
+       "idiographique",
+       "descriptive ou idiographique"
+      ]
+     },
+     {
+      "t": "analytique",
+      "d": "régularités et différences",
+      "v": [
+       "manière analytique",
+       "nomothétique",
+       "analytique ou nomothétique"
+      ]
+     },
+     {
+      "t": "actorielle",
+      "d": "aussi dite herméneutique : acteurs sociaux, pratiques de l’espace ; enquête et interprétation",
+      "v": [
+       "herméneutique",
+       "actorielle ou herméneutique",
+       "actoriel",
+       "manière actorielle"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 2.2 ; cours 01, d. 17-21"
+  },
+  {
+   "id": "l4",
+   "type": "liste",
+   "notion": "Quatre registres de savoirs",
+   "bloc": "rubrique 2.4",
+   "question": "Les 4 registres de savoirs en géographie (Charpentier et al.) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "académiques",
+      "d": "recherche scientifique",
+      "v": [
+       "savoirs académiques",
+       "académique"
+      ]
+     },
+     {
+      "t": "des experts",
+      "d": "situation concrète, contribuer à l’action",
+      "v": [
+       "savoirs des experts",
+       "savoirs experts"
+      ]
+     },
+     {
+      "t": "d’expérience",
+      "d": "expérience vécue des personnes",
+      "v": [
+       "savoirs d’expérience",
+       "savoirs vernaculaires",
+       "vernaculaires",
+       "savoirs des lieux"
+      ]
+     },
+     {
+      "t": "à enseigner et enseignés",
+      "d": "sélection et organisation en vue de l’enseignement",
+      "v": [
+       "à enseigner",
+       "enseignés",
+       "savoirs à enseigner",
+       "savoirs enseignés",
+       "savoirs à enseigner et enseignés"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 2.4 ; cours 01, d. 28-29"
+  },
+  {
+   "id": "l5",
+   "type": "liste",
+   "notion": "Démarche des 4I",
+   "bloc": "rubrique 3.2",
+   "question": "Les 4 phases de la démarche des 4I, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "immersion",
+      "d": "l’élève est confronté à une expérience spatiale"
+     },
+     {
+      "t": "interaction",
+      "d": "les élèves confrontent leurs expériences et les analysent avec des outils géographiques"
+     },
+     {
+      "t": "institutionnalisation",
+      "d": "on définit avec eux les concepts et les connaissances en jeu"
+     },
+     {
+      "t": "implémentation",
+      "d": "« validation par l’expérience des savoirs acquis » ; les élèves les réutilisent"
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 3.2 ; cours 02, d. 8 (Leininger-Frézal et al., 2020)"
+  },
+  {
+   "id": "l6",
+   "type": "liste",
+   "notion": "Quatre modèles d’enquête",
+   "bloc": "rubriques 3.6 à 3.9",
+   "question": "Les 4 modèles d’enquête du cours de géographie ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "CIIP 1–4H",
+      "d": "six étapes, de l’amorce à la relance sur une nouvelle question",
+      "v": [
+       "CIIP 1-4",
+       "modèle CIIP 1-4H",
+       "1-4H",
+       "CIIP cycle 1"
+      ]
+     },
+     {
+      "t": "Hertig",
+      "d": "cinq temps ; il insiste sur le réinvestissement",
+      "v": [
+       "modèle de Hertig"
+      ]
+     },
+     {
+      "t": "CIIP 5–8H",
+      "d": "trois temps : problématisation, recherche d’informations, synthèse",
+      "v": [
+       "CIIP 5-8",
+       "modèle CIIP 5-8H",
+       "5-8H",
+       "CIIP cycle 2"
+      ]
+     },
+     {
+      "t": "Fabre",
+      "d": "deux temps : préparation (une énigme), réalisation",
+      "v": [
+       "modèle de Fabre"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubriques 3.6 à 3.9 ; cours 02, d. 23-29"
+  },
+  {
+   "id": "l7",
+   "type": "liste",
+   "notion": "Modèle de Hertig",
+   "bloc": "rubrique 3.7",
+   "question": "Les 5 temps du modèle d’enquête de Hertig, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "élément déclencheur",
+      "d": "éveille l’intérêt, fait émerger le questionnement"
+     },
+     {
+      "t": "problématique géographique",
+      "d": "une question ouverte",
+      "v": [
+       "problématique",
+       "problématisation"
+      ]
+     },
+     {
+      "t": "unités d’apprentissage",
+      "d": "une sous-question chacune",
+      "v": [
+       "UA",
+       "unités de problème"
+      ]
+     },
+     {
+      "t": "synthèse générale",
+      "d": "vers la conceptualisation et l’institutionnalisation",
+      "v": [
+       "synthèse"
+      ]
+     },
+     {
+      "t": "action ou prise de position",
+      "d": "réinvestit les savoirs",
+      "v": [
+       "action",
+       "prise de position",
+       "réinvestissement",
+       "réinvestissement des savoirs",
+       "action / prise de position",
+       "action et prise de position"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 3.7 ; cours 02, d. 26 (Hertig, 2009)"
+  },
+  {
+   "id": "l8",
+   "type": "liste",
+   "notion": "Problématisation",
+   "bloc": "rubrique 4.2",
+   "question": "Les 3 étapes de la problématisation, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "donner une tâche",
+      "d": "aux élèves : l’élément déclencheur",
+      "v": [
+       "donner une tâche aux élèves",
+       "tâche",
+       "élément déclencheur",
+       "donner une tâche (élément déclencheur)"
+      ]
+     },
+     {
+      "t": "exploiter les productions",
+      "d": "mise en commun, débat",
+      "v": [
+       "exploiter leurs productions",
+       "exploitation des productions",
+       "mise en commun",
+       "exploiter les productions des élèves",
+       "mise en commun et débat",
+       "mise en commun, débat"
+      ]
+     },
+     {
+      "t": "élaborer un questionnement",
+      "d": "qui fasse sens pour les élèves",
+      "v": [
+       "questionnement",
+       "élaboration d’un questionnement",
+       "élaboration du questionnement"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 4.2 ; cours 03, d. 8-12"
+  },
+  {
+   "id": "l9",
+   "type": "liste",
+   "notion": "Trois gestes",
+   "bloc": "rubrique 4.7",
+   "question": "Les 3 gestes de fin d’enquête (Hertig) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "synthétiser",
+      "d": "les élèves rassemblent les informations recueillies",
+      "v": [
+       "synthèse"
+      ]
+     },
+     {
+      "t": "conceptualiser",
+      "d": "ils rangent leurs constats sous les concepts intégrateurs",
+      "v": [
+       "conceptualisation"
+      ],
+      "pas": [
+       "contextualisation"
+      ]
+     },
+     {
+      "t": "institutionnaliser",
+      "d": "l’enseignant dit que ce que la classe a trouvé est un savoir de la discipline",
+      "v": [
+       "institutionnalisation"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 4.7 ; cours 03, d. 24, 31 et 33"
+  },
+  {
+   "id": "l10",
+   "type": "liste",
+   "notion": "Cadre conceptuel",
+   "bloc": "rubrique 4.6",
+   "question": "Les 4 sortes de savoirs du cadre conceptuel (Hertig) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "connaissances factuelles",
+      "d": "notions, faits et processus",
+      "v": [
+       "connaissances"
+      ]
+     },
+     {
+      "t": "concepts intégrateurs",
+      "d": "outils de pensée et leurs questions",
+      "v": [
+       "concepts"
+      ]
+     },
+     {
+      "t": "outils",
+      "d": "supports à exploiter ou à construire"
+     },
+     {
+      "t": "capacités transversales",
+      "d": "à mobiliser pour exploiter des supports, effectuer des tâches, rendre compte des résultats",
+      "v": [
+       "capacités"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 4.6 ; cours 03, d. 22-23"
+  },
+  {
+   "id": "l11",
+   "type": "liste",
+   "notion": "Dispositifs de réinvestissement",
+   "bloc": "rubrique 4.11",
+   "question": "Les 4 dispositifs de réinvestissement ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "débat",
+      "d": "l’élève justifie sa propre position avec les savoirs construits"
+     },
+     {
+      "t": "jeu de rôle",
+      "d": "il défend les intérêts de l’acteur qu’il représente",
+      "v": [
+       "jeux de rôle"
+      ]
+     },
+     {
+      "t": "scénarios prospectifs",
+      "d": "plusieurs évolutions possibles d’un territoire, et leurs conséquences",
+      "v": [
+       "scénario prospectif"
+      ]
+     },
+     {
+      "t": "représentation des territoires",
+      "d": "une carte ou un dessin qui mobilise les savoirs construits",
+      "v": [
+       "représentation du territoire",
+       "représentation d’un territoire"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc géographie, rubrique 4.11 ; cours 03, d. 36-45"
   }
  ],
  "format": "hep-cartes/1"

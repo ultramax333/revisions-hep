@@ -22,6 +22,10 @@
   "guidee": {
    "nom": "Une réponse entière, étape par étape",
    "menu": "Réponses complètes"
+  },
+  "liste": {
+   "nom": "À écrire",
+   "menu": "À écrire"
   }
  },
  "pied": [
@@ -2549,6 +2553,403 @@
    ],
    "retenir": "Une question, des ruptures justifiées, une continuité dans chaque période : un découpage se construit, il n’est pas donné.",
    "source": "Bloc histoire 3.2 ; question H27 (autre forme) ; corrigé du devoir 3, p. 1-2 (question 2) ; Prost, 2010, p. 114-116. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "l1",
+   "type": "liste",
+   "notion": "Définition de l’histoire (Prost)",
+   "bloc": "rubrique 1.1",
+   "question": "Les 3 éléments de la définition de l’histoire selon Prost ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "reconstitution toujours en élaboration",
+      "d": "le passé est reconstitué, et ce travail n’est jamais figé",
+      "v": [
+       "reconstitution",
+       "reconstitution du passé",
+       "reconstitution jamais achevée",
+       "reconstitution du passé toujours en élaboration",
+       "reconstitution en élaboration"
+      ]
+     },
+     {
+      "t": "traces conservées",
+      "d": "ce qui reste du passé, à partir de quoi l’historien travaille",
+      "v": [
+       "traces",
+       "traces du passé",
+       "traces conservées du passé"
+      ]
+     },
+     {
+      "t": "questions spécifiques",
+      "d": "celles que l’historien pose en écho à son présent",
+      "v": [
+       "questions",
+       "questions posées depuis le présent",
+       "questions de l’historien",
+       "questions spécifiques de l’historien"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 1.1 ; cours d’introduction, d. 22 ; cours 01, d. 3"
+  },
+  {
+   "id": "l2",
+   "type": "liste",
+   "notion": "Méthode historique",
+   "bloc": "rubrique 1.1",
+   "question": "Les 2 procédures de la méthode historique ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "construire une problématique",
+      "d": "elle guide l’interprétation des sources",
+      "v": [
+       "problématique",
+       "construction d’une problématique",
+       "problématiser",
+       "problématisation"
+      ]
+     },
+     {
+      "t": "critique des sources",
+      "d": "examiner les traces de manière rigoureuse : analyser et interpréter les documents",
+      "v": [
+       "faire la critique des sources",
+       "analyser et interpréter les documents",
+       "analyse et interprétation des documents",
+       "analyser les documents",
+       "analyser les sources",
+       "analyse des sources",
+       "critique des sources du passé",
+       "analyse et interprétation des sources",
+       "critiquer les sources"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubriques 1.1 et 1.3 ; cours 01, d. 5 ; cours 02, d. 8 et 14"
+  },
+  {
+   "id": "l3",
+   "type": "liste",
+   "notion": "Problématique",
+   "bloc": "rubrique 1.2",
+   "question": "Les 3 composantes d’une problématique (Mével et Tutiaux-Guillon) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "question ouverte",
+      "d": "éventuellement une hypothèse ; elle permet plusieurs réponses",
+      "v": [
+       "une question ouverte (éventuellement une hypothèse)"
+      ]
+     },
+     {
+      "t": "recherche et tri d’informations",
+      "d": "un processus de recherche et de tri",
+      "v": [
+       "processus de recherche et de tri d’informations",
+       "processus de recherche",
+       "recherche d’informations",
+       "recherche et tri"
+      ]
+     },
+     {
+      "t": "interprétation",
+      "d": "des informations, avec un retour sur la question et les hypothèses",
+      "v": [
+       "leur interprétation",
+       "interprétation des informations",
+       "interprétation avec retour sur la question"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 1.2 ; cours 01, d. 7-9 (Mével et Tutiaux-Guillon, 2013)"
+  },
+  {
+   "id": "l4",
+   "type": "liste",
+   "notion": "Démarche d’enquête du PER",
+   "bloc": "rubrique 1.3",
+   "question": "Les 5 étapes de la démarche d’enquête du PER au cycle 1 (guides 3-4), dans l’ordre (sans la relance) ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "amorce",
+      "d": "partir d’une situation qui pose problème et suscite une question",
+      "v": [
+       "problématisation",
+       "amorce (problématisation)"
+      ]
+     },
+     {
+      "t": "organisation du questionnement",
+      "d": "organiser les propositions, élaborer des hypothèses",
+      "v": [
+       "organisation du questionnement et hypothèses"
+      ]
+     },
+     {
+      "t": "démarche de vérification",
+      "d": "confronter les hypothèses aux sources, cueillir de l’information",
+      "v": [
+       "vérification"
+      ]
+     },
+     {
+      "t": "mise en commun",
+      "d": "faire part du résultat de la cueillette"
+     },
+     {
+      "t": "bilan ou synthèse",
+      "d": "revenir aux hypothèses de départ pour les valider ou non",
+      "v": [
+       "bilan",
+       "synthèse",
+       "bilan / synthèse"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 1.3 ; cours 01, d. 12"
+  },
+  {
+   "id": "l5",
+   "type": "liste",
+   "notion": "Martineau et Déry",
+   "bloc": "rubrique 1.3",
+   "question": "Les 4 approches (modulations du raisonnement historique) de Martineau et Déry ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "hypothético-déductive",
+      "d": "partir d’un problème, l’hypothèse comme moteur, des sources, une synthèse pour la valider",
+      "v": [
+       "approche hypothético-déductive",
+       "hypothético-déductif"
+      ],
+      "pas": [
+       "hypothético-inductive",
+       "approche hypothético-inductive"
+      ]
+     },
+     {
+      "t": "argumentative",
+      "d": "outils d’historien, arguments, le débat d’idées comme moteur",
+      "v": [
+       "approche argumentative",
+       "argumentatif"
+      ]
+     },
+     {
+      "t": "empathique",
+      "d": "comprendre les gestes des acteurs du passé par leur contexte, sans s’identifier à eux",
+      "v": [
+       "approche empathique"
+      ]
+     },
+     {
+      "t": "narrative",
+      "d": "un thème qui soulève des questions, une cueillette critique, un récit interprétatif",
+      "v": [
+       "approche narrative",
+       "narratif"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 1.3 ; cours 01, d. 13"
+  },
+  {
+   "id": "l6",
+   "type": "liste",
+   "notion": "Heuristiques de Wineburg",
+   "bloc": "rubrique 2.1",
+   "question": "Les 4 heuristiques de Wineburg ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "sourcing",
+      "d": "qui a produit le document, quand, où et pourquoi ; est-il fiable ?",
+      "v": [
+       "critique des sources"
+      ]
+     },
+     {
+      "t": "corroboration",
+      "d": "que disent les autres documents ; concordent-ils ?",
+      "v": [
+       "corroborer"
+      ]
+     },
+     {
+      "t": "contextualisation",
+      "d": "dans quel cadre historique, culturel et social",
+      "v": [
+       "contextualiser"
+      ],
+      "pas": [
+       "conceptualisation",
+       "conceptualiser"
+      ]
+     },
+     {
+      "t": "lecture attentive",
+      "d": "ou approfondie : quelles affirmations, quelles preuves, quels mots pour persuader ?",
+      "v": [
+       "lecture approfondie",
+       "lecture attentive ou approfondie"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 2.1 ; cours 02, d. 9-14 (Wineburg ; tableau de la pensée historique)"
+  },
+  {
+   "id": "l7",
+   "type": "liste",
+   "notion": "Temps vécu, perçu, conçu",
+   "bloc": "rubrique 3.1",
+   "question": "Les 3 temps que l’enfant construit, dans l’ordre (Piaget) ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "temps vécu",
+      "d": "dans l’action, sans représentation",
+      "v": [
+       "vécu"
+      ]
+     },
+     {
+      "t": "temps perçu",
+      "d": "saisi grâce à des médiateurs (montre, heure, histoire racontée)",
+      "v": [
+       "perçu"
+      ]
+     },
+     {
+      "t": "temps conçu",
+      "d": "représenté de façon structurée (ordonner, trier, classer)",
+      "v": [
+       "conçu"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 3.1 ; cours 03, d. 6 et 12"
+  },
+  {
+   "id": "l8",
+   "type": "liste",
+   "notion": "Trois temps de Braudel",
+   "bloc": "rubrique 3.2",
+   "question": "Les 3 temps de Braudel ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "temps long",
+      "d": "les structures géographiques et matérielles, une histoire « quasi immobile »",
+      "v": [
+       "long",
+       "temps des structures"
+      ]
+     },
+     {
+      "t": "temps intermédiaire",
+      "d": "les cycles économiques, la conjoncture, une histoire sociale",
+      "v": [
+       "intermédiaire",
+       "conjoncture",
+       "temps de la conjoncture",
+       "temps conjoncturel",
+       "temps moyen",
+       "moyen"
+      ]
+     },
+     {
+      "t": "temps court",
+      "d": "le politique, l’événement, « une agitation de surface »",
+      "v": [
+       "court",
+       "événement",
+       "événementiel",
+       "temps événementiel",
+       "histoire événementielle",
+       "temps de l’événement"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 3.2 ; cours 03, d. 14 (Prost, 2010, p. 120-121)"
+  },
+  {
+   "id": "l9",
+   "type": "liste",
+   "notion": "Concepts relatifs au temps (Martineau)",
+   "bloc": "rubrique 3.3",
+   "question": "Les 10 concepts relatifs au temps (Martineau) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "occurrence",
+      "d": "les circonstances et les caractéristiques d’une période, d’une société ou d’une institution"
+     },
+     {
+      "t": "incidence",
+      "d": "les conséquences"
+     },
+     {
+      "t": "changement",
+      "d": "les modifications d’une société dans la durée"
+     },
+     {
+      "t": "continuité",
+      "d": "ce qui demeure d’une époque à l’autre"
+     },
+     {
+      "t": "causalité",
+      "d": "les causes et l’influence des contextes"
+     },
+     {
+      "t": "empathie historique",
+      "d": "comprendre les valeurs, croyances et points de vue d’un acteur du passé, sans le juger",
+      "v": [
+       "empathie"
+      ]
+     },
+     {
+      "t": "chronologie",
+      "d": "dater et mettre en ordre dans la durée"
+     },
+     {
+      "t": "synchronie",
+      "d": "plusieurs éléments d’un même contexte ; comparer à une même époque"
+     },
+     {
+      "t": "diachronie",
+      "d": "relier passé et présent, ou des situations d’époques différentes"
+     },
+     {
+      "t": "périodisation",
+      "d": "découper le temps en périodes à partir de ruptures"
+     }
+    ]
+   },
+   "source": "Bloc histoire, rubrique 3.3 ; cours 03, d. 19-22 (Martineau, 1999)"
   }
  ]
 }

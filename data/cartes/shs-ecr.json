@@ -22,6 +22,10 @@
   "guidee": {
    "nom": "Une réponse entière, étape par étape",
    "menu": "Réponses complètes"
+  },
+  "liste": {
+   "nom": "À écrire",
+   "menu": "À écrire"
   }
  },
  "pied": [
@@ -2177,6 +2181,360 @@
    ],
    "retenir": "Chaque notion avec la réplique qui la montre ; la fin imposée sort de la communauté de recherche.",
    "source": "Bloc ECR III.3 à III.6 ; exercices en ligne corrigés du cours 03. Les étapes ne sont pas un barème."
+  },
+  {
+   "id": "l1",
+   "type": "liste",
+   "notion": "Trois finalités",
+   "bloc": "rubrique I.6",
+   "question": "Les 3 finalités des sciences humaines et sociales ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "civique ou patrimoniale",
+      "d": "connaître les sociétés, construire des repères communs",
+      "v": [
+       "civique",
+       "patrimoniale",
+       "civiques ou patrimoniales",
+       "civique et patrimoniale",
+       "patrimoniale ou civique"
+      ]
+     },
+     {
+      "t": "intellectuelle ou critique",
+      "d": "questionner et analyser les phénomènes sociaux pour les mettre à distance ; esprit critique",
+      "v": [
+       "intellectuelle",
+       "critique",
+       "intellectuelles ou critiques",
+       "intellectuelle et critique"
+      ]
+     },
+     {
+      "t": "pratique",
+      "d": "savoirs utiles au quotidien",
+      "v": [
+       "pratiques"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique I.6 ; cours 02, d. 22-24 ; bilan, d. 14"
+  },
+  {
+   "id": "l2",
+   "type": "liste",
+   "notion": "Formes de diversité religieuse",
+   "bloc": "rubrique I.4",
+   "question": "Les 3 formes de diversité religieuse (Baumann et Stolz) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "culturelle",
+      "d": "croyances, mythes, rites, lieux de culte ; courants internes d’une même religion",
+      "v": [
+       "diversité culturelle",
+       "diversité des formes culturelles",
+       "formes culturelles"
+      ],
+      "pas": [
+       "cultuelle",
+       "diversité cultuelle",
+       "formes cultuelles"
+      ]
+     },
+     {
+      "t": "sociale",
+      "d": "répartition historique et territoriale des religions, poids dans la société, liens avec l’État",
+      "v": [
+       "diversité sociale",
+       "diversité des formes sociales",
+       "formes sociales"
+      ]
+     },
+     {
+      "t": "individuelle",
+      "d": "l’identité et ses variations, syncrétisme et intensité",
+      "v": [
+       "diversité individuelle",
+       "diversité des formes individuelles",
+       "formes individuelles"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique I.4 ; cours 02, d. 17-18 ; bilan, d. 15"
+  },
+  {
+   "id": "l3",
+   "type": "liste",
+   "notion": "Dimensions du fait religieux",
+   "bloc": "rubrique I.9",
+   "question": "Les 4 dimensions du fait religieux ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "collective",
+      "d": "des acteurs qui partagent du commun",
+      "v": [
+       "collectif"
+      ]
+     },
+     {
+      "t": "matérielle",
+      "d": "œuvres et traces",
+      "v": [
+       "matériel"
+      ]
+     },
+     {
+      "t": "symbolique",
+      "d": "représentations et sens"
+     },
+     {
+      "t": "expérientielle et sensible",
+      "d": "représentations et pratiques telles qu’elles sont vécues",
+      "v": [
+       "expérientielle",
+       "sensible"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique I.9 ; cours 02, d. 33-34 ; bilan, d. 19"
+  },
+  {
+   "id": "l4",
+   "type": "liste",
+   "notion": "Types de tâches d’enquête",
+   "bloc": "rubrique II.5",
+   "question": "Les 3 types de tâches d’enquête en cultures religieuses vus au cours ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "ethnographique",
+      "d": "enquête de terrain (observations, entretiens)",
+      "v": [
+       "ethnographie"
+      ]
+     },
+     {
+      "t": "traduction",
+      "d": "enquête sur la signification d’une pratique, d’un objet ou d’un symbole"
+     },
+     {
+      "t": "comparatiste",
+      "d": "va-et-vient entre deux éléments de même nature, pour voir ce qui est propre à chacun",
+      "v": [
+       "comparative",
+       "comparatif"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique II.5 ; cours 03, d. 34-37 ; bilan, d. 20"
+  },
+  {
+   "id": "l5",
+   "type": "liste",
+   "notion": "Trois modes de pensée",
+   "bloc": "rubrique III.1",
+   "question": "Les 3 modes de pensée de l’éthique (Lipman) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "critique",
+      "d": "juger à l’aide de critères ; autocorrective, soucieuse du contexte",
+      "v": [
+       "pensée critique",
+       "critical",
+       "critical thinking"
+      ]
+     },
+     {
+      "t": "créative",
+      "d": "l’imagination pour créer, inventer, innover",
+      "v": [
+       "pensée créative",
+       "créatif",
+       "creative",
+       "creative thinking"
+      ]
+     },
+     {
+      "t": "attentive",
+      "d": "penser avec intérêt à l’objet et se soucier de sa propre démarche de pensée",
+      "v": [
+       "pensée attentive",
+       "caring",
+       "caring thinking"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique III.1 ; cours d’introduction, p. 11-12"
+  },
+  {
+   "id": "l6",
+   "type": "liste",
+   "notion": "Trois actes du philosopher",
+   "bloc": "rubrique III.2",
+   "question": "Les 3 actes du philosopher (Tozzi), dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "formuler une question philosophique",
+      "d": "une question de sens, générale et ouverte",
+      "v": [
+       "question philosophique",
+       "formuler une question"
+      ]
+     },
+     {
+      "t": "problématiser",
+      "d": "lié à conceptualiser, c’est-à-dire définir une notion",
+      "v": [
+       "problématisation",
+       "problématiser et conceptualiser"
+      ]
+     },
+     {
+      "t": "argumenter",
+      "d": "donner les raisons de ce que l’on affirme",
+      "v": [
+       "argumentation"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique III.2 ; cours 01, d. 22"
+  },
+  {
+   "id": "l7",
+   "type": "liste",
+   "notion": "Objets du care",
+   "bloc": "rubrique III.4",
+   "question": "Les 3 objets du care dans la communauté de recherche ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "les procédures",
+      "d": "de la recherche : la manière de chercher",
+      "v": [
+       "procédures de la recherche",
+       "procédures de recherche"
+      ]
+     },
+     {
+      "t": "les objets de la recherche",
+      "d": "idées, valeurs",
+      "v": [
+       "objets de recherche",
+       "idées et valeurs",
+       "idées, valeurs"
+      ]
+     },
+     {
+      "t": "soi-même et autrui",
+      "d": "le care envers nous",
+      "v": [
+       "soi et les autres",
+       "soi-même et les autres",
+       "autrui et soi-même",
+       "soi et autrui",
+       "autrui et soi",
+       "nous",
+       "envers nous"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique III.4 ; cours 03, d. 23"
+  },
+  {
+   "id": "l8",
+   "type": "liste",
+   "notion": "Communauté de recherche : trois temps",
+   "bloc": "rubrique III.6",
+   "question": "Les 3 temps d’une communauté de recherche philosophique, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "lecture d’un récit philosophique",
+      "d": "il met en tension le juste et le bien ; il n’apporte pas la solution",
+      "v": [
+       "lecture",
+       "lecture d’un récit",
+       "lecture du récit philosophique",
+       "lecture du récit"
+      ]
+     },
+     {
+      "t": "cueillette des questions",
+      "d": "par les élèves",
+      "v": [
+       "cueillette",
+       "cueillette de questions"
+      ]
+     },
+     {
+      "t": "délibération ou dialogue philosophique",
+      "d": "un raisonnement collectif qui se corrige lui-même",
+      "v": [
+       "délibération",
+       "dialogue philosophique",
+       "dialogue",
+       "délibération philosophique",
+       "délibération ou dialogue"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique III.6 ; cours 03, d. 26-29"
+  },
+  {
+   "id": "l9",
+   "type": "liste",
+   "notion": "Rôles de l’animateur",
+   "bloc": "rubrique III.6",
+   "question": "Les 3 rôles de l’animateur, chacun en un verbe ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "veiller",
+      "d": "aux habiletés cognitives qui interviennent dans la discussion",
+      "v": [
+       "veiller aux habiletés cognitives"
+      ]
+     },
+     {
+      "t": "solliciter",
+      "d": "des habiletés cognitives",
+      "v": [
+       "solliciter des habiletés cognitives",
+       "solliciter les habiletés cognitives"
+      ]
+     },
+     {
+      "t": "nourrir",
+      "d": "la discussion, si la situation s’y prête, par de nouvelles questions",
+      "v": [
+       "nourrir la discussion"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc ECR, rubrique III.6 ; cours 03, d. 18 et 31"
   }
  ]
 }

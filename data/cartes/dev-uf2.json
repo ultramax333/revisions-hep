@@ -30,6 +30,10 @@
   "copie": {
    "nom": "Une copie à corriger",
    "menu": "Corriger une copie"
+  },
+  "liste": {
+   "nom": "À écrire",
+   "menu": "À écrire"
   }
  },
  "pied": [
@@ -6413,6 +6417,536 @@
    ],
    "retenir": "L’expert n’est pas toujours l’enseignant : un pair plus expert peut être médiateur.",
    "source": "questions EN14, EN16, EN21 et EN06 ; cours UF2 03, p. 14-16 ; cours UF2 04, p. 5-6 et 11 ; maître, « Expert » et « Médiation » ; conflits socio-cognitifs : cours UF2 02, p. 26"
+  },
+  {
+   "id": "l1",
+   "type": "liste",
+   "notion": "Trois idées de Vygotski",
+   "bloc": "rubrique 0.1",
+   "question": "Les 3 idées de Vygotski à savoir expliquer (diapositive « Les origines ») : une expression par idée ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "cultures et leurs histoires",
+      "d": "elles sont nécessaires pour contextualiser les apprentissages",
+      "v": [
+       "cultures",
+       "culture",
+       "culture et histoire",
+       "histoire et culture",
+       "cultures et histoires",
+       "la culture et son histoire"
+      ]
+     },
+     {
+      "t": "appropriation des outils",
+      "d": "apprendre, c’est s’approprier les outils créés par les humains dans la culture où l’on apprend",
+      "v": [
+       "appropriation",
+       "appropriation des outils culturels",
+       "appropriation d’outils",
+       "s’approprier les outils"
+      ]
+     },
+     {
+      "t": "médiation par un expert",
+      "d": "cette appropriation nécessite une médiation par un expert de l’outil",
+      "v": [
+       "médiation",
+       "médiation d’un expert",
+       "médiation par autrui",
+       "médiation par un expert de l’outil"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 0.1 ; cours UF2 03, p. 4 et 6"
+  },
+  {
+   "id": "l2",
+   "type": "liste",
+   "notion": "Cinq étapes du processus d’apprentissage",
+   "bloc": "rubrique 4.2",
+   "question": "Les 5 étapes du processus d’apprentissage, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "imitation intellectuelle",
+      "d": "interaction avec la forme finale ; ce n’est pas une copie mécanique",
+      "v": [
+       "imitation"
+      ]
+     },
+     {
+      "t": "faire avec",
+      "d": "en inter-psychique",
+      "v": [
+       "faire avec (inter-psychique)"
+      ]
+     },
+     {
+      "t": "se défaire de l’aide",
+      "d": "progressivement, l’élève s’exerce à faire seul (appropriation)",
+      "v": [
+       "se défaire progressivement de l’aide",
+       "s’exercer à faire seul",
+       "appropriation",
+       "se défaire progressivement de l’aide / s’exercer à faire seul",
+       "se défaire de l’aide (appropriation)"
+      ]
+     },
+     {
+      "t": "faire seul",
+      "d": "en intra-psychique",
+      "v": [
+       "faire seul (intra-psychique)"
+      ]
+     },
+     {
+      "t": "faire sien",
+      "d": "la subjectivation",
+      "v": [
+       "subjectivation",
+       "faire sien (subjectivation)"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 4.2 ; cours UF2 04, p. 13"
+  },
+  {
+   "id": "l3",
+   "type": "liste",
+   "notion": "Qualités de la médiation",
+   "bloc": "rubrique 6.2",
+   "question": "Les 4 qualités de la médiation ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "intention réciproque",
+      "d": "viser un but partagé avec l’élève",
+      "v": [
+       "intention et réciprocité",
+       "être dans une intention réciproque"
+      ]
+     },
+     {
+      "t": "transcendance",
+      "d": "aller au-delà de l’ici et maintenant, être transférable",
+      "v": [
+       "transcendante",
+       "être transcendante"
+      ]
+     },
+     {
+      "t": "attention sur le sens",
+      "d": "déplier sa pensée",
+      "v": [
+       "focaliser l’attention sur le sens",
+       "sens",
+       "attention au sens",
+       "attention portée sur le sens",
+       "focalisation sur le sens",
+       "focalisation de l’attention sur le sens"
+      ]
+     },
+     {
+      "t": "sentiment de compétence",
+      "d": "faire sentir à l’élève qu’il est capable",
+      "v": [
+       "nourrir le sentiment de compétence",
+       "sentiment de compétence de l’élève",
+       "nourrir le sentiment de compétence de l’élève"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 6.2 ; cours UF2 03, p. 16"
+  },
+  {
+   "id": "l4",
+   "type": "liste",
+   "notion": "Conditions de la médiation",
+   "bloc": "rubrique 6.2",
+   "question": "Les 4 conditions de la médiation ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "doublement sociale",
+      "d": "avec l’élève, mais aussi comme outil interne : avec les autres et avec soi-même",
+      "v": [
+       "double socialité",
+       "doublement social"
+      ]
+     },
+     {
+      "t": "passage de l’inter- à l’intra-psychique",
+      "d": "l’élève s’approprie l’outil",
+      "v": [
+       "passage de l’inter à l’intra",
+       "inter à intra-psychique",
+       "de l’inter à l’intra",
+       "intériorisation",
+       "passage de l’inter-psychique à l’intra-psychique",
+       "de l’inter-psychique à l’intra-psychique",
+       "inter-psychique à intra-psychique",
+       "passage inter-psychique intra-psychique"
+      ]
+     },
+     {
+      "t": "asymétrie",
+      "d": "les parties ne sont pas à égalité",
+      "pas": [
+       "symétrie",
+       "symétrie entre les parties"
+      ],
+      "v": [
+       "asymétrie entre les parties"
+      ]
+     },
+     {
+      "t": "imitation",
+      "d": "la médiation lui est intimement liée",
+      "v": [
+       "lien avec l’imitation",
+       "liée à l’imitation",
+       "intimement liée à l’imitation"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 6.2 ; cours UF2 03, p. 16"
+  },
+  {
+   "id": "l5",
+   "type": "liste",
+   "notion": "Six médiations",
+   "bloc": "rubrique 6.4",
+   "question": "Les 6 médiations (gestes professionnels) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "hétéro-régulations",
+      "d": "ou régulations inter-psychiques : la régulation est prise en charge par autrui",
+      "v": [
+       "régulations inter-psychiques",
+       "régulation inter-psychique",
+       "hétéro-régulation",
+       "régulations inter-psychiques / hétéro-régulations",
+       "hétéro-régulations ou régulations inter-psychiques"
+      ],
+      "pas": [
+       "régulations intra-psychiques",
+       "régulation intra-psychique"
+      ]
+     },
+     {
+      "t": "guidage",
+      "d": "prendre en charge la planification de l’activité"
+     },
+     {
+      "t": "pointage",
+      "d": "désigner les caractéristiques essentielles d’un savoir"
+     },
+     {
+      "t": "questionnement",
+      "d": "les questions de l’enseignant pendant l’activité"
+     },
+     {
+      "t": "questionnement métacognitif",
+      "d": "des questions sur la démarche de l’élève"
+     },
+     {
+      "t": "étayage",
+      "d": "prendre en charge ce qui dépasse encore l’élève",
+      "v": [
+       "étayer"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 6.4 ; cours UF2 05, p. 19"
+  },
+  {
+   "id": "l6",
+   "type": "liste",
+   "notion": "Étayage (Bruner)",
+   "bloc": "rubrique 8.3",
+   "question": "Les 6 fonctions de l’étayage (Bruner) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "enrôlement",
+      "d": "rappel en collectif, soutien affectif"
+     },
+     {
+      "t": "réduction des degrés de liberté",
+      "d": "un exercice à la fois, lecture de la consigne prise en charge",
+      "v": [
+       "réduction de la liberté"
+      ]
+     },
+     {
+      "t": "maintien de l’orientation",
+      "d": "signaler aux élèves qu’ils débordent ou ne sont pas concentrés"
+     },
+     {
+      "t": "signalisation des caractéristiques déterminantes",
+      "d": "« Attention, chaque ligne est totalement séparée »",
+      "v": [
+       "signalisation",
+       "signalisation des caractéristiques"
+      ]
+     },
+     {
+      "t": "contrôle de la frustration",
+      "d": "encouragements"
+     },
+     {
+      "t": "démonstration",
+      "d": "exemples avant l’évaluation"
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 8.3 ; cours UF2 05, p. 28-31"
+  },
+  {
+   "id": "l7",
+   "type": "liste",
+   "notion": "Composantes de la métacognition",
+   "bloc": "rubrique 9.2",
+   "question": "Les 4 composantes de la métacognition (définition de Lafortune et Deaudelin) ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "connaissances métacognitives",
+      "d": "sur les personnes, le fonctionnement de la pensée, les tâches et les stratégies",
+      "v": [
+       "connaissances"
+      ]
+     },
+     {
+      "t": "habiletés métacognitives",
+      "d": "planifier, contrôler, réguler",
+      "v": [
+       "habiletés"
+      ]
+     },
+     {
+      "t": "prise de conscience",
+      "d": "se rendre compte de ses processus mentaux",
+      "v": [
+       "prise de conscience de ses processus mentaux",
+       "prise de conscience des processus mentaux"
+      ]
+     },
+     {
+      "t": "expériences métacognitives",
+      "d": "non traitées dans ce cours",
+      "v": [
+       "expériences"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 9.2 ; cours UF2 06, p. 10"
+  },
+  {
+   "id": "l8",
+   "type": "liste",
+   "notion": "Démarche clinique",
+   "bloc": "rubrique 10.2",
+   "question": "Les 4 étapes de la démarche clinique, dans l’ordre ?",
+   "liste": {
+    "ordre": true,
+    "elements": [
+     {
+      "t": "observer et recueillir des données",
+      "d": "productions, réponses, erreurs et interactions des élèves",
+      "v": [
+       "données",
+       "les données",
+       "observer",
+       "observation",
+       "recueil de données",
+       "recueillir des données",
+       "collecte des données",
+       "observer et recueillir les données"
+      ]
+     },
+     {
+      "t": "analyser et formuler des hypothèses",
+      "d": "envisager plusieurs explications possibles, sans jugement hâtif",
+      "v": [
+       "hypothèses",
+       "formuler des hypothèses",
+       "analyse",
+       "analyser",
+       "diagnostic",
+       "analyse et diagnostic",
+       "analyse et hypothèses"
+      ]
+     },
+     {
+      "t": "planifier l’action",
+      "d": "définir des objectifs et transformer l’hypothèse choisie en planification",
+      "v": [
+       "planifier",
+       "planification",
+       "plan",
+       "plan d’action"
+      ]
+     },
+     {
+      "t": "mettre en œuvre et ajuster",
+      "d": "agir, observer les effets sur les élèves, réajuster",
+      "v": [
+       "mettre en œuvre",
+       "mise en œuvre",
+       "mise en œuvre et ajustement",
+       "agir et ajuster",
+       "agir",
+       "ajuster"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 10.2 ; cours UF2 01, p. 14 ; forum du 30.11.2026"
+  },
+  {
+   "id": "l9",
+   "type": "liste",
+   "notion": "Processus d’apprentissage",
+   "bloc": "rubrique 10.3",
+   "question": "Les 6 familles de processus d’apprentissage ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "cognitifs",
+      "d": "la pensée : restituer, comprendre, appliquer, analyser, évaluer, créer",
+      "v": [
+       "processus cognitifs",
+       "cognitif"
+      ]
+     },
+     {
+      "t": "affectifs",
+      "d": "aussi dits motivationnels : les émotions et la motivation",
+      "v": [
+       "motivationnels",
+       "affectifs et motivationnels",
+       "affectifs/motivationnels",
+       "processus affectifs",
+       "processus affectifs et motivationnels",
+       "processus motivationnels"
+      ]
+     },
+     {
+      "t": "métacognitifs",
+      "d": "aussi dits régulatoires : se surveiller et se corriger",
+      "v": [
+       "régulatoires",
+       "métacognitifs et régulatoires",
+       "métacognitifs/régulatoires",
+       "processus métacognitifs",
+       "processus régulatoires"
+      ]
+     },
+     {
+      "t": "moteurs",
+      "d": "le corps",
+      "v": [
+       "processus moteurs",
+       "psychomoteurs",
+       "processus psychomoteurs"
+      ]
+     },
+     {
+      "t": "sociaux",
+      "d": "les relations avec les autres",
+      "v": [
+       "processus sociaux"
+      ]
+     },
+     {
+      "t": "gestion des ressources",
+      "d": "aide, temps, environnement, effort",
+      "v": [
+       "processus de gestion des ressources",
+       "de gestion des ressources",
+       "gestion de ressources",
+       "ressources"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 10.3 ; cours UF2 01, p. 19"
+  },
+  {
+   "id": "l10",
+   "type": "liste",
+   "notion": "Théories de l’apprentissage",
+   "bloc": "rubrique 10.4",
+   "question": "Les 6 théories de l’apprentissage du cours ?",
+   "liste": {
+    "ordre": false,
+    "elements": [
+     {
+      "t": "béhaviorisme",
+      "d": "modifier durablement son comportement",
+      "v": [
+       "approche béhavioriste"
+      ]
+     },
+     {
+      "t": "sciences cognitives",
+      "d": "intégrer des informations nouvelles",
+      "v": [
+       "cognitivisme",
+       "approche des sciences cognitives"
+      ]
+     },
+     {
+      "t": "constructivisme",
+      "d": "construire ses connaissances à partir de ce qu’on sait déjà, avec l’environnement physique",
+      "v": [
+       "approche constructiviste"
+      ]
+     },
+     {
+      "t": "socio-constructivisme",
+      "d": "la même construction, mais aussi avec les pairs (conflits socio-cognitifs)",
+      "v": [
+       "approche socio-constructiviste"
+      ]
+     },
+     {
+      "t": "historico-culturelle",
+      "d": "s’approprier des outils construits par les générations précédentes, avec un expert",
+      "v": [
+       "approche historico-culturelle",
+       "théorie historico-culturelle"
+      ]
+     },
+     {
+      "t": "socio-cognitive",
+      "d": "observation, agentivité, sentiment d’auto-efficacité",
+      "v": [
+       "approche socio-cognitive",
+       "théorie socio-cognitive"
+      ]
+     }
+    ]
+   },
+   "source": "Bloc DEV UF2, rubrique 10.4 ; cours UF2 02, p. 12-37"
   }
  ]
 }
