@@ -399,7 +399,7 @@
       "prompt": "",
       "hints": [
         "Distinguez un stock de mots, une façon de retenir un mot, une procédure qui l’utilise et un processus de lecture.",
-        "Pour décider. Lexique orthographique : En lecture, ensemble des mots reconnus exactement et instantanément. En écriture, ensemble des mots que l’élève peut écrire correctement. Le répertoire en écriture se développe moins vite que celui de la lecture. Mémorisation orthographique : Mémorisation de la suite des lettres qui composent les mots. Voie directe : Lorsque le lecteur dispose déjà, dans sa mémoire, de l’image orthographique d’un mot, il peut l’identifier sans avoir besoin de passer par le déchiffrage. À force de le lire, il le reconnaît instantanément grâce à la perception très rapide des lettres qui le composent. Identification des mots : Processus par lequel un lecteur associe un mot écrit qu’il a sous les yeux (par exemple « loup ») à une signification."
+        "Pour décider. Lexique orthographique : En lecture, ensemble des mots reconnus exactement et instantanément. En écriture, ensemble des mots que l’élève peut écrire correctement. Le répertoire en écriture se développe moins vite que celui de la lecture. Mémorisation orthographique : Mémorisation de la suite des lettres qui composent les mots. Voie directe : si le mot écrit est connu, le lecteur le retrouve dans son lexique orthographique, sans avoir à le déchiffrer ; si le mot oral est connu, il en retrouve le sens (système sémantique), puis la forme sonore (lexique phonologique), et il prononce le mot. Le sens est déjà construit. Identification des mots : Processus par lequel un lecteur associe un mot écrit qu’il a sous les yeux (par exemple « loup ») à une signification."
       ],
       "sources": [
         {
@@ -517,7 +517,7 @@
       "prompt": "",
       "hints": [
         "Partez de ce que fait déjà le déchiffrage, puis cherchez ce qui s’ajoute quand on décode.",
-        "Pour décider. Décodage : Le décodage est un apprentissage qui vise à identifier les mots écrits à partir d’une construction explicite du principe alphabétique. Il consiste à convertir en phonèmes les graphèmes qui composent une syllabe ou un mot écrit en les combinant et en les fusionnant afin de reconstituer l’ensemble du mot et d’y mettre du sens. Déchiffrage : Appliquer systématiquement les correspondances graphophonologiques et les fusionner pour lire. Encodage : L’encodage est un apprentissage qui vise à écrire les mots à partir d’une construction explicite du principe alphabétique. Il consiste à segmenter les phonèmes d’un mot ou d’une syllabe et à les convertir en graphèmes, afin de l’écrire ou de l’épeler."
+        "Pour décider. Décodage : Le décodage est tout ce qui permet d’identifier des mots écrits et d’en comprendre le sens. Le déchiffrage (voie indirecte) est un moyen d’y parvenir ; la voie directe en est un autre. Déchiffrage : Appliquer systématiquement les correspondances graphophonologiques et les fusionner pour lire. Encodage : L’encodage est un apprentissage qui vise à écrire les mots à partir d’une construction explicite du principe alphabétique. Il consiste à segmenter les phonèmes d’un mot ou d’une syllabe et à les convertir en graphèmes, afin de l’écrire ou de l’épeler."
       ],
       "sources": [
         {
@@ -535,7 +535,7 @@
             {
               "id": "a",
               "text": "La fusion des sons",
-              "explanation": "Pour Giasson (2011, p. 131), le déchiffrage consiste à « appliquer systématiquement les correspondances grapho-phonétiques et les fusionner pour lire » : la fusion en fait déjà partie. Les quatre étapes du code (1.7) placent la fusion à l’étape 4, « Décoder grâce à la fusion », et les définitions du déchiffrage et du décodage la contiennent toutes les deux : ce n’est pas ce que Giasson dit que le décodage ajoute au déchiffrage."
+              "explanation": "Pour Giasson (2011, p. 131), le déchiffrage consiste à « appliquer systématiquement les correspondances grapho-phonétiques et les fusionner pour lire » : la fusion en fait déjà partie. Les quatre étapes du code (1.7) placent la fusion à l’étape 4, « Décoder grâce à la fusion », mais la définition du déchiffrage la contient déjà : ce n’est pas ce que Giasson dit que le décodage ajoute au déchiffrage."
             },
             {
               "id": "b",
@@ -559,7 +559,7 @@
           "attenteId": "C12"
         }
       ],
-      "qcmRevision": "15fe803676f4c73b"
+      "qcmRevision": "bd239a5391b242f5"
     },
     {
       "id": "FRL-P05",
@@ -984,7 +984,7 @@
       "prompt": "",
       "hints": [
         "Regardez ce que l’élève fait avec le mot, pas le mot lui-même.",
-        "Pour décider. Voie indirecte : Si le mot écrit est inconnu : segmentation du mot écrit en graphèmes, conversion graphèmes-phonèmes, synthèse des phonèmes, prononciation du mot oral, puis identification du mot et accès au sens si le mot oral est connu. Voie directe : Lorsque le lecteur dispose déjà, dans sa mémoire, de l’image orthographique d’un mot, il peut l’identifier sans avoir besoin de passer par le déchiffrage. À force de le lire, il le reconnaît instantanément grâce à la perception très rapide des lettres qui le composent. Recours au contexte : Utilisation des indices de syntaxe, du sens de la phrase et des illustrations pour identifier un mot. Le contexte ne remplace pas le décodage."
+        "Pour décider. Voie indirecte : Si le mot écrit est inconnu : segmentation du mot écrit en graphèmes, conversion graphèmes-phonèmes, synthèse des phonèmes, prononciation du mot oral, puis identification du mot et accès au sens si le mot oral est connu. Voie directe : si le mot écrit est connu, le lecteur le retrouve dans son lexique orthographique, sans avoir à le déchiffrer ; si le mot oral est connu, il en retrouve le sens (système sémantique), puis la forme sonore (lexique phonologique), et il prononce le mot. Le sens est déjà construit. Recours au contexte : Utilisation des indices de syntaxe, du sens de la phrase et des illustrations pour identifier un mot. Le contexte ne remplace pas le décodage."
       ],
       "sources": [
         {
@@ -1740,7 +1740,7 @@
       "prompt": "",
       "hints": [
         "Demandez-vous si l’on travaille surtout l’oral ou le code écrit à ces degrés.",
-        "Pour décider. Principe alphabétique : comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Décodage : identifier les mots écrits à partir d’une construction explicite du principe alphabétique. Fluidité : lire vite, sans se tromper, avec l’intonation qui convient."
+        "Pour décider. Principe alphabétique : comprendre les correspondances, codifiées, entre la chaine orale et la chaine écrite. Décodage : identifier les mots écrits et en comprendre le sens, en les déchiffrant ou d’emblée. Fluidité : lire vite, sans se tromper, avec l’intonation qui convient."
       ],
       "sources": [
         {
@@ -2881,7 +2881,7 @@
       "prompt": "",
       "hints": [
         "Pour chaque tâche, notez de quoi l’élève part (des sons, des lettres, un mot entier) et à quoi il arrive.",
-        "Pour décider. Fusion : assembler des unités sonores de même rang en une seule suite, des syllabes ou, plus finement, des phonèmes (fusion phonémique). Segmenter : découper un mot en unités. Décodage : convertir les graphèmes en phonèmes, les fusionner et trouver le sens du mot. Encodage : segmenter un mot en phonèmes et convertir chacun en graphème, pour l’écrire. Geste d’écriture : le mouvement qui trace les lettres."
+        "Pour décider. Fusion : assembler des unités sonores de même rang en une seule suite, des syllabes ou, plus finement, des phonèmes (fusion phonémique). Segmenter : découper un mot en unités. Décodage : identifier un mot écrit et en comprendre le sens. Encodage : segmenter un mot en phonèmes et convertir chacun en graphème, pour l’écrire. Geste d’écriture : le mouvement qui trace les lettres."
       ],
       "sources": [
         {
@@ -4244,7 +4244,7 @@
       "label": "Déchiffrage, décodage, encodage ; rôle de la fusion",
       "operation": "définir et distinguer les trois ; définir la fusion, donner un exemple, dire son rôle dans le décodage",
       "weight": 1,
-      "savoir": "Déchiffrer, c’est donner à chaque graphème son phonème, puis fusionner ces sons, c’est-à-dire les assembler. Décoder va plus loin : identifier le mot écrit et en comprendre le sens. Encoder fait le chemin inverse : partir des sons du mot pour l’écrire."
+      "savoir": "Déchiffrer, c’est donner à chaque graphème son phonème, puis fusionner ces sons, c’est-à-dire les assembler. Décoder, c’est identifier le mot écrit et en comprendre le sens, en le déchiffrant (voie indirecte) ou d’emblée (voie directe). Encoder fait le chemin inverse : partir des sons du mot pour l’écrire."
     },
     {
       "id": "C13",
@@ -4417,7 +4417,7 @@
   ],
   "attentesSource": {
     "id": "GRILLE_BP1-18FRA_S1_LECTURE",
-    "version": "v07"
+    "version": "v08"
   },
-  "bankRevision": "91d3bbd84ec9ca46"
+  "bankRevision": "7d946d7cdd6408ed"
 }

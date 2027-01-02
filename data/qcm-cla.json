@@ -1544,7 +1544,7 @@
       "prompt": "",
       "hints": [
         "Pensez à tout ce que l'enseignant prépare et fait pour et avec les élèves, au-delà de ce qu'il fait quand un élève perturbe.",
-        "Gestion de classe (Gaudreau, 2024) : L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences. Elle ne se réduit pas à la discipline. Relation pédagogique (Marsollier, 2012) : La relation pédagogique s’opère principalement en rapport avec des savoirs à acquérir et des compétences à construire. Elle met en situation contractuelle, dans ce lieu spécifique qu’est l’établissement scolaire, des personnes – un enseignant et des élèves – liés par un contrat qui les engage dans des rôles et des postures à tenir, principalement soutenus par des objectifs d’apprentissage à atteindre. La relation éducative est plus large. Conception universelle des apprentissages (CUA) : La conception universelle de l’apprentissage consiste à anticiper les besoins des divers apprenants et à intégrer des stratégies efficaces à son curriculum afin de rendre l’apprentissage plus accessible. Elle prévoit plusieurs chemins d'accès. Pour décider, comparez l'objet de chaque proposition à ces définitions."
+        "Gestion de classe (Gaudreau, 2024) : L’ensemble des actes réfléchis, séquentiels et simultanés que le personnel enseignant planifie et met en œuvre pour et avec les élèves dans le but d’établir, maintenir ou restaurer un climat favorisant le bien-être de tous et l’engagement des élèves dans le développement de leurs compétences. Elle ne se réduit pas à la discipline. Relation pédagogique (Marsollier, 2012) : La relation pédagogique s’opère principalement en rapport avec des savoirs à acquérir et des compétences à construire. Elle met en situation contractuelle, dans ce lieu spécifique qu’est l’établissement scolaire, des personnes – un enseignant et des élèves – liés par un contrat qui les engage dans des rôles et des postures à tenir, principalement soutenus par des objectifs d’apprentissage à atteindre. La relation éducative est plus large. Conception universelle des apprentissages (CUA) : Plutôt que de proposer un chemin quasi unique et de pallier les difficultés au fur et à mesure qu’elles émergent, la pédagogie universelle mise sur l’accès à une multitude de chemins susceptibles de répondre aux besoins individuels d’une diversité d’élèves. Elle anticipe ces besoins et intègre au curriculum des stratégies efficaces (Gaudreau et al., 2016). Pour décider, comparez l'objet de chaque proposition à ces définitions."
       ],
       "sources": [
         {
@@ -26516,7 +26516,7 @@
       "label": "La conception universelle des apprentissages (Bergeron et al., 2011)",
       "operation": "définir ; reconnaître",
       "weight": 2,
-      "savoir": "La conception universelle de l’apprentissage consiste à anticiper les besoins des divers apprenants et à intégrer des stratégies efficaces à son curriculum afin de rendre l’apprentissage plus accessible. Elle prévoit plusieurs chemins d'accès. Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
+      "savoir": "Plutôt que de proposer un chemin quasi unique et de pallier les difficultés au fur et à mesure qu’elles émergent, la pédagogie universelle mise sur l’accès à une multitude de chemins susceptibles de répondre aux besoins individuels d’une diversité d’élèves. Elle anticipe ces besoins et intègre au curriculum des stratégies efficaces (Gaudreau et al., 2016). Non-considération : tous reçoivent la même chose et l'obstacle subsiste ; adaptation : une aide particulière répond après coup à un besoin identifié ; CUA : l'environnement commun est transformé et l'obstacle levé pour plusieurs dès le départ."
     },
     {
       "id": "CL20",
@@ -27033,5 +27033,5 @@
     "id": "GRILLE_BP1-18CLA_S1",
     "version": "v14"
   },
-  "bankRevision": "0fc6dbdbf27c3307"
+  "bankRevision": "2b43d6e547d1d6b5"
 }

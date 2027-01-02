@@ -10160,7 +10160,7 @@
             },
             {
               "id": "c",
-              "text": "Elle l'aidera sans doute peu, car une consigne qui n'a pas été maintenue en mémoire de travail est alors perdue.",
+              "text": "Elle l'aidera sans doute peu, car une consigne qui n'a pas été maintenue en mémoire de travail peut être perdue.",
               "explanation": "Une consigne longue, donnée oralement, doit être gardée en mémoire de travail pendant la tâche. Si elle n'est pas maintenue assez longtemps (capacité limitée ou surcharge, attention perturbée, information longue ou complexe), elle peut être perdue. Le cours le dit : demander à l'élève de simplement essayer de se souvenir a peu de chances de l'aider, car l'information a probablement été perdue dans sa mémoire de travail. Mieux vaut redonner la consigne ou la laisser accessible."
             },
             {
@@ -10175,7 +10175,7 @@
           "attenteId": "D39"
         }
       ],
-      "qcmRevision": "6c23f3a4d2e6cf01"
+      "qcmRevision": "21b7821e18334f52"
     },
     {
       "id": "DEV-C-P213",
@@ -14988,5 +14988,5 @@
     "id": "GRILLE_BP1-18DEV_S1_UF1",
     "version": "v07"
   },
-  "bankRevision": "fbe99abf09f8e63c"
+  "bankRevision": "601d47a5c3af0f04"
 }
