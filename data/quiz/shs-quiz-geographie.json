@@ -1,0 +1,633 @@
+{
+ "format": "hep-quiz/1",
+ "id": "shs-quiz-geographie",
+ "partie": "geographie",
+ "titre": "Quiz du cours · Géographie",
+ "cours": [
+  {
+   "n": 1
+  },
+  {
+   "n": 2,
+   "note": "Incomplet : seules les questions entièrement lisibles sur les photos du quiz sont reprises."
+  },
+  {
+   "n": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "q101",
+   "cours": 1,
+   "num": 1,
+   "type": "un",
+   "q": "L’épistémologie peut être définie comme…",
+   "retour": [
+    "**A. Incorrect :** Ce n’est pas l’objet de l’épistémologie. La mémorisation renvoie plutôt à un processus d’apprentissage alors que l’épistémologie porte notamment sur une analyse critique du savoir lui-même.",
+    "**B. Correct :** C’est la définition reconnue de l’épistémologie issue du Dictionnaire encyclopédique de l’éducation et de la formation (2005) : « L’épistémologie est l’étude critique des principes, des hypothèses et des résultats des diverses sciences ». Elle consiste donc à analyser de manière réflexive comment les sciences produisent leurs savoirs (leurs principes, leurs méthodes, leurs hypothèses et leurs résultats). L’épistémologie ne se limite pas à décrire ou à appliquer, mais elle interroge la validité et l’évolution des connaissances scientifiques.",
+    "**C. Incorrect :** L’étude des phénomènes observés dans la nature correspond à l’objet de nombreuses sciences (par exemple, la biologie ou la physique), mais pas à l’épistémologie. Celle-ci ne se contente pas d’observer la nature : elle réfléchit sur la manière dont ces observations deviennent des connaissances scientifiques.",
+    "**D. Incorrect :** Cela correspond davantage au domaine de la technologie ou de l’ingénierie. L’épistémologie n’est pas une mise en pratique immédiate, mais une réflexion critique sur la construction du savoir scientifique."
+   ],
+   "choix": [
+    "La mémorisation des principaux savoirs d’une discipline.",
+    "L’étude critique des fondements, méthodes et résultats des sciences.",
+    "L’étude des phénomènes observés dans la nature.",
+    "L’application directe des théories scientifiques dans la vie quotidienne."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q102",
+   "cours": 1,
+   "num": 2,
+   "type": "un",
+   "q": "Quelle situation correspond à une démarche épistémologique ?",
+   "retour": [
+    "**A. Incorrect :** C’est un choix technologique et didactique, qui relève de l’outillage pédagogique, mais ce n’est pas une réflexion sur les fondements ou l’évolution d’une discipline.",
+    "**B. Incorrect :** Il s’agit ici d’une démarche évaluative des acquis des élèves. Elle vérifie une restitution de contenu, sans interroger la manière dont ce savoir est produit ou légitimé.",
+    "**C. Correct :** Cette situation correspond à une démarche épistémologique car l’enseignant·e mène une réflexion critique et comparative sur l’évolution des pratiques d’enseignement de la géographie. Il/elle ne se contente pas d’appliquer des contenus, mais cherche à comprendre comment les méthodes se sont construites, transformées et peuvent être justifiées dans le temps et en fonction du contexte et des enjeux. Il/elle s’interroge alors sur ce qui est adaptée à son contexte de classe spécifique.",
+    "**D. Incorrect :** C’est une démarche de mémorisation de contenus. Elle peut répondre à certains objectifs scolaires, mais elle ne correspond en rien à une analyse critique des sciences ou des savoirs."
+   ],
+   "choix": [
+    "Un·e enseignant·e sélectionne un logiciel de cartographie pour produire une carte interactive avec sa classe.",
+    "Un·e enseignant·e évalue les savoirs de ses élèves en vérifiant s’ils connaissent la définition officielle du terme « acteur spatial ».",
+    "Un·e enseignant·e analyse et compare les savoirs et les méthodes utilisées pour enseigner la géographie dans les années 1990 et aujourd’hui afin d’adapter sa pratique au contexte de sa classe et aux enjeux actuels.",
+    "Un·e enseignant·e demande à ses élèves d’apprendre par cœur la liste des cantons suisses et de leurs capitales pour correspondre aux attentes du PER."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q103",
+   "cours": 1,
+   "num": 3,
+   "type": "associer",
+   "q": "Associez chaque situation au paradigme de géographie correspondant (Mérenne-Schoumaker, 2012).",
+   "retour": [
+    "**Situation A → Paradigme sociopolitique** : Les élèves analysent un conflit d’aménagement en jouant différents acteurs. Ce paradigme met en avant les tensions et rapports de force liés à l’organisation de l’espace. Ce n’est pas structuraliste car on n’étudie pas un système de flux, ni culturel car on ne parle pas de représentations subjectives.",
+    "**Situation B → Paradigme structuraliste** : Ici, les élèves construisent un schéma indiquant des flux, ce qui correspond à l’analyse systémique des structures spatiales. Ce n’est pas vidalien car il ne s’agit pas de décrire un territoire, ni environnementaliste car on ne traite pas de l’interaction entre l’être humain et le milieu naturel.",
+    "**Situation C → Paradigme environnementaliste** : On analyse les relations entre sociétés et environnement : recul glaciaire, impacts sur les activités humaines, recherche de solutions. Ce n’est pas sociopolitique car on ne traite pas de conflits d’acteurs, ni culturel car on ne parle pas de représentations.",
+    "**Situation D → Paradigme vidalien** : Décrire les paysages vaudois et mettre en lien milieu naturel et activités humaines correspond à la logique vidalienne. Ce n’est pas structuraliste, car il ne s’agit pas d’un système de flux, ni environnementaliste car on n’analyse pas les rétroactions nature/société.",
+    "**Situation E → Paradigme culturel**: La carte mentale relève des représentations subjectives et symboliques que les élèves ont de leur espace de vie. Ce n’est pas vidalien car il n’y a pas de description de paysage, ni sociopolitique car il n’y a pas de conflit d’usage."
+   ],
+   "options": [
+    "Paradigme culturel (subjectivité, représentations)",
+    "Paradigme environnementaliste (sociétés et environnement)",
+    "Paradigme sociopolitique (conflits territoriaux)",
+    "Paradigme structuraliste (systèmes spatiaux)",
+    "Paradigme vidalien (sociétés et milieux)"
+   ],
+   "lignes": [
+    [
+     "Situation A : Les élèves participent à un jeu de rôles où un centre commercial va être implanté dans leur quartier. Ils endossent les rôles des habitant·es, des commerçant·es déjà présent·es, des promoteurs et des autorités communales et débattent des différents conflits d’intérêts potentiels.",
+     2
+    ],
+    [
+     "Situation B : Des élèves doivent mener une enquête sur leurs propres trajets quotidiens (bus, train, vélo, à pied…) et les mettre en commun sous la forme d’un schéma pour identifier les différents flux produits par les personnes de la classe.",
+     3
+    ],
+    [
+     "Situation C : Les élèves étudient l’évolution d’un glacier dans les Alpes vaudoises sur la base de photos aériennes et de vidéos. Ils recherchent les impacts du recul glaciaire sur le tourisme et les activités locales tout en proposant des solutions d’adaptation.",
+     1
+    ],
+    [
+     "Situation D : Un·e enseignant·e demande à ses élèves de réaliser un atlas du canton de Vaud en comparant par groupe deux paysages vaudois de leur choix et de décrire les relations entre le milieu naturel et les activités humaines qui s’y trouvent.",
+     4
+    ],
+    [
+     "Situation E : Les élèves réalisent une carte mentale de leur quartier ou de leur trajet vers l’école, puis comparent leurs productions. Ils discutent des lieux perçus comme importants, agréables, dangereux ou identitaires, afin de comprendre que chacun·e se représente l’espace différemment.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q104",
+   "cours": 1,
+   "num": 4,
+   "type": "associer",
+   "q": "Retaillé (2000) et Varcher (2008) identifient trois manières de faire de la géographie à l’école. Associez chaque situation à la manière de faire de la géographie correspondante.",
+   "retour": [
+    "**Situation A → Manière 2 : analytique (nomothétique)** : On compare ici plusieurs cantons pour dégager des régularités et différences. C’est une logique comparative et analytique.",
+    "**Situation B → Manière 3 : actorielle (herméneutique)** : On s’intéresse ici aux acteurs sociaux et à leurs pratiques de l’espace, via l’enquête et l’interprétation.",
+    "**Situation C → Manière 1 : descriptive (idiographique)** : Décrire sa commune, ses paysages, monuments et activités correspond à une approche idiographique centrée sur un territoire particulier, il s’agit donc bien d’une approche descriptive."
+   ],
+   "options": [
+    "Manière actorielle (herméneutique, SHS)",
+    "Manière analytique (nomothétique)",
+    "Manière descriptive (idiographique)"
+   ],
+   "lignes": [
+    [
+     "Situation A : Les élèves comparent la population et l’organisation du territoire de plusieurs cantons suisses afin de dégager des régularités et des différences.",
+     1
+    ],
+    [
+     "Situation B : Les élèves mènent une enquête de terrain dans leur quartier en interrogeant des habitant·es sur la manière dont ils utilisent l’espace public (parc, rues, commerces). Ils restituent ensuite les différents points de vue et proposent une synthèse collective.",
+     0
+    ],
+    [
+     "Situation C : Un·e enseignant·e demande à ses élèves de réaliser une affiche présentant leur commune : paysages, monuments, activités locales, pour décrire ce qui caractérise leur lieu de vie.",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "q105",
+   "cours": 1,
+   "num": 5,
+   "type": "un",
+   "q": "La géographie dans le PER : Quel est l’objectif principal de l’enseignement de la géographie selon le PER (2010) ?",
+   "retour": [
+    "**A. Incorrect :** La localisation est une compétence utile, mais elle n’est pas l’objectif central. C’est un moyen, pas une finalité.",
+    "**B. Correct :** Le PER souligne que la géographie doit amener les élèves à comprendre comment les sociétés organisent, représentent et exploitent l’espace, et à mettre en évidence les relations entre l’humain, son espace de vie et les autres sociétés. C’est la finalité principale de la discipline.",
+    "**C. Incorrect :** Cela relève davantage de l’histoire. Ce n’est pas ce qui guide l’enseignement actuel de la géographie dans le PER.",
+    "**D. Incorrect :** L’économie fait partie des contenus possibles, mais la géographie scolaire ne se réduit pas à une approche économique. L’objectif est plus large : comprendre les relations spatiales et les dynamiques sociétales."
+   ],
+   "choix": [
+    "Permettre aux élèves de localiser avec précision les principaux pays, capitales et reliefs du monde.",
+    "Comprendre comment les sociétés organisent l’espace et mettre en évidence les relations qui lient l’humain à l’espace.",
+    "Analyser l’évolution historique des découvertes géographiques à travers le temps.",
+    "Développer chez les élèves une connaissance économique des pays pour pouvoir les comparer entre eux."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q106",
+   "cours": 1,
+   "num": 6,
+   "type": "un",
+   "q": "La progression de l’enseignement de la géographie entre le cycle 1 et 2. Selon Hertig (2013), comment évoluent principalement les espaces pris en compte dans l'enseignement de la géographie entre le début du cycle 1 et la fin du cycle 2 ?",
+   "retour": [
+    "**Correction : Réponse correct : B**",
+    "**A. Incorrect.** La progression présentée est inverse. Au cycle 1, l'enseignement prend d'abord appui sur l'espace familier et vécu de l'élève avant d'intégrer progressivement des espaces plus étendus ou plus éloignés.",
+    "**B. Correct.** En 1-2P, les espaces concernés sont principalement les espaces familiers et vécus de l'élève (classe, école, maison, place de jeux, cour de récréation, etc.). En 3-4P, le champ s'élargit notamment au quartier ou au village. Au cycle 2, les élèves travaillent sur des espaces vécus mais aussi documentés et mettent progressivement en relation des espaces proches et plus lointains. En 7-8P, ils établissent notamment des relations entre l'échelon régional et l'échelon national.",
+    "**C. Incorrect.** Les compétences évoluent, mais les espaces concernés également. Les tableaux montrent un élargissement progressif des espaces étudiés et une mise en relation croissante de différentes échelles.",
+    "**D. Incorrect.** L'espace vécu n'est pas abandonné au cycle 2. Il reste explicitement présent et peut être étudié par observation directe, parallèlement à des espaces documentés par observation indirecte."
+   ],
+   "choix": [
+    "Les élèves commencent par étudier des espaces lointains à partir de documents, puis se rapprochent progressivement de leur espace vécu afin de pouvoir l'observer directement.",
+    "Les élèves partent principalement d'espaces familiers et vécus, puis l'enseignement élargit progressivement les espaces étudiés et les amène à établir des relations entre différentes échelles spatiales.",
+    "Les espaces étudiés restent essentiellement les mêmes au cours des deux cycles ; ce sont uniquement les compétences mobilisées qui deviennent plus complexes.",
+    "Le cycle 1 est consacré exclusivement à l'espace vécu, tandis que le cycle 2 abandonne celui-ci au profit d'espaces étudiés uniquement à partir de documents."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q107",
+   "cours": 1,
+   "num": 7,
+   "type": "un",
+   "q": "Que signifie l’idée d’« enseignement spiralaire » en géographie (Bruner, 1971) ?",
+   "retour": [
+    "**A. Correct** : L’enseignement spiralaire signifie que les notions sont réintroduites régulièrement au fil de la scolarité, chaque fois avec un niveau de complexité plus grand. Cela permet aux élèves de consolider leurs acquis et d’approfondir leur compréhension.",
+    "**B. Incorrect** : Varier les supports est une bonne pratique pédagogique, mais cela ne correspond pas à la logique spiralaire : ici, les contenus eux-mêmes évoluent et s’approfondissent.",
+    "**C. Incorrect :** Cela renvoie à une progression fixe, sans retour en arrière. L’approche spiralaire, au contraire, suppose des retours successifs sur les notions.",
+    "**D. Incorrect :** Cette vision « boucler une fois pour toutes » est exactement l’inverse de la spirale. L’enseignement spiralaire part du principe que l’élève ne peut pas tout comprendre d’un coup, mais a besoin de revenir sur les notions pour progresser."
+   ],
+   "choix": [
+    "Les élèves reviennent à plusieurs reprises sur des notions, en les approfondissant progressivement.",
+    "On enseigne toujours la même leçon, mais avec des supports variés.",
+    "Le programme suit un ordre chronologique linéaire et fixe.",
+    "Les notions sont traitées une seule fois, mais de manière exhaustive, avant de passer à un autre thème."
+   ],
+   "juste": [
+    0
+   ]
+  },
+  {
+   "id": "q108",
+   "cours": 1,
+   "num": 8,
+   "type": "associer",
+   "q": "Registre des savoirs et visée émancipatrice.\nCharpentier et al. (2023) distinguent différents registres de savoirs dont l’articulation peut contribuer à construire des savoirs émancipateurs, visant notamment l’autonomie de pensée et la capacité d’action. Associez chaque situation au registre de savoirs correspondant.",
+   "retour": [
+    "**Correction : A → 1 ; B → 2 ; C → 3 ; D → 4.**",
+    "**A → Savoirs académiques.** Ces savoirs sont produits dans le cadre de la recherche scientifique et relèvent ici de la géographie savante.",
+    "**B → Savoirs des experts.** Ces savoirs relèvent d’une géographie appliquée : des connaissances sont mobilisées pour analyser une situation concrète et contribuer à l’action.",
+    "**C → Savoirs d’expérience.** Ces savoirs sont issus de l’expérience vécue des personnes et correspondent notamment aux savoirs vernaculaires ou « savoirs des lieux », explicitement mentionnés dans le schéma du cours.",
+    "**D → Savoirs à enseigner et enseignés.** Ces savoirs résultent d’un travail de sélection et d’organisation en vue de leur enseignement et relèvent d’une géographie raisonnée.",
+    "**À retenir :** l’enjeu n’est pas d’opposer ces différents registres de savoirs, mais de les mettre en relation. Leur appropriation et leur articulation peuvent contribuer à la construction de savoirs émancipateurs, visant une autonomie de pensée et une capacité d’action. (Voir slides 28 et 29 du cours)."
+   ],
+   "options": [
+    "Savoirs à enseigner et enseignés (géographie raisonnée)",
+    "Savoirs académiques (géographie savante)",
+    "Savoirs des experts (géographie appliquée)",
+    "Savoirs d’expérience (géographie spontanée)"
+   ],
+   "lignes": [
+    [
+     "A. Une chercheuse en géographie publie les résultats d’une étude scientifique sur les effets du changement climatique dans les régions alpines.",
+     1
+    ],
+    [
+     "B. Un bureau spécialisé en aménagement du territoire produit une expertise proposant des mesures permettant à une commune de s’adapter à l’augmentation des fortes chaleurs.",
+     2
+    ],
+    [
+     "C. Des élèves et des habitant·es racontent les changements qu’ils ont observés dans leur environnement et la manière dont ils vivent les épisodes de forte chaleur.",
+     3
+    ],
+    [
+     "D. En classe, l’enseignant·e sélectionne et organise des connaissances sur le changement climatique afin de permettre aux élèves de comprendre la situation étudiée.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q109",
+   "cours": 1,
+   "num": 9,
+   "type": "plusieurs",
+   "q": "Porter un regard critique sur les documents géographiques\nUn·e enseignant·e souhaite travailler avec ses élèves sur un enjeu géographique d'actualité à partir de différents documents. Selon les cinq constats fondamentaux présentés dans le cours, quelles précautions devrait-il ou elle prendre ?\n(Plusieurs réponses correctes)",
+   "retour": [
+    "**Réponses correctes : A, C, D, F et G.**",
+    "**A. Correct.** Le cours rappelle que « le manuel/document n’est pas le réel ». Tout document donne une représentation du réel et ne doit donc pas être confondu avec celui-ci.",
+    "**B. Incorrect.** Même une source reconnue ne dispense pas d’un regard critique. Le cours insiste au contraire sur la nécessité de rechercher des sources multiples et de les croiser.",
+    "**C. Correct.** Tout document est une construction sociale qui contient un point de vue. Il convient donc d’interroger notamment son origine, son contexte de production et la perspective qu’il propose.",
+    "**D. Correct.** Les réseaux sociaux peuvent nous enfermer dans des bulles de filtre. Le cours souligne ainsi la nécessité d’aller chercher des sources multiples, notamment académiques ou expertes, et de les croiser.",
+    "**E. Incorrect.** Le cours souligne que l’IA générative peut véhiculer des stéréotypes. Ses productions ne peuvent donc pas être considérées comme des représentations neutres.",
+    "**F. Correct.** Les productions de l’IA générative doivent elles aussi faire l’objet d’un regard critique, notamment en raison des stéréotypes qu’elles peuvent reproduire.",
+    "**G. Correct.** Le cinquième constat rappelle qu’il n’appartient pas à l’enseignant·e de véhiculer et diffuser des stéréotypes ou des idées reçues."
+   ],
+   "choix": [
+    "Faire comprendre aux élèves qu'un document constitue une représentation construite de la réalité et non la réalité elle-même.",
+    "Privilégier un document provenant d'une source reconnue afin d'éviter de confronter les élèves à plusieurs points de vue.",
+    "Amener les élèves à identifier le point de vue porté par un document et à s'interroger sur les conditions de sa production.",
+    "Croiser différentes sources, notamment parce que les informations auxquelles nous sommes exposés peuvent être influencées par des mécanismes tels que les bulles de filtre.",
+    "Utiliser les productions d’une IA générative comme des représentations neutres, pour autant que les informations qu’elles contiennent soient exactes.",
+    "Porter un regard critique sur les productions de l’IA générative, qui peuvent reproduire et diffuser des stéréotypes.",
+    "Veiller, dans le choix et l’utilisation des documents proposés aux élèves, à ne pas véhiculer ou diffuser des stéréotypes et des idées reçues."
+   ],
+   "juste": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "q110",
+   "cours": 1,
+   "num": 10,
+   "type": "un",
+   "q": "Selon le cours, qu’appelle-t-on ethnocentrisme en géographie scolaire ?",
+   "retour": [
+    "**A. Incorrect.** : Interpréter l’espace à partir de repères communs à toutes les cultures ne décrit pas l’ethnocentrisme. Celui-ci consiste au contraire à considérer ses propres repères culturels comme allant de soi ou comme universels.",
+    "**B. Correct.** : L’ethnocentrisme, en géographie scolaire, consiste à considérer sa propre représentation du monde comme la norme, la référence universelle ou la seule manière “correcte” de représenter l’espace. Le cours donne des exemples typiques : penser que *le nord est toujours en haut*, qu’*il y a six continents*, ou encore que *l’Europe se trouve au centre du monde*. Ces représentations relèvent d’une vision centrée sur soi ou sur sa culture et ne sont ni naturelles ni universelles.",
+    "**C. Incorrect**. : Comparer plusieurs cartes du monde est une démarche qui permet de confronter différentes représentations et de prendre de la distance avec une vision ethnocentrée.",
+    "**D. Incorrect. :** Privilégier des représentations produites par des institutions scientifiques n’est pas de l’ethnocentrisme. Cela peut conduire à d’autres biais, mais pas à celui qui consiste à imposer sa propre représentation culturelle comme universelle."
+   ],
+   "choix": [
+    "Le fait d’interpréter l’espace à partir des repères communs à toutes les cultures.",
+    "Le fait de considérer sa propre représentation du monde comme étant la norme ou la référence universelle.",
+    "Le fait de comparer plusieurs cartes du monde pour en dégager les points communs.",
+    "Le fait de privilégier les représentations cartographiques produites par des institutions scientifiques."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q203",
+   "cours": 2,
+   "num": 3,
+   "type": "un",
+   "q": "Qu'est-ce qui caractérise une cartographie sensible telle que proposée par Elise Olmedo (2015) ? (une seule réponse correcte)",
+   "retour": [
+    "**A. Incorrect.** Cette proposition correspond à une carte topographique ou descriptive, fondée sur des données objectives, et non à une démarche sensible.",
+    "**B. Incorrect.** Localiser précisément des lieux relève d’un usage cartographique classique. La cartographie sensible ne cherche pas la précision géométrique, mais l’expression subjective.",
+    "**C. Correct.** La cartographie sensible vise à représenter des éléments qui ne figurent pas sur les cartes traditionnelles : ressentis, ambiances, zones d’attachement ou d’évitement, mémoires et pratiques de l’espace.",
+    "**D. Incorrect.** La cartographie sensible peut inclure du récit ou du témoignage, mais le dessin ou la mise en carte reste central. Il ne s’agit pas uniquement de raconter l’espace, mais de le représenter autrement."
+   ],
+   "choix": [
+    "Elle cherche à représenter fidèlement le relief, les bâtiments et les infrastructures à partir de données objectives et mesurables.",
+    "Elle sert à localiser précisément des lieux de référence sur un fond de carte géographique standardisé.",
+    "Elle cherche à rendre visibles les émotions, les ambiances, les perceptions et les usages vécus de l’espace à partir du point de vue subjectif des individus.",
+    "Elle remplace l’usage des cartes par des témoignages oraux sans support graphique."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q204",
+   "cours": 2,
+   "num": 4,
+   "type": "associer",
+   "q": "Pour chaque situation ci-dessous, indiquez si elle relève plutôt d’une pensée spontanée ou d’une pensée scientifique de la part des élèves (CIIP, 2014).",
+   "retour": [
+    "**Situation A – Pensée scientifique** : Les élèves comparent, cherchent des explications et mobilisent plusieurs facteurs pour comprendre la diversité des formes d’habiter, ce qui correspond à une mise à distance du vécu et donc bien à une pensée scientifique.",
+    "**Situation B – Pensée spontanée** : Les élèves décrivent et expriment leur ressenti personnel sur la cour (ce qu’ils préfèrent), sans analyse des usages ou des enjeux spatiaux.",
+    "**Situation C – Pensée scientifique** : Les élèves entrent dans une logique d’enquête : ils questionnent les fonctions des espaces, les usages par différents acteurs et envisagent des transformations et leurs conséquences.",
+    "**Situation D – Pensée spontanée** : Les élèves produisent une description à partir de leur vécu immédiat, sans comparaison ni mobilisation d’outils conceptuels ou d’analyse."
+   ],
+   "options": [
+    "Pensée scientifique",
+    "Pensée spontanée"
+   ],
+   "lignes": [
+    [
+     "A. Dans une classe de 5P, après avoir échangé en groupe sur les caractéristiques de leurs habitations (type de logement, matériaux, sources d’énergie, organisation de l’espace…), les élèves constatent la diversité des formes d’habiter et commencent à comparer leurs descriptions pour comprendre pourquoi il existe autant de types de logements.",
+     0
+    ],
+    [
+     "B. Dans une classe de 3P, les élèves décrivent leur cour de récréation à une autre classe dans le cadre d’une correspondance. Ils réalisent en commun un plan et l’envoient accompagné d’une description. Ils expliquent les endroits qu’ils préfèrent et ceux qu’ils aiment le moins.",
+     1
+    ],
+    [
+     "C. Deux classes de 3P en correspondance échangent leurs plans de cour de récréation. À chaque lettre, ils posent de nouvelles questions : à quoi servent les différents espaces ? Qui les utilise ? Pourquoi certains lieux sont-ils préférés ou évités ? Qu’aimerait-on changer et quelles conséquences cela aurait-il pour les autres ?",
+     0
+    ],
+    [
+     "D. Une enseignante de 5P demande à ses élèves de dessiner leur lieu de vie et d’en faire une description la plus précise possible. Elle leur demande d’y représenter les pièces de leur habitation, les matériaux de la maison ou encore ce qui se situe autour de leur habitation.",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q206",
+   "cours": 2,
+   "num": 6,
+   "type": "plusieurs",
+   "q": "Parmi les affirmations suivantes, lesquelles relèvent d’une idée reçue sur l’enseignement des concepts en géographie et sont donc erronées ? (Plusieurs réponses possibles)",
+   "retour": [
+    "**A. Idée reçue** : Penser que les concepts ne peuvent pas être travaillés avec de jeunes élèves revient à réduire l’enseignement à un âge ou à une maturité supposée. Ce n’est pas l’âge qui limite, mais la manière de construire progressivement la compréhension (cf. les travaux de Bruner).",
+    "**B. Idée reçue** : Donner une définition ne suffit pas à faire maîtriser un concept. Un concept demande un travail de construction progressive à travers des situations variées et une mise à distance.",
+    "**C. Affirmation juste** : L’appropriation d’un concept passe par une démarche d’enquête, l’analyse de plusieurs cas et la mobilisation du transfert pour changer de contexte et stabiliser le sens.",
+    "**D. Idée reçue** : Travailler un concept à partir d’un seul exemple ne garantit pas sa compréhension. Un concept nécessite une mise en tension entre plusieurs situations pour permettre la généralisation.",
+    "**E. Affirmation juste** : Introduire un concept par des situations concrètes permet aux élèves de partir de leur expérience et d’entrer progressivement dans une compréhension plus distanciée et structurée."
+   ],
+   "choix": [
+    "Les concepts ne peuvent pas être travaillés avec de jeunes élèves, car ils sont trop abstraits.",
+    "Il suffit de donner une définition pour que le concept soit maîtrisé.",
+    "Un concept s’approprie à travers une démarche d’enquête, à partir de plusieurs cas et en mobilisant le transfert.",
+    "Si l’on travaille un concept à partir d’un exemple unique (par exemple un quartier), le concept est acquis.",
+    "On peut introduire un concept en faisant vivre des situations concrètes qui amènent progressivement à prendre de la distance."
+   ],
+   "juste": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "q301",
+   "cours": 3,
+   "num": 1,
+   "type": "un",
+   "q": "La problématisation en classe se déroule en trois grandes étapes successives. Laquelle de ces propositions présente la séquence correcte des étapes de la problématisation ? (une seule réponse correcte)",
+   "retour": [
+    "**A. Incorrect. :** Cette proposition inverse la logique de la démarche. L’enseignant ne part pas d’une question déjà construite. La problématisation commence toujours par une tâche concrète permettant de susciter la curiosité, de faire émerger les représentations initiales des élèves et de construire collectivement un questionnement.",
+    "**B. Incorrect. :** L’évaluation ne fait pas partie du processus de problématisation. Celui-ci vise à construire un questionnement ouvert et construit qui donne du sens, pas à mesurer des connaissances ou des compétences.",
+    "**C. Correct. :** La démarche de problématisation suit trois grandes étapes : d’abord une tâche concrète qui déclenche la réflexion (élément déclencheur), ensuite l’exploitation des productions des élèves pour confronter les points de vue (mise en commun), et enfin l’élaboration d’un questionnement collectif qui fasse sens pour les élèves."
+   ],
+   "choix": [
+    "Élaborer un questionnement → Donner une tâche concrète → Débattre autour des productions des élèves.",
+    "Susciter la curiosité par une tâche → Évaluer les connaissances → Formuler une question commune.",
+    "Donner une tâche concrète → Exploiter les productions des élèves → Élaborer un questionnement qui fasse sens pour eux."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q302",
+   "cours": 3,
+   "num": 2,
+   "type": "associer",
+   "q": "Associez chaque situation ci-dessous à l’étape correspondante du processus de problématisation.",
+   "retour": [
+    "**Situation A --> Étape 3 : élaboration du questionnement :** Les élèves formulent collectivement une question de recherche (« Pourquoi certaines zones de la cour sont-elles plus fréquentes que d’autres ? »). C’est l’aboutissement de la problématisation : la classe construit une problématique qui orientera l’enquête. Elle est le résultat de la mise en commun et du débat sur la base des traces collectées.",
+    "**Situation B --> Ne correspond pas à une étape de problématisation :** cette situation relève d’une phase d’évaluation, et non d’un moment de problématisation.",
+    "**Situation C --> Étape 1 : élément déclencheur :** Lorsque l’enseignante propose une activité concrète de repérage et de catégorisation dans la cour, elle crée une tâche déclencheuse. Cette mise en action vise à susciter la curiosité des élèves et à amorcer la réflexion.",
+    "**Situation D --> Étape 2 : exploitations des productions :** Le fait de comparer et débattre autour des photos prises correspond à l’exploitation des productions. Les élèves confrontent leurs observations et construisent un premier sens partagé, étape essentielle avant la formulation du questionnement."
+   ],
+   "options": [
+    "Étape 1 : élément déclencheur",
+    "Étape 2 : exploitations des productions",
+    "Étape 3 : élaboration du questionnement",
+    "Ne correspond pas à une étape de problématisation"
+   ],
+   "lignes": [
+    [
+     "A. Les élèves formulent collectivement une question : « Pourquoi certaines zones de la cour sont-elles plus fréquentées que d’autres ? »",
+     2
+    ],
+    [
+     "B. L’enseignante corrige les comptes rendus des élèves.",
+     3
+    ],
+    [
+     "C. L’enseignante propose aux élèves par groupe, de catégoriser des zones de la cour de récréation selon les critères de leur choix et de les prendre en photo.",
+     0
+    ],
+    [
+     "D. Après avoir observé les différentes photos prises par les groupes, les élèves comparent leurs résultats, échangent leurs interprétations et débattent des différences et similitudes.",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q303",
+   "cours": 3,
+   "num": 3,
+   "type": "plusieurs",
+   "q": "Parmi les propositions suivantes, lesquelles décrivent les caractéristiques d’un bon élément déclencheur dans une démarche de problématisation en géographie ? (Plusieurs réponses correctes)",
+   "retour": [
+    "**A. Correct.** Un bon élément déclencheur s’appuie sur un support concret (image, carte, photo, vidéo, observation, objet…) qui éveille la curiosité et invite à s’interroger sur un phénomène géographique.",
+    "**B. Correct.** Faire le lien avec le vécu des élèves permet d’ancrer la réflexion dans leur géographie spontanée. C’est à partir de cette expérience vécue que les élèves construisent la problématisation.",
+    "**C. Incorrect**. Présenter la séquence ou le déroulement des activités ne constitue pas un déclencheur, mais une étape de cadrage. Cette démarche ne provoque ni questionnement ni étonnement.",
+    "**D. Correct.** Le déclencheur doit susciter une tension intellectuelle : il questionne une idée reçue, crée une énigme ou pose un problème à résoudre. C’est ce qui enclenche la démarche de recherche.",
+    "**E. Correct**. Le débat et la créativité sont encouragés : un bon déclencheur ouvre la réflexion plutôt que de la fermer, et favorise la diversité des points de vue.",
+    "**F. Incorrect**. Un exposé magistral de l’enseignant·e ne permet pas aux élèves de s’engager activement dans la construction du questionnement.",
+    "**G. Correct**. Faire un lien avec un enjeu d’actualité ou de société aide à donner du sens à la démarche et renforce la motivation des élèves.",
+    "**H. Incorrect**. La présentation d’une liste de définitions relève d’un enseignement transmissif, sans mise en question ni appropriation par les élèves."
+   ],
+   "choix": [
+    "Il repose sur un support concret qui suscite la curiosité ou la surprise.",
+    "Il permet de faire le lien avec le vécu des élèves et leurs représentations initiales.",
+    "Il vise à présenter la séquence et les activités prévues par l’enseignant·e.",
+    "Il questionne une idée reçue, pose un problème ou crée une énigme.",
+    "Il favorise le débat et la créativité.",
+    "Il consiste en un exposé de l’enseignant·e.",
+    "Il peut aborder un enjeu d’actualité en lien avec la vie quotidienne.",
+    "Il consiste à donner la liste des définitions nécessaires à la leçon."
+   ],
+   "juste": [
+    0,
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "q304",
+   "cours": 3,
+   "num": 4,
+   "type": "plusieurs",
+   "q": "Repérer les éléments manquants dans une consigne.\nUne enseignante de 6H donne la consigne suivante : « Par groupes de trois, identifiez les différents moyens de transports utilisés par les habitants de votre commune et réalisez une affiche les présentant. Vous disposez de 30 minutes et pouvez utiliser les documents distribués. »\nSelon le canevas de formulation d’une consigne présenté dans le cours (Hertig, 2005), quelles dimensions ne sont pas explicitement précisées ? (plusieurs réponses possibles)",
+   "retour": [
+    "**Correction : réponses correctes : D, E et G.**",
+    "Cette consigne précise bien le QUI, c'est-à-dire les élèves concernés et les modalités de travail (par groupes de trois), ainsi que le QUOI, à savoir les opérations que les élèves doivent effectuer (identifier les différents moyens de transport utilisés dans leur commune et présenter leurs résultats sous forme d'affiche). Elle donne également des indications sur le QUAND, plus précisément la durée de réalisation de la tâche (30 minutes), et sur le COMMENT, puisque les élèves peuvent s'appuyer sur les documents distribués.",
+    "Cependant, trois dimensions du canevas ne sont pas explicitement précisées :",
+    "Le OÙ : la consigne ne précise pas les conditions spatiales de réalisation de la tâche. Les élèves peuvent supposer que le travail doit être effectué en classe, mais cela n'est pas indiqué explicitement.",
+    "Le POUR QUAND : la consigne indique que les élèves disposent de 30 minutes pour réaliser la tâche, mais elle ne précise pas explicitement l'échéance de remise du travail. Il est donc important de distinguer la durée de réalisation (QUAND) du délai de remise (POUR QUAND).",
+    "Le POURQUOI : la consigne ne précise pas le sens de la tâche ni les apprentissages visés. Les élèves savent ce qu'ils doivent produire, mais pas ce que cette activité doit leur permettre d'apprendre ou de comprendre."
+   ],
+   "choix": [
+    "Qui ?",
+    "Quoi ?",
+    "Quand ?",
+    "Où ?",
+    "Pour quand ?",
+    "Comment ?",
+    "Pourquoi ?"
+   ],
+   "juste": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "q305",
+   "cours": 3,
+   "num": 5,
+   "type": "un",
+   "q": "Parmi les consignes suivantes, laquelle précise les sept dimensions du canevas de Hertig (2005) ?",
+   "retour": [
+    "**Correction : réponse correcte C.**",
+    "La proposition **C** est la seule qui précise les sept dimensions du canevas de formulation d'une consigne présenté par Hertig (2005) :",
+    "**QUI ?** Les élèves travaillent par groupes de quatre.",
+    "**QUOI ?** Ils doivent comparer les différents usages de la cour de récréation, puis élaborer une proposition d'aménagement accompagnée de deux arguments.",
+    "**QUAND ?** Ils disposent de 45 minutes pour réaliser la tâche.",
+    "**OÙ ?** Le travail se déroule en classe.",
+    "**POUR QUAND ?** La proposition doit être remise à la fin de la séance.",
+    "**COMMENT ?** Les élèves s'appuient sur le plan fourni et leurs observations réalisées lors de la récréation.",
+    "**POURQUOI ?** La tâche vise à comprendre comment un espace partagé peut être aménagé pour répondre aux besoins de différents usagers.",
+    "Les autres propositions sont incomplètes :",
+    "**A. Incorrect.** La consigne précise les modalités de travail, les opérations attendues et la durée, mais ne précise ni le lieu de réalisation, ni l'échéance de remise, ni les ressources disponibles, ni les apprentissages visés.",
+    "**B. Incorrect.** La consigne précise les modalités de travail, les opérations attendues, la durée, le lieu, l'échéance et les ressources. Cependant, elle n'explicite pas le sens de la tâche ni les apprentissages visés (**POURQUOI**).",
+    "**D. Incorrect.** La consigne précise la tâche, la durée, le lieu, l'échéance et le but général. Cependant, elle ne précise ni les modalités de travail (**QUI**), ni les ressources mises à disposition (**COMMENT**)."
+   ],
+   "choix": [
+    "« Par groupes de quatre, observez les différents espaces de la cour de récréation et réalisez un plan indiquant leurs usages. Vous disposez de 45 minutes. »",
+    "« Individuellement, identifiez les différents usages de la cour de récréation et proposez des améliorations à partir du plan fourni. Vous disposez de 20 minutes pour réaliser ce travail en classe et remettrez votre proposition à la fin de la séance. »",
+    "« Par groupes de quatre, en classe, comparez tout d’abord, les différents usages de la cour de récréation à partir du plan fourni et de vos observations réalisées lors de la récréation. Ensuite préparez une proposition d'aménagement, accompagnée de deux arguments. Vous avez 45 minutes et devrez rendre votre proposition à la fin de la séance. Ce travail doit vous aider à comprendre comment un espace partagé peut être aménagé pour répondre aux besoins de différents usagers. »",
+    "« En classe, proposez un nouvel aménagement de la cour de récréation afin de mieux répondre aux besoins des élèves. Vous disposez de 30 minutes et remettrez votre proposition à la fin de la séance. »"
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q306",
+   "cours": 3,
+   "num": 6,
+   "type": "associer",
+   "q": "Associez chaque description ci-dessous à la notion correspondante parmi : synthétiser, conceptualiser et institutionnaliser.",
+   "retour": [
+    "**Description A → Institutionnaliser :** Institutionnaliser, c’est « un processus par lequel l’enseignant montre aux élèves que les connaissances qu’ils ont construites se trouvent déjà dans la culture (d’une discipline), et par lequel il/elle les invite à se rendre responsables de savoir [de maîtriser] ces connaissances.» (Hertig, 2009). Il s’agit d’un moment de mise à distance et de validation du savoir géographique.",
+    "**Description B → Synthétiser** : La synthèse est « une opération intellectuelle par laquelle on rassemble les éléments de connaissance concernant un objet de pensée en un ensemble cohérent. » (Le petit Robert). Cette étape permet de dégager des relations et prépare la conceptualisation.",
+    "**Description C → Conceptualiser.** La conceptualisation est «processus  qui consiste à organiser (mettre en réseau) des connaissances au moyen de concepts (ou d’un système de concepts). Dans le cas présenté, il s’agit des concepts centraux de la géographie (ou concepts intégrateurs), soit des outils de pensée ou des schémas organisateurs de la pensée, auxquels sont associées les questions centrales du raisonnement géographique.» (Hertig, 2009). C’est le moment de généralisation et de construction du concept géographique."
+   ],
+   "options": [
+    "Conceptualiser",
+    "Institutionnaliser",
+    "Synthétiser"
+   ],
+   "lignes": [
+    [
+     "A. L’enseignant·e met en évidence le lien entre les savoirs construits en classe et les savoirs de la discipline, en montrant que ces connaissances appartiennent à la culture scolaire commune.",
+     1
+    ],
+    [
+     "B. Les élèves rassemblent les informations recueillies au cours de la séquence pour en faire un ensemble cohérent : ils dessinent, relient des mots-clés ou rédigent une carte heuristique (ou conceptuelle).",
+     2
+    ],
+    [
+     "C. Les élèves organisent leurs connaissances autour de concepts centraux (comme \"localisation\", \"échelle\", « organisation de l’espace » ou \"acteurs\") qui leur permettent de structurer leur raisonnement géographique.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q307",
+   "cours": 3,
+   "num": 7,
+   "type": "plusieurs",
+   "q": "Parmi les propositions suivantes, lesquelles décrivent correctement le rôle de la trace écrite dans une démarche d’enquête en géographie ?\n(Plusieurs réponses correctes)",
+   "retour": [
+    "**A. Correct.**",
+    "**B. Incorrect.** La trace écrite a une fonction cognitive et structurante, non esthétique.",
+    "**C. Correct.**",
+    "**D. Correct.**",
+    "**E. Incorrect.** La trace écrite ne consiste pas à recopier un texte de l’enseignant·e. Elle doit être construite collectivement ou avec les élèves, pour garder le sens du raisonnement et éviter le simple transfert vertical de connaissances.",
+    "**F. Correct.**",
+    "**G. Correct.**",
+    "**H. Correct.**"
+   ],
+   "choix": [
+    "Elle permet de fixer les savoirs construits collectivement et de les relier à la discipline.",
+    "Elle sert à motiver les élèves avec des visuels attractifs.",
+    "Elle aide les élèves à structurer et hiérarchiser les informations travaillées en classe.",
+    "Elle peut être utilisée à différentes temporalités (au début d’une séance, pendant la séance et à la fin d’un apprentissage).",
+    "Elle consiste principalement à recopier un texte de synthèse fourni par l’enseignant·e.",
+    "Elle permet aux élèves de garder une trace personnelle du raisonnement suivi et de la réponse à la problématique.",
+    "Elle peut se présenter sous différentes formes (résumé, schéma, repérages…).",
+    "Ses usages se situent aussi bien au niveau de la mémorisation, de la compréhension et de la conceptualisation."
+   ],
+   "juste": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "q308",
+   "cours": 3,
+   "num": 8,
+   "type": "associer",
+   "q": "Associez chaque situation d'enseignement au dispositif de réinvestissement des savoirs géographiques correspondant.",
+   "retour": [
+    "**Correction : A → Le débat ; B → La représentation des territoires ; C → Le jeu de rôle ; D → Les scénarios prospectifs.**"
+   ],
+   "options": [
+    "La représentation des territoires",
+    "Le débat",
+    "Le jeu de rôle",
+    "Les scénarios prospectifs"
+   ],
+   "lignes": [
+    [
+     "A. Après une enquête sur les usages d'une place publique, les élèves confrontent leurs arguments pour déterminer s'il faudrait y créer davantage d'espaces verts. Ils s'appuient sur les connaissances acquises au cours de l'enquête pour justifier leur position.",
+     1
+    ],
+    [
+     "B. Après une enquête sur l'organisation de leur commune, les élèves réalisent une carte représentant leur vision d'un aménagement futur du territoire, en mobilisant les connaissances géographiques construites pendant la séquence.",
+     0
+    ],
+    [
+     "C. Après avoir étudié les déplacements quotidiens dans leur commune, les élèves incarnent différents acteurs (habitants, commerçants, responsables communaux) lors d'une séance fictive du conseil communal. Chacun défend les intérêts de l'acteur qu'il représente.",
+     2
+    ],
+    [
+     "D. Après avoir étudié les transformations d'un quartier, les élèves imaginent plusieurs évolutions possibles de celui-ci à l'horizon 2050. Ils examinent les conséquences de ces différentes évolutions pour les habitants et l'environnement.",
+     3
+    ]
+   ]
+  }
+ ]
+}

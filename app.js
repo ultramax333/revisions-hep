@@ -34,7 +34,7 @@
     cla: { court: 'CLA', forme: 'Analyse d’un cas en 2 h. La liste des apports et des lectures est fournie.', qcm: 1 / 4, ecrit: true },
     fra: { court: 'Français', forme: 'Écrit de 2 h : oral, lecture, écriture. Une feuille A4 manuscrite et un dictionnaire autorisés.', qcm: 1 / 3, ecrit: true },
   };
-  const paquets = new Map(), banques = new Map();
+  const paquets = new Map(), banques = new Map(), quiz = new Map();
 
   function toast(message) {
     const node = document.getElementById('toast'); node.textContent = message; node.hidden = false;
@@ -84,9 +84,9 @@
   // Les identifiants de paquets et de banques ne changent pas : ce sont les clés de la progression.
   const MATIERES = [
     { id: 'shs', titre: 'Sciences humaines et sociales', parties: [
-      { id: 'histoire', titre: 'Histoire', paquet: 'shs-histoire', banque: 'shs-qcm-s1', bloc: 'histoire' },
-      { id: 'geographie', titre: 'Géographie', paquet: 'shs-geographie', banque: 'shs-qcm-s1', bloc: 'geographie' },
-      { id: 'ecr', titre: 'Éthique et cultures religieuses', court: 'ECR', paquet: 'shs-ecr', banque: 'shs-qcm-s1', bloc: 'ecr' }],
+      { id: 'histoire', titre: 'Histoire', paquet: 'shs-histoire', banque: 'shs-qcm-s1', bloc: 'histoire', quiz: 'shs-quiz-histoire' },
+      { id: 'geographie', titre: 'Géographie', paquet: 'shs-geographie', banque: 'shs-qcm-s1', bloc: 'geographie', quiz: 'shs-quiz-geographie' },
+      { id: 'ecr', titre: 'Éthique et cultures religieuses', court: 'ECR', paquet: 'shs-ecr', banque: 'shs-qcm-s1', bloc: 'ecr', quiz: 'shs-quiz-ecr' }],
       liens: [['qcm-shs.html', 'Tous les QCM, par cours']] },
     { id: 'dev', titre: 'Développement', parties: [
       // UF1 est examinée en QCM : ses séries en gardent trois quarts, son contenu compte pour un seul groupe dans l’alternance (`dose`).
@@ -122,7 +122,8 @@
   // Une série limitée à un bloc a un mode « partie:<bloc> » (suivi, au besoin, de « :revoir », « :type:… »).
   const blocDuMode = mode => /^partie:/.test(mode || '') ? mode.split(':')[1] : '';
   const blocDe = s => matiere(s.m)?.parties.find(p => p.id === blocDuMode(s.mode));
-  const nomSerie = s => blocDe(s) ? nomBloc(blocDe(s)) : nomCourt(matiere(s.m));
+  const modeQuiz = mode => /:quiz:\d+$/.test(mode || '');
+  const nomSerie = s => blocDe(s) ? (modeQuiz(s.mode) ? 'Quiz ' : '') + nomBloc(blocDe(s)) : nomCourt(matiere(s.m));
   const duBloc = (m, p) => questions(m).filter(x => !x.sens && (!p || x.blocs.includes(p.id)));
 
   // ---------- Avec ou sans les questions ouvertes ----------
@@ -168,7 +169,15 @@
     }
     return banques.get(id);
   }
-  const chargerSerie = s => Promise.all([...new Set(s.items.map(x => x.t === 'c' ? 'c' + x.d : 'q' + x.b))].map(k => k[0] === 'c' ? chargerPaquet(k.slice(1)) : chargerBanque(k.slice(1))));
+  async function chargerQuiz(id) {
+    if (!quiz.has(id)) {
+      const d = await loadJSON('data/quiz/' + id + '.json');
+      if (d.format !== 'hep-quiz/1' || !Array.isArray(d.questions)) throw new Error('Quiz incompatible : ' + id);
+      quiz.set(id, { ...d, byId: new Map(d.questions.map(q => [q.id, q])) });
+    }
+    return quiz.get(id);
+  }
+  const chargerSerie = s => Promise.all([...new Set(s.items.map(x => x.t === 'c' ? 'c' + x.d : x.t === 'z' ? 'z' + x.d : 'q' + x.b))].map(k => ({ c: chargerPaquet, z: chargerQuiz, q: chargerBanque })[k[0]](k.slice(1))));
 
   // ---------- Toutes les questions d'une matière, avec leur état ----------
   const parMatiere = new Map();
@@ -506,7 +515,8 @@
       <div class="corps page"><h1 class="titre" tabindex="-1">${esc(p ? p.titre : m.titre)}</h1><p class="petit ${m.jours !== null && m.jours <= 1 || m.passe ? 'pres' : 'doux'}">${esc(date)}</p>
       ${p ? '' : `<p class="petit doux">${esc(enumere(blocs))}, mélangés.</p>`}
       ${boite(etatComplet(bilan(visiblesDe(m, p))), 'progres')}
-      ${boite(liste([schemas ? ligne({ t: 'Schémas seulement', fin: `<span class="chiffres">${schemas}</span>`, attrs: `data-start="${m.id}|${p ? 'partie:' + p.id + ':' : ''}type:schema|0"` }) : '', ligne({ t: 'Choisir une partie', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` })]), 'choisir')}</div>${barreSerie(m, p)}`;
+      ${boite(liste([schemas ? ligne({ t: 'Schémas seulement', fin: `<span class="chiffres">${schemas}</span>`, attrs: `data-start="${m.id}|${p ? 'partie:' + p.id + ':' : ''}type:schema|0"` }) : '', ligne({ t: 'Choisir une partie', attrs: `data-a="choisir" data-cible="${m.id}${p ? '-' + p.id : ''}"` }),
+        p?.quiz && index.quiz?.[p.quiz]?.length ? ligne({ t: 'Quiz du cours', fin: `<span class="chiffres">${index.quiz[p.quiz].length}</span>`, attrs: `data-a="quiz" data-cible="${m.id}-${p.id}"` }) : '']), 'choisir')}</div>${barreSerie(m, p)}`;
     window.scrollTo(0, 0);
   }
   // « cla » ou « cla-auteurs » : l'examen et, s'il y a lieu, le bloc.
@@ -563,6 +573,10 @@
   function current() {
     const m = matiere(session.m), item = session.items[session.pos];
     if (!item) return null;
+    if (item.t === 'z') {
+      const qz = quiz.get(item.d), q = qz?.byId.get(item.i), rang = index.quiz?.[item.d]?.find(x => x[0] === item.i);
+      return q && rang ? { m, item, qz, q, key: item.d + '/' + q.id, rev: rang[1] } : null;
+    }
     if (item.t === 'c') {
       const deck = paquets.get(item.d), card = deck?.cards.get(item.i), ligneIndex = index.paquets[item.d]?.find(x => x[0] === item.i);
       return card && ligneIndex ? { m, item, deck, card, key: item.d + '/' + card.id, rev: ligneIndex[2] } : null;
@@ -590,7 +604,8 @@
   // D'où vient la question : en petit, sous tout le reste, une fois la réponse ouverte.
   function source(c) {
     const lignes = [];
-    if (c.item.t === 'c') {
+    if (c.item.t === 'z') lignes.push([partieDe(c), lieuDe(c)].join(' · '), 'Source : quiz Moodle du cours, repris tel quel.');
+    else if (c.item.t === 'c') {
       const { card, deck } = c;
       const origine = [card.origine, card.type === 'guidee' && !/propos/i.test(card.origine || '') ? 'Réponse proposée pour l’entraînement : ce n’est pas un barème.' : ''].filter(Boolean).join(' ');
       lignes.push([partieDe(c), deck.types[card.type].nom].filter(Boolean).join(' · '), 'Source : ' + (card.source || 'non indiquée') + (card.bloc ? ' · bloc : ' + card.bloc : ''), origine);
@@ -604,16 +619,17 @@
   const fil = () => `<span class="fil${session.items.length > 40 ? ' long' : ''}" aria-hidden="true">${session.items.map((_, i) => `<i class="${session.res[i] === true ? 'ok' : session.res[i] === false ? 'ko' : ''}${i === session.pos ? ' ici' : ''}"></i>`).join('')}</span>`;
   const repondu = () => session.res[session.pos] !== undefined && session.res[session.pos] !== null;
   // La réponse est-elle ouverte à l'écran ? Alors « Préc. » laisse la place à la suite.
-  const ouverte = c => c.item.t === 'q' ? (c.item.sc ? ui.revealed : c.item.c !== undefined) : c.card.liste ? !!ui.verifie : c.card.schema ? !!ui.ok || schemaDone(c) : ui.revealed || !!ui.guide && (ui.open || ui.step > 0);
+  const ouverte = c => c.item.t === 'z' ? !!c.item.v : c.item.t === 'q' ? (c.item.sc ? ui.revealed : c.item.c !== undefined) : c.card.liste ? !!ui.verifie : c.card.schema ? !!ui.ok || schemaDone(c) : ui.revealed || !!ui.guide && (ui.open || ui.step > 0);
   const entete = c => `<header class="haut">${bt(ic('faux') + 'Arrêter', 'data-a="quit"', 'nu')}<span class="ou chiffres">${session.pos + 1} sur ${session.items.length}</span>${session.pos > 0 && (ui.deja || !ouverte(c)) ? bt(ic('gauche') + 'Préc.', 'data-a="prev"', 'nu discret') : '<span></span>'}${fil()}</header>`;
   // Le bloc de la question : celui de la série, sinon celui où elle est rangée.
   const partieDe = c => {
+    if (c.item.t === 'z') return blocDe(session)?.titre || '';
     const rangee = questions(c.m).find(x => x.cle === c.key)?.blocs || [];
     const p = c.m.parties.find(x => x.id === (rangee.includes(blocDuMode(session.mode)) ? blocDuMode(session.mode) : rangee[0]));
     return p ? p.titre : '';
   };
   // Au-dessus de la question, comme en v80 : pourquoi elle est là, son bloc, puis son cours ou son type (REGLES §4).
-  const lieuDe = c => c.item.t === 'c' ? c.deck.types[c.card.type].nom
+  const lieuDe = c => c.item.t === 'z' ? `Quiz du cours ${c.q.cours} · question ${c.q.num}` : c.item.t === 'c' ? c.deck.types[c.card.type].nom
     : [c.item.sc ? 'Sans les choix' : c.e.step.ancienExamen ? 'Ancien examen' : 'QCM', c.b.groups.get(c.e.q.courseGroupKey)].filter(Boolean).join(' · ');
   function meta(c) {
     const n = c.item.n, marque = n && n !== 'Nouveau' ? `<span class="${n === 'Rappel' ? 'rappel' : 'revoir'}">${n === 'Rappel' ? '' : ic('revoir')}${esc(n)}</span>` : '';
@@ -659,9 +675,10 @@
     if (r.bottom <= bas && r.top >= haut) return;
     window.scrollBy({ top: r.height > bas - haut ? r.top - haut - 8 : Math.min(r.top - haut - 8, r.bottom - bas), behavior: 'instant' });
   }
-  const vue = c => c.item.t === 'q' ? c.item.sc ? qcmSansChoix(c) : qcmView(c) : cardView(c);
+  const vue = c => c.item.t === 'z' ? quizView(c) : c.item.t === 'q' ? c.item.sc ? qcmSansChoix(c) : qcmView(c) : cardView(c);
   const barreSavais = conseille => barre(savais(conseille));
   function bas(c) {
+    if (c.item.t === 'z') return quizBar(c);
     if (c.item.t === 'q') {
       if (c.item.sc) return ui.revealed ? barreSavais() : uneAction('reveal', 'Voir la réponse');
       if (c.item.c === undefined) return '';
@@ -801,6 +818,103 @@
     return `${haut}${dejaFait()}${maReponse(c)}<section class="boite reponse" tabindex="-1" aria-label="Réponse">${partie('Réponse attendue', a ? reponseAuteur(a) : `<p><strong>${md(correct.text)}</strong></p>${texte(correct.explanation)}${c.item.lib && c.item.sens !== 'auteur-idee' ? '<p class="petit doux">Un autre auteur peut convenir si tu sais le justifier.</p>' : ''}`, { menu: true })}</section>${Avis.zone()}${boiteSi(apprendre(c))}${source(c)}`;
   }
 
+  // ---------- Quiz du cours : les quiz Moodle des enseignant·es, tels quels (data/quiz/) ----------
+  // À part : absents de index.paquets, ils n'entrent ni dans les séries, ni dans « Tout faire », ni dans les compteurs.
+  const LETTRES = 'ABCDEFGHIJ';
+  const AIDE_QUIZ = { plusieurs: 'Coche toutes les réponses justes.', associer: 'Choisis une réponse pour chaque ligne.', ordre: 'Touche les étapes dans le bon ordre.' };
+  async function feuilleQuiz(cible) {
+    const { p } = cibleDe(cible);
+    try { await chargerQuiz(p.quiz); } catch (_) { return toast('Contenu indisponible : reconnecte-toi, puis réessaie.'); }
+    const lignes = index.quiz[p.quiz], cours = quiz.get(p.quiz).cours;
+    const serie = (t, n, c, s = '') => ligne({ t, s, fin: `<span class="chiffres">${n}</span>`, attrs: `data-quiz="${cible}|${c}"`, fleche: false });
+    ouvrirFeuille('Quiz du cours', boite(liste([serie('Tout', lignes.length, 0), ...cours.map(c => serie('Cours ' + c.n, lignes.filter(x => x[2] === c.n).length, c.n, esc(c.note || '')))]))
+      + '<p class="petit doux">Les quiz Moodle de tes enseignant·es, tels quels, dans leur ordre. Ils ne comptent ni dans les séries ni dans la progression du bloc.</p>');
+  }
+  async function startQuiz(cible, cours) {
+    const { m, p } = cibleDe(cible);
+    fermerFeuille();
+    try { await chargerQuiz(p.quiz); } catch (_) { return toast('Contenu indisponible : reconnecte-toi, puis réessaie.'); }
+    const items = quiz.get(p.quiz).questions.filter(q => !cours || q.cours === cours).map(q => ({ t: 'z', d: p.quiz, i: q.id }));
+    session = { v: 1, m: m.id, mode: `partie:${p.id}:quiz:${cours}`, items, pos: 0, res: [] }; ui = null; saveSession(); go('s');
+  }
+  const pret = c => { const sel = c.item.sel || []; return c.q.type === 'associer' ? c.q.lignes.every((_, k) => Number.isInteger(sel[k])) : c.q.type === 'ordre' ? sel.length === c.q.choix.length : sel.length > 0; };
+  const toutJuste = (q, sel) => q.type === 'associer' ? q.lignes.every(([, o], k) => sel[k] === o) : q.type === 'ordre' ? q.juste.every((k, i) => sel[i] === k) : sel.length === q.juste.length && q.juste.every(k => sel.includes(k));
+  const enonceQuiz = t => { const l = t.split(/\n+/).filter(Boolean); return l.length > 1 ? `<div class="question longue" role="heading" aria-level="2" tabindex="-1">${l.map(x => `<p>${md(x)}</p>`).join('')}</div>` : enonce(t); };
+  function saisieQuiz(c) {
+    const { q, item } = c, sel = item.sel || [], aide = AIDE_QUIZ[q.type] ? `<p class="petit doux consigne-cases">${AIDE_QUIZ[q.type]}</p>` : '';
+    if (q.type === 'associer') return aide + `<ol class="boite paires">${q.lignes.map(([t], k) => `<li><label><span>${md(t)}</span><select class="text-input" data-ligne="${k}"><option value="">Choisir…</option>${q.options.map((o, j) => `<option value="${j}"${sel[k] === j ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></label><p class="petit choisi">${longue(q.options[sel[k]])}</p></li>`).join('')}</ol>`;
+    const attrs = n => q.type === 'plusieurs' ? ` role="checkbox" aria-checked="${n >= 0}"` : q.type === 'ordre' ? ` aria-pressed="${n >= 0}"` : '';
+    const choix = q.choix.map((t, k) => { const n = sel.indexOf(k); return `<li><button type="button" class="choix ${q.type}${n >= 0 ? ' coche' : ''}" data-qz="${k}"${attrs(n)}><span class="lettre">${q.type === 'ordre' ? n >= 0 ? n + 1 : '' : LETTRES[k]}</span><span>${md(t)}</span></button></li>`; }).join('');
+    return aide + boite(`<ul>${choix}</ul>`, 'choix-liste');
+  }
+  // La liste déroulante fermée coupe un long libellé : il est redit dessous en entier.
+  const longue = t => t && t.length > 28 ? esc(t) : '';
+  function correctionQuiz(c) {
+    const { q, item } = c, sel = item.sel || [], ok = toutJuste(q, sel);
+    const rang = (etat, marque, corps) => `<li><div class="choix ${etat}" data-etat="${etat}"><span class="lettre">${marque}</span><span>${corps}</span></div></li>`;
+    let lignes, compte = '', ordre = '';
+    if (q.type === 'associer') {
+      compte = ` · ${q.lignes.filter(([, o], k) => sel[k] === o).length} sur ${q.lignes.length}`;
+      lignes = q.lignes.map(([t, o], k) => { const bon = sel[k] === o; return rang(bon ? 'bonne' : 'ratee', ic(bon ? 'juste' : 'faux'), `<span>${md(t)}</span><small>Ta réponse : <strong>${esc(q.options[sel[k]] ?? '')}</strong></small>${bon ? '' : `<small>Bonne réponse : <strong>${esc(q.options[o])}</strong></small>`}`); });
+    } else if (q.type === 'ordre') {
+      compte = ` · ${q.juste.filter((k, i) => sel[i] === k).length} sur ${q.juste.length}`;
+      lignes = sel.map((k, i) => { const bon = q.juste[i] === k; return rang(bon ? 'bonne' : 'ratee', ic(bon ? 'juste' : 'faux'), `<b class="quoi">${bon ? 'Bonne place' : 'Pas à cette place'} : ${i + 1}</b><span class="texte">${md(q.choix[k])}</span>`); });
+      if (!ok) ordre = boite(`<h3 class="entete">Le bon ordre</h3>${liste(q.juste.map((k, i) => `<div class="info-ligne"><span>${i + 1}. ${md(q.choix[k])}</span></div>`))}`);
+    } else {
+      const plusieurs = q.type === 'plusieurs';
+      lignes = q.choix.map((t, k) => {
+        const juste = q.juste.includes(k), pris = sel.includes(k), etat = juste ? pris || !plusieurs ? 'bonne' : 'manquee' : pris ? 'ratee' : 'passee';
+        const dit = { bonne: plusieurs ? 'Bonne réponse, cochée' : 'Bonne réponse', manquee: 'Bonne réponse, non cochée', ratee: plusieurs ? 'Cochée à tort' : 'Ton choix', passee: '' }[etat];
+        return rang(etat, LETTRES[k], `${dit ? `<b class="quoi">${dit}</b>` : ''}<span class="texte">${md(t)}</span>`);
+      });
+    }
+    const verdict = `<p class="verdict ${ok ? 'bon' : 'pas'}" role="status" tabindex="-1">${ic(ok ? 'bon' : 'pas')}${ok ? 'Juste' : 'Pas encore'}${compte}</p>`;
+    const retour = q.retour ? boite(`<h3 class="entete">Retour du corrigé Moodle</h3><div class="partie retour">${q.retour.map(x => `<p>${md(x)}</p>`).join('')}</div>`) : '';
+    return boite(`${verdict}<ul>${lignes.join('')}</ul>`, 'correction') + ordre + retour;
+  }
+  const quizView = c => enonceQuiz(c.q.q) + (c.q.note ? `<p class="petit doux note-quiz">${esc(c.q.note)}</p>` : '')
+    + (c.item.v ? correctionQuiz(c) + Avis.zone() + source(c) : saisieQuiz(c));
+  function quizBar(c) {
+    if (c.item.v) return barre(bt((session.pos + 1 >= session.items.length ? 'Voir le bilan' : 'Suivante') + ic('suite'), 'data-a="next"', 'plein large'));
+    return c.q.type === 'un' ? '' : barre(bt('Vérifier', 'data-a="quiz-verifier"' + (pret(c) ? '' : ' disabled'), 'plein large'));
+  }
+  function verifierQuiz(c) {
+    if (c.item.v) return;
+    const ok = toutJuste(c.q, c.item.sel || []);
+    c.item.v = 1; record(c.key, c.rev, ok); session.res[session.pos] = ok; saveSession(); window.HEPUsage?.reponse();
+    serie({ focus: '.verdict' });
+    montrer(app.querySelector('.correction'));
+  }
+  // Cocher ou numéroter sans redessiner l'écran : la page ne remonte pas.
+  function toucherQuiz(c, k) {
+    if (c.item.v) return;
+    const sel = c.item.sel || [];
+    if (c.q.type === 'un') { c.item.sel = [k]; return verifierQuiz(c); }
+    c.item.sel = sel.includes(k) ? sel.filter(x => x !== k) : [...sel, k];
+    saveSession();
+    app.querySelectorAll('[data-qz]').forEach(b => {
+      const n = c.item.sel.indexOf(+b.dataset.qz);
+      b.classList.toggle('coche', n >= 0);
+      b.setAttribute(c.q.type === 'ordre' ? 'aria-pressed' : 'aria-checked', String(n >= 0));
+      if (c.q.type === 'ordre') b.querySelector('.lettre').textContent = n >= 0 ? n + 1 : '';
+    });
+    app.querySelector('[data-a="quiz-verifier"]').disabled = !pret(c);
+  }
+  app.addEventListener('change', event => {
+    const k = event.target.dataset?.ligne; if (k === undefined || !session) return;
+    const c = current(); if (c?.item.t !== 'z' || c.item.v) return;
+    const sel = [...(c.item.sel || [])], v = event.target.value;
+    sel[+k] = v === '' ? null : +v; c.item.sel = sel; saveSession();
+    event.target.closest('li').querySelector('.choisi').innerHTML = longue(c.q.options[sel[+k]]);
+    app.querySelector('[data-a="quiz-verifier"]').disabled = !pret(c);
+  });
+  const donneesQuiz = c => {
+    const { q, item, qz } = c;
+    const reponse = q.type === 'associer' ? q.lignes.map(([t, o]) => t + ' : ' + q.options[o]) : q.type === 'ordre' ? q.juste.map((k, i) => (i + 1) + '. ' + q.choix[k]) : q.juste.map(k => LETTRES[k] + '. ' + q.choix[k]);
+    const propose = q.type === 'associer' ? [...q.lignes.map(([t]) => '- ' + t), 'Réponses au choix : ' + q.options.join(' | ')] : q.choix.map((t, k) => LETTRES[k] + '. ' + t);
+    return { repo, paquet: item.d, carte: q.id, revision: c.rev, source: `${qz.titre} · cours ${q.cours}, question ${q.num}`, situation: '', question: q.q + '\n\n' + propose.join('\n'), copie: '', reponse: reponse.join('\n').slice(0, 8000) };
+  };
+
   // ---------- Avis : le bloc ouvert sous la réponse (deux pouces et un message) ----------
   const donneesQcm = c => {
     const { item } = c, { q, step } = c.e;
@@ -813,7 +927,8 @@
   // À rappeler après chaque dessin de l'écran : le bloc n'est là que si la réponse est ouverte.
   function brancherAvis(c) {
     const node = app.querySelector('.avis'); if (!node) return;
-    if (c.item.t === 'q') Avis.brancherQcm(node, () => donneesQcm(c));
+    if (c.item.t === 'z') Avis.brancherCarte(node, () => donneesQuiz(c));
+    else if (c.item.t === 'q') Avis.brancherQcm(node, () => donneesQcm(c));
     else Avis.brancherCarte(node, () => donneesCarte(c));
   }
 
@@ -825,18 +940,19 @@
     session.items.forEach((item, i) => {
       if (session.res[i] !== false) return;
       let titre = '', ou = '';
-      if (item.t === 'c') { const d = paquets.get(item.d), c = d?.cards.get(item.i); if (c) { titre = md(c.notion); ou = esc(c.bloc || d.titre); } }
+      if (item.t === 'z') { const q = quiz.get(item.d)?.byId.get(item.i); if (q) { const t = q.q.split('\n')[0]; titre = `Cours ${q.cours} · question ${q.num}`; ou = esc(t.length > 110 ? t.slice(0, 109).trimEnd() + '…' : t); } }
+      else if (item.t === 'c') { const d = paquets.get(item.d), c = d?.cards.get(item.i); if (c) { titre = md(c.notion); ou = esc(c.bloc || d.titre); } }
       else { const b = banques.get(item.b), e = b?.byId.get(item.e + '|' + item.s), a = b?.attentes.get(e?.step.attenteId); if (e) { titre = a?.label ? esc(a.label) : md(e.step.prompt); ou = 'QCM · ' + esc(b.groups.get(e.q.courseGroupKey) || ''); } }
       if (titre) rates.set(titre, (rates.get(titre) || new Set()).add(ou));
     });
-    const j = jour(m), suite = conseil(), plein = suite.fini || !m.passe && j.fait >= j.but;
+    const j = jour(m), suite = conseil(), duQuiz = modeQuiz(session.mode), plein = !duQuiz && (suite.fini || !m.passe && j.fait >= j.but);
     const p = blocDe(session), taille = session.items.length <= COURTE ? COURTE : SERIE;
-    const bouton = suite.fini || /(^|:)(tout|complet|cas|type:(schema|liste)|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
+    const bouton = duQuiz ? bt('Terminer', 'data-a="quit"', 'plein large') : suite.fini || /(^|:)(tout|complet|cas|type:(schema|liste)|sens:[a-z-]+(:libre)?)$/.test(session.mode) ? bt('Terminer', 'data-a="accueil"', 'plein large')
       : plein ? bt(`${esc(nomCourt(suite.m))} · ${composer(suite.m, 'serie', SERIE).length}`, `data-start="${suite.m.id}|serie|${SERIE}"`, 'plein large')
         : bt('Encore une série', `data-start="${m.id}|${p ? 'partie:' + p.id : 'serie'}|${taille}"`, 'plein large');
     app.innerHTML = `<header class="haut">${bt(ic('gauche') + 'Aujourd’hui', 'data-a="accueil"', 'nu')}<span></span><span></span></header>
-      <div class="corps"><section class="score" tabindex="-1"><h1 class="chiffres">${ok} sur ${rep.length}</h1>${plein ? `<p class="fait">${ic('juste')}Programme ${suite.fini ? 'du jour' : 'de ' + esc(nomCourt(m))} terminé</p>` : ''}<p>${ko ? `${pl(ko, 'question')} à revoir : ${ko > 1 ? 'elles reviennent' : 'elle revient'} ${/:sens:/.test(session.mode) ? 'en premier quand tu relances cette partie' : 'dès la prochaine série'}.` : 'Tout était su. Ces questions reviendront une fois, un autre jour, pour confirmer.'}</p></section>
-      ${rates.size ? boite(`<h2 class="entete">À relire dans ton bloc</h2>${liste([...rates].map(([t, o]) => `<div class="info-ligne"><span>${t}<small>${[...o].join(' ; ')}</small></span></div>`))}`) : ''}</div>
+      <div class="corps"><section class="score" tabindex="-1"><h1 class="chiffres">${ok} sur ${rep.length}</h1>${plein ? `<p class="fait">${ic('juste')}Programme ${suite.fini ? 'du jour' : 'de ' + esc(nomCourt(m))} terminé</p>` : ''}<p>${duQuiz ? ko ? `${pl(ko, 'question')} à revoir : tu peux refaire ce quiz quand tu veux.` : 'Tout juste.' : ko ? `${pl(ko, 'question')} à revoir : ${ko > 1 ? 'elles reviennent' : 'elle revient'} ${/:sens:/.test(session.mode) ? 'en premier quand tu relances cette partie' : 'dès la prochaine série'}.` : 'Tout était su. Ces questions reviendront une fois, un autre jour, pour confirmer.'}</p></section>
+      ${rates.size ? boite(`<h2 class="entete">${duQuiz ? 'Questions ratées' : 'À relire dans ton bloc'}</h2>${liste([...rates].map(([t, o]) => `<div class="info-ligne"><span>${t}<small>${[...o].join(' ; ')}</small></span></div>`))}`) : ''}</div>
       ${barre(bouton)}`;
     window.scrollTo(0, 0);
     app.querySelector('.score').focus({ preventScroll: true });
@@ -1053,6 +1169,8 @@
       placeWord(ui.active, d.pick);
       return void app.querySelector('[data-pick], .barre .bt')?.focus({ preventScroll: true });
     }
+    if (d.quiz !== undefined) { const [cible, cours] = d.quiz.split('|'); return startQuiz(cible, +cours); }
+    if (d.qz !== undefined && c?.item.t === 'z') return toucherQuiz(c, +d.qz);
     if (d.choice !== undefined && c?.item.t === 'q') {
       if (c.item.c !== undefined) return;
       c.item.c = d.choice;
@@ -1076,6 +1194,8 @@
         return;
       }
       case 'choisir': return choisir(d.cible);
+      case 'quiz': return feuilleQuiz(d.cible);
+      case 'quiz-verifier': return verifierQuiz(c);
       case 'resume': return go('s');
       case 'quit': return go(origine);
       case 'prev': session.pos = Math.max(0, session.pos - 1); ui = null; saveSession(); return serie();

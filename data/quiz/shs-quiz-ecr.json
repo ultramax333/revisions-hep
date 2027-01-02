@@ -1,0 +1,896 @@
+{
+ "format": "hep-quiz/1",
+ "id": "shs-quiz-ecr",
+ "partie": "ecr",
+ "titre": "Quiz du cours · Éthique et cultures religieuses",
+ "cours": [
+  {
+   "n": 1
+  },
+  {
+   "n": 2
+  },
+  {
+   "n": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "q101",
+   "cours": 1,
+   "num": 1,
+   "type": "un",
+   "q": "Selon le cours, qu’est-ce que la pensée compréhensive cherche principalement à comprendre ?",
+   "retour": [
+    "**B. Correct :** La pensée compréhensive cherche à comprendre le sens d’un phénomène religieux. Celui-ci peut notamment être un rite, un texte, un objet, une institution ou encore une pratique."
+   ],
+   "choix": [
+    "Si un phénomène religieux est historiquement ou scientifiquement vrai.",
+    "Le sens d’un phénomène religieux.",
+    "Si une pratique religieuse est moralement acceptable.",
+    "L’évolution statistique des appartenances religieuses."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q102",
+   "cours": 1,
+   "num": 2,
+   "type": "un",
+   "q": "Parmi les propositions suivantes, laquelle définit correctement un artefact religieux selon le cours ?",
+   "retour": [
+    "**C. Correct :** Un artefact religieux est un objet créé ou utilisé par des croyants dans le cadre de pratiques spirituelles ou religieuses et souvent doté d’une signification sacrée ou symbolique. Dans une approche compréhensive, il s’agit notamment de chercher à comprendre le sens que cet objet revêt pour les personnes qui l’utilisent."
+   ],
+   "choix": [
+    "Un objet reconnu comme sacré par l’ensemble des membres d’une tradition religieuse.",
+    "Un objet ancien conservé en raison de son importance historique ou culturelle.",
+    "Un objet utilisé dans un contexte religieux et porteur d’une signification sacrée ou symbolique.",
+    "Un objet dont la fonction principale est de représenter matériellement une divinité."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q103",
+   "cours": 1,
+   "num": 3,
+   "type": "plusieurs",
+   "q": "Des élèves étudient un récit religieux. Parmi les questions suivantes, lesquelles correspondent à une approche compréhensive ? (plusieurs réponses possibles)",
+   "retour": [
+    "**B, C et D. Correct** : L’approche compréhensive ne cherche pas prioritairement à établir si le phénomène est « vrai » historiquement ou physiquement. Elle privilégie les questions portant sur son sens, sur son inscription dans un système religieux et sur les relations qu’il entretient avec d’autres phénomènes."
+   ],
+   "choix": [
+    "Cet événement s’est-il réellement déroulé exactement de cette manière ?",
+    "Quel sens ce récit revêt-il pour les fidèles de cette tradition ?",
+    "Comment ce récit s’intègre-t-il dans le système religieux étudié ?",
+    "Retrouve-t-on certains éléments dans d’autres récits ?",
+    "Peut-on scientifiquement prouver que ce récit est vrai ?"
+   ],
+   "juste": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "q104",
+   "cours": 1,
+   "num": 4,
+   "type": "plusieurs",
+   "q": "Selon le cours, qu’implique l’exercice d’une pensée compréhensive en sciences des religions ? Plusieurs réponses sont correctes.",
+   "retour": [
+    "**A. Correct.** Le sens d’un phénomène religieux n’étant pas immédiatement donné, la pensée compréhensive cherche à le recomposer, le reconstituer ou le reconstruire à partir de différents éléments.",
+    "**B. Incorrect.** Les productions de sens des chercheurs ne remplacent pas celles des croyants. Le cours précise qu’aucune de ces productions de sens n’est à négliger.",
+    "**C. Correct.** Il s’agit de prendre en compte le sens que le phénomène revêt pour les croyants ou fidèles (attribution interne) ainsi que le sens attribué par celui qui l’étudie (attribution externe).",
+    "**D. Correct.** La pensée compréhensive accorde une attention particulière aux symboles et aux objets religieux ou artefacts, notamment à la fonction symbolique qu’ils remplissent dans un système de croyances.",
+    "**E. Incorrect.** La pensée compréhensive cherche prioritairement à comprendre le sens du phénomène religieux et non à établir la vérité des croyances ou la seule historicité des récits."
+   ],
+   "choix": [
+    "Recomposer ou reconstruire le sens d’un phénomène religieux à partir de différents éléments.",
+    "Privilégier l’explication donnée par les chercheurs lorsque celle-ci diffère de celle des croyants.",
+    "Prendre en compte aussi bien les attributions internes qu’externes du sens.",
+    "Porter une attention particulière aux symboles et à la fonction symbolique des artefacts religieux.",
+    "Déterminer si les récits et les croyances étudiés correspondent à des faits historiquement avérés."
+   ],
+   "juste": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "q105",
+   "cours": 1,
+   "num": 5,
+   "type": "associer",
+   "q": "Associez chaque situation au concept correspondant.",
+   "retour": [
+    "**A → Perspective émique** : attribution interne du sens, depuis l’intérieur du groupe concerné.",
+    "**B → Perspective étique :** attribution externe du sens, notamment celle des chercheurs et spécialistes.",
+    "**C → Comparaison différentielle :** observation des similitudes et des différences entre deux phénomènes religieux en vue de les différencier.",
+    "**D → Spirale herméneutique :** processus évolutif dans lequel l’interprétation transforme la question de départ et en fait apparaître de nouvelles."
+   ],
+   "options": [
+    "Comparaison différentielle",
+    "Perspective émique",
+    "Perspective étique",
+    "Spirale herméneutique"
+   ],
+   "lignes": [
+    [
+     "A. Une personne croyante explique le sens que revêt pour elle un rite pratiqué dans sa tradition religieuse.",
+     1
+    ],
+    [
+     "B. Une chercheuse analyse différentes sources pour reconstruire le sens de ce même rite.",
+     2
+    ],
+    [
+     "C. Des élèves observent les similitudes et les différences entre deux phénomènes religieux afin de mieux mettre en évidence leur spécificité.",
+     0
+    ],
+    [
+     "D. Au cours de leur recherche, les élèves modifient leur question de départ et formulent de nouvelles questions à partir de l’interprétation des sources.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "q106",
+   "cours": 1,
+   "num": 6,
+   "type": "un",
+   "q": "Des élèves étudient un pèlerinage religieux. Ils disposent de documents présentant le trajet effectué par les pèlerins, les lieux visités, certains objets emportés, les gestes accomplis ainsi que des témoignages dans lesquels des participants expliquent le sens qu’ils donnent à cette pratique.\nDans une perspective de pensée compréhensive, pourquoi est-il pertinent de mettre ces différents éléments en relation ? Une seule réponse correcte.",
+   "retour": [
+    "**C. Correct :** La pensée compréhensive permet de développer une approche systémique : chaque élément peut faire sens par rapport aux autres. Il s’agit de comprendre non seulement le sens d’un phénomène religieux, mais également les relations de sens entre ses différentes composantes."
+   ],
+   "choix": [
+    "Pour identifier l’élément qui explique à lui seul la signification du pèlerinage.",
+    "Pour distinguer les éléments religieux des éléments qui relèvent uniquement de la culture.",
+    "Pour comprendre comment différents éléments prennent sens les uns par rapport aux autres au sein du phénomène étudié.",
+    "Pour vérifier si les pèlerins attribuent tous la même signification à cette pratique."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q107",
+   "cours": 1,
+   "num": 7,
+   "type": "plusieurs",
+   "q": "Parmi les affirmations suivantes concernant la problématisation en histoire et sciences des religions (HSR), lesquelles sont correctes ? (plusieurs réponses possibles)",
+   "retour": [
+    "**A. Correct :** La problématisation permet de mettre en œuvre la pensée compréhensive.",
+    "**B. Incorrect :** Elle ne vise pas principalement à décider de la vérité ou de la fausseté d’une croyance.",
+    "**C. Correct :** Elle questionne le sens et les relations de sens du phénomène étudié.",
+    "**D. Correct :** La problématisation présuppose une mise à distance.",
+    "**E. Correct :** Cette mise à distance passe notamment par l’examen critique et la confrontation de sources, de documents ou d’interprétations"
+   ],
+   "choix": [
+    "Elle permet d’opérationnaliser la pensée compréhensive, c’est-à-dire de la mettre au travail.",
+    "Elle consiste principalement à déterminer si une croyance religieuse est vraie ou fausse.",
+    "Elle revient notamment à questionner le sens et les relations de sens du phénomène étudié.",
+    "Elle suppose une mise à distance.",
+    "La mise à distance peut passer par la confrontation de sources, de documents ou d’interprétations différentes."
+   ],
+   "juste": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "q108",
+   "cours": 1,
+   "num": 8,
+   "type": "associer",
+   "q": "Selon le cours, une question philosophique se reconnaît à la fois à son contenu et à sa formulation. Associez chaque caractéristique à la bonne catégorie.",
+   "retour": [
+    "**Contenu de la question philosophique : A ; C ; E**",
+    "**Formulation de la question philosophique : B; D; F**",
+    "Du point de vue de son contenu, une question philosophique interroge le sens, la finalité ou la valeur d’une situation ou d’un phénomène pour l’être humain. Du point de vue de sa formulation, elle est générale, véhicule des notions abstraites et est ouverte."
+   ],
+   "options": [
+    "Contenu de la question philosophique",
+    "Formulation de la question philosophique"
+   ],
+   "lignes": [
+    [
+     "A. Elle interroge le sens.",
+     0
+    ],
+    [
+     "B. Elle est générale.",
+     1
+    ],
+    [
+     "C. Elle interroge la finalité.",
+     0
+    ],
+    [
+     "D. Elle véhicule des notions abstraites.",
+     1
+    ],
+    [
+     "E. Elle interroge la valeur.",
+     0
+    ],
+    [
+     "F. Elle est ouverte.",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q109",
+   "cours": 1,
+   "num": 9,
+   "type": "ordre",
+   "q": "Replacez dans l’ordre les trois actes du philosopher présentés dans le cours.",
+   "retour": [
+    "**Ordre correct :**",
+    "**1) Formuler une question philosophique en lien avec une thématique ;**",
+    "**2) Problématiser ;**",
+    "**3) Argumenter.**",
+    "L’acte de problématiser est également étroitement lié à celui qui consiste à conceptualiser."
+   ],
+   "choix": [
+    "Argumenter",
+    "Formuler une question philosophique en lien avec la thématique.",
+    "Problématiser"
+   ],
+   "juste": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "q110",
+   "cours": 1,
+   "num": 10,
+   "type": "associer",
+   "q": "À partir de la question « Peut-on être libre sans respecter de règles ? », associez chaque démarche à l’opération de problématisation correspondante.",
+   "retour": [
+    "**A → Expliciter les présupposés**",
+    "**B → Analyser l’embrayeur**",
+    "**C → Repérer le champ de l’interrogation**",
+    "**D → Analyser la notion-clé**",
+    "**E → Analyser les notions secondaires**",
+    "**F → Chercher le problème sous la question**"
+   ],
+   "options": [
+    "Analyser la notion-clé",
+    "Analyser l’embrayeur",
+    "Analyser les notions secondaires",
+    "Chercher le problème sous la question",
+    "Expliciter les présupposés",
+    "Repérer le champ de l’interrogation"
+   ],
+   "lignes": [
+    [
+     "A. Se demander si la question suppose qu’il existe une tension entre le fait d’être libre et celui de respecter des règles.",
+     4
+    ],
+    [
+     "B. Examiner ce que signifie ici la formulation « Peut-on ? ».",
+     1
+    ],
+    [
+     "C. Se demander si la question relève principalement d’une interrogation éthique, politique ou anthropologique.",
+     5
+    ],
+    [
+     "D. Clarifier les différentes significations que peut prendre la notion de « liberté ».",
+     0
+    ],
+    [
+     "E. Identifier et préciser ce que l’on entend par « règles ».",
+     2
+    ],
+    [
+     "F. Se demander si le respect de règles limite nécessairement la liberté ou s’il peut, au contraire, contribuer à la rendre possible.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "q201",
+   "cours": 2,
+   "num": 1,
+   "type": "plusieurs",
+   "q": "Parmi les affirmations suivantes concernant l'histoire et le statut de l'enseignement de l'éthique et cultures religieuses (ECR), lesquelles sont correctes ?\nPlusieurs réponses possibles.",
+   "retour": [
+    "**A. Correct.** L'ECR est dispensée à tous les élèves dans le respect des convictions de chacun. Dans le canton de Vaud, elle est associée à l'enseignement de l'histoire.",
+    "**B. Incorrect.** Il s'agit d'un changement de paradigme : on passe d'un enseignement biblique à vocation notamment morale à un enseignement culturel des religions auquel s'ajoute l'éthique comme domaine de réflexion à part entière.",
+    "**C. Incorrect.** Les récits bibliques occupent toujours une place dans les contenus d'enseignement. C'est leur proportion et surtout la manière de les aborder qui ont évolué.",
+    "**D. Correct.** L'ECR est une discipline cantonale. Chaque canton peut l'adopter et l'adapter.",
+    "**E. Correct.** Selon les directives présentées dans le cours, les objectifs de cultures religieuses ne sont pas évalués pour eux-mêmes, mais sont intégrés dans une évaluation d'histoire."
+   ],
+   "choix": [
+    "Dans le canton de Vaud, l'ECR est une discipline obligatoire dont l'enseignement est associé à celui de l'histoire.",
+    "Le passage de l'histoire biblique à l'ECR en 2011 correspond principalement à un changement de dénomination de la discipline.",
+    "L'instauration de l'ECR a entraîné la disparition des récits bibliques des contenus d'enseignement.",
+    "Chaque canton dispose de la liberté d'adopter et d'adapter l'enseignement de l'ECR.",
+    "Les objectifs de cultures religieuses sont intégrés dans le cadre d'une évaluation d'histoire dans le canton de Vaud."
+   ],
+   "juste": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "q202",
+   "cours": 2,
+   "num": 2,
+   "type": "plusieurs",
+   "q": "Parmi les affirmations suivantes concernant la neutralité confessionnelle et la laïcité, lesquelles sont correctes ? (plusieurs réponses correctes)",
+   "retour": [
+    "**A. Correct :** La neutralité confessionnelle ne cherche pas à bannir la religion de l’espace scolaire, mais à éviter tout conflit confessionnel. Elle rend possible l’ECR (Éthique et culture religieuse) comme discipline scolaire.",
+    "**B. Correct :** Dans ces cantons, la laïcité est le cadre : l’État et l’école doivent rester séparés du religieux. L’accent est mis sur la liberté de conscience et le respect de l’ordre public.",
+    "**C. Incorrect :** L’enseignant peut (et doit) enseigner le fait religieux, mais sans chercher à convaincre. La neutralité est une méthodologie : détachement critique, distance réflexive.",
+    "**D. Correct :** Selon Awaïs, l’enseignant doit aborder les religions avec un regard neutre, scientifique, et s’abstenir de toute prise de position confessionnelle. Le prosélytisme est explicitement proscrit.",
+    "**E. Incorrect :** Les élèves sont libres de porter des signes religieux (voile, croix, kippa, etc.). En revanche, les enseignants sont soumis à une obligation de neutralité et ne peuvent afficher de signes religieux dans leur fonction.",
+    "**F. Correct :** la laïcité et la neutralité confessionnelle ont deux points communs : la mise à distance du politique et du religieux ainsi que l’égalité politique des citoyennes et des citoyens. Elles se distinguent notamment par le degré de cette mise à distance, leur rapport au religieux et leurs finalités."
+   ],
+   "choix": [
+    "Dans le canton de Vaud, la neutralité confessionnelle permet l’enseignement des religions à l’école publique, car elle vise la paix confessionnelle.",
+    "Dans les cantons de Genève et Neuchâtel, la laïcité impose une séparation plus stricte entre sphères religieuse et politique,  pour protéger la liberté de croyance de chaque citoyenne et citoyen.",
+    "Selon Awaïs, la posture de neutralité de l’enseignant signifie ne jamais aborder les religions en classe.",
+    "La posture de neutralité de l’enseignant implique un détachement méthodologique et l’interdiction de tout prosélytisme.",
+    "Le port de signes religieux par les élèves est interdit par principe dans l’école publique vaudoise.",
+    "La laïcité et la neutralité confessionnelle se distinguent par leur rapport au religieux, mais partagent le principe d’égalité politique des citoyennes et des citoyens."
+   ],
+   "juste": [
+    0,
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "q203",
+   "cours": 2,
+   "num": 3,
+   "type": "un",
+   "q": "Selon le cours, qu’implique le principe de diversité reconnu par l’UNESCO ? (une seule réponse correcte)",
+   "retour": [
+    "**A. Incorrect :** Cette proposition est réductrice : c’est vrai que la diversité est un fait social, mais l’UNESCO insiste aussi sur son ancrage philosophique et sur la nécessité de la valoriser.",
+    "**B. Correct :** L’UNESCO rappelle que la diversité n’est pas seulement un fait social observable (multiplicité des cultures, religions, langues…), mais aussi une valeur à promouvoir. Elle doit être protégée et considérée comme essentielle à l’humanité, au même titre que la biodiversité pour le vivant (Wolton, 2015).",
+    "**C. Incorrect :** La diversité inclut bien le religieux, mais ne s’y limite pas : elle concerne aussi les langues, les cultures, les traditions.",
+    "**D. Incorrect :** La diversité est aussi une réalité culturelle et philosophique, pas seulement un problème à gérer politiquement."
+   ],
+   "choix": [
+    "Considérer la diversité principalement comme un fait culturel observé dans les sociétés humaines.",
+    "Considérer la diversité comme un principe à la fois social (multiples expressions culturelles) et philosophique (réalité à valoriser).",
+    "Comprendre la diversité comme une question essentiellement religieuse.",
+    "Considérer la diversité comme un enjeu uniquement politique lié à la gestion des différences entre groupes."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q204",
+   "cours": 2,
+   "num": 4,
+   "type": "associer",
+   "q": "Bauman & Stolz (2009), distingue 3 formes de diversité religieuse (culturelle, sociale et individuelle). Associez chaque exemple à la forme de diversité religieuse qu’il illustre.",
+   "retour": [
+    "**A → Culturelle :** Cela illustre la diversité culturelle : les croyances, mythes et représentations d’une religion. Ici, l’hindouisme propose une pluralité de divinités et de symboles.",
+    "**B → Individuelle :** Cet exemple illustre la diversité individuelle : un même individu peut combiner différentes appartenances ou croyances. Ici, Lucienne illustre aussi le syncrétisme religieux, en combinant une appartenance chrétienne avec une croyance bouddhiste.",
+    "**C → Sociale :** C’est un exemple de diversité sociale : la répartition historique et territoriale des religions, leur poids dans la société et leurs liens avec l’État.",
+    "**D. → Culturelle :** C’est une diversité culturelle interne : à l’intérieur d’une même religion, on trouve plusieurs courants, traditions ou interprétations."
+   ],
+   "options": [
+    "Diversité religieuse culturelle",
+    "Diversité religieuse individuelle",
+    "Diversité religieuse sociale"
+   ],
+   "lignes": [
+    [
+     "A. Dans l’hindouisme, on trouve une multitude de dieux et de représentations (Ganesh, Vishnu, Shiva).",
+     0
+    ],
+    [
+     "B. Lucienne, baptisée chrétienne réformée, dit croire à la réincarnation (croyance empruntée au bouddhisme).",
+     1
+    ],
+    [
+     "C. En Suisse, le protestantisme et le catholicisme existent depuis des siècles, avec des répartitions différentes selon les cantons.",
+     2
+    ],
+    [
+     "D. Dans le judaïsme, on distingue des tendances comme le judaïsme libéral et le judaïsme orthodoxe.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q205",
+   "cours": 2,
+   "num": 5,
+   "type": "plusieurs",
+   "q": "Selon le cours, quelles affirmations concernant les finalités et les visées de l’éthique et cultures religieuses sont correctes ?\nPlusieurs réponses possibles.",
+   "retour": [
+    "**A. Correct.** L'ECR appartient au domaine des sciences humaines et sociales (SHS). Elle en partage donc les finalités.",
+    "**B. Incorrect.** Les visées sont propres à la discipline. Ce sont les objectifs d'apprentissage qui sont définis en fonction des trois cycles.",
+    "**C. Correct.** Cette visée correspond au volet des cultures religieuses.",
+    "**D. Incorrect.** Ces trois finalités sont communes aux disciplines du domaine des sciences humaines et sociales et ne sont pas spécifiques à l'ECR.",
+    "**E. Correct.** Cette visée correspond au volet de l'éthique."
+   ],
+   "choix": [
+    "Les finalités de l’ECR sont communes aux disciplines du domaine des sciences humaines et sociales.",
+    "Les visées de l’ECR sont définies séparément pour chacun des trois cycles d’apprentissage.",
+    "La découverte de la diversité des cultures et des traditions religieuses et humanistes constitue l’une des visées de l’ECR.",
+    "Les finalités civique ou patrimoniale, intellectuelle ou critique et pratique sont propre à l’ECR.",
+    "Le développement du sens d’une responsabilité éthique constitue l’une des visées de l’ECR."
+   ],
+   "juste": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "q206",
+   "cours": 2,
+   "num": 6,
+   "type": "plusieurs",
+   "q": "À partir de l’extrait de Hart (2008) présenté dans le cours, quelles affirmations permettent de comprendre la polysémie du concept de responsabilité ? Plusieurs réponses possibles.",
+   "retour": [
+    "**A. Correct :** dans l’extrait de Hart, le capitaine est responsable de la sécurité des passagers en vertu du rôle qu’il occupe et des devoirs qui y sont associés.",
+    "**B. Incorrect :** devoir répondre devant la loi d’un dommage commis constitue l’une des significations de la responsabilité, mais ce n’est pas la seule.",
+    "**C. Correct :** la responsabilité peut également renvoyer à une capacité, notamment celle de tenir le rôle qui nous est attribué.",
+    "**D. Incorrect :** l’extrait de Hart montre précisément que le concept de responsabilité revêt différentes significations selon le contexte dans lequel il est employé, notamment juridique ou moral.",
+    "**E. Correct :** dans le domaine moral, la responsabilité peut être considérée comme une vertu, c’est-à-dire une qualité morale, tandis que l’irresponsabilité constitue un vice."
+   ],
+   "choix": [
+    "La responsabilité peut renvoyer aux devoirs qu’une personne doit remplir en vertu du rôle qu’elle occupe.",
+    "La responsabilité suppose nécessairement qu’une personne ait commis un dommage dont elle doit répondre.",
+    "La responsabilité peut désigner la capacité d’une personne à assumer le rôle qui lui est attribué.",
+    "La responsabilité possède une signification identique dans les domaines juridique et moral.",
+    "La responsabilité peut désigner une qualité morale attribuée à une personne."
+   ],
+   "juste": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "q207",
+   "cours": 2,
+   "num": 7,
+   "type": "un",
+   "q": "Selon le cours, pourquoi la responsabilité éthique peut-elle être considérée comme un concept intégrateur de l'éthique, présent dans des domaines aussi différents que l'enseignement, la consommation ou la médecine ?",
+   "retour": [
+    "**A. Incorrect.** La responsabilité éthique ne se réduit pas au respect des devoirs et des obligations. Elle implique également de répondre à la vulnérabilité d'autrui.",
+    "**B. Correct.** Selon Pommier (2013), le point commun aux différents domaines de la responsabilité éthique réside dans le fait de prendre soin d'une réalité fragile qui, laissée à elle-même, pourrait dépérir. La responsabilité éthique met ainsi en relation le pouvoir d'agir, la fragilité et la vulnérabilité.",
+    "**C. Incorrect.** Cette proposition renvoie principalement à la responsabilité juridique. La responsabilité éthique ne se limite pas à devoir répondre d'un dommage déjà commis.",
+    "**D. Incorrect.** La responsabilité éthique ne porte pas uniquement sur soi-même et son autonomie. Elle implique une attention à l'autre et à ce qui est vulnérable."
+   ],
+   "choix": [
+    "Parce qu'elle consiste à respecter les obligations définies par les règles propres à chaque domaine.",
+    "Parce qu'elle implique de prendre soin d'une réalité fragile ou vulnérable sur laquelle nos actions peuvent avoir des effets.",
+    "Parce qu'elle repose sur l'évaluation des dommages causés afin de déterminer qui doit en répondre juridiquement.",
+    "Parce qu'elle consiste à développer son autonomie afin de pouvoir assumer seul les conséquences de ses décisions."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q208",
+   "cours": 2,
+   "num": 8,
+   "type": "associer",
+   "q": "Associez chaque situation décrite à l’échelle de contexte socio-religieux correspondante (micro, méso, macro).",
+   "retour": [
+    "**Situation A → Macro :** On passe à l’échelle nationale, en travaillant sur des phénomènes de société globaux (statistiques, grandes tendances).",
+    "**Situation B → Micro :** Ici, on est dans le quotidien immédiat des élèves : la classe, la famille, l’échelle de l’école ou du quartier. Cette discussion entre les élèves permet de travailler l’altérité à petite échelle, en confrontant directement les expériences personnelles. C’est ce contexte qui est le plus travaillé au cycle 1.",
+    "**Situation C → Meso :** On élargit l’observation à une collectivité plus large que la classe, mais qui reste locale : le canton. On parle ici de groupes et communautés religieuses. Un tel travail aide à comprendre la diversité sociale et territoriale des pratiques religieuses dans un espace donné."
+   ],
+   "options": [
+    "Macro",
+    "Meso",
+    "Micro"
+   ],
+   "lignes": [
+    [
+     "Situation A. Dans le cadre d’un projet interdisciplinaire, les élèves analysent l’évolution de l’appartenance religieuse en Suisse à partir de données statistiques nationales.",
+     0
+    ],
+    [
+     "Situation B. En classe, des élèves échangent sur les différentes fêtes religieuses qu’ils vivent en famille et expliquent les différences de pratiques.",
+     2
+    ],
+    [
+     "Situation C. Des élèves comparent le nombre de lieux de culte de différentes religions présents dans le canton de Vaud.",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q209",
+   "cours": 2,
+   "num": 9,
+   "type": "associer",
+   "q": "Associez chaque définition à son concept.",
+   "retour": [
+    "**A → Appartenance religieuse :** il s’agit d’une affiliation religieuse déclarée. Celle-ci ne renseigne pas nécessairement sur le degré de pratique de la personne.",
+    "**B → Prosélytisme :** dans le contexte scolaire, il est interdit. L’enseignement doit respecter la neutralité confessionnelle, sans chercher à convaincre les élèves d’adhérer à une croyance.",
+    "**C → Syncrétisme religieux :** l’individu combine des éléments de croyances issus de différentes traditions religieuses.",
+    "**D → Fait religieux :** cette notion permet d’appréhender les phénomènes religieux comme des objets d’étude à travers différentes approches disciplinaires, notamment historiques, sociologiques et anthropologiques.",
+    "**E → Altérité :** ce concept permet de reconnaître et de penser la différence. Découvrir une tradition religieuse différente de la sienne et apprendre à la comprendre permet de travailler l’altérité.",
+    "**F → Problématique éthique :** elle concerne les implications des actions humaines sur les autres êtres humains et, plus largement, sur le vivant."
+   ],
+   "options": [
+    "Altérité",
+    "Appartenance religieuse",
+    "Fait religieux",
+    "Problématique éthique",
+    "Prosélytisme",
+    "Syncrétisme religieux"
+   ],
+   "lignes": [
+    [
+     "Définition A : Affiliation d’une personne à une religion (Dutoit & Girardet, 2016)",
+     1
+    ],
+    [
+     "Définition B : Zèle déployé pour attirer de nouveaux adeptes, pour propager une doctrine.",
+     4
+    ],
+    [
+     "Définition C : Religion composée personnellement à partir d’éléments issus de plusieurs traditions.",
+     5
+    ],
+    [
+     "Définition D : Expression qui vise à saisir les phénomènes religieux comme faits historiques et sociaux à travers diverses approches disciplinaires.",
+     2
+    ],
+    [
+     "Définition E : Concept culturel qui renvoie à l’autre et à l’ailleurs, par opposition à la notion d’identité.",
+     0
+    ],
+    [
+     "Définition F : Concerne les implications des actions humaines sur autrui et plus largement sur le vivant.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "q210",
+   "cours": 2,
+   "num": 10,
+   "type": "un",
+   "q": "Selon les explications du cours, quelle affirmation distingue correctement les valeurs humanistes des valeurs religieuses ? (une seule réponse correcte)",
+   "retour": [
+    "**A. Correct :** Graines de Paix (2024) : les valeurs humanistes relient les personnes, favorisent des relations harmonieuses et le lien avec autrui. Piaget (1923) : les valeurs religieuses se distinguent, car elles trouvent leur garantie dans une valeur absolue, qui est Dieu.",
+    "**B. Incorrect :** les valeurs humanistes ne sont pas limitées à l’Occident, elles concernent toutes les sociétés.",
+    "**C. Incorrect :** C’est une réduction caricaturale non mentionnée dans le cours. Ni les humanistes ne se limitent à la science, ni les religieuses uniquement à la morale.",
+    "**D. Incorrect :** Le cours insiste précisément sur la différence de fondement : les valeurs humanistes sont dites immanentes : elles prennent leur sens à l’intérieur de la vie humaine et sociale, comme la solidarité, le respect, ou le dialogue. Les valeurs religieuses sont dites transcendantes : elles trouvent leur justification dans une référence à Dieu ou à une réalité supérieure (ex. pardon ou bonté, compris comme attributs divins). Ainsi, une même valeur (comme le partage) peut exister dans les deux registres, mais sa justification n’est pas la même."
+   ],
+   "choix": [
+    "Les valeurs humanistes visent le bien-être social, l’éducation, la pensée critique et le dialogue, tandis que les valeurs religieuses s'ancrent dans une référence à Dieu ou à une réalité supérieure.",
+    "Les valeurs humanistes concernent principalement la culture occidentale alors que les valeurs religieuses sont universelles.",
+    "Les valeurs humanistes se basent sur la science tandis que les valeurs religieuses reposent sur la morale.",
+    "Les valeurs humanistes et religieuses sont totalement identiques et ne présentent aucune différence."
+   ],
+   "juste": [
+    0
+   ]
+  },
+  {
+   "id": "q211",
+   "cours": 2,
+   "num": 11,
+   "type": "associer",
+   "q": "Le fait religieux renvoie à saisir les phénomènes religieux comme fait à la fois historique, sociologique et anthropologique. Cela amène à plusieurs dimensions du fait religieux (collective, matérielle, symbolique, expérientielle / sensible). Associez chaque phénomène religieux à la dimension du fait religieux qu’il illustre principalement.",
+   "retour": [
+    "**A → Matérielle :** La statue est un objet concret, visible, qui matérialise la tradition religieuse et sert de support à la dévotion.",
+    "**B → Collective :** Le pèlerinage est avant tout un rassemblement massif : des millions de personnes suivent en même temps les mêmes rites, organisés par la communauté. Cette situation montre comment le religieux structure une pratique sociale commune.",
+    "**C → Expérientielle / sensible :** On met en avant le vécu intérieur et émotionnel : prier, chanter, ressentir ensemble une expérience spirituelle. Ce qui compte ici, c’est l’expérience sensible que les individus vivent, plus que l’organisation collective.",
+    "**D. → Symbolique :** Ce geste a un sens profond dans le protestantisme : il symbolise le corps et le sang du Christ. On ne s’arrête pas au geste matériel (manger et boire), mais à sa signification religieuse. Il est alors intéressant de faire réfléchir les élèves sur la différence entre le geste « ordinaire » (manger du pain) et le geste « symbolique » (Cène).",
+    "**E. → Matérielle :** Ici, l’accent est mis sur le support écrit sacré : le rouleau est un objet religieux en lui-même, avec une valeur matérielle spécifique (calligraphie, conservation, usage rituel)."
+   ],
+   "options": [
+    "Dimension collective",
+    "Dimension expérientielle / sensible",
+    "Dimension matérielle",
+    "Dimension symbolique"
+   ],
+   "lignes": [
+    [
+     "A. Une statue du Bouddha placée dans un temple.",
+     2
+    ],
+    [
+     "B. Le pèlerinage annuel des musulmans à la Mecque.",
+     0
+    ],
+    [
+     "C. Une célébration où les fidèles chantent ensemble, partagent des émotions et vivent un moment de recueillement.",
+     1
+    ],
+    [
+     "D. Le partage du pain et du vin lors de la Cène (protestantisme).",
+     3
+    ],
+    [
+     "E. Un rouleau de la Torah conservé dans une synagogue et utilisé pour l’étude et le culte.",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "q301",
+   "cours": 3,
+   "num": 1,
+   "type": "un",
+   "q": "Quelle situation d’enseignement illustre le mieux l’idée de communauté collaborative évoquée dans le parcours d’Ann Margaret Sharp ?",
+   "retour": [
+    "**A. Correct :** dans les communautés collaboratives imaginées par Sharp, les enfants s’entraident dans leurs apprentissages. La collaboration repose sur une contribution mutuelle des participants.",
+    "**B. Incorrect :** la répartition du travail ne garantit pas une entraide entre les participants. Ici, chacun réalise sa tâche indépendamment des autres.",
+    "**C. Incorrect :** cette situation repose principalement sur une logique de comparaison des performances individuelles plutôt que sur l’entraide.",
+    "**D. Incorrect :** les élèves réalisent une activité commune, mais la situation ne met pas en évidence une entraide entre eux."
+   ],
+   "choix": [
+    "Des élèves s’entraident pour comprendre une difficulté, partagent leurs connaissances et contribuent mutuellement à leurs apprentissages.",
+    "Des élèves se répartissent les exercices d’un dossier, travaillent individuellement puis réunissent leurs productions sans les discuter.",
+    "Des élèves confrontent leurs résultats afin d’identifier celui qui maîtrise le mieux les connaissances travaillées par le groupe.",
+    "Des élèves réalisent ensemble une activité en suivant les explications et les solutions successivement apportées par l’enseignant."
+   ],
+   "juste": [
+    0
+   ]
+  },
+  {
+   "id": "q302",
+   "cours": 3,
+   "num": 2,
+   "type": "plusieurs",
+   "q": "Selon Ann Margaret Sharp, quelles affirmations caractérisent une communauté de recherche philosophique en classe ?\nPlusieurs réponses possibles.",
+   "retour": [
+    "**A. Correct :** la dimension communautaire de la recherche est fondamentale. Il ne s’agit pas d’une juxtaposition de réflexions individuelles, mais de l’élaboration d’un raisonnement collectif. Cela suppose notamment d’écouter attentivement les autres, de chercher à les comprendre et d’accepter de mettre à l’épreuve ses propres conceptions.",
+    "**B. Incorrect :** dans une CRP, il n’existe pas de corrigé préétabli auquel l’enseignant confronterait les réponses des élèves. C’est la communauté elle-même qui corrige et améliore progressivement ce qui est dit.",
+    "**C. Correct :** les contributions des autres permettent à chacun d’enrichir, de nuancer ou de réviser sa pensée. Par exemple, un contre-exemple peut amener un élève à prendre conscience des limites de son affirmation initiale et à la reformuler.",
+    "**D. Correct :** questionner une inférence revient à examiner le lien entre les éléments avancés et la conclusion qui en est tirée. Par exemple, si un élève affirme qu’une action est juste parce qu’elle respecte une règle, les autres peuvent interroger ce lien en se demandant si le respect d’une règle suffit toujours à rendre une action juste. L’exploration de possibilités alternatives permet ainsi d’approfondir la réflexion et de poursuivre la recherche.",
+    "**E. Incorrect :** la progression d’une communauté de recherche ne se mesure pas nécessairement à l’obtention d’un consensus. Elle repose notamment sur le faillibilisme, c’est-à-dire la reconnaissance du caractère limité et révisable de nos points de vue. Un désaccord peut donc contribuer à faire progresser la recherche en ouvrant de nouvelles pistes de réflexion."
+   ],
+   "choix": [
+    "Les élèves mènent ensemble une enquête à partir de questions communes et problématiques.",
+    "Les élèves élaborent individuellement leurs idées avant de les soumettre à la validation de l’enseignant.",
+    "Les élèves construisent leurs idées à partir de celles des autres et s’offrent mutuellement des contre-exemples.",
+    "Les élèves questionnent les inférences des autres et s’encouragent à proposer des visions et des solutions alternatives.",
+    "Les élèves privilégient la recherche d’un accord commun afin de stabiliser une réponse au problème étudié."
+   ],
+   "juste": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "q303",
+   "cours": 3,
+   "num": 3,
+   "type": "un",
+   "q": "Selon Ann Margaret Sharp (2023), pourquoi le faillibilisme est-il essentiel au progrès d’une communauté de recherche philosophique ?",
+   "retour": [
+    "**A. Incorrect :** reconnaître que nous pouvons nous tromper ne signifie pas que tous les points de vue se valent. Ceux-ci peuvent être questionnés et révisés au cours de la recherche.",
+    "**B. Correct :** selon Sharp, le faillibilisme repose sur le postulat selon lequel nul n’a toujours raison. Nous sommes faillibles, nos points de vue sont limités et nous devons rester ouverts aux différentes façons d’appréhender l’expérience. Cette disposition permet à la communauté de progresser dans sa recherche.",
+    "**C. Incorrect :** le faillibilisme n’exige pas de renoncer à ses jugements personnels ni d’attendre un accord collectif. Il suppose d’accepter que ses propres jugements puissent être révisés.",
+    "**D. Incorrect :** la correction ne repose pas sur une réponse préétablie par l’animateur. La communauté progresse notamment en questionnant et en révisant collectivement ses idées."
+   ],
+   "choix": [
+    "Parce qu’il implique de considérer les différents points de vue comme également valables au sein de la communauté.",
+    "Parce qu’il suppose que les participants reconnaissent les limites de leurs points de vue et restent ouverts à d’autres manières d’appréhender l’expérience.",
+    "Parce qu’il invite les participants à suspendre leurs jugements personnels jusqu’à ce que la communauté parvienne à un accord.",
+    "Parce qu’il permet aux participants de corriger leurs erreurs en confrontant leurs raisonnements à une réponse établie par l’animateur."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q304",
+   "cours": 3,
+   "num": 4,
+   "type": "ordre",
+   "q": "Le déroulement type d’une communauté de recherche philosophique, tel que formalisé par Matthew Lipman, s’organise en trois temps. Classez-les dans l’ordre.",
+   "retour": [
+    "L’ordre correct est le suivant : **1) lecture du récit philosophique, 2) cueillette des questions, 3) délibération.** La lecture du récit constitue l’amorce de l’enquête philosophique. Le récit ne fournit pas une solution au problème, mais présente une multiplicité de perspectives susceptibles de susciter la réflexion et le questionnement des élèves.",
+    "La cueillette des questions est ensuite réalisée par les élèves, qui mettent le récit en résonance avec leur propre expérience et identifient ce qui pose problème. Le groupe doit progressivement aboutir à une question complexe propice à la délibération.",
+    "Enfin, la délibération permet d’élaborer collectivement un raisonnement à partir de la problématique retenue. Les élèves écoutent les autres, mettent à l’épreuve leurs conceptions initiales et participent à l’autocorrection collective.",
+    "Ainsi, on lit pour penser, on questionne pour chercher, on délibère pour construire ensemble une pensée philosophique."
+   ],
+   "choix": [
+    "La cueillette des questions",
+    "La délibération (dialogue philosophique)",
+    "La lecture du récit philosophique"
+   ],
+   "juste": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "q305",
+   "cours": 3,
+   "num": 5,
+   "type": "associer",
+   "q": "Associez chaque situation pouvant être issue d’une communauté de recherche philosophique à l’habileté cognitive qu’elle mobilise principalement.",
+   "retour": [
+    "**A → Définir :** cette habileté permet de clarifier l’objet de la recherche et de progresser en établissant des distinctions entre les notions.",
+    "**B → Chercher :** cette habileté est constitutive de la quête de sens. Elle mobilise notamment l’observation, le questionnement, la formulation d’hypothèses et la vérification de leur validité.",
+    "**C → Traduire :** cette habileté permet de s’approprier le sens de ce qui est exprimé, notamment en le reformulant.",
+    "**D → Raisonner :** cette habileté est centrale dans la délibération, puisque celle-ci consiste à élaborer un raisonnement collectif."
+   ],
+   "options": [
+    "Chercher",
+    "Définir",
+    "Raisonner",
+    "Traduire"
+   ],
+   "lignes": [
+    [
+     "A. Une élève propose de préciser ce que signifie le mot « courage » et de le distinguer de l’imprudence.",
+     1
+    ],
+    [
+     "B. Un élève formule une hypothèse concernant l’origine d’un désaccord et examine différentes situations pour en tester la validité.",
+     0
+    ],
+    [
+     "C. Une élève reformule avec ses propres mots l’idée exprimée par un camarade afin de mieux s’en approprier le sens.",
+     3
+    ],
+    [
+     "D. Un élève examine si la conclusion proposée par le groupe découle des arguments avancés au cours de la discussion.",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "q306",
+   "cours": 3,
+   "num": 6,
+   "type": "plusieurs",
+   "q": "Selon le cours, quelles sont les missions de l’animateur lors d’une délibération en Communauté de Recherche Philosophique ? Plusieurs réponses possibles.",
+   "retour": [
+    "**A. Correct.** Veiller aux habiletés cognitives est une mission centrale de l’animateur. Dans une CRP, il doit observer et accompagner la qualité des opérations mentales mobilisées par les élèves (définir, distinguer, argumenter, exemplifier, questionner). Il ne surveille donc pas l’opinion exprimée, mais la rigueur et la rectitude du raisonnement, ce qui correspond à son rôle de médiateur de la pensée.",
+    "**B. Correct.** L’animateur doit solliciter les processus cognitifs, notamment lorsqu’ils n’apparaissent pas spontanément dans la discussion. Il peut demander une définition, une justification, un exemple, une objection, afin de faire progresser l’enquête philosophique. Cette relance n’impose pas une réponse, mais exige la clarification d’une idée, favorisant ainsi une démarche de recherche et non de simple échange d’opinions.",
+    "**C. Incorrect.** L’animateur ne doit jamais imposer un modèle de réponse ou une “bonne solution”. La CRP n’est pas une situation d’enseignement transmissif, mais une co-construction de sens. Imposer une réponse reviendrait à rompre la dynamique démocratique du dialogue, et ferait de l’enseignant un dispensateur de vérité plutôt qu’un médiateur du raisonnement.",
+    "**D. Correct.** L’enseignant peut nourrir la discussion par de nouvelles questions, à condition que la situation s’y prête. Son rôle n’est pas de multiplier les questions, mais de proposer ponctuellement une ouverture conceptuelle, un angle d’analyse ou une difficulté supplémentaire. Cette intervention soutient la recherche collective et ne remplace pas le questionnement des élèves.",
+    "**E. Incorrect.** l’objectif du dialogue philosophique n’est pas nécessairement de parvenir à un consensus. La mise à l’épreuve des conceptions initiales et l’autocorrection collective permettent aux participants d’enrichir et de réviser leurs points de vue. Les désaccords peuvent ainsi contribuer à faire progresser la recherche."
+   ],
+   "choix": [
+    "Veiller à la qualité des habiletés cognitives mobilisées dans la discussion.",
+    "Solliciter des opérations mentales pour faire évoluer la discussion (définition, argument, exemple…).",
+    "Proposer un modèle de réponse correct pour guider les élèves.",
+    "Nourrir la discussion en proposant de nouvelles questions si la situation s’y prête.",
+    "Réduire les désaccords afin que le groupe atteigne un consensus final."
+   ],
+   "juste": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "q307",
+   "cours": 3,
+   "num": 7,
+   "type": "associer",
+   "q": "Associez chaque type de tâche permettant de tester des hypothèses en cultures religieuses, dérivé des travaux en anthropologie des religions (Obadia, 2012), à sa signification.",
+   "retour": [
+    "**Signification A → Tâches de type comparatiste :** la comparaison constitue un outil d’étude des religions. Elle peut porter sur des propriétés particulières des religions ou sur des systèmes religieux plus larges.",
+    "**Signification B → Tâches de type ethnographique :** il s’agit de mener une enquête de terrain sur un lieu spécifique (in situ) ou auprès d’acteurs de la religion.",
+    "**Signification C → Tâches de type « traduction » :** il s’agit de permettre aux élèves de retrouver ou de reconstruire le sens en leur fournissant différents « morceaux » de sens qu’ils devront rassembler pour mener l’enquête."
+   ],
+   "options": [
+    "Tâche de type \"traduction\"",
+    "Tâche de type comparatiste",
+    "Tâche de type ethnographique"
+   ],
+   "lignes": [
+    [
+     "A. Confronter des éléments issus de deux traditions religieuses en identifiant leurs ressemblances et leurs différences.",
+     1
+    ],
+    [
+     "B. Observer des manifestations du fait religieux sur le terrain en s’intéressant de près à la vie des acteurs de la vie religieuse.",
+     2
+    ],
+    [
+     "C. Interpréter les pratiques, objets et/ou gestes observés pour leur donner du sens en rassemblant différents éléments de signification.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q308",
+   "cours": 3,
+   "num": 8,
+   "type": "associer",
+   "q": "Associez chaque situation d’enseignement au type de tâche en cultures religieuses qu’elle illustre prioritairement.",
+   "retour": [
+    "**Situation A → Tâches de type ethnographique :** les élèves mènent une enquête de terrain et observent des faits religieux dans leur environnement proche. Ils adoptent une posture ethnographique qui leur permet d’appréhender la religion « vue de près ».",
+    "**Situation B → Tâches de type comparatiste** : les élèves confrontent des éléments issus de deux traditions religieuses pour dégager des similitudes et des différences dans leur conception de la mort.",
+    "**Situation C → Tâches de type « traduction »** : les élèves disposent de différents éléments de signification qu’ils doivent mettre en relation pour retrouver ou reconstruire le sens du pain dans la célébration de l’Eucharistie. Il ne s’agit pas de leur transmettre directement cette signification, mais de leur permettre de la découvrir au cours de l’enquête."
+   ],
+   "options": [
+    "Tâches de type \"traduction\"",
+    "Tâches de type comparatiste",
+    "Tâches de type ethnographique"
+   ],
+   "lignes": [
+    [
+     "A. Les élèves mènent une petite enquête dans leur quartier pour observer des signes visibles du religieux dans l’espace public (église, temple, symbole, objet, affiche). En classe, ils décrivent leurs observations, comparent leurs résultats et réfléchissent à la place de ces symboles dans la vie sociale.",
+     2
+    ],
+    [
+     "B. Les élèves mettent en lumière les points communs et les divergences entre la manière dont le christianisme et le bouddhisme conçoivent la mort et l’au-delà à partir de récits de croyants.",
+     1
+    ],
+    [
+     "C. A partir de photographies, de textes et de témoignages, les élèves effectuent un travail sur la symbolique du pain dans la célébration de l'Eucharistie.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q309",
+   "cours": 3,
+   "num": 9,
+   "type": "un",
+   "q": "Selon Ann Margaret Sharp (2023), pourquoi la communauté de recherche philosophique constitue-t-elle un foyer du care ?\nUne seule réponse possible.",
+   "retour": [
+    "**A. Incomplet :** cette proposition réduit le care à sa dimension relationnelle. Si l’attention portée à soi-même et à autrui constitue effectivement un objet du care, Sharp étend également celui-ci aux procédures et aux objets de la recherche.",
+    "**B. Incomplet :** les idées et les valeurs constituent des objets auxquels les participants peuvent accorder de l’importance. Cependant, le care ne concerne pas uniquement ce sur quoi porte la recherche, mais également la manière de mener celle-ci et les personnes qui y participent.",
+    "**C. Correct :** selon Sharp, la communauté de recherche philosophique permet de développer triplement le care. Les participants accordent de la valeur à la manière dont ils mènent leur enquête (les procédures), à ce sur quoi ils enquêtent (les objets) et aux personnes engagées dans cette enquête (soi-même et autrui).",
+    "**D. Incomplet :** l’attention portée aux règles du dialogue et à la qualité du raisonnement relève du care envers les procédures de la recherche. Cette dimension est importante, mais elle ne suffit pas à rendre compte des trois objets du care distingués par Sharp."
+   ],
+   "choix": [
+    "Parce qu’elle permet aux élèves d’accorder de la valeur aux relations interpersonnelles, au bien-être de chacun et à la cohésion du groupe.",
+    "Parce qu’elle permet aux élèves d’accorder de la valeur aux idées exprimées, aux convictions personnelles et aux réponses élaborées collectivement.",
+    "Parce qu’elle permet aux élèves d’accorder de la valeur aux procédures de recherche, aux objets de recherche ainsi qu’à eux-mêmes et aux autres.",
+    "Parce qu’elle permet aux élèves d’accorder de la valeur aux règles du dialogue, à la qualité des raisonnements et à la validité des arguments."
+   ],
+   "juste": [
+    2
+   ]
+  },
+  {
+   "id": "q310",
+   "cours": 3,
+   "num": 10,
+   "type": "un",
+   "q": "Lors d’une communauté de recherche philosophique portant sur la justice, un élève affirme : « Hier, tous les élèves, on a tous reçu la même punition, donc cette punition est juste. »\nLaquelle des interventions suivantes de la part de l’enseignant.e permet de questionner l’inférence effectuée par l’élève, au sens de Gagnon (2005) ? Une seule réponse correcte.",
+   "retour": [
+    "**A. Incorrect :** cette intervention demande à l’élève un exemple pour illustrer la notion de justice. Elle ne questionne pas directement le lien établi par l’élève entre l’égalité de traitement et le caractère juste de la punition.",
+    "**B. Incorrect :** cette intervention permet d’explorer le vécu des personnes concernées par la situation mais elle ne questionne pas le lien établi entre les deux affirmations.",
+    "**C. Incorrect :** cette intervention sollicite l’habileté à « définir\" en invitant l’élève à établir une distinction entre deux notions. Elle ne questionne pas le passage d’une affirmation à l’autre.",
+    "**D. Correct :** selon Gagnon (2005, p. 39), effectuer une inférence consiste à partir d’une « vérité » pour en dégager une autre. Ici, l’élève part du constat que tous les élèves ont reçu la même punition pour en conclure que celle-ci est juste. L’intervention de l’animateur permet de questionner la validité de ce passage : traiter tout le monde de la même manière suffit-il nécessairement pour être juste ? L’explicitation de ce lien permet de porter un regard critique sur le raisonnement et de faire progresser la recherche."
+   ],
+   "choix": [
+    "« Peux-tu nous donner un autre exemple de punition que tu considères comme juste ? »",
+    "« Quels sentiments les élèves peuvent-ils éprouver lorsqu’ils reçoivent une punition ? »",
+    "« Quelle distinction fais-tu entre une punition et une sanction ? »",
+    "« Le fait que tous les élèves reçoivent la même punition suffit-il pour affirmer qu’elle est juste ? Pourquoi ? »"
+   ],
+   "juste": [
+    3
+   ]
+  }
+ ]
+}

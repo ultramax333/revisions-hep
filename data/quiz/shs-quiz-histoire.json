@@ -1,0 +1,701 @@
+{
+ "format": "hep-quiz/1",
+ "id": "shs-quiz-histoire",
+ "partie": "histoire",
+ "titre": "Quiz du cours · Histoire",
+ "cours": [
+  {
+   "n": 1
+  },
+  {
+   "n": 2
+  },
+  {
+   "n": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "q101",
+   "cours": 1,
+   "num": 1,
+   "type": "un",
+   "q": "Selon Prost (1996), dans Les douze leçons sur l’histoire, qu’est-ce qui distingue l’histoire des historien·nes d’un simple récit du passé ?",
+   "retour": [
+    "Réponse A. **Incorrect**. : Cette vision correspond à une conception idéalisée de l’histoire. Pour Prost, l’histoire est toujours une reconstitution inachevée, dépendante des traces disponibles et des questions formulées. L’historien ne peut pas restituer intégralement le passé.",
+    "Réponse B. **Correct** : Cette proposition reflète bien la définition de Prost. L’historien s’appuie sur des traces conservées et interrogées par un questionnement lui-même guidé par le présent de l’historien, ses préoccupations et ses contextes. Ces éléments lui permettent alors de proposer une reconstitution du passé.",
+    "Réponse C. **Incorrect :** Classer les faits chronologiquement sans problématique ni interprétation n’est pas faire de l’histoire au sens de Prost. C’est plutôt une démarche descriptive, qui ne mobilise pas la dimension de questionnement, essentielle à la démarche historienne.",
+    "Réponse D. **Incorrect** : L’imagination n’est pas absente du travail historien, mais au sens de Prost, elle ne peut en aucun cas remplacer l’appui sur des sources fiables."
+   ],
+   "choix": [
+    "Elle cherche à raconter le passé tel qu’il s’est réellement déroulé, sans le modifier.",
+    "Elle part de sources disponibles, mais les interroge avec les préoccupations du présent.",
+    "Elle consiste à recueillir tous les faits pour les classer de manière chronologique.",
+    "Elle repose sur l’imagination pour combler les lacunes laissées par les sources."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q102",
+   "cours": 1,
+   "num": 2,
+   "type": "plusieurs",
+   "q": "Parmi ces situations, laquelle(s) correspond(ent) à la démarche historienne telle que définie par Prost (1996) dans Les douze leçons sur l’histoire ?",
+   "retour": [
+    "**Réponse A. Correct**. Cette situation correspond bien à la définition de Prost : Il y a une **reconstitution** du passé (vie d’un quartier au XIXe siècle). L’historienne s’appuie sur des **traces** conservées (registres municipaux). Elle formule une question spécifique **en lien avec le présent** (comprendre les préoccupations des habitants).",
+    "**Réponse B. Incorrect**. Ici, le chercheur s’appuie bien sur des sources (traces), mais il se limite à en faire une compilation chronologique. Il manque la dimension de questionnement problématisé. Sans question de recherche ni analyse critique, on est plus proche d’un récit factuel que d’un véritable travail historien au sens de Prost.",
+    "**Réponse C. Correct**. Cette situation répond aux trois critères de Prost : Les archéologues partent de **traces** matérielles (objets découverts). Ils cherchent à en comprendre l’usage en se référant aux **pratiques actuelles**, donc ils posent une question en écho au présent. Ils réalisent ainsi une **reconstitution** raisonnée du passé.",
+    "**Réponse D. Incorrect.** Dans ce cas, il n’y a aucune trace mobilisée : l’activité repose uniquement sur l’imagination. On est dans une fiction libre, pas dans une enquête historique. Cela ne correspond pas à la définition de Prost, les élèves ne sont pas amenés à récolter ou analyser des traces du passé et leur tentative de reconstitution n’est pas alimentée par un questionnement en lien avec le présent, mais plutôt en lien avec leur imagination."
+   ],
+   "choix": [
+    "Une historienne reconstitue la vie d’un quartier au XIXe siècle à partir des registres municipaux, qu’elle analyse pour comprendre les préoccupations des habitants.",
+    "Un chercheur rédige une synthèse chronologique des grands événements de la Révolution française en s’appuyant sur de nombreuses sources.",
+    "Des archéologues mettent au jour des objets et s’interrogent sur leur usage en fonction des pratiques sociales actuelles.",
+    "Un enseignant demande à ses élèves d’imaginer librement « comment vivaient les Gaulois » sans consulter de sources."
+   ],
+   "juste": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "q103",
+   "cours": 1,
+   "num": 3,
+   "type": "un",
+   "q": "Quelles sont les deux procédures sur lesquelles repose essentiellement la méthode historique telle qu'elle est présentée dans le cours ?",
+   "retour": [
+    "**B. Correct :** La méthode historique présentée dans le cours, articule la construction d'une problématique, qui guide l'interprétation des sources, et l'analyse/interprétation critique des traces du passé."
+   ],
+   "choix": [
+    "La mémorisation et la chronologie.",
+    "La construction d'une problématique et l'analyse/interprétation critique des sources du passé.",
+    "L'observation critique des sources et la reproduction du passé.",
+    "La narration des faits passés et la cllecte exhaustive des traces."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q104",
+   "cours": 1,
+   "num": 4,
+   "type": "plusieurs",
+   "q": "Qu’est-ce qui caractérise une problématique historique selon Mével & Tutiaux-Guillon (2013) ?",
+   "retour": [
+    "**Réponse A. Incorrect.** : La curiosité est souvent le point de départ d’une démarche, mais elle ne suffit pas pour constituer une problématique au sens scientifique. Elle suppose des **connaissances préalables**, une **mise en forme construite**, et elle **oriente** la recherche.",
+    "**Réponse B. Correct :** Cette réponse correspond à la définition de Mével & Tutiaux-Guillon (2013) :",
+    "Une problématique est une **question construite**.",
+    "Elle **oriente l’organisation des faits historiques**.",
+    "Elle **guide la recherche et l’interprétation** des sources.",
+    "Elle permet de transformer des informations dispersées en **nouvelles connaissances historiques organisées**.",
+    "**Réponse C. Correct :** En effet, une problématique ouvre une enquête sur plusieurs réponses qui émergent, notamment après l’analyse et l’interprétation des sources.",
+    "**Réponse D. Incorrect :** Établir une chronologie descriptive est un outil, mais ce n’est pas une problématique. La problématique est une **question de recherche** qui donne du sens à la chronologie et oriente la recherche, mais elle ne s’y réduit pas."
+   ],
+   "choix": [
+    "Une question spontanée née de la curiosité des élèves.",
+    "Une question construite qui organise l’étude des faits et oriente la recherche.",
+    "Une question qui est ouverte permettant plusieurs solutions possibles.",
+    "Une chronologie descriptive des événements principaux."
+   ],
+   "juste": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "q105",
+   "cours": 1,
+   "num": 5,
+   "type": "un",
+   "q": "Selon Mével & Tutiaux-Guillon (2013), quelle est la différence entre une problématique et la problématisation ?",
+   "retour": [
+    "**Correction : D**",
+    "La problématique est la question ouverte qui donne une direction à l'enquête et organise les faits. La problématisation désigne le processus plus large dans lequel la recherche et l'interprétation des informations peuvent également conduire à transformer la problématique initiale."
+   ],
+   "choix": [
+    "Il s'agit de deux termes synonymes.",
+    "La problématisation correspond à la réponse définitive apportée à la problématique.",
+    "La problématique appartient au travail de l'historien, tandis que la problématisation appartient au travail scolaire.",
+    "La problématique est la question qui oriente la recherche. La problématisation est l'ensemble des processus de recherche, de tri et d'interprétation au cours duquel cette problématique peut évoluer."
+   ],
+   "juste": [
+    3
+   ]
+  },
+  {
+   "id": "q106",
+   "cours": 1,
+   "num": 6,
+   "type": "ordre",
+   "q": "Quelle est la bonne séquence des étapes d’une démarche d’enquête en sciences humaines et sociales (CIIP, 2014) ?",
+   "retour": [
+    "La démarche d’enquête en Sciences humaines et sociales est reprise dans les guides didactiques du PER (CIIP, 2014) :",
+    "1. **Amorce / Problématisation** : partir d’une situation qui pose problème et suscite une question.",
+    "2. **Organisation du questionnement et hypothèses** : organiser les représentations initiales en pistes de recherche.",
+    "3. **Démarche de vérification** : confronter ces hypothèses aux sources disponibles (documents, objets, témoignages, etc.).",
+    "4. **Mise en commun** : partager et discuter collectivement les résultats de la vérification.",
+    "5. **Bilan / Synthèse** : valider ou non les hypothèses et construire un savoir partagé.",
+    "Une dernière étape facultative consiste à relancer la démarche avec une nouvelle question."
+   ],
+   "choix": [
+    "Amorce",
+    "Bilan / Synthèse",
+    "Démarche de vérification",
+    "Mise en commun",
+    "Organisation du questionnement"
+   ],
+   "juste": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "q107",
+   "cours": 1,
+   "num": 7,
+   "type": "associer",
+   "q": "Progressions des apprentissages selon le PER. Attribuez chacune des progressions d'apprentissage suivantes à la catégorie qui lui correspond selon le PER tel qu'il est présenté dans le cours.",
+   "retour": [
+    "**Au cycle 1**, le PER structure les progressions d’apprentissage autour de quatre actions : **percevoir ; décrire, classer et catégoriser ; (se) repérer ; (se) questionner et analyser.**",
+    "**Au cycle 2,** elles sont regroupées en trois catégories : **(se) questionner et analyser ; s’informer ; (se) repérer.**",
+    "Ainsi, (se) repérer et (se) questionner et analyser sont présents dans les deux cycles. Percevoir et décrire, classer et catégoriser apparaissent uniquement dans la présentation du cycle 1, tandis que s’informer apparaît uniquement dans celle du cycle 2."
+   ],
+   "note": "Le libellé de la troisième option n’était pas visible sur le corrigé Moodle : « Les deux cycles » reprend les mots de son retour.",
+   "options": [
+    "Cycle 1 uniquement",
+    "Cycle 2 uniquement",
+    "Les deux cycles"
+   ],
+   "lignes": [
+    [
+     "Percevoir",
+     0
+    ],
+    [
+     "Décrire, classer et catégoriser",
+     0
+    ],
+    [
+     "(Se) repérer",
+     2
+    ],
+    [
+     "(Se) questionner et analyser",
+     2
+    ],
+    [
+     "S'informer",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q201",
+   "cours": 2,
+   "num": 1,
+   "type": "un",
+   "q": "La méthode historique repose sur deux grandes procédures complémentaires : Lesquelles ?",
+   "retour": [
+    "**A. Incorrect** : La mémorisation n’est pas une procédure de la méthode historique, c’est un outil d’apprentissage",
+    "**B. Incorrect** : l’historien interprète, mais de manière argumentée et fondée sur des preuves, pas selon un point de vue personnel.",
+    "**C. Incorrect** : La narration et la subjectivité du témoin relèvent plutôt de la mémoire, pas de l’histoire.",
+    "**D. Correct** : La problématisation et la critique des sources sont les piliers de la démarche historienne. Problématiser c’est formuler une question de recherche à partir d’un fait ou d’un ensemble de traces et critiquer les sources c’est examiner les traces du passé de manière rigoureuse."
+   ],
+   "choix": [
+    "La mémorisation et la restitution des faits.",
+    "L’interprétation et la défense d’un point de vue personnel.",
+    "La narration et la subjectivité des témoins.",
+    "La problématisation et la critique des sources."
+   ],
+   "juste": [
+    3
+   ]
+  },
+  {
+   "id": "q202",
+   "cours": 2,
+   "num": 2,
+   "type": "associer",
+   "q": "Associez chaque concept à sa définition.",
+   "retour": [
+    "Problématiser (d)",
+    "Corroboration (b)",
+    "Heuristique (c)",
+    "Sourcing (a)",
+    "Contextualisation (e)",
+    "Lecture approfondie (f)",
+    "Mener l’enquête (g)"
+   ],
+   "options": [
+    "Contextualisation selon Wineburg",
+    "Corroboration",
+    "Heuristique",
+    "Lecture approfondie selon Wineburg",
+    "Mener l'enquête en histoire",
+    "Problématiser",
+    "Sourcing selon Wineburg"
+   ],
+   "lignes": [
+    [
+     "Définition A : Examiner la provenance, l’auteur, la date et les intentions d’un document avant de l’interpréter.",
+     6
+    ],
+    [
+     "Définition B : Comparer plusieurs sources pour vérifier la cohérence des informations et renforcer la validité d’une interprétation.",
+     1
+    ],
+    [
+     "Définition C : Règles empiriques, simples et pratiques qui aident à raisonner sur les traces du passé et à développer une pensée historienne",
+     2
+    ],
+    [
+     "Définition D : Identifier un problème ou une question historique à partir d’un fait, d’un document ou d’un thème d’étude.",
+     5
+    ],
+    [
+     "Défintion E : Situer un document, un événement ou un témoignage dans son cadre historique, culturel et social pour en comprendre le sens.",
+     0
+    ],
+    [
+     "Définition F : Lire attentivement un texte historique pour repérer les indices, nuances et sous-entendus.",
+     3
+    ],
+    [
+     "Définition G : Adopter la démarche historienne complète : questionner, collecter, analyser les sources, puis interpréter les résultats pour construire une explication.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "q203",
+   "cours": 2,
+   "num": 3,
+   "type": "associer",
+   "q": "Lisez les situations suivantes et identifiez, pour chacune, quelle heuristique selon Wineburg (2001) est principalement mobilisée : sourcing, corroboration, contextualisation ou Lecture approfondie.",
+   "retour": [
+    "**A. Corroboration** : Les élèves comparent plusieurs sources pour vérifier la cohérence des informations et repérer les divergences. C’est une première forme de croisement critique.",
+    "**B. Contextualisation** : Cette situation illustre l’heuristique de la contextualisation : les élèves apprennent à comprendre les actions, les objets et les choix des humains du Paléolithique à partir de leur contexte d’époque c’est-à-dire selon les ressources, les contraintes et les représentations propres à leur monde.",
+    "**C. Sourcing** : Les élèves apprennent à identifier la provenance et les intentions d’une trace avant de l’interpréter. L’enseignante amorce la critique externe de la source.",
+    "**D. Corroboration** : Cette situation illustre l’heuristique de la corroboration, l’une des opérations clés du raisonnement historique selon Wineburg (2001). Les élèves y apprennent à confronter plusieurs sources du passé pour identifier ce qui converge et ce qui diverge entre elles, afin de construire une compréhension plus nuancée du thème abordé.",
+    "**E. Lecture approfondie** : Cette situation illustre la lecture approfondie. Les élèves apprennent à lire une trace historique en se posant des questions raisonnées. L’enseignante rend la démarche visible : elle fait émerger le questionnement à partir de la trace et oriente les élèves vers une lecture analytique plutôt qu’une simple description. Cette situation fait passer la lecture d’une image d’un regard spontané à une analyse consciente et raisonnée."
+   ],
+   "options": [
+    "Contextualisation",
+    "Corroboration",
+    "Lecture approfondie",
+    "Sourcing"
+   ],
+   "lignes": [
+    [
+     "Situation A : Une enseignante de 3P lit aux élèves deux textes racontant la même fête de village : un extrait du journal communal de 1953 et un témoignage d’une habitante âgée du village. Les élèves doivent ensuite repérer ce qui est pareil ou différent entre les deux récits.",
+     1
+    ],
+    [
+     "Situation B : Un enseignant de 5P montre aux élèves plusieurs images et objets de la vie quotidienne au Paléolithique : des peintures rupestres, un biface, une scène de chasse, etc. Il demande : « Pourquoi les humains de cette époque vivaient-ils dans des grottes ? Pourquoi chassaient-ils avec des pierres plutôt qu’avec des outils comme les nôtres ? » Les élèves discutent, formulent des hypothèses, puis l’enseignant les aide à replacer ces gestes et ces choix dans le contexte du Paléolithique : les conditions de vie, le climat, l’absence de métaux…",
+     0
+    ],
+    [
+     "Situation C : Un enseignant de 1-2P montre à ses élèves des photos et des dessins représentant des élèves dans la même école, il y a 50 ans. Elle leur demande : « qui a pris ces photos ? Qui a fait ces dessins ? Pourquoi à votre avis ? Est-ce que l’on peut croire tout de ce qu’il y a sur ces photos et dessins ?",
+     3
+    ],
+    [
+     "Situation D : Un enseignant de 7P propose la problématique suivante : « Pourquoi certains enfants au XIXᵉ siècle travaillaient-ils, et quels types de travail effectuaient-ils ? » Les élèves disposent de plusieurs documents : un extrait de témoignage d’un enfant travaillant en usine, une gravure montrant des enfants dans les champs et une peinture représentant un enfant dans un salon recevant un enseignement privé. En groupes, ils doivent expliquer en quoi ces documents se complètent ou se contredisent et ce qu’ils apprennent ensemble sur les conditions de vie des enfants à cette époque.",
+     1
+    ],
+    [
+     "Situation E : Une enseignante de 6P projette une mosaïque romaine représentant un banquet avec des personnages allongés, des serviteurs et des plats. Elle explique que c’est une trace du passé et rappelle la problématique qu’ils travaillent en ce moment : comment les Romains de la Rome antique partageaient-ils leur repas de fête ? Le faisaient-ils tous de la même manière ? Elle demande ensuite : « quelles questions pouvons-nous nous poser sur cette trace pour tenter d’avoir des indices concernant notre problématique ? ». Les élèves proposent des pistes et l’enseignante les relance explicitement.",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "q204",
+   "cours": 2,
+   "num": 4,
+   "type": "un",
+   "q": "Selon Frank (1992), quelle différence essentielle distingue la mémoire de l’histoire ?",
+   "retour": [
+    "**Réponse A : Incorrect** : Cette affirmation inverse les rôles : c’est l’histoire, et non la mémoire, qui vise à comprendre le passé à partir d’une démarche critique. La mémoire, elle, transmet un lien vécu avec le passé, pas une explication scientifique.",
+    "**Réponse B : Correct** : Selon Frank (1992), la mémoire traduit un rapport affectif et identitaire au passé : elle cherche à conserver et à transmettre une expérience vécue. L’histoire, au contraire, repose sur une analyse critique et distanciée des traces : elle questionne, compare et interprète pour comprendre le passé. Cette distinction souligne la différence de posture épistémologique entre ces deux rapports au passé.",
+    "**Réponse C : Incorrect** : Cette proposition confond les registres : la mémoire ne se limite pas aux faits réels, et l’histoire ne traite pas de symboles, mais d’interprétations fondées sur des sources. Les deux approches travaillent le passé, mais selon des finalités et des méthodes différentes.",
+    "**Réponse D : Incorrect** : L’émotion peut être présente dans la mémoire, mais elle n’est pas constitutive de la démarche historienne. L’histoire repose sur une mise à distance et une analyse raisonnée des émotions et récits vécus."
+   ],
+   "choix": [
+    "La mémoire s’efforce de comprendre le passé, tandis que l’histoire vise à le transmettre fidèlement.",
+    "La mémoire exprime un lien affectif et identitaire avec le passé, tandis que l’histoire cherche à l’analyser avec distance et esprit critique.",
+    "La mémoire concerne les faits réels, tandis que l’histoire concerne leur interprétation symbolique.",
+    "La mémoire et l’histoire reposent toutes deux sur des émotions partagées."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q205",
+   "cours": 2,
+   "num": 5,
+   "type": "associer",
+   "q": "La mémoire est subjective et liée à l’identité, tandis que l’histoire repose sur l’analyse critique et distanciée. Parmi les éléments suivants, indiquez lesquels relèvent de la mémoire et lesquels de l’histoire.",
+   "retour": [
+    "**A. Mémoire** : Cet acte s’inscrit dans une démarche commémorative et symbolique. Il vise à préserver et transmettre un souvenir collectif, ancré dans une identité locale. Ce n’est pas une analyse du passé, mais une valorisation affective d’une figure ou d’un événement.",
+    "**B. Histoire** : Cet énoncé illustre le travail critique propre à la pensée historienne. Corroborer, selon Wineburg (2001), consiste à croiser des sources, repérer leurs convergences et divergences pour valider ou nuancer une interprétation du passé.",
+    "**C. Mémoire** : Le témoignage relève d’une expérience vécue et d’une émotion personnelle. Il s’agit d’un récit subjectif du passé, porteur d’un sens identitaire et humain, mais non d’une analyse critique.",
+    "**D. Histoire** : Cette situation traduit une mise à distance analytique : elle repose sur la sélection, la comparaison et la contextualisation de sources variées pour montrer la pluralité des interprétations possibles d’un fait historique.",
+    "**E. Histoire** : Cette démarche s’appuie sur des traces matérielles et vise à formuler des hypothèses fondées sur l’analyse des indices. Elle illustre la dimension enquête et interprétative du travail historien, typique de l’archéologie."
+   ],
+   "options": [
+    "Histoire",
+    "Mémoire"
+   ],
+   "lignes": [
+    [
+     "Situation A : Une école est renommée pour rendre hommage à une personnalité locale.",
+     1
+    ],
+    [
+     "Situation B : Un élève corrobore plusieurs sources pour comprendre un fait passé.",
+     0
+    ],
+    [
+     "Situation C  : Un témoin raconte ses souvenirs de guerre à une classe de 7P.",
+     1
+    ],
+    [
+     "Situation D : Une exposition présente plusieurs points de vue sur un même événement à partir de documents d’archives.",
+     0
+    ],
+    [
+     "Situation E : Une classe étudie des objets trouvés lors de fouilles pour comprendre les modes de vie d’une civilisation ancienne.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q301",
+   "cours": 3,
+   "num": 1,
+   "type": "associer",
+   "q": "Associez chaque type de temps à la description qui lui correspond.",
+   "retour": [
+    "Description A → Temps perçu",
+    "Description B → Temps vécu",
+    "Description C → Temps conçu"
+   ],
+   "options": [
+    "Temps conçu",
+    "Temps perçu",
+    "Temps vécu"
+   ],
+   "lignes": [
+    [
+     "A. Le temps est appréhendé par l’enfant à l’aide de médiateurs, d’artefacts temporels (montre, heure, histoire racontée) : l’enfant perçoit des successions et des durées sans les organiser abstraitement.",
+     1
+    ],
+    [
+     "B. Le temps est celui de l’expérience immédiate et de l’action, Il reste subjectif et non représenté mentalement par les enfants.",
+     2
+    ],
+    [
+     "C. Le temps fait l’objet d’une représentation structurée : l’enfant peut ordonner, trier, classer des événements et construire une chronologie.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q302",
+   "cours": 3,
+   "num": 2,
+   "type": "associer",
+   "q": "Associez chaque stade de développement piagétien à la manière dont l’enfant conçoit le temps à ce stade.",
+   "retour": [
+    "Construction A → Stade des opérations concrètes (de 6/7 ans à 11/12 ans)",
+    "Construction B → Stade pré-opératoire (de 2 à 6/7 ans)",
+    "Construction C → Stade sensori-moteur (de la naissance à 2 ans)",
+    "Construction D → Stade des opérations formelles (à partir de 11/12 ans)"
+   ],
+   "options": [
+    "Stade des opérations concrètes (de 6/7 ans à 11/12 ans)",
+    "Stade des opérations formelles (à partir de 11/12 ans)",
+    "Stade pré-opératoire (de 2 à 6/7 ans)",
+    "Stade sensori-moteur (de la naissance à 2 ans)"
+   ],
+   "lignes": [
+    [
+     "A. L’enfant comprend le temps de manière opératoire. Il peut ordonner, classer des temporalités proches. Le temps devient objectif et passe du temps vécu au temps perçu puis au temps conçu.",
+     0
+    ],
+    [
+     "B. Le temps reste lié à l’action et au vécu immédiat. L’enfant ne peut pas encore se représenter le temps qui passe et la notion de temps peut rester difficile à appréhender.",
+     2
+    ],
+    [
+     "C. Le temps est uniquement vécu à travers les actions et sensations. Il n’existe pas encore de représentation mentale du temps.",
+     3
+    ],
+    [
+     "D. Le temps devient objectif et abstrait. L’enfant peut raisonner sur des durées longues et établir des relations de cause et formuler des hypothèses sur le passé.",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "q303",
+   "cours": 3,
+   "num": 3,
+   "type": "plusieurs",
+   "q": "Quel est le rôle des artefacts temporels dans la construction du temps chez l’élève ?  (plusieurs réponses possibles)",
+   "retour": [
+    "**Réponse A : Correct :** Les artefacts temporels permettent à l’enfant de matérialiser le temps et de le rendre visible et manipulable. Ils soutiennent la compréhension du temps en offrant une représentation concrète qui facilite la transition entre le vécu et l’abstrait.",
+    "**Réponse B : Incorrect :** Les artefacts n’ont pas pour fonction de remplacer la compréhension du temps par la mémorisation. Au contraire, ils soutiennent la réflexion et l’élaboration du sens, en rendant le temps observable et discutable.",
+    "**Réponse C : Correct :** Les artefacts servent de médiateurs pour aider l’enfant à passer du temps vécu au temps perçu puis conçu. Ils permettent de construire des liens entre l’expérience personnelle et des repères extérieurs plus abstraits.",
+    "**Réponse D : Correct :** Ces outils jouent également un rôle langagier et social : ils offrent un support pour parler du temps, échanger sur les événements et organiser collectivement les temporalités.",
+    "**Réponse E : Incorrect :** Les artefacts ne limitent pas la compréhension du temps à une vision linéaire. Bien utilisés, ils permettent d’aborder différentes formes de temporalité (cyclique, quotidienne, historique) et d’enrichir la pensée temporelle des élèves."
+   ],
+   "choix": [
+    "Ils permettent à l’enfant de matérialiser le temps, de le rendre visible et manipulable.",
+    "Ils remplacent la compréhension du temps par une mémorisation des repères.",
+    "Ils aident l’enfant à passer du temps vécu au perçu puis conçu.",
+    "Ils constituent des supports pour le langage et les échanges autour du temps.",
+    "Ils donnent une vision linéaire du temps."
+   ],
+   "juste": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "q304",
+   "cours": 3,
+   "num": 4,
+   "type": "un",
+   "q": "Selon Bruner, qu’est-ce qu’un apprentissage spiralaire en didactique de l’histoire ?",
+   "retour": [
+    "**Réponse A : Incorrect :** L’apprentissage spiralaire ne consiste pas à répéter mécaniquement les mêmes activités. Il vise une progression qualitative, pas une répétition quantitative.",
+    "**Réponse B : Correct :** Selon Bruner, un apprentissage spiralaire permet de revenir sur une même notion à différents moments de la scolarité, mais avec des niveaux de complexité croissants. En histoire, cela signifie par exemple qu’un élève aborde la notion de “temps historique” dès le primaire, puis la retravaille au secondaire avec davantage de distance critique et de repères culturels.",
+    "**Réponse C : Incorrect :** L’apprentissage spiralaire s’oppose justement à une approche linéaire. Il reconnaît que la compréhension d’un concept se construit progressivement dans le temps.",
+    "**Réponse D : Incorrect :** L’objectif n’est pas la mémorisation de repères, mais la construction du sens à travers des retours successifs et contextualisés."
+   ],
+   "choix": [
+    "Une approche qui consiste à répéter les mêmes activités pour renforcer la mémorisation des faits historiques.",
+    "Une progression où les notions sont réintroduites à différents niveaux scolaires, en les approfondissant et en les complexifiant.",
+    "Une méthode linéaire qui aborde chaque notion une seule fois, de manière exhaustive.",
+    "Une démarche centrée sur l’apprentissage par cœur des repères chronologiques avant toute mise en contexte."
+   ],
+   "juste": [
+    1
+   ]
+  },
+  {
+   "id": "q305",
+   "cours": 3,
+   "num": 5,
+   "type": "un",
+   "q": "En didactique de l’’histoire, qu’est-ce qui distingue le temps historique du temps de la mémoire ? (une seule réponse possible)",
+   "retour": [
+    "**Réponse A : Correct :** Le temps de la mémoire renvoie à un rapport affectif et identitaire au passé, fondé sur des émotions, des récits vécus et une transmission collective. Le temps historique, au contraire, implique une mise à distance critique et une analyse des traces pour comprendre et expliquer les faits passés.",
+    "**Réponse B : Incorrect :** La mémoire cherche à commémorer ou à honorer un passé vécu, tandis que l’histoire vise à analyser et contextualiser ce passé. Elles n’ont donc pas la même finalité.",
+    "**Réponse C : Incorrect :** La mémoire ne vérifie pas les sources ; c’est la démarche historienne qui repose sur la critique et la corroboration des documents. De plus, le temps historique ne concerne pas seulement le passé ancien, mais toute temporalité qui peut être étudiée de manière critique."
+   ],
+   "choix": [
+    "Le temps de la mémoire repose sur des émotions et des souvenirs, tandis que le temps historique cherche à comprendre le passé à partir d’une analyse critique des traces.",
+    "Le temps historique et le temps de la mémoire visent tous deux à commémorer les grands événements du passé.",
+    "Le temps de la mémoire permet de vérifier la fiabilité des sources utilisées par les historiens et le temps historique correspond uniquement au passé ancien."
+   ],
+   "juste": [
+    0
+   ]
+  },
+  {
+   "id": "q306",
+   "cours": 3,
+   "num": 6,
+   "type": "associer",
+   "q": "Associez chaque concept fondamental de la pensée historienne (selon Martineau) à son explication.",
+   "retour": [
+    "Explication A → Changement",
+    "Explication B → Synchronie",
+    "Explication C → Périodisation",
+    "Explication D → Incidence",
+    "Explication E → Diachronie",
+    "Explication F → Empathie historique",
+    "Explication G → Occurrence",
+    "Explication H → Continuité",
+    "Explication I → Chronologie",
+    "Explication J → Causalité"
+   ],
+   "options": [
+    "Causalité",
+    "Changement",
+    "Chronologie",
+    "Continuité",
+    "Diachronie",
+    "Empathie historique",
+    "Incidence",
+    "Occurrence",
+    "Périodisation",
+    "Synchronie"
+   ],
+   "lignes": [
+    [
+     "A. Concerne les modifications de certains aspects de société dans la durée.",
+     1
+    ],
+    [
+     "B. Effectue la comparaison de société ou de situations d’une même époque.",
+     9
+    ],
+    [
+     "C. Amène à découper le temps, à segmenter la chronologie en étapes temporelles fortement individualisée.",
+     8
+    ],
+    [
+     "D. Concerne les conséquences d’un événement ou d’une situation historique.",
+     6
+    ],
+    [
+     "E. Examine les liens entre le passé et le présent ou entre deux ou plusieurs sociétés, ou entre des situations historiques d’époques différentes.",
+     4
+    ],
+    [
+     "F. La capacité de se mettre dans la peau d’un autre, acteur d’une situation historique ou d’une société du passé.",
+     5
+    ],
+    [
+     "G. Description des caractéristiques d’une périodes, des circonstances d’un événement ou d’une situation historique.",
+     7
+    ],
+    [
+     "H. Se rapporte à la continuité entre plusieurs situations historiques d’époques différentes.",
+     3
+    ],
+    [
+     "I. Vérifie la datation, la situation et la mise en ordre des faits dans la durée.",
+     2
+    ],
+    [
+     "J. Analyse des causes d’une situation historique, interroge l’influence des contextes sur les idées, attitudes et comportement des gens d’une époque ou d’une société.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "q307",
+   "cours": 3,
+   "num": 7,
+   "type": "associer",
+   "q": "Associez chaque concept fondamental de la pensée historienne (selon Martineau) à la bonne situation d’enseignement.",
+   "retour": [
+    "**A → Changement** : la comparaison entre deux époques (enfant d’aujourd’hui / enfant du Moyen Âge) permet d’identifier ce qui a évolué ou disparu.",
+    "**B → Chronologie** : la mise en ordre des événements du XXe siècle sur une ligne du temps développe la compréhension du déroulement temporel.",
+    "**C → Causalité** : l’analyse des causes et des conséquences de la Révolution industrielle illustre la recherche de liens de cause à effet dans l’histoire.",
+    "**D → Occurrence** : l’observation d’objets préhistoriques permet d’étudier un événement ou un fait singulier du passé.",
+    "**E → Synchronie** : la comparaison de civilisations se développant simultanément dans différentes régions met en évidence la coexistence d’événements historiques.",
+    "**F → Incidence**: l’étude des traces de la Seconde Guerre mondiale dans la ville montre comment un événement du passé influence encore le présent.",
+    "**G → Empathie historique** : comprendre les motivations d’un soldat romain suppose de se mettre à la place d’un acteur du passé et de saisir son contexte de pensée.",
+    "**H → Périodisation** : découper l’histoire suisse en grandes périodes et y associer des repères clés construit une représentation structurée du temps historique.",
+    "**I → Diachronie** : comparer les pratiques alimentaires à différentes époques permet d’établir des liens entre passé et présent, en observant continuités et changements.",
+    "**J → Continuité** : l’étude des effets durables de l’imprimerie sur la diffusion des idées montre la persistance d’un phénomène à long terme dans l’histoire.",
+    "**Note du site (ne vient pas du corrigé) :** pour F et J, le corrigé (F : Incidence ; J : Continuité) ne suit pas les définitions du cours (cours 3, diapositive 20, d’après Martineau), reprises à la question 6 de ce quiz : l’incidence concerne les conséquences d’un événement, la diachronie examine les liens entre le passé et le présent, la continuité se rapporte à la continuité entre des situations d’époques différentes. Avec ces définitions, F irait avec Diachronie et J avec Incidence."
+   ],
+   "options": [
+    "Causalité",
+    "Changement",
+    "Chronologie",
+    "Continuité",
+    "Diachronie",
+    "Empathie historique",
+    "Incidence",
+    "Occurrence",
+    "Périodisation",
+    "Synchronie"
+   ],
+   "lignes": [
+    [
+     "A. Les élèves comparent la vie quotidienne d’un enfant d’aujourd’hui avec celle d’un enfant du Moyen Âge pour identifier ce qui a changé et ce qui est resté semblable.",
+     1
+    ],
+    [
+     "B. Les élèves placent sur une ligne du temps les grands événements du XXe siècle pour les situer et comprendre leur ordre chronologique.",
+     2
+    ],
+    [
+     "C. Les élèves analysent les causes et les conséquences de la Révolution industrielle à partir de différents documents.",
+     0
+    ],
+    [
+     "D. En observant des objets préhistoriques, les élèves discutent de ce que ces découvertes leur apprennent sur la vie des hommes à cette époque.",
+     7
+    ],
+    [
+     "E. En travaillant sur plusieurs civilisations antiques, les élèves constatent que certaines se développent en même temps dans différentes régions du monde.",
+     9
+    ],
+    [
+     "F. Les élèves s’interrogent sur les traces laissées par la Seconde Guerre mondiale dans leur ville et établissent des liens entre passé et présent.",
+     6
+    ],
+    [
+     "G. Les élèves essaient de comprendre les motivations d’un soldat romain à défendre l’Empire et discutent des valeurs de cette époque.",
+     5
+    ],
+    [
+     "H. Les élèves découpent l’histoire suisse en grandes périodes (Préhistoire, Moyen Âge, Temps modernes…) et placent des événements caractéristiques pour chacune.",
+     8
+    ],
+    [
+     "I. Les élèves comparent la manière de se nourrir au temps des Romains, au Moyen Âge et aujourd’hui, afin d’identifier ce qui a changé et ce qui est resté semblable dans les habitudes alimentaires à travers les époques.",
+     4
+    ],
+    [
+     "J. Les élèves étudient les effets de l’invention de l’imprimerie sur la diffusion des idées et sur les changements sociaux à long terme.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "q308",
+   "cours": 3,
+   "num": 8,
+   "type": "associer",
+   "q": "Associez chaque degré d’enseignement aux thématiques principales de la didactique de l’histoire selon le Plan d’études romand (PER).",
+   "retour": [
+    "**A → 5-6P** : à ce stade, les élèves abordent la découverte de civilisations et de périodes historiques « classiques », de la Préhistoire à l’Antiquité, et commencent à structurer le temps en attribuant des caractéristiques particulières/spécifiques à chacune des périodes de l’histoire afin de structurer le temps long.",
+    "**B → 3-4P** : les élèves identifient des changements dans les modes de vie à travers la comparaison entre leur quotidien et celui d’un passé proche (souvent celui des parents ou des grands-parents).",
+    "**C → 7-8P** : les élèves sont capables d’analyser des événements et situations historiques plus complexes, de mettre en relation plusieurs phénomènes de nature historique ainsi que des ruptures (Moyen Âge, époque moderne, période contemporaine).",
+    "**D → 1-2P** : les plus jeunes construisent leurs premiers repères temporels à partir du vécu (journée, saisons, simultanéité des actions) et développent la notion de succession dans le temps."
+   ],
+   "options": [
+    "1-2P",
+    "3-4P",
+    "5-6P",
+    "7-8P"
+   ],
+   "lignes": [
+    [
+     "A. Identification d’éléments caractéristiques d’une période en lien avec la vie quotidienne et l’organisation sociale (se nourrir, se vêtir, habiter, vivre ensemble, inventions) et comparaison avec le présent ou d’autres périodes historiques de la préhistoire à la fin de l’antiquité, voire le futur.",
+     2
+    ],
+    [
+     "B. Identification de changements, mais aussi de permanences, dans les modes de vie et premières comparaisons entre le présent et un passé local et proche (un passé qui remonte à l’enfance des grands-parents des élèves maximum). L’élève découvre que les sociétés connaissent des changements, mais également des permanence (habitat, alimentation, vêtements, transports…).",
+     1
+    ],
+    [
+     "C. Identification de quelques caractéristiques d’une période, d’un événement, d’un personnage en relation avec l’histoire du moyen-âge à l’époque contemporaine et compréhension de leurs causes et conséquences. Identification er mise en relation de moments de rupture dans différents domaines (vie quotidienne, organisation sociale, activités économiques, arts et techniques).",
+     3
+    ],
+    [
+     "D. L’élève construit sa conception du temps en situant des événements de sa vie, observe la succession des moments de la journée, les jours, les saisons ainsi que la simultanéité.",
+     0
+    ]
+   ]
+  }
+ ]
+}
